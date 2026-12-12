@@ -1,0 +1,15 @@
+{
+ "keys": {"late":"r","replacement":"r","youngest":"y","jones":"y","rua":"y","hurt":"r","stopped":"r","record":"y","champion":"y"},
+ "pulse": ["l",3,-0.1], "resolve": ["l",6,-0.1], "root": 38,
+ "shots": [
+  {"at":0,"scene":"hook","tr":"cut","lines":[["LATE","#fff"],["REPLACEMENT","#ffd23a"],["YOUNGEST EVER","#ff4d4d"]],"sizes":[150,130,110],"ys":[330,500,660],"a":"#2f63c9","b":"#e0392f"},
+  {"at":["l",1,-0.1],"scene":"stat","theme":"red","lines":[["INJURED",580,180,"#fff",0.0],["RASHAD EVANS OUT",780,80,"#ffd23a",0.3]],"char":{"col":"#7a4bc4","x":150,"eyes":"wide","mouth":"o"}},
+  {"at":["l",2,-0.1],"scene":"versus","a":"#2f63c9","b":"#e0392f","labels":[["JONES vs SHOGUN",480,300,60,"#fff","#221c22",0.4],["UFC 128 · MARCH 2011",480,410,50,"#ffd23a","#221c22",0.55]]},
+  {"at":["l",3,-0.1],"scene":"closeup","col":"#2f63c9","side":1,"labels":[["JON JONES",480,430,62,"#ffd23a","#221c22",0.15],["AGE 23",480,310,56,"#fff","#221c22",0.05]]},
+  {"at":["l",4,-0.1],"scene":"fight","kind":"punch","a":"#2f63c9","b":"#e0392f","hit":["w","stopped",0,0.0],"labels":[["JONES",250,300,56,"#ffd23a","#221c22",0.1],["RUA",800,300,56,"#fff","#221c22",0.2]],"pop":"TKO","popSize":180,"popY":560},
+  {"at":["l",6,-0.1],"scene":"counter","value":23,"suffix":" YEARS","land":["w","days",0,0.0],"label":"+ 243 DAYS","theme":"gold","dark":"#221c22","size":120,"col":"#2f63c9"},
+  {"at":["l",7,-0.1],"scene":"stat","theme":"blue","lines":[["YOUNGEST",560,170,"#fff",0.0],["UFC CHAMP EVER",760,100,"#ffd23a",0.2]],"icon":"belt","iconAt":[480,1630,1]},
+  {"at":["e",-0.95],"scene":"loop","tr":"cut","a":"#2f63c9","b":"#e0392f"}
+ ],
+ "sfx": [["door_slam",0.18,1.0],["stamp",["l",1,0.3],0.6],["impact",["w","stopped",0,0.02],1.0],["bell",["w","stopped",0,0.1],0.5],["coins",["w","days",0,0.0],0.4],["roar",["l",7,-0.1],0.6],["whoosh",["e",-1.05],0.6],["whoosh2",["e",-0.9],0.4]]
+}

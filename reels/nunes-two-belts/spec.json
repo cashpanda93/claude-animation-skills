@@ -1,0 +1,16 @@
+{
+ "keys": {"unbeaten":"r","51":"r","seconds":"r","nunes":"y","cyborg":"y","first":"y","woman":"y","two":"y","knocked":"r","champion":"y"},
+ "pulse": ["l",3,-0.1], "resolve": ["l",6,-0.1], "root": 38,
+ "shots": [
+  {"at":0,"scene":"hook","tr":"cut","lines":[["51","#ff4d4d"],["SECONDS","#fff"],["2 BELTS","#ffd23a"]],"sizes":[330,160,140],"ys":[320,540,710],"a":"#2f9a5a","b":"#e0392f"},
+  {"at":["l",1,-0.1],"scene":"closeup","col":"#2f9a5a","side":1,"labels":[["AMANDA NUNES",480,430,60,"#ffd23a","#221c22",0.15],["BANTAMWEIGHT CHAMP",480,310,48,"#fff","#221c22",0.05]]},
+  {"at":["l",2,-0.1],"scene":"closeup","col":"#e0392f","side":-1,"labels":[["CRIS CYBORG",480,430,60,"#ffd23a","#221c22",0.15],["FEATHERWEIGHT CHAMP",480,310,48,"#fff","#221c22",0.05]]},
+  {"at":["l",3,-0.1],"scene":"stat","theme":"red","lines":[["UNBEATEN",580,170,"#fff",0.0],["SINCE 2005",780,120,"#ffd23a",0.25]],"icon":"trophy","iconAt":[480,1600,1]},
+  {"at":["l",4,-0.1],"scene":"fight","kind":"punch","a":"#2f9a5a","b":"#e0392f","hit":["w","knocked",0,0.15],"labels":[["NUNES",250,300,56,"#ffd23a","#221c22",0.1],["CYBORG",800,300,56,"#fff","#221c22",0.2]],"pop":"KO","popSize":180,"popY":560},
+  {"at":["l",5,-0.1],"scene":"clock","value":51,"stop":["w","seconds",1,0.0],"title":"UFC 232","sub":"ROUND 1 KO"},
+  {"at":["l",6,-0.1],"scene":"stat","theme":"gold","lines":[["2 BELTS",560,210,"#fff",0.0],["FIRST WOMAN EVER",760,90,"#221c22",0.25]],"icon":"belt","iconAt":[480,1630,1]},
+  {"at":["l",7,-0.1],"scene":"list","theme":"purple","title":"DOUBLE CHAMPS","rows":[["MCGREGOR",null,"#221c22"],["CORMIER",null,"#221c22"],["NUNES",null,"#1f7a3d"]]},
+  {"at":["e",-0.95],"scene":"loop","tr":"cut","a":"#2f9a5a","b":"#e0392f"}
+ ],
+ "sfx": [["door_slam",0.18,1.0],["impact",["w","knocked",0,0.17],1.0],["ticks",["l",5,-0.05],0.6],["bell",["w","seconds",1,0.0],0.6],["stamp",["l",6,0.0],0.6],["roar",["l",6,0.0],0.6],["whoosh",["e",-1.05],0.6],["whoosh2",["e",-0.9],0.4]]
+}
