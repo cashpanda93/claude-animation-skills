@@ -94,6 +94,7 @@ Continuity: same Deep Space Daily look across the series: purple-blue nebula haz
 | Glycolaldehyde, a simple sugar, detected in Sgr B2 | Hollis, Lovas & Jewell 2000, ApJ 540 | Measured |
 | Many interstellar molecules were first identified in Sgr B2 | Literature | Established |
 | Rotating molecules emit at characteristic radio frequencies, matched to lab spectra | Molecular spectroscopy | Established |
+| Dust in Sgr B2 is roughly 20-40 K (about −250 to −230 °C) | Far-infrared/submm observations | Approximate |
 | Complex molecules form on icy grain surfaces and are released when warmed | Astrochemistry models + lab work | Leading explanation |
 | Scale: Neptune's orbit ~60 AU across vs ~9.5 million AU; coin 2.4 cm → ~3.8 km | Arithmetic | Calculated |
 | Prebiotic relevance is open; no life implied | Consensus | Flagged honestly |
