@@ -1,27 +1,366 @@
 {
- "keys": {"36":"y","minutes":"y","nobody":"r","won":"r","rematch":"y","draw":"r","judges":"r","longest":"y","gracie":"y","shamrock":"y","finish":"r"},
- "pulse": ["l",3,-0.1], "resolve": ["l",8,-0.1], "root": 36,
+ "keys": {
+  "36": "y",
+  "minutes": "y",
+  "nobody": "r",
+  "won": "r",
+  "rematch": "y",
+  "draw": "r",
+  "judges": "r",
+  "longest": "y",
+  "gracie": "y",
+  "shamrock": "y",
+  "finish": "r"
+ },
+ "pulse": [
+  "l",
+  3,
+  -0.1
+ ],
+ "resolve": [
+  "l",
+  8,
+  -0.1
+ ],
+ "root": 36,
  "shots": [
-  {"at":0,"scene":"hook","tr":"cut","lines":[["36","#ffd23a"],["MINUTES","#fff"],["NO WINNER","#ff4d4d"]],"sizes":[330,160,120],"ys":[320,540,710],"a":"#e0392f","b":"#f2b52a"},
-  {"at":["l",1,-0.1],"scene":"versus","a":"#f2b52a","b":"#e0392f","labels":[["ROYCE GRACIE vs KEN SHAMROCK",480,1480,44,"#fff","#221c22",0.35],["UFC 5 · APRIL 1995",480,1600,52,"#ffd23a","#221c22",0.55]]},
-  {"at":["l",2,-0.1],"scene":"stat","theme":"blue","lines":[["REMATCH",600,170,"#fff",0.0],["UFC 1: GRACIE WON",820,76,"#ffd23a",0.3]],"icon":"glove","iconAt":[480,1350,1]},
-  {"at":["l",3,-0.1],"scene":"clock","value":30,"unit":" MIN","stop":["w","limit",0,0.0],"title":"UFC 5","sub":"TIME LIMIT"},
-  {"at":["l",4,-0.1],"scene":"closeup","col":"#e0392f","side":1,"labels":[["KEN SHAMROCK",300,860,60,"#ffd23a","#221c22",0.15],["ON TOP",300,740,56,"#fff","#221c22",0.05]]},
-  {"at":["l",5,-0.1],"scene":"clock","value":5,"unit":" MIN","stop":["w","minutes",1,0.0],"title":"OVERTIME","sub":"+5 MINUTES","bg1":"#3a0f14","bg2":"#7a1f2a"},
-  {"at":["l",6,-0.1],"scene":"list","theme":"purple","title":"UFC 5","rows":[["NO FINISH",["w","finish",0,0.0],"#d8312b"],["NO JUDGES",["w","judges",0,0.0],"#d8312b"]]},
-  {"at":["l",7,-0.1],"scene":"stat","theme":"red","lines":[["DRAW",720,300,"#fff",0.0]],"flash":0.9},
-  {"at":["l",8,-0.1],"scene":"stat","theme":"gold","lines":[["36 MIN",560,220,"#fff",0.0],["LONGEST UFC",780,100,"#221c22",0.25],["FIGHT EVER",900,100,"#221c22",0.35]],"icon":"trophy","iconAt":[480,1400,1]},
-  {"at":["e",-0.95],"scene":"loop","tr":"cut","a":"#f2b52a","b":"#e0392f"}
+  {
+   "at": 0,
+   "scene": "hook",
+   "tr": "cut",
+   "lines": [
+    [
+     "36",
+     "#ffd23a"
+    ],
+    [
+     "MINUTES",
+     "#fff"
+    ],
+    [
+     "NO WINNER",
+     "#ff4d4d"
+    ]
+   ],
+   "sizes": [
+    330,
+    160,
+    120
+   ],
+   "ys": [
+    320,
+    540,
+    710
+   ],
+   "a": "#e0392f",
+   "b": "#f2b52a"
+  },
+  {
+   "at": [
+    "l",
+    1,
+    -0.1
+   ],
+   "scene": "versus",
+   "a": "#f2b52a",
+   "b": "#e0392f",
+   "labels": [
+    [
+     "ROYCE GRACIE vs KEN SHAMROCK",
+     480,
+     300,
+     44,
+     "#fff",
+     "#221c22",
+     0.35
+    ],
+    [
+     "UFC 5 · APRIL 1995",
+     480,
+     410,
+     52,
+     "#ffd23a",
+     "#221c22",
+     0.55
+    ]
+   ]
+  },
+  {
+   "at": [
+    "l",
+    2,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "blue",
+   "lines": [
+    [
+     "REMATCH",
+     600,
+     170,
+     "#fff",
+     0.0
+    ],
+    [
+     "UFC 1: GRACIE WON",
+     820,
+     76,
+     "#ffd23a",
+     0.3
+    ]
+   ],
+   "icon": "glove",
+   "iconAt": [
+    480,
+    1600,
+    1
+   ]
+  },
+  {
+   "at": [
+    "l",
+    3,
+    -0.1
+   ],
+   "scene": "clock",
+   "value": 30,
+   "unit": " MIN",
+   "stop": [
+    "w",
+    "limit",
+    0,
+    0.0
+   ],
+   "title": "UFC 5",
+   "sub": "TIME LIMIT"
+  },
+  {
+   "at": [
+    "l",
+    4,
+    -0.1
+   ],
+   "scene": "closeup",
+   "col": "#e0392f",
+   "side": 1,
+   "labels": [
+    [
+     "KEN SHAMROCK",
+     480,
+     430,
+     60,
+     "#ffd23a",
+     "#221c22",
+     0.15
+    ],
+    [
+     "ON TOP",
+     480,
+     310,
+     56,
+     "#fff",
+     "#221c22",
+     0.05
+    ]
+   ]
+  },
+  {
+   "at": [
+    "l",
+    5,
+    -0.1
+   ],
+   "scene": "clock",
+   "value": 5,
+   "unit": " MIN",
+   "stop": [
+    "w",
+    "minutes",
+    1,
+    0.0
+   ],
+   "title": "OVERTIME",
+   "sub": "+5 MINUTES",
+   "bg1": "#3a0f14",
+   "bg2": "#7a1f2a"
+  },
+  {
+   "at": [
+    "l",
+    6,
+    -0.1
+   ],
+   "scene": "list",
+   "theme": "purple",
+   "title": "UFC 5",
+   "rows": [
+    [
+     "NO FINISH",
+     [
+      "w",
+      "finish",
+      0,
+      0.0
+     ],
+     "#d8312b"
+    ],
+    [
+     "NO JUDGES",
+     [
+      "w",
+      "judges",
+      0,
+      0.0
+     ],
+     "#d8312b"
+    ]
+   ]
+  },
+  {
+   "at": [
+    "l",
+    7,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "red",
+   "lines": [
+    [
+     "DRAW",
+     720,
+     300,
+     "#fff",
+     0.0
+    ]
+   ],
+   "flash": 0.9
+  },
+  {
+   "at": [
+    "l",
+    8,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "36 MIN",
+     560,
+     220,
+     "#fff",
+     0.0
+    ],
+    [
+     "LONGEST UFC",
+     780,
+     100,
+     "#221c22",
+     0.25
+    ],
+    [
+     "FIGHT EVER",
+     900,
+     100,
+     "#221c22",
+     0.35
+    ]
+   ],
+   "icon": "trophy",
+   "iconAt": [
+    480,
+    1600,
+    1
+   ]
+  },
+  {
+   "at": [
+    "e",
+    -0.95
+   ],
+   "scene": "loop",
+   "tr": "cut",
+   "a": "#f2b52a",
+   "b": "#e0392f"
+  }
  ],
  "sfx": [
-  ["door_slam",0.18,1.0],
-  ["ticks",["l",3,0.0],0.6],
-  ["bell",["w","limit",0,0.0],0.6],
-  ["ticks",["l",5,0.0],0.6],
-  ["bell",["w","minutes",1,0.0],0.6],
-  ["stamp",["l",7,-0.05],0.9],
-  ["roar",["l",8,-0.1],0.5],
-  ["whoosh",["e",-1.05],0.6],
-  ["whoosh2",["e",-0.9],0.4]
+  [
+   "door_slam",
+   0.18,
+   1.0
+  ],
+  [
+   "ticks",
+   [
+    "l",
+    3,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "bell",
+   [
+    "w",
+    "limit",
+    0,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "ticks",
+   [
+    "l",
+    5,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "bell",
+   [
+    "w",
+    "minutes",
+    1,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "stamp",
+   [
+    "l",
+    7,
+    -0.05
+   ],
+   0.9
+  ],
+  [
+   "roar",
+   [
+    "l",
+    8,
+    -0.1
+   ],
+   0.5
+  ],
+  [
+   "whoosh",
+   [
+    "e",
+    -1.05
+   ],
+   0.6
+  ],
+  [
+   "whoosh2",
+   [
+    "e",
+    -0.9
+   ],
+   0.4
+  ]
  ]
 }

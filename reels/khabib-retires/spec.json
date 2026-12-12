@@ -1,24 +1,342 @@
 {
- "keys": {"29-0":"y","undefeated":"r","retirement":"r","promise":"y","promised":"y","mother":"y","gaethje":"y","khabib":"y","29":"y","wins":"y","triangle":"r","tears":"r"},
- "pulse": ["l",3,-0.1], "resolve": ["l",7,-0.1], "root": 38,
+ "keys": {
+  "29-0": "y",
+  "undefeated": "r",
+  "retirement": "r",
+  "promise": "y",
+  "promised": "y",
+  "mother": "y",
+  "gaethje": "y",
+  "khabib": "y",
+  "29": "y",
+  "wins": "y",
+  "triangle": "r",
+  "tears": "r"
+ },
+ "pulse": [
+  "l",
+  3,
+  -0.1
+ ],
+ "resolve": [
+  "l",
+  7,
+  -0.1
+ ],
+ "root": 38,
  "shots": [
-  {"at":0,"scene":"hook","tr":"cut","lines":[["29-0","#ffd23a"],["UNDEFEATED","#fff"],["THEN HE QUIT","#ff4d4d"]],"sizes":[300,130,100],"ys":[330,560,720],"a":"#2f9a5a","b":"#e0392f"},
-  {"at":["l",1,-0.1],"scene":"versus","a":"#2f9a5a","b":"#e0392f","labels":[["UFC 254",480,1500,64,"#fff","#221c22",0.4],["OCTOBER 2020 · ABU DHABI",480,1620,48,"#ffd23a","#221c22",0.55]]},
-  {"at":["l",2,-0.1],"scene":"stat","theme":"blue","lines":[["FIRST FIGHT",620,120,"#fff",0.0],["WITHOUT HIS",820,84,"#fff",0.25],["FATHER & COACH",940,92,"#ffd23a",0.4]],"icon":"glove","iconAt":[480,1400,1]},
-  {"at":["l",3,-0.1],"scene":"fight","kind":"sub","a":"#2f9a5a","b":"#e0392f","hit":["w","triangle",0,0.35],"labels":[["KHABIB",250,300,56,"#ffd23a","#221c22",0.1],["GAETHJE",800,300,56,"#fff","#221c22",0.2]],"pop":"ROUND 2","popSize":120,"popY":560},
-  {"at":["l",4,-0.1],"scene":"closeup","col":"#2f9a5a","side":1,"pose":"point","labels":[["KHABIB NURMAGOMEDOV",300,860,46,"#ffd23a","#221c22",0.15],["RETIRES",300,740,60,"#fff","#221c22",0.05]]},
-  {"at":["l",5,-0.1],"scene":"stat","theme":"purple","lines":[["A PROMISE",640,140,"#fff",0.0],["TO HIS MOTHER",830,90,"#ffd23a",0.3]],"icon":"glove","iconAt":[480,1350,1]},
-  {"at":["l",6,-0.1],"scene":"counter","value":29,"land":["w","wins",0,0.0],"suffix":" WINS","label":"0 LOSSES","theme":"gold","dark":"#221c22","size":120,"col":"#2f9a5a"},
-  {"at":["l",7,-0.1],"scene":"crowd","col":"#2f9a5a","labels":[["29-0",480,360,90,"#ffd23a","#221c22",0.2]]},
-  {"at":["e",-0.95],"scene":"loop","tr":"cut","a":"#2f9a5a","b":"#e0392f"}
+  {
+   "at": 0,
+   "scene": "hook",
+   "tr": "cut",
+   "lines": [
+    [
+     "29-0",
+     "#ffd23a"
+    ],
+    [
+     "UNDEFEATED",
+     "#fff"
+    ],
+    [
+     "THEN HE QUIT",
+     "#ff4d4d"
+    ]
+   ],
+   "sizes": [
+    300,
+    130,
+    100
+   ],
+   "ys": [
+    330,
+    560,
+    720
+   ],
+   "a": "#2f9a5a",
+   "b": "#e0392f"
+  },
+  {
+   "at": [
+    "l",
+    1,
+    -0.1
+   ],
+   "scene": "versus",
+   "a": "#2f9a5a",
+   "b": "#e0392f",
+   "labels": [
+    [
+     "UFC 254",
+     480,
+     300,
+     64,
+     "#fff",
+     "#221c22",
+     0.4
+    ],
+    [
+     "OCTOBER 2020 · ABU DHABI",
+     480,
+     410,
+     48,
+     "#ffd23a",
+     "#221c22",
+     0.55
+    ]
+   ]
+  },
+  {
+   "at": [
+    "l",
+    2,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "blue",
+   "lines": [
+    [
+     "FIRST FIGHT",
+     620,
+     120,
+     "#fff",
+     0.0
+    ],
+    [
+     "WITHOUT HIS",
+     820,
+     84,
+     "#fff",
+     0.25
+    ],
+    [
+     "FATHER & COACH",
+     940,
+     92,
+     "#ffd23a",
+     0.4
+    ]
+   ],
+   "icon": "glove",
+   "iconAt": [
+    480,
+    1600,
+    1
+   ]
+  },
+  {
+   "at": [
+    "l",
+    3,
+    -0.1
+   ],
+   "scene": "fight",
+   "kind": "sub",
+   "a": "#2f9a5a",
+   "b": "#e0392f",
+   "hit": [
+    "w",
+    "triangle",
+    0,
+    0.35
+   ],
+   "labels": [
+    [
+     "KHABIB",
+     250,
+     300,
+     56,
+     "#ffd23a",
+     "#221c22",
+     0.1
+    ],
+    [
+     "GAETHJE",
+     800,
+     300,
+     56,
+     "#fff",
+     "#221c22",
+     0.2
+    ]
+   ],
+   "pop": "ROUND 2",
+   "popSize": 120,
+   "popY": 560
+  },
+  {
+   "at": [
+    "l",
+    4,
+    -0.1
+   ],
+   "scene": "closeup",
+   "col": "#2f9a5a",
+   "side": 1,
+   "pose": "point",
+   "labels": [
+    [
+     "KHABIB NURMAGOMEDOV",
+     480,
+     430,
+     46,
+     "#ffd23a",
+     "#221c22",
+     0.15
+    ],
+    [
+     "RETIRES",
+     480,
+     310,
+     60,
+     "#fff",
+     "#221c22",
+     0.05
+    ]
+   ]
+  },
+  {
+   "at": [
+    "l",
+    5,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "purple",
+   "lines": [
+    [
+     "A PROMISE",
+     640,
+     140,
+     "#fff",
+     0.0
+    ],
+    [
+     "TO HIS MOTHER",
+     830,
+     90,
+     "#ffd23a",
+     0.3
+    ]
+   ],
+   "icon": "glove",
+   "iconAt": [
+    480,
+    1600,
+    1
+   ]
+  },
+  {
+   "at": [
+    "l",
+    6,
+    -0.1
+   ],
+   "scene": "counter",
+   "value": 29,
+   "land": [
+    "w",
+    "wins",
+    0,
+    0.0
+   ],
+   "suffix": " WINS",
+   "label": "0 LOSSES",
+   "theme": "gold",
+   "dark": "#221c22",
+   "size": 120,
+   "col": "#2f9a5a"
+  },
+  {
+   "at": [
+    "l",
+    7,
+    -0.1
+   ],
+   "scene": "crowd",
+   "col": "#2f9a5a",
+   "labels": [
+    [
+     "29-0",
+     480,
+     360,
+     90,
+     "#ffd23a",
+     "#221c22",
+     0.2
+    ]
+   ]
+  },
+  {
+   "at": [
+    "e",
+    -0.95
+   ],
+   "scene": "loop",
+   "tr": "cut",
+   "a": "#2f9a5a",
+   "b": "#e0392f"
+  }
  ],
  "sfx": [
-  ["door_slam",0.18,1.0],
-  ["impact",["w","triangle",0,0.35],0.6],
-  ["bell",["l",4,0.0],0.5],
-  ["coins",["w","wins",0,0.0],0.5],
-  ["roar",["l",7,-0.1],0.7],
-  ["whoosh",["e",-1.05],0.6],
-  ["whoosh2",["e",-0.9],0.4]
+  [
+   "door_slam",
+   0.18,
+   1.0
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "triangle",
+    0,
+    0.35
+   ],
+   0.6
+  ],
+  [
+   "bell",
+   [
+    "l",
+    4,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "coins",
+   [
+    "w",
+    "wins",
+    0,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "roar",
+   [
+    "l",
+    7,
+    -0.1
+   ],
+   0.7
+  ],
+  [
+   "whoosh",
+   [
+    "e",
+    -1.05
+   ],
+   0.6
+  ],
+  [
+   "whoosh2",
+   [
+    "e",
+    -0.9
+   ],
+   0.4
+  ]
  ]
 }

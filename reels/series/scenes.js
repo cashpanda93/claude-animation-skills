@@ -113,8 +113,8 @@ const SCENE = {
     const end = CUE(p.stop) - S.start, v = p.value, run = lt >= end ? v : kf(lt, [[.05, 0], [end, v, easeIn]]);
     scr(ctx); grad(ctx, p.bg1 || '#14123a', p.bg2 || '#3a1f6e'); drawStars(ctx, t, 60, 4);
     const sh = lt > end && lt < end + .5 ? shake(t * 3, 22 * Math.exp(-(lt - end) * 8), 1, 1) : [0, 0];
-    ctx.save(); ctx.translate(sh[0], sh[1]); stopwatch(ctx, CX, 780, 330, (run % 60) / 60);
-    text(ctx, run.toFixed(p.dec == null ? 0 : p.dec) + (p.unit || 's'), CX, 1280, 190, lt >= end ? (p.col || '#ffd23a') : '#fff', '#000', 30, 'Poppins', 700); ctx.restore();
+    ctx.save(); ctx.translate(sh[0], sh[1]); stopwatch(ctx, CX, 720, 280, (run % 60) / 60);
+    text(ctx, run.toFixed(p.dec == null ? 0 : p.dec) + (p.unit || 's'), CX, 1140, 170, lt >= end ? (p.col || '#ffd23a') : '#fff', '#000', 30, 'Poppins', 700); ctx.restore();
     if (p.title) banner(ctx, p.title, CX, 250, 66, kf(lt, [[.1, 0], [.4, 1]]), '#fff', '#221c22');
     if (p.sub) banner(ctx, p.sub, CX, 1480, 54, kf(lt, [[end, 0], [end + .3, 1]]), '#ffd23a', '#221c22');
     flash(ctx, lt > end && lt < end + .08 ? .7 : 0);
@@ -159,9 +159,9 @@ const SCENE = {
   versus(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1 + lt * .04, r: 0 }; arena(ctx, cam, t, { ex: .8 }); applyCam(ctx, cam, 1); drawOctagon(ctx, 540, 1560, 1000, 330, 800, 'back');
     const slide = easeOut(clamp(lt / .3));
-    drawStick(ctx, mkF(p.a || '#2f63c9', { x: lerp(-200, 230, slide), y: 1850, s: 950, armLen: 1.15, arms: guardArms(t), legs: { L: [.25, -.1], R: [.25, -.1] }, face: { eyes: 'squint', mouth: 'teeth', browAng: .4, look: [1, 0] } }));
-    drawStick(ctx, mkF(p.b || '#e0392f', { x: lerp(1300, 760, slide), y: 1850, s: 950, armLen: 1.15, arms: guardArms(t, 2), legs: { L: [.25, -.1], R: [.25, -.1] }, face: { eyes: 'squint', mouth: 'teeth', browAng: .4, look: [-1, 0] } }));
-    scr(ctx); const v = pk(lt, .2, .25); if (v > 0) { ctx.save(); ctx.translate(CX, 640); ctx.scale(v, v); text(ctx, 'VS', 0, 0, 200, '#ffd23a', '#000', 34, 'Poppins', 700); ctx.restore(); }
+    drawStick(ctx, mkF(p.a || '#2f63c9', { x: lerp(-200, 250, slide), y: 1560, s: 720, armLen: 1.15, arms: guardArms(t), legs: { L: [.25, -.1], R: [.25, -.1] }, face: { eyes: 'squint', mouth: 'teeth', browAng: .4, look: [1, 0] } }));
+    drawStick(ctx, mkF(p.b || '#e0392f', { x: lerp(1300, 730, slide), y: 1560, s: 720, armLen: 1.15, arms: guardArms(t, 2), legs: { L: [.25, -.1], R: [.25, -.1] }, face: { eyes: 'squint', mouth: 'teeth', browAng: .4, look: [-1, 0] } }));
+    scr(ctx); const v = pk(lt, .2, .25); if (v > 0) { ctx.save(); ctx.translate(CX, 780); ctx.scale(v, v); text(ctx, 'VS', 0, 0, 170, '#ffd23a', '#000', 34, 'Poppins', 700); ctx.restore(); }
     labelsIn(ctx, lt, p.labels);
   },
   // headline facts popping in on cue (pill rows)

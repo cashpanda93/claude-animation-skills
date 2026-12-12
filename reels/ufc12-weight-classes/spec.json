@@ -1,0 +1,16 @@
+{
+ "keys": {"blocked":"r","banned":"r","36":"r","weight":"y","classes":"y","coleman":"y","first":"y","alabama":"y","heavyweight":"y","champion":"y","divisions":"y"},
+ "pulse": ["l",4,-0.1], "resolve": ["l",6,-0.1], "root": 38,
+ "shots": [
+  {"at":0,"scene":"hook","tr":"cut","lines":[["KICKED OUT","#ff4d4d"],["OF NEW YORK","#fff"]],"sizes":[150,130],"ys":[360,540],"stamp":{"cue":["w","blocked",0,0.0],"text":"BLOCKED"}},
+  {"at":["l",1,-0.1],"scene":"calendar","year":"1997","sub":"UFC 12","theme":"orange","chars":[{"col":"#e0392f","x":220},{"col":"#2f63c9","x":760}],"labels":[["DOTHAN, ALABAMA",480,960,58,"#fff","#221c22",0.3]]},
+  {"at":["l",2,-0.1],"scene":"stat","theme":"purple","lines":[["TV DEAL",600,180,"#fff",0.0],["LOST",820,180,"#ff4d4d",0.3]],"char":{"col":"#2a3f8f","x":150,"eyes":"wide","mouth":"o"}},
+  {"at":["l",3,-0.1],"scene":"counter","value":36,"suffix":" STATES","land":["w","banned",0,0.1],"label":"BANNED IT","theme":"red","dark":"#8a1f1f","size":110,"col":"#7a4bc4"},
+  {"at":["l",4,-0.1],"scene":"stat","theme":"blue","lines":[["WEIGHT",600,190,"#fff",0.0],["CLASSES",800,190,"#ffd23a",0.2]],"icon":"glove","iconAt":[480,1600,1]},
+  {"at":["l",5,-0.1],"scene":"versus","a":"#e0392f","b":"#2f63c9","labels":[["HEAVYWEIGHT: 200+ LB",480,300,50,"#ffd23a","#221c22",0.3],["LIGHTWEIGHT: UNDER 200",480,410,46,"#fff","#221c22",0.55]]},
+  {"at":["l",6,-0.1],"scene":"crowd","col":"#e0392f","labels":[["MARK COLEMAN",480,300,60,"#ffd23a","#221c22",0.2],["FIRST HEAVYWEIGHT CHAMP",480,410,44,"#fff","#221c22",0.35]]},
+  {"at":["l",7,-0.1],"scene":"list","theme":"teal","title":"TODAY","rows":[["HEAVYWEIGHT",null,"#221c22"],["LIGHTWEIGHT",null,"#221c22"],["FLYWEIGHT",null,"#221c22"]]},
+  {"at":["e",-0.95],"scene":"loop","tr":"cut"}
+ ],
+ "sfx": [["door_slam",0.18,1.0],["stamp",["w","blocked",0,0.12],0.9],["stamp",["w","banned",0,0.12],0.8],["chime",["l",4,0.0],0.5],["roar",["l",6,-0.1],0.7],["whoosh",["e",-1.05],0.6],["whoosh2",["e",-0.9],0.4]]
+}

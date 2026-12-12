@@ -1,0 +1,16 @@
+{
+ "keys": {"one":"y","glove":"y","rules":"r","jimmerson":"y","gracie":"y","tapping":"r","first":"y","2:18":"y"},
+ "pulse": ["l",3,-0.1], "resolve": ["l",8,-0.1], "root": 38,
+ "shots": [
+  {"at":0,"scene":"hook","tr":"cut","lines":[["ONE","#ffd23a"],["GLOVE","#fff"],["CAGE FIGHT","#ff4d4d"]],"sizes":[200,200,120],"ys":[320,520,700],"a":"#f6f1e8","b":"#2f63c9"},
+  {"at":["l",1,-0.1],"scene":"calendar","year":"1993","sub":"UFC 1","theme":"gold","chars":[{"col":"#2f63c9","x":220},{"col":"#f6f1e8","x":760}],"labels":[["DENVER",480,960,64,"#fff","#221c22",0.3]]},
+  {"at":["l",2,-0.1],"scene":"stat","theme":"red","lines":[["ALMOST",600,140,"#fff",0.0],["NO RULES",800,170,"#ffd23a",0.2]],"icon":"glove","iconAt":[480,1600,1]},
+  {"at":["l",3,-0.1],"scene":"closeup","col":"#2f63c9","side":1,"labels":[["ART JIMMERSON",480,430,60,"#ffd23a","#221c22",0.15],["PRO BOXER",480,310,52,"#fff","#221c22",0.05]]},
+  {"at":["l",4,-0.1],"scene":"closeup","col":"#f6f1e8","side":-1,"labels":[["ROYCE GRACIE",480,430,60,"#ffd23a","#221c22",0.15],["JIU-JITSU",480,310,52,"#fff","#221c22",0.05]]},
+  {"at":["l",5,-0.1],"scene":"fight","kind":"sub","a":"#f6f1e8","b":"#2f63c9","hit":["w","top",0,0.0],"labels":[["GRACIE",250,300,56,"#ffd23a","#221c22",0.1],["JIMMERSON",800,300,52,"#fff","#221c22",0.2]]},
+  {"at":["l",7,-0.1],"scene":"stat","theme":"red","lines":[["TAP!",640,300,"#fff",0.0],["2:18 · ROUND 1",960,92,"#ffd23a",0.3]],"flash":0.9},
+  {"at":["l",8,-0.1],"scene":"stat","theme":"gold","lines":[["“ONE GLOVE”",600,150,"#fff",0.0],["ART JIMMERSON",800,80,"#221c22",0.3]],"icon":"glove","iconAt":[480,1600,1.2]},
+  {"at":["e",-0.95],"scene":"loop","tr":"cut","a":"#f6f1e8","b":"#2f63c9"}
+ ],
+ "sfx": [["door_slam",0.18,1.0],["impact",["w","top",0,0.02],0.8],["stamp",["l",7,-0.05],0.85],["bell",["l",7,0.0],0.5],["roar",["l",8,-0.1],0.5],["whoosh",["e",-1.05],0.6],["whoosh2",["e",-0.9],0.4]]
+}
