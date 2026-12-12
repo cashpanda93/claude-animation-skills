@@ -330,6 +330,27 @@ const SCENE = {
     if (p.after) { const k = pk(lt, b + .1, .3); if (k > 0) { ctx.save(); ctx.translate(CX, p.afterY || 820); ctx.scale(k, k); ctx.rotate(-.05); text(ctx, p.after, 0, 0, p.afterSize || 120, p.afterCol || '#ffd23a', '#000', 22, 'Poppins', 700); ctx.restore(); } }
     flash(ctx, lt > b && lt < b + .07 ? .5 : 0);
   },
+  // NEW v2.5: pay-per-view city. a night grid of houses switches on (TV glow) as the counter races to p.value
+  homes(ctx, lt, t, p, S) {
+    scr(ctx); const g0 = ctx.createLinearGradient(0, 0, 0, H); g0.addColorStop(0, '#05030a'); g0.addColorStop(1, '#1a0b12'); ctx.fillStyle = g0; ctx.fillRect(0, 0, W, H);
+    for (let i = 0; i < 70; i++) { const x = (i * 137) % W, y = (i * 271) % 520; ctx.fillStyle = `rgba(255,255,255,${.25 + .25 * Math.sin(t * 2 + i)})`; ctx.fillRect(x, y, 3, 3); }
+    const b = CUE(p.land) - S.start, q = lt >= b ? 1 : kf(lt, [[.1, 0], [b, 1, easeIn]]), v = Math.round(q * p.value);
+    const cols = 6, rows = 6, R = rng(7), order = []; for (let i = 0; i < cols * rows; i++) order.push([R(), i]); order.sort((a, c) => a[0] - c[0]);
+    const lit = new Set(order.slice(0, Math.floor(q * cols * rows)).map(o => o[1]));
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { const i = r * cols + c, x = 130 + c * 138 + (r % 2) * 24, y = 640 + r * 110, on = lit.has(i), s = 1.25 + (r / rows) * .3;
+      ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+      if (on) { const gl = ctx.createRadialGradient(0, 10, 4, 0, 10, 70); gl.addColorStop(0, 'rgba(255,200,90,.45)'); gl.addColorStop(1, 'rgba(255,200,90,0)'); ctx.fillStyle = gl; ctx.fillRect(-70, -60, 140, 140); }
+      ctx.beginPath(); ctx.moveTo(-36, -6); ctx.lineTo(0, -38); ctx.lineTo(36, -6); ctx.closePath(); fillStroke(ctx, on ? '#d8312b' : '#2a1a20', 4, '#0b0607');
+      rrect(ctx, -30, -8, 60, 46, 4); fillStroke(ctx, on ? '#3a2a30' : '#1c1218', 4, '#0b0607');
+      rrect(ctx, -18, 2, 36, 24, 3); ctx.fillStyle = on ? (Math.sin(t * 9 + i) > -.6 ? '#ffd23a' : '#9fd0ff') : '#0e0a0c'; ctx.fill(); ctx.restore(); }
+    const sk = lt > b && lt < b + .45 ? shake(t * 3, 18 * Math.exp(-(lt - b) * 8), 1, 2) : [0, 0];
+    ctx.save(); ctx.translate(CX + sk[0], 440 + sk[1]); const pu = lt > b ? 1 + .08 * Math.exp(-(lt - b) * 6) : 1; ctx.scale(pu, pu);
+    text(ctx, (p.prefix || '') + v.toLocaleString('en-US') + (p.suffix || ''), 0, 0, p.size || 140, lt >= b ? '#ffd23a' : '#fff', '#000', 24, 'Poppins', 700); ctx.restore();
+    const im = b < .05; if (p.title) banner(ctx, p.title, CX, 270, 56, im ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.after) banner(ctx, p.after, CX, 560, 50, im ? 1 : kf(lt, [[b + .05, 0], [b + .35, 1]]), '#ffd23a', '#221c22');
+    if (lt > b) flashes(ctx, t, 10, 4, 1);
+    flash(ctx, b > .05 && lt > b && lt < b + .07 ? .55 : 0);
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
