@@ -35,6 +35,7 @@ reel starts better than this one.
 | 7 | If the Moon disappeared | 5/5 (Moon crumbling over a night ocean) | 4/5 (59.7 s, 160 words) | 5/5 (orbiting tidal bulge; Sun-vs-Moon bars; freeze on the wobble; laser bounce; true-scale 7 m pan with live counter) | 4/5 (labels at 40 px read small on a phone) | 5/5 | V14 below; honest "older vs newer models" card worked well for unsettled science |
 | 8 | If the Sun vanished | 5/5 (Sun + light stream to Earth) | 4/5 (61.6 s) | 5/5 (light band + 8:20 clock; silent black "darkness"; merger; true race lanes; cutaway descent to vents) | 3→5/5 (cutaway and globe spilled into the bottom safe zone) | 5/5 (new `hush` cue) | V15-V16 |
 | 9 | Neutron star teaspoon | 5/5 (spoon + pulsar beams poster) | 5/5 (61.0 s) | 5/5 (collapse to neutrons; Manhattan overlay; balance scale vs 8 billion; pulsar lighthouse; NICER timing) | 5/5 (clipPath zone held; render 7 min vs 29 with mask) | 5/5 | scenes must not reuse engine globals (`NS`) |
+| 10 | Why astronauts float | 4→5/5 (station was missing from the poster: transform clobbered) | 5/5 (61.3 s) | 5/5 (gravity bars; cable-snap elevator; Newton's cannon; inverse-square curve; 16 sunrises) | 5/5 | 5/5 | V17 |
 
 ## Cinematic standard (owner's upgraded brief; engine support in shell.html)
 - V1. Frame one is a movie poster: hero object + `rays()` + `flare()`, hook headline (line 0 `head`) max 6 words, shown at 124 px. No fade-in, no logo.

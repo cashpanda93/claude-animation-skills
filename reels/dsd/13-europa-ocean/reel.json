@@ -1,0 +1,227 @@
+{
+ "title": "13 · Europa's hidden ocean",
+ "voice": "am_michael",
+ "speed": 1.14,
+ "mood": "awe",
+ "seed": 181,
+ "accent": "#ff9a6b",
+ "climax": 12,
+ "hooks": [
+  "A moon smaller than ours may hold twice Earth's ocean water.",
+  "Jupiter's ice moon may be hiding more water than Earth.",
+  "Under this ice may be an ocean far deeper than ours."
+ ],
+ "cta": "Like, follow, share, and comment below. See you tomorrow!",
+ "lines": [
+  {
+   "say": "A moon smaller than ours may hold twice Earth's ocean water.",
+   "head": "*2×* EARTH'S OCEANS",
+   "shot": "Europa's cracked ice face, a glowing ocean visible through a cutaway",
+   "cam": "Slow push in",
+   "prompt": "The icy moon Europa with reddish cracks across its surface, a cutaway revealing a dark glowing ocean beneath the ice, giant Jupiter behind",
+   "sfx": "boom"
+  },
+  {
+   "say": "Europa, Jupiter's ice moon, looks frozen solid.",
+   "head": "EUROPA: *ICE* WORLD",
+   "shot": "Europa crossing in front of Jupiter",
+   "cam": "Slow drift",
+   "prompt": "A small white icy moon crossing in front of the banded giant Jupiter"
+  },
+  {
+   "say": "Under its shell, there's likely a global salty ocean.",
+   "head": "AN *OCEAN* BELOW",
+   "shot": "The ice shell peels away to show the ocean layer",
+   "cam": "Cutaway",
+   "prompt": "A cross-section of an icy moon: white ice shell over a deep blue global ocean over a rocky core"
+  },
+  {
+   "say": "The ice may be fifteen to twenty-five kilometres thick.",
+   "head": "ICE: *15–25 KM*",
+   "shot": "Depth gauge through the ice shell",
+   "cam": "Descend",
+   "prompt": "A descending view through thick layers of blue glacial ice",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Below, water perhaps a hundred kilometres deep.",
+   "head": "~*100 KM* DEEP",
+   "shot": "Ocean column with Earth's deepest trench for comparison",
+   "cam": "Descend",
+   "prompt": "A vast dark ocean column lit faintly from above, stretching far down to a rocky seafloor"
+  },
+  {
+   "say": "Why isn't it frozen? Jupiter's gravity squeezes it every orbit.",
+   "head": "JUPITER *SQUEEZES*",
+   "shot": "Europa's orbit; the moon stretches and relaxes",
+   "cam": "Top-down orbit",
+   "prompt": "An icy moon on an elliptical orbit around Jupiter, subtly stretched by tidal forces, glowing faintly from within",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "That flexing makes heat, like bending a paperclip until it's warm.",
+   "head": "FLEXING = *HEAT*",
+   "shot": "A paperclip bending back and forth, glowing warm at the bend",
+   "cam": "Macro",
+   "prompt": "A metal paperclip being bent back and forth, glowing warm orange at the bend, macro, dark background with soft nebula light"
+  },
+  {
+   "say": "How do we know? The Galileo probe flew past in the nineties.",
+   "head": "HOW DO WE *KNOW*?",
+   "shot": "A spacecraft swinging past Europa",
+   "cam": "Flyby",
+   "prompt": "A spacecraft with a large umbrella antenna flying past an icy moon near Jupiter",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Europa disturbed Jupiter's magnetic field, like salty water would.",
+   "head": "A *MAGNETIC* CLUE",
+   "shot": "Magnetic field lines bending around Europa",
+   "cam": "Field lines warp",
+   "prompt": "Glowing magnetic field lines from Jupiter bending around a small icy moon",
+   "sfx_at": [
+    [
+     "salty",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Its surface is cracked and young, with few craters.",
+   "head": "*FEW* CRATERS",
+   "shot": "Close-up of cracked, ridged ice; a cratered moon for contrast",
+   "cam": "Low flyover",
+   "prompt": "Low flight over a smooth icy surface crossed by long reddish ridges and cracks, almost no craters"
+  },
+  {
+   "say": "And the Webb telescope found carbon dioxide welling up from below.",
+   "head": "CO₂ FROM *BELOW*",
+   "shot": "A patch of chaotic terrain glows; molecules rise",
+   "cam": "Zoom to a region",
+   "prompt": "A region of broken chaotic ice terrain with faint molecules rising from fractures",
+   "sfx_at": [
+    [
+     "carbon",
+     "ping"
+    ]
+   ]
+  },
+  {
+   "say": "If Earth's oceans filled one bathtub, Europa's would fill two.",
+   "head": "1 TUB VS *2 TUBS*",
+   "shot": "One bathtub of water beside two",
+   "cam": "Side by side",
+   "prompt": "Two glowing bathtubs of blue water beside a single one, floating in space",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Water, heat and chemistry, the ingredients life needs.",
+   "head": "*INGREDIENTS* FOR LIFE",
+   "shot": "Three glowing icons merge in the ocean: water, heat, chemistry",
+   "cam": "Converge",
+   "prompt": "Warm hydrothermal vents glowing on a dark alien seafloor beneath an ice ceiling",
+   "sfx_at": [
+    [
+     "ingredients",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Does anything live there? Nobody knows yet.",
+   "head": "LIFE? *UNKNOWN*",
+   "shot": "Dark ocean with a question mark of light",
+   "cam": "Hold",
+   "prompt": "A dark ocean under ice with a faint unexplained glow in the distance"
+  },
+  {
+   "say": "Europa Clipper arrives in 2030 for a closer look.",
+   "head": "CLIPPER: *2030*",
+   "shot": "A spacecraft with long solar arrays approaching Jupiter",
+   "cam": "Chase",
+   "prompt": "A spacecraft with long solar arrays approaching Jupiter and its icy moon, no logos"
+  },
+  {
+   "say": "What should we look for first under Europa's ice?",
+   "head": "WHAT'S *UNDER* THE ICE?",
+   "shot": "Europa's face with the cutaway open",
+   "cam": "Slow push in",
+   "prompt": "The icy moon Europa with a glowing cutaway into its ocean, Jupiter behind"
+  }
+ ],
+ "facts": [
+  [
+   "Europa (3,122 km) is slightly smaller than Earth's Moon (3,474 km)",
+   "NASA",
+   "Measured"
+  ],
+  [
+   "Europa's ocean may hold about twice the water of Earth's oceans",
+   "NASA/JPL",
+   "Estimate; depends on ocean depth"
+  ],
+  [
+   "A global salty ocean lies beneath the ice",
+   "Galileo magnetometer (Kivelson et al. 2000)",
+   "Strong evidence; not directly seen"
+  ],
+  [
+   "Ice shell ~15-25 km thick",
+   "NASA estimates; models range from a few km to 30+ km",
+   "Uncertain: voice says 'may be'"
+  ],
+  [
+   "Ocean ~60-150 km deep",
+   "NASA estimates",
+   "Uncertain: voice says 'perhaps'"
+  ],
+  [
+   "Tidal flexing by Jupiter heats the interior",
+   "Orbital resonance with Io and Ganymede",
+   "Established"
+  ],
+  [
+   "Galileo spacecraft studied Jupiter 1995-2003, flying past Europa repeatedly",
+   "NASA",
+   "Measured"
+  ],
+  [
+   "Induced magnetic field matches a conducting (salty) layer",
+   "Kivelson et al. 2000, Science",
+   "Measured; interpretation strongly favoured"
+  ],
+  [
+   "Surface is young (~40-90 million years) with few craters",
+   "Crater counts",
+   "Estimate"
+  ],
+  [
+   "JWST found CO2 concentrated in Tara Regio, likely from the interior",
+   "Villanueva et al.; Trumbo & Brown 2023, Science",
+   "Measured; origin inferred"
+  ],
+  [
+   "Bathtub scale: 1 vs ~2 (same ratio as volumes)",
+   "Arithmetic from the NASA estimate",
+   "Illustrative"
+  ],
+  [
+   "No life has been detected; habitability is open",
+   "Consensus",
+   "Unknown"
+  ],
+  [
+   "Europa Clipper launched Oct 2024, arrives April 2030",
+   "NASA/JPL",
+   "Scheduled"
+  ]
+ ],
+ "caption": "Europa is smaller than our Moon, yet the ocean under its ice may hold about twice the water of all Earth's seas. What should we look for first under Europa's ice?",
+ "hashtags": [
+  "#Europa",
+  "#Jupiter",
+  "#Astrobiology",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}
