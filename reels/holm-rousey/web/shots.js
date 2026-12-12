@@ -1,0 +1,324 @@
+// ===== MMA in 30 Seconds: series scene library. A reel is spec.json -> scenes below. =====
+const nz = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+const wt = (w, n = 0) => { const k = WORDS.filter(x => nz(x.w) === nz(w)); if (!k.length) throw new Error('no word ' + w); return k[n < 0 ? k.length + n : Math.min(n, k.length - 1)].s; };
+const LS = i => WORDS.find(x => x.line === i).s;
+const END = WORDS[WORDS.length - 1].e + 1.4;
+// cue: number = seconds, ['w',word,nth,off], ['l',line,off], 'end'
+const CUE = c => c === 'end' ? END : c[0] === 'e' ? END + c[1] : typeof c === 'number' ? c : c[0] === 'w' ? wt(c[1], c[2] || 0) + (c[3] || 0) : LS(c[1]) + (c[2] || 0);
+const CX = 480, FCOL = ['#e0392f', '#2f63c9', '#f2b52a', '#3fa35b', '#7a4bc4', '#ef7d3a', '#27a9a3', '#d95aa0'];
+const mkF = (c, extra) => Object.assign({ cols: [c, c], belt: false, hat: 'none', prop: glovesProp('#2a2733') }, extra);
+const suit = (c, extra) => Object.assign({ cols: [c, c], belt: false, hat: 'none' }, extra);
+const guardArms = (t, ph = 0) => ({ L: { ik: [-.02, -.64 + Math.sin(t * 6 + ph) * .02], bend: -1 }, R: { ik: [.15, -.68 + Math.sin(t * 6 + ph + 1) * .02], bend: 1 } });
+const handheld = (t, a = 4) => shake(t * .35, a, 1, 2);
+let SHOTZ = { z: 1, x: 0, y: 0 }, ORB = 0;
+const scr = ctx => { const z = SHOTZ.z; ctx.setTransform(z, 0, 0, z, (1 - z) * CX + SHOTZ.x, (1 - z) * 900 + SHOTZ.y); };
+const ident = ctx => ctx.setTransform(1, 0, 0, 1, 0, 0);
+const _applyCam = applyCam;
+applyCam = function (ctx, cam, depth = 1) { _applyCam(ctx, Object.assign({}, cam, { x: cam.x + ORB * (depth - .6) * 2, z: cam.z * (1 + (SHOTZ.z - 1) * depth) }), depth); };
+const flash = (ctx, a) => { if (a <= 0) return; ctx.save(); ident(ctx); ctx.fillStyle = `rgba(255,255,255,${clamp(a)})`; ctx.fillRect(0, 0, W, H); ctx.restore(); };
+const SHOTS = [];
+const THEMES = { red: ['#e0392f', '#b92a22'], blue: ['#2f63c9', '#2552a8'], gold: ['#ffd23a', '#ffbf1f'], green: ['#3fcf6d', '#32bd5f'], purple: ['#a94bd6', '#8a35b8'], orange: ['#ff8a3d', '#ee7425'], teal: ['#27c4bd', '#1fa8a2'], pink: ['#ff5db1', '#e0449a'] };
+const grad = (ctx, a, b) => { ctx.save(); ident(ctx); const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#070405'); g.addColorStop(.55, mix(a, '#000000', .72)); g.addColorStop(1, mix(b, '#000000', .8)); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore(); };
+const bgTheme = (ctx, name, t, y = 900) => {
+  const [a, b] = THEMES[name] || THEMES.gold; ctx.save(); ident(ctx);
+  const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#060304'); g.addColorStop(.5, mix(a, '#000000', .78)); g.addColorStop(1, '#080405'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.globalAlpha = .16; sunburst(ctx, CX, y, t, a, mix(b, '#000000', .5), 22); ctx.globalAlpha = 1;
+  const rg = ctx.createRadialGradient(CX, y, 30, CX, y, 900); rg.addColorStop(0, mix(a, '#000000', .2).replace('rgb', 'rgba').replace(')', ',.45)')); rg.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H);
+  ctx.globalAlpha = .55; drawCrowd(ctx, t, 1580, 2, { sil: true, dim: true, seed: 6, sc: 1.1, armsP: .3, excite: 1 }); ctx.globalAlpha = 1;
+  ctx.restore(); };
+const ARENA = { top: '#060304', mid: '#2a0a0d', bot: '#5c1616' };
+function atmo(ctx, t, k = 1) {
+  ctx.save(); ident(ctx); ctx.globalCompositeOperation = 'lighter';
+  for (let i = 0; i < 3; i++) { const x0 = 160 + i * 380 + Math.sin(t * .4 + i * 2) * 60, x1 = x0 + Math.sin(t * .3 + i) * 260; const g = ctx.createLinearGradient(0, 0, 0, 1750);
+    g.addColorStop(0, `rgba(255,214,140,${.13 * k})`); g.addColorStop(1, 'rgba(255,214,140,0)'); ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(x0 - 26, -20); ctx.lineTo(x0 + 26, -20); ctx.lineTo(x1 + 210, 1750); ctx.lineTo(x1 - 210, 1750); ctx.closePath(); ctx.fill(); }
+  for (let i = 0; i < 2; i++) { const hx = CX + Math.sin(t * .17 + i * 3) * 300, hy = 700 + i * 600 + Math.cos(t * .21 + i) * 120; const hg = ctx.createRadialGradient(hx, hy, 10, hx, hy, 700); hg.addColorStop(0, `rgba(255,170,120,${.07 * k})`); hg.addColorStop(1, 'rgba(255,170,120,0)'); ctx.fillStyle = hg; ctx.fillRect(0, 0, W, H); }
+  const Rn = rng(77); for (let i = 0; i < 70; i++) { const sp = 12 + Rn() * 40, x = ((Rn() * W + Math.sin(t * .7 + i) * 30) % W + W) % W, y = ((Rn() * H - t * sp) % H + H) % H, r = 1.4 + Rn() * 3.2, a = (.2 + .4 * (.5 + .5 * Math.sin(t * 2.3 + i))) * k;
+    circle(ctx, x, y, r); ctx.fillStyle = `rgba(255,230,180,${a})`; ctx.fill(); }
+  ctx.restore();
+}
+
+function cageScene(ctx, cam, t, doorK, o = {}) {
+  applyCam(ctx, cam, .3); arenaBG(ctx, t, Object.assign({ glowY: 1000 }, ARENA));
+  applyCam(ctx, cam, .6); flashes(ctx, t, 10, 5, .8); drawCrowd(ctx, t, 560, 2, { dim: !o.lit, excite: o.lit ? 1.4 : .5, seed: 5, sc: 1.1, armsP: o.lit ? .4 : .1, dy: 70 });
+  applyCam(ctx, cam, 1);
+  drawOctagon(ctx, 540, 1230, 580, 210, 620, 'back');
+  const ca = o.a || '#2f63c9', cb = o.b || '#e0392f';
+  drawStick(ctx, mkF(ca, { x: 400, y: 1250, s: 520, legs: { L: [.25, -.1], R: [.25, -.1] }, arms: guardArms(t), face: { eyes: 'squint', mouth: 'teeth', browAng: .3 }, bob: Math.sin(t * 7) * .004 }));
+  drawStick(ctx, mkF(cb, { x: 700, y: 1250, s: 560, legs: { L: [.25, -.1], R: [.25, -.1] }, arms: guardArms(t, 2), face: { eyes: 'squint', mouth: 'teeth', browAng: .3 }, bob: Math.sin(t * 7 + 1) * .004 }));
+  drawOctagon(ctx, 540, 1230, 580, 210, 620, 'front', { rail: false });
+  drawCageDoor(ctx, 285, 640, 500, 640, doorK);
+}
+function arena(ctx, cam, t, o = {}) {
+  ctx.save(); if (o.blur !== 0) ctx.filter = 'blur(6px)';
+  applyCam(ctx, cam, .3); arenaBG(ctx, t, Object.assign({ glowY: 1000 }, ARENA)); applyCam(ctx, cam, .6); flashes(ctx, t, 12, 4, .9); drawCrowd(ctx, t, 560, 3, { excite: o.ex || .9, seed: o.seed || 8, sc: 1.2, armsP: o.armsP == null ? .2 : o.armsP, dy: 70 }); ctx.restore();
+}
+function stopwatch(ctx, x, y, r, frac, col = '#fff') {
+  rrect(ctx, x - 26, y - r - 52, 52, 40, 8); fillStroke(ctx, '#8a8f99', 6);
+  circle(ctx, x, y, r); fillStroke(ctx, col, 12);
+  for (let i = 0; i < 12; i++) { const a = i / 12 * TAU - Math.PI / 2; line(ctx, x + Math.cos(a) * r * .8, y + Math.sin(a) * r * .8, x + Math.cos(a) * r * .93, y + Math.sin(a) * r * .93, i % 3 ? 5 : 9, '#221c22'); }
+  const a = frac * TAU - Math.PI / 2; line(ctx, x, y, x + Math.cos(a) * r * .72, y + Math.sin(a) * r * .72, 12, '#e0392f'); circle(ctx, x, y, 16); ctx.fillStyle = '#221c22'; ctx.fill();
+}
+function trophy(ctx, x, y, s) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  ctx.beginPath(); ctx.moveTo(-90, -120); ctx.lineTo(90, -120); ctx.quadraticCurveTo(90, 20, 0, 50); ctx.quadraticCurveTo(-90, 20, -90, -120); ctx.closePath(); fillStroke(ctx, '#ffd23a', 9);
+  rrect(ctx, -20, 48, 40, 60, 6); fillStroke(ctx, '#ffd23a', 8); rrect(ctx, -70, 104, 140, 36, 10); fillStroke(ctx, '#e0a91a', 8);
+  ctx.beginPath(); ctx.arc(-92, -70, 38, Math.PI * .5, Math.PI * 1.5); fillStroke(ctx, null, 9, '#e0a91a'); ctx.beginPath(); ctx.arc(92, -70, 38, -Math.PI * .5, Math.PI * .5); fillStroke(ctx, null, 9, '#e0a91a'); ctx.restore();
+}
+function beltIcon(ctx, x, y, s, col = '#ffd23a') {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rrect(ctx, -380, -60, 760, 120, 30); fillStroke(ctx, '#2a2733', 9);
+  ctx.beginPath(); ctx.ellipse(0, 0, 190, 110, 0, 0, TAU); fillStroke(ctx, col, 10); ctx.beginPath(); ctx.ellipse(0, 0, 130, 70, 0, 0, TAU); fillStroke(ctx, '#e0a91a', 6); star5(ctx, 0, 0, 44, 0, '#fff'); ctx.restore();
+}
+const pk = (lt, t0, d = .3) => kf(lt, [[t0, 0], [t0 + d, 1, backOut]]);
+const glow = (ctx, y, col = 'rgba(255,255,255,.25)') => { const g = ctx.createRadialGradient(CX, y, 40, CX, y, 800); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); };
+const labelsIn = (ctx, lt, arr) => (arr || []).forEach(([s, x, y, sz, c1, c2, at]) => banner(ctx, s, x, y, sz, kf(lt, [[at || .15, 0], [(at || .15) + .28, 1]]), c1, c2));
+
+const SCENE = {
+  // stakes on frame 1: big text + cage door slam (+ optional stamp)
+  hook(ctx, lt, t, p, S) {
+    if (p.loopEnd) lt = lt + .6;
+    const slam = .18, st = p.stamp ? (p.loopEnd ? .2 : CUE(p.stamp.cue) - S.start) : 9;
+    const sk = lt > slam && lt < slam + .5 ? shake(t * 3, 34 * Math.exp(-(lt - slam) * 7), 1, 1) : [0, 0];
+    const cam = { x: 540 + sk[0], y: 1000 + sk[1], z: 1 + lt * .05, r: 0 };
+    cageScene(ctx, cam, t, lt < slam ? lerp(.12, 1, easeIn(clamp(lt / slam))) : 1, { a: p.a, b: p.b });
+    scr(ctx); const pulse = 1 + Math.sin(t * 5) * .012, ys = p.ys || [330, 490, 650];
+    p.lines.forEach(([s, c], i) => { ctx.save(); ctx.translate(CX, ys[i]); ctx.scale(pulse, pulse); text(ctx, s, 0, 0, (p.sizes || [])[i] || 150, c || '#fff', '#000', 26, 'Poppins', 700); ctx.restore(); });
+    if (p.stamp) { const k = kf(lt, [[st, 0], [st + .14, 1]]); if (k > 0) drawStamp(ctx, p.stamp.text, CX, 1020, p.stamp.size || 230, -.12, p.stamp.col || '#d8312b', k); }
+    if (!p.loopEnd) flash(ctx, lt > slam && lt < slam + .07 ? .6 : p.stamp && lt > st + .12 && lt < st + .2 ? .5 : 0);
+  },
+  // one fighter huge, name banners
+  closeup(ctx, lt, t, p) {
+    const cam = { x: 540, y: 1000, z: 1 + lt * .05, r: 0 };
+    arena(ctx, cam, t, { ex: p.ex }); applyCam(ctx, cam, 1); drawOctagon(ctx, 540, 1560, 1000, 330, 800, 'back');
+    const side = p.side || 1, x = CX + side * 130;
+    const arms = p.pose === 'victory' ? { L: [2.6 + Math.sin(t * 8) * .1, .3], R: [2.6, .3] } : p.pose === 'point' ? { L: guardArms(t).L, R: [2.2, .1] } : guardArms(t);
+    drawStick(ctx, mkF(p.col || '#e0392f', { x, y: 1900, s: p.s || 1150, armLen: 1.2, shades: p.shades, bob: Math.sin(t * 7) * .004, legs: { L: [.22, -.08], R: [.22, -.08] }, arms,
+      face: p.face || { eyes: p.pose === 'victory' ? 'happy' : 'normal', mouth: p.pose === 'victory' ? 'grin' : 'teeth', browAng: .4, look: [-.7 * side, 0] } }));
+    if (p.iris !== false) { const r = kf(lt, [[0, 1500], [1.2, 620, easeOut]]); ctx.save(); ident(ctx); ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.arc(x, 980, r, 0, TAU, true); ctx.fillStyle = 'rgba(4,2,3,.78)'; ctx.fill('evenodd'); ctx.restore(); }
+    scr(ctx); labelsIn(ctx, lt, p.labels);
+  },
+  // two fighters, one finishes the other. kind: punch | knee | kick | sub
+  fight(ctx, lt, t, p, S) {
+    let hit = CUE(p.hit) - S.start; if (p.poster) { hit = 0; lt = .3 + lt * .04; }   // poster: the impact frozen in slow motion (frame one)
+    const k = p.kind || 'punch', sr = lt - hit, FY = 1440;
+    const since = sr < 0 ? sr : sr < .7 ? sr * .35 : .245 + (sr - .7);   // slow motion just after the hit
+    const sk = since > 0 && since < .6 ? shake(t * 3, 30 * Math.exp(-since * 6), 1, 1) : [0, 0];
+    const run = clamp(lt / Math.max(hit, .3)), cam = { x: lerp(560, 660, run) + sk[0], y: 1060 + sk[1], z: lerp(1.0, .93, run), r: 0 };
+    arena(ctx, cam, t, { ex: 1.2, armsP: .3 }); applyCam(ctx, cam, 1); drawOctagon(ctx, 640, 1460, 900, 290, 700, 'back');
+    const down = since > 0, throwP = clamp(since / .35);
+    const lean = down ? 1.45 * Math.pow(throwP, 1.5) : -.06 * Math.sin(t * 3), lift = down ? Math.sin(Math.min(1, throwP) * Math.PI) * (k === 'sub' ? 0 : 170) : 0;
+    const bx = 780, bdizzy = since > .2;
+    const bFace = bdizzy ? { eyes: 'spiral', mouth: 'o', brow: false } : lt > hit - .35 ? { eyes: 'wide', mouth: 'o', browAng: -.35, browUp: 1 } : { eyes: 'normal', mouth: 'teeth', browAng: .4, look: [-.7, 0] };
+    drawStick(ctx, mkF(p.b || '#2f63c9', { x: bx + (down ? throwP * 90 : 0), y: FY + (down ? 60 : 0) - lift, s: p.bs || 700, lean, armLen: 1.2, legs: { L: [.22, -.08], R: [.22, -.08] },
+      arms: down ? { L: [1.6 + Math.sin(t * 16) * .4, -.1], R: [.9, -.2] } : guardArms(t, 1), face: bFace, t }));
+    const ax = lt < hit ? lerp(250, 540, easeIn(run)) : 540 + Math.min(1, since * 2) * 20;
+    const air = k === 'knee' ? Math.sin(clamp(lt / hit) * Math.PI * .5) * 150 * (since > 0 ? Math.max(0, 1 - since * 4) : 1) : 0;
+    const win = since > .45, punch = since > -.12 && since < .2;
+    drawStick(ctx, mkF(p.a || '#e0392f', { x: ax, y: FY + 6 - air, s: p.as || 740, lean: k === 'kick' && since > -.25 && since < .5 ? -.42 * clamp((since + .25) / .2) : lt < hit ? (k === 'knee' ? .22 : .12) : (since < .3 ? .2 : 0), armLen: 1.2, legs: win ? { L: [.35, -.1], R: [.35, -.1] } : k === 'kick' && since > -.25 && since < .7 ? { L: [.12, -.05], R: [lerp(.3, 2.75, clamp((since + .25) / .25)) - (since > .35 ? (since - .35) * 4 : 0), -.15] } : { L: [.3, -.1], R: [.2, -.1] },
+      arms: win ? { L: [2.7 + Math.sin(t * 9) * .1, .3], R: [2.7, .3] } : punch && k !== 'knee' && k !== 'kick' ? { L: guardArms(t).L, R: { ik: [.82, -.6], bend: 1 } } : guardArms(t),
+      face: win ? { eyes: 'happy', mouth: 'grin', browUp: 1 } : { eyes: 'squint', mouth: 'teeth', browAng: .3 } }));
+    drawOctagon(ctx, 640, 1460, 900, 290, 700, 'front', { frontA: .3, rail: false });
+    if (down) { const kk = since, hx = bx + 600; puff(ctx, hx - 100, FY - 20, 150 * (1 + kk * 1.2), t, '#efe3cf', 4, clamp(1 - kk * 1.1)); if (kk < .4) burst(ctx, bx - 30 + (k === 'kick' ? 60 : 0), FY - (k === 'kick' ? 560 : 300), (k === 'kick' ? 170 : 260) * easeOut(kk / .4) + 50, 12, '#ffd23a', 5);
+      if (bdizzy) for (let i = 0; i < 3; i++) star5(ctx, bx + 340 + Math.cos(t * 5 + i * 2.1) * 110, FY - 360 + Math.sin(t * 5 + i * 2.1) * 36, 34, t * 3 + i); }
+    if (sr > -.5 && sr < 0) { applyCam(ctx, cam, 1); motionLines(ctx, ax + 60, FY - 420, 260, 7, -1, 3); }
+    if (sr >= 0 && sr < .1) { ctx.save(); ident(ctx); ctx.globalCompositeOperation = 'difference'; ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, W, H); ctx.restore(); }
+    flash(ctx, sr > .1 && sr < .2 ? .6 : 0);
+    if (sr > 0 && sr < .7) { ctx.save(); ident(ctx); ctx.fillStyle = 'rgba(0,0,0,.35)'; ctx.fillRect(0, 0, W, 150); ctx.fillRect(0, H - 150, W, 150); ctx.restore(); }
+    scr(ctx); labelsIn(ctx, lt, p.labels);
+    if (p.pop) { const kk = pk(lt, hit + .05, .25); if (kk > 0) { ctx.save(); ctx.translate(CX, p.popY || 560); ctx.scale(kk, kk); ctx.rotate(-.05); text(ctx, p.pop, 0, 0, p.popSize || 150, p.popCol || '#ffd23a', '#000', 26, 'Poppins', 700); ctx.restore(); } }
+    if (p.lines) { const ys = p.ys || [330, 520, 680]; p.lines.forEach(([s2, c], i) => { ctx.save(); ctx.translate(CX, ys[i]); text(ctx, s2, 0, 0, (p.sizes || [])[i] || 150, c || '#fff', '#000', 26, 'Poppins', 700); ctx.restore(); }); }
+    if (k === 'sub' && since > .5) [0, .35].forEach((d, i) => { const q = since - .5 - d; if (q > 0 && q < .5) { ctx.save(); ctx.globalAlpha = 1 - q / .5; text(ctx, 'tap', 800 + i * 40, 900 - q * 90, 80, '#fff', '#000', 12, 'Poppins', 700); ctx.restore(); } });
+  },
+  // big number / words on a burst, optional icon + character
+  stat(ctx, lt, t, p) {
+    scr(ctx); bgTheme(ctx, p.theme, t, p.cy || 900);
+    (p.lines || []).forEach(([s, y, sz, c, o], i) => { const k = pk(lt, (o != null ? o : .05 + i * .18), .28); if (k > 0) { ctx.save(); ctx.translate(CX, y); ctx.scale(k, k); text(ctx, s, 0, 0, sz, c || '#fff', '#000', sz * .18, 'Poppins', 700); ctx.restore(); } });
+    if (p.icon) { const k = pk(lt, .1, .35), [ix, iy, is] = p.iconAt || [CX, 1200, 1]; if (k > 0) { ctx.save(); ctx.translate(ix, iy); ctx.scale(k, k); ctx.translate(-ix, -iy); if (p.icon === 'trophy') trophy(ctx, ix, iy, 2.2 * is); else if (p.icon === 'belt') beltIcon(ctx, ix, iy, 1.1 * is); else if (p.icon === 'glove') drawGloveIcon(ctx, ix, iy, 3 * is); else if (p.icon === 'globe') drawGlobe(ctx, ix, iy, 300 * is, t); ctx.restore(); } }
+    if (p.char) { const c = p.char, w = c.at != null && lt > c.at; drawStick(ctx, mkF(c.col || '#e0392f', { x: c.x || 140, y: c.y || 1820, s: c.s || 700, shades: c.shades, shadow: false, arms: w ? { L: [2.6, .3], R: [2.6, .3] } : POSE.idle.arms, face: { eyes: w ? 'happy' : (c.eyes || 'wide'), mouth: w ? 'grin' : (c.mouth || 'o'), look: [.9, -.4] } })); }
+    flash(ctx, clamp(1 - lt * 8) * (p.flash == null ? .5 : p.flash));
+  },
+  // stopwatch runs and freezes on a number of seconds
+  clock(ctx, lt, t, p, S) {
+    const end = CUE(p.stop) - S.start, v = p.value, run = lt >= end ? v : kf(lt, [[.05, 0], [end, v, easeIn]]);
+    scr(ctx); grad(ctx, p.bg1 || '#14123a', p.bg2 || '#3a1f6e'); drawStars(ctx, t, 60, 4);
+    const sh = lt > end && lt < end + .5 ? shake(t * 3, 22 * Math.exp(-(lt - end) * 8), 1, 1) : [0, 0];
+    ctx.save(); ctx.translate(sh[0], sh[1]); stopwatch(ctx, CX, 720, 280, (run % 60) / 60);
+    text(ctx, p.mmss ? Math.floor(run / 60) + ':' + String(Math.floor(run % 60)).padStart(2, '0') : run.toFixed(p.dec == null ? 0 : p.dec) + (p.unit || 's'), CX, 1140, 170, lt >= end ? (p.col || '#ffd23a') : '#fff', '#000', 30, 'Poppins', 700); ctx.restore();
+    if (p.title) banner(ctx, p.title, CX, 250, 66, kf(lt, [[.1, 0], [.4, 1]]), '#fff', '#221c22');
+    if (p.sub) banner(ctx, p.sub, CX, 1480, 54, kf(lt, [[end, 0], [end + .3, 1]]), '#ffd23a', '#221c22');
+    flash(ctx, lt > end && lt < end + .08 ? .7 : 0);
+  },
+  // counting number
+  counter(ctx, lt, t, p, S) {
+    const b = CUE(p.land) - S.start, a = .1, n = p.value, fmt = p.fmt || (x => Math.round(x).toLocaleString('en-US'));
+    scr(ctx); bgTheme(ctx, p.theme || 'green', t, 900);
+    const cnt = lt >= b ? n : kf(lt, [[a, 0], [b, n, easeOut]]), k = pk(lt, 0, .25);
+    ctx.save(); ctx.translate(CX, 440); ctx.scale(k, k); rrect(ctx, -430, -110, 860, 220, 46); fillStroke(ctx, '#fff', 12, p.dark || '#1f7a3d'); text(ctx, (p.prefix || '') + fmt(cnt) + (p.suffix || ''), 0, 6, p.size || 100, p.dark || '#1f7a3d', p.dark || '#1f7a3d', 0, 'Poppins', 700); ctx.restore();
+    if (p.icon === 'cash') { const m = Math.floor(clamp((lt - a) / (b - a)) * 15); for (let i = 0; i < m; i++) { const q = clamp((lt - a - i * (b - a) / 15) / .12); drawCashStack(ctx, CX + (i % 2 ? 8 : -8), 1560 - i * 70 - (1 - q) * 110, 420, 66); } }
+    else { const bars = 7; for (let i = 0; i < bars; i++) { const h = 120 + i * 130 * clamp((lt - a) / (b - a)), x = 190 + i * 100; rrect(ctx, x - 36, 1640 - h, 72, h, 12); fillStroke(ctx, i % 2 ? '#ffd23a' : '#fff', 8); } }
+    banner(ctx, p.label, CX, 640, 58, kf(lt, [[b - .05, 0], [b + .15, 1]]), '#ffd23a', '#221c22');
+    drawStick(ctx, suit(p.col || '#f2b52a', { x: 130, y: 1800, s: 640, shadow: false, arms: lt > b ? { L: [2.6, .3], R: [2.6, .3] } : POSE.idle.arms, face: { eyes: lt > b ? 'happy' : 'wide', mouth: lt > b ? 'grin' : 'o', look: [.9, -.5] } }));
+    if (lt > b) { for (let i = 0; i < 10; i++) { const q = lt - b - i * .04; if (q > 0) drawCoin(ctx, 90 + (i * 83) % 800, -40 + q * 1100 * (.7 + (i % 3) * .2), 34, t * 6 + i); } flash(ctx, clamp(1 - (lt - b) * 9) * .5); }
+  },
+  // calendar card + two reacting suits or fighters
+  calendar(ctx, lt, t, p) {
+    scr(ctx); bgTheme(ctx, p.theme || 'gold', t, 900);
+    drawCalendar(ctx, CX, p.y || 520, p.cs || 1.7, p.year, kf(lt, [[0, 0], [.35, 1]]), p.sub || '');
+    const hi = kf(lt, [[.3, 0], [.7, 1]]);
+    (p.chars || []).forEach((c, i) => drawStick(ctx, (c.suit ? suit : mkF)(c.col, { tie: c.tie || '#fff', x: c.x, y: 1760, s: c.s || 800, shadow: false, shades: c.shades, armLen: 1.15, arms: i % 2 ? { L: { ik: [-.3 * hi - .1, -.6], bend: -1 }, R: [.3, -.2] } : { R: { ik: [.3 * hi + .1, -.6], bend: 1 }, L: [.3, -.2] }, face: { eyes: hi > .5 ? 'happy' : 'normal', mouth: 'grin' } })));
+    scr(ctx); labelsIn(ctx, lt, p.labels);
+  },
+  // TV with cheering crowd / any fighters inside
+  tv(ctx, lt, t, p) {
+    const cam = { x: 540, y: 960, z: 1 + lt * .05, r: 0 }; applyCam(ctx, cam, .4); grad(ctx, THEMES[p.theme || 'purple'][0], THEMES[p.theme || 'purple'][1]); applyCam(ctx, cam, 1);
+    const inside = (c, w, h) => { c.fillStyle = '#ffe9c8'; c.fillRect(-w / 2, -h / 2, w, h); c.fillStyle = '#b08968'; c.fillRect(-w / 2, 150, w, 200);
+      (p.inside || [['#2f63c9', -200], ['#f2b52a', 30], ['#3fa35b', 230]]).forEach(([col, x], i) => drawStick(c, mkF(col, { x, y: 300, s: 380, shadow: false, arms: { L: [1.4 + Math.sin(t * 7 + i) * .8, -.2], R: [1.4 - Math.sin(t * 7 + i) * .8, -.2] }, legs: { L: [.25, -.1], R: [.25, -.1] }, face: { eyes: 'happy', mouth: 'grin' } }))); };
+    drawTV(ctx, CX, 860, 800, 620, inside);
+    const on = Math.floor(t * 2) % 2; rrect(ctx, 100, 450, 190, 66, 33); fillStroke(ctx, '#fff', 6); circle(ctx, 142, 483, 14); ctx.fillStyle = on ? '#e0192f' : '#8a1020'; ctx.fill(); text(ctx, p.tag || 'LIVE', 224, 486, 38, '#e0192f', '#e0192f', 0, 'Poppins', 700);
+    scr(ctx); if (p.year) drawCalendar(ctx, CX, 270, .7, p.year, kf(lt, [[.1, 0], [.45, 1]])); labelsIn(ctx, lt, p.labels || [[p.text || '', CX, 1190, 72, '#fff', '#7a2cc8', .2]]);
+  },
+  // winner celebrates in a lit arena
+  crowd(ctx, lt, t, p) {
+    const cam = { x: 540 + handheld(t, 3)[0], y: 1000, z: 1.02 + lt * .04, r: 0 };
+    arena(ctx, cam, t, { blur: 0, ex: 1.6, armsP: .5 }); applyCam(ctx, cam, 1); drawOctagon(ctx, 540, 1560, 1000, 330, 800, 'back');
+    drawStick(ctx, mkF(p.col || '#e0392f', { x: CX + 80, y: 1850, s: p.s || 1000, shades: p.shades, armLen: 1.15, bob: Math.sin(t * 6) * .01, arms: { L: [2.7 + Math.sin(t * 9) * .12, .3], R: [2.7 - Math.sin(t * 9) * .12, .3] }, legs: { L: [.3, -.1], R: [.3, -.1] }, face: { eyes: 'happy', mouth: 'grin', browUp: 1 } }));
+    scr(ctx); flashes(ctx, t, 16, 3, 1); confetti(ctx, t, 50, 6, -100, 2200); labelsIn(ctx, lt, p.labels); flash(ctx, clamp(1 - lt * 8) * .4);
+  },
+  // two fighters facing off, VS in the middle
+  versus(ctx, lt, t, p) {
+    const cam = { x: 540, y: 1000, z: 1 + lt * .04, r: 0 }; arena(ctx, cam, t, { ex: .8 }); applyCam(ctx, cam, 1); drawOctagon(ctx, 540, 1560, 1000, 330, 800, 'back');
+    const slide = easeOut(clamp(lt / .3));
+    drawStick(ctx, mkF(p.a || '#2f63c9', { x: lerp(-200, 250, slide), y: 1560, s: 720, armLen: 1.15, arms: guardArms(t), legs: { L: [.25, -.1], R: [.25, -.1] }, face: { eyes: 'squint', mouth: 'teeth', browAng: .4, look: [1, 0] } }));
+    drawStick(ctx, mkF(p.b || '#e0392f', { x: lerp(1300, 730, slide), y: 1560, s: 720, armLen: 1.15, arms: guardArms(t, 2), legs: { L: [.25, -.1], R: [.25, -.1] }, face: { eyes: 'squint', mouth: 'teeth', browAng: .4, look: [-1, 0] } }));
+    scr(ctx); const v = pk(lt, .2, .25); if (v > 0) { ctx.save(); ctx.translate(CX, 780); ctx.scale(v, v); text(ctx, 'VS', 0, 0, 170, '#ffd23a', '#000', 34, 'Poppins', 700); ctx.restore(); }
+    labelsIn(ctx, lt, p.labels);
+  },
+  // headline facts popping in on cue (pill rows)
+  list(ctx, lt, t, p, S) {
+    scr(ctx); bgTheme(ctx, p.theme || 'blue', t, 800);
+    if (p.title) banner(ctx, p.title, CX, 250, 66, kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    (p.rows || []).forEach(([s, cue, col], i) => { const at = cue == null ? .25 + i * .5 : CUE(cue) - S.start - .05, k = kf(lt, [[at, 0], [at + .3, 1, backOut]]); if (k > 0) { ctx.save(); ctx.translate(CX + (1 - k) * 600, 560 + i * 260); rrect(ctx, -400, -90, 800, 180, 50); fillStroke(ctx, '#fff', 12, col || '#221c22'); text(ctx, s, 0, 6, 74, col || '#221c22', col || '#221c22', 0, 'Poppins', 700); ctx.restore(); } });
+    if (p.char) drawStick(ctx, mkF(p.char.col, { x: p.char.x || 150, y: 1860, s: p.char.s || 700, shades: p.char.shades, shadow: false, arms: POSE.idle.arms, face: { eyes: 'happy', mouth: 'grin' } }));
+    flash(ctx, clamp(1 - lt * 8) * .4);
+  },
+  // speech bubble from a suited / fighter character
+  quote(ctx, lt, t, p) {
+    const cam = { x: 540, y: 960, z: 1 + lt * .05, r: 0 }; applyCam(ctx, cam, .4); grad(ctx, THEMES[p.theme || 'blue'][0], THEMES[p.theme || 'blue'][1]); applyCam(ctx, cam, 1);
+    const c = p.char || {}; drawStick(ctx, (c.suit ? suit : mkF)(c.col || '#e0392f', { tie: c.tie || '#fff', x: CX, y: 1850, s: 1000, shades: c.shades, armLen: 1.1, bob: Math.sin(t * 8) * .006, arms: { L: [.3, -.2], R: [2.3 + Math.sin(t * 8) * .1, .1] }, face: { eyes: 'normal', mouth: 'teeth', browAng: .3 } }));
+    scr(ctx); const k = pk(lt, .2, .3); if (k > 0) { ctx.save(); ctx.translate(CX, 560); ctx.scale(k, k); rrect(ctx, -420, -190, 840, 380, 60); fillStroke(ctx, '#fff', 12); (p.quote || []).forEach((s, i, a) => text(ctx, s, 0, (i - (a.length - 1) / 2) * 120, p.qsize || 92, '#221c22', '#221c22', 0, 'Poppins', 700)); ctx.restore(); }
+    labelsIn(ctx, lt, p.labels);
+  },
+
+  // end card: the debate question, then LIKE / FOLLOW / SHARE / COMMENT on their spoken words, then TOMORROW
+  cta(ctx, lt, t, p, S) {
+    scr(ctx); bgTheme(ctx, 'red', t, 700); scr(ctx);
+    const pg = pk(lt, 0, .3); if (pg > 0) { ctx.save(); ctx.translate(CX, 150); ctx.scale(pg, pg); rrect(ctx, -330, -58, 660, 116, 30); fillStroke(ctx, '#d8312b', 8, '#ffd23a'); text(ctx, 'MMA IN 30 SECONDS', 0, 4, 52, '#fff', '#fff', 0, 'Poppins', 700); ctx.restore(); }
+    if (p.q) { const k = pk(lt, .1, .3); if (k > 0) { ctx.save(); ctx.translate(CX, 340); ctx.scale(k, k); rrect(ctx, -420, -100, 840, 200, 36); fillStroke(ctx, '#fff', 8, '#ffd23a'); p.q.forEach((s2, i, arr) => text(ctx, s2, 0, (i - (arr.length - 1) / 2) * 72, 58, '#221c22', '#221c22', 0, 'Poppins', 700)); ctx.restore(); } }
+    const items = [['LIKE', 'like', '#2f63c9'], ['FOLLOW', 'follow', '#d8312b'], ['SHARE', 'share', '#ef7d3a'], ['COMMENT', 'comment', '#3fa35b']];
+    items.forEach(([lab, w, col], i) => {
+      let at; try { at = wt(w, -1) - S.start - .05; } catch (e) { at = .6 + i * .4; }
+      const k = kf(lt, [[at, 0], [at + .25, 1, backOut]]); if (k <= 0) return;
+      const y = 580 + i * 165, on = lt > at + .3;
+      ctx.save(); ctx.translate(CX, y); ctx.scale(k, k);
+      rrect(ctx, -320, -64, 640, 128, 64); fillStroke(ctx, on ? col : '#fff', 9, '#0b0607');
+      circle(ctx, -245, 0, 46); fillStroke(ctx, on ? '#fff' : col, 7, '#0b0607');
+      const ic = on ? col : '#fff';
+      if (lab === 'LIKE') { rrect(ctx, -268, -8, 44, 38, 8); fillStroke(ctx, ic, 5, '#0b0607'); rrect(ctx, -256, -34, 20, 32, 8); fillStroke(ctx, ic, 5, '#0b0607'); }
+      else if (lab === 'FOLLOW') { line(ctx, -245, -24, -245, 24, 11, '#0b0607'); line(ctx, -269, 0, -221, 0, 11, '#0b0607'); }
+      else if (lab === 'SHARE') { line(ctx, -268, 16, -224, -18, 9, '#0b0607'); line(ctx, -224, -18, -246, -22, 9, '#0b0607'); line(ctx, -224, -18, -228, 4, 9, '#0b0607'); }
+      else { rrect(ctx, -275, -22, 60, 40, 12); fillStroke(ctx, ic, 5, '#0b0607'); }
+      text(ctx, lab, 40, 5, 66, on ? '#fff' : '#221c22', '#221c22', 0, 'Poppins', 700);
+      ctx.restore();
+      if (lt > at + .25 && lt < at + .8) { const q = (lt - at - .25) / .55; ctx.save(); ctx.globalAlpha = 1 - q; circle(ctx, CX + 220, y + 18, 36 + q * 100); ctx.lineWidth = 7; ctx.strokeStyle = '#ffd23a'; ctx.stroke(); ctx.restore(); }
+    });
+    { let at; try { at = wt('tomorrow', -1) - S.start - .05; } catch (e) { at = 2.5; } banner(ctx, 'NEW REEL TOMORROW', CX, 1450, 54, kf(lt, [[at, 0], [at + .3, 1]]), '#ffd23a', '#221c22'); }
+    drawStick(ctx, mkF('#d8312b', { x: 880, y: 1800, s: 340, shadow: false, arms: { L: POSE.idle.arms.L, R: [2.6 + Math.sin(t * 9) * .35, .2] }, face: { eyes: 'happy', mouth: 'grin' } }));
+  },
+  // win-streak / record counter races up, then shatters on cue
+  streak(ctx, lt, t, p, S) {
+    const b = CUE(p.land) - S.start, br = p.break ? CUE(p.break) - S.start : 99;
+    scr(ctx); bgTheme(ctx, p.theme || 'gold', t, 760); scr(ctx);
+    const v = lt >= b ? p.value : kf(lt, [[.05, 0], [b, p.value, easeIn]]), str = (p.prefix || '') + Math.round(v) + (p.suffix || ''), sz = p.size || 330, col = p.col || '#ffd23a';
+    const drawNum = () => text(ctx, str, 0, 0, sz, col, '#000', sz * .12, 'Poppins', 700);
+    if (lt < br) {
+      const sk = lt > b && lt < b + .4 ? shake(t * 3, 18 * Math.exp(-(lt - b) * 8), 1, 2) : [0, 0];
+      ctx.save(); ctx.translate(CX + sk[0], 720 + sk[1]); const pu = 1 + .06 * Math.exp(-Math.max(0, lt - b) * 6) * (lt > b ? 1 : 0); ctx.scale(pu, pu); drawNum(); ctx.restore();
+      if (lt > br - .5 && br < 99) { const q = (lt - (br - .5)) / .5; ctx.save(); ctx.translate(CX, 720); ctx.strokeStyle = '#fff'; ctx.lineWidth = 6; ctx.globalAlpha = q; const Rn = rng(9); for (let i = 0; i < 6; i++) { ctx.beginPath(); let x = 0, y = 0; ctx.moveTo(x, y); for (let j = 0; j < 4; j++) { x += (Rn() - .5) * 260 * q; y += (Rn() - .5) * 200 * q; ctx.lineTo(x, y); } ctx.stroke(); } ctx.restore(); }
+    } else {
+      const q = lt - br, Rn = rng(31), cols = 5, rows = 3, w = sz * 1.6, h = sz * 1.1;
+      for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++) for (let tri = 0; tri < 2; tri++) {
+        const x0 = -w / 2 + i * w / cols, y0 = -h / 2 + j * h / rows, cw = w / cols, ch = h / rows;
+        const pts = tri ? [[x0, y0], [x0 + cw, y0], [x0, y0 + ch]] : [[x0 + cw, y0], [x0 + cw, y0 + ch], [x0, y0 + ch]];
+        const cx = (pts[0][0] + pts[1][0] + pts[2][0]) / 3, cy = (pts[0][1] + pts[1][1] + pts[2][1]) / 3, sp = 700 + Rn() * 900, rot = (Rn() - .5) * 8;
+        ctx.save(); ctx.translate(CX + cx + cx / w * sp * q * 2, 720 + cy + cy / h * sp * q - 300 * q + 1800 * q * q); ctx.rotate(rot * q); ctx.translate(-cx, -cy);
+        ctx.beginPath(); pts.forEach(([x, y], k2) => k2 ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath(); ctx.clip(); drawNum(); ctx.restore();
+      }
+      flash(ctx, q < .08 ? .8 : 0);
+      if (p.after) { const k = pk(lt, br + .1, .3); if (k > 0) { ctx.save(); ctx.translate(CX, 720); ctx.scale(k, k); ctx.rotate(-.06); text(ctx, p.after, 0, 0, 190, '#ff3b30', '#000', 28, 'Poppins', 700); ctx.restore(); } }
+    }
+    if (p.label) banner(ctx, p.label, CX, 1020, 60, kf(lt, [[.15, 0], [.45, 1]]), '#ffd23a', '#221c22');
+    if (p.title) banner(ctx, p.title, CX, 300, 60, kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+  },
+  // split-screen tale of the tape
+  tape(ctx, lt, t, p) {
+    ident(ctx); const split = CX + Math.sin(lt * 2.2) * 30 * Math.exp(-lt * .6), sl = 120;
+    const ga = ctx.createLinearGradient(0, 0, 0, H); ga.addColorStop(0, '#0a0304'); ga.addColorStop(1, mix(p.a || '#e0392f', '#000000', .55)); ctx.fillStyle = ga; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(split + sl, 0); ctx.lineTo(split - sl, H); ctx.lineTo(0, H); ctx.fill();
+    const gb = ctx.createLinearGradient(0, 0, 0, H); gb.addColorStop(0, '#0a0704'); gb.addColorStop(1, mix(p.b || '#ffd23a', '#000000', .6)); ctx.fillStyle = gb; ctx.beginPath(); ctx.moveTo(W, 0); ctx.lineTo(split + sl, 0); ctx.lineTo(split - sl, H); ctx.lineTo(W, H); ctx.fill();
+    line(ctx, split + sl, 0, split - sl, H, 14, '#ffd23a');
+    scr(ctx); const inA = easeOut(clamp(lt / .35));
+    drawStick(ctx, mkF(p.a || '#e0392f', { x: lerp(-200, 250, inA), y: 1000, s: 520, shadow: false, arms: guardArms(t), face: { eyes: 'squint', mouth: 'teeth', browAng: .4, look: [1, 0] } }));
+    drawStick(ctx, mkF(p.b || '#ffd23a', { x: lerp(1300, 720, inA), y: 1000, s: 520, shadow: false, arms: guardArms(t, 2), face: { eyes: 'squint', mouth: 'teeth', browAng: .4, look: [-1, 0] } }));
+    if (p.names) { banner(ctx, p.names[0], 250, 300, 50, kf(lt, [[.1, 0], [.4, 1]]), '#ffd23a', '#221c22'); banner(ctx, p.names[1], 720, 300, 50, kf(lt, [[.2, 0], [.5, 1]]), '#fff', '#221c22'); }
+    const vs = pk(lt, .3, .25); if (vs > 0) { ctx.save(); ctx.translate(CX, 620); ctx.scale(vs, vs); text(ctx, 'VS', 0, 0, 130, '#ffd23a', '#000', 24, 'Poppins', 700); ctx.restore(); }
+    (p.rows || []).forEach(([lab, va, vb], i) => { const k = kf(lt, [[.45 + i * .3, 0], [.75 + i * .3, 1, backOut]]); if (k <= 0) return; const y = 1080 + i * 0; ctx.save(); ctx.translate(CX, (p.rowY || 990) + i * 90); ctx.scale(k, k);
+      rrect(ctx, -420, -40, 840, 80, 20); fillStroke(ctx, 'rgba(10,6,8,.85)', 5, '#ffd23a'); text(ctx, va, -270, 4, 44, '#fff', '#fff', 0); text(ctx, lab, 0, 4, 32, '#ffd23a', '#ffd23a', 0); text(ctx, vb, 270, 4, 44, '#fff', '#fff', 0); ctx.restore(); });
+  },
+  // NEW v2.1: gloves left on the canvas, the cage shrinks to one spotlight (optional hook text = poster frame)
+  gloves(ctx, lt, t, p, S) {
+    if (p.loopEnd) lt += .6;
+    const cam = { x: 540, y: 1000, z: 1.06 + lt * .035, r: 0 };
+    arena(ctx, cam, t, { ex: .7 }); applyCam(ctx, cam, 1); drawOctagon(ctx, 540, 1560, 1000, 330, 800, 'back');
+    const drop = p.drop ? kf(lt, [[.15, 0], [.7, 1, easeOut]]) : 1, gy = 1420 - (1 - drop) * 520, gc = p.col || '#d8312b';
+    ctx.save(); ctx.globalAlpha = .45; ellipse(ctx, 540, 1475, 230, 40, 0); ctx.fillStyle = '#000'; ctx.fill(); ctx.restore();
+    drawGloveIcon(ctx, 450, gy, 1.9, -.5, gc); drawGloveIcon(ctx, 640, gy + 18, 1.9, .45, gc);
+    if (p.drop && lt > .7 && lt < 1.3) puff(ctx, 540, 1470, 160 * (1 + (lt - .7) * 2), t, '#efe3cf', 4, clamp(1 - (lt - .7) * 1.7));
+    drawOctagon(ctx, 540, 1560, 1000, 330, 800, 'front', { frontA: .3, rail: false });
+    // the cage shrinks to a spotlight
+    const r = p.lines ? (p.r || 470) : kf(lt, [[0, 1500], [p.irisT || 1.4, p.r || 470, easeOut]]), cx = 540 - (cam.z - 1) * 0, cy = 1330;
+    ident(ctx); ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.ellipse(cx - 60, cy, r, r * .82, 0, 0, TAU, true); ctx.fillStyle = 'rgba(3,1,2,.86)'; ctx.fill('evenodd'); ctx.restore();
+    ctx.save(); ctx.globalCompositeOperation = 'lighter'; const g = ctx.createLinearGradient(0, 0, 0, cy); g.addColorStop(0, 'rgba(255,225,160,.0)'); g.addColorStop(1, 'rgba(255,225,160,.16)');
+    ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(cx - 140, 0); ctx.lineTo(cx + 20, 0); ctx.lineTo(cx - 60 + r * .9, cy); ctx.lineTo(cx - 60 - r * .9, cy); ctx.closePath(); ctx.fill(); ctx.restore();
+    scr(ctx); const ys = p.ys || [330, 520, 680], pulse = 1 + Math.sin(t * 5) * .012;
+    (p.lines || []).forEach(([s2, c], i) => { const k = 1; ctx.save(); ctx.translate(CX, ys[i]); ctx.scale(k * pulse, k * pulse); text(ctx, s2, 0, 0, (p.sizes || [])[i] || 150, c || '#fff', '#000', 26, 'Poppins', 700); ctx.restore(); });
+    labelsIn(ctx, lt, p.labels);
+  },
+  // cage door swings open: loops into the hook
+  loop(ctx, lt, t, p) {
+    const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
+    cageScene(ctx, cam, t, k, { lit: true, a: p.a, b: p.b }); scr(ctx); confetti(ctx, t, 40, 9, -100, 2200);
+  },
+};
+function buildShot(sh, i) {
+  const start = CUE(sh.at == null ? 0 : sh.at), nxt = SPEC.shots[i + 1], end = nxt ? CUE(nxt.at) : END, S = { start, end };
+  const dur = Math.max(.3, end - start), ph = i * 1.7;
+  return { start, end, tr: sh.tr || 'whip', draw(ctx, lt, t) {
+    SHOTZ = { z: 1 + (sh.push == null ? .07 : sh.push) * clamp(lt / dur), x: Math.sin(lt * .8 + ph) * 10, y: 0 }; ORB = Math.sin(lt * .9 + ph) * (sh.orbit == null ? 60 : sh.orbit);
+    SCENE[sh.scene](ctx, lt, t, sh, S);
+    if (sh.atmo !== false) atmo(ctx, t, sh.scene === 'cta' ? .5 : 1);
+  } };
+}
+
+const SPEC={"keys": {"12": "y", "unbeatable": "y", "kick": "r", "rousey": "y", "holm": "y", "64": "y", "56,000": "y", "melbourne": "y", "underdog": "r", "left": "r", "leg": "r", "lights": "r", "out": "r", "shatters": "r", "1": "r", "upset": "y", "overrated": "r", "like": "y", "comment": "y", "share": "y", "follow": "r", "tomorrow": "y", "2015": "y", "2": "r"}, "pulse": ["l", 5, -0.1], "resolve": ["l", 8, -0.1], "root": 37, "hush": [["w", "kick", 1, 0.0]], "shots": [{"scene": "fight", "kind": "kick", "poster": true, "hit": 0, "a": "#2f63c9", "b": "#e0392f", "lines": [["12-0", "#ffd23a"], ["ONE KICK", "#ff4d4d"]], "sizes": [250, 170], "ys": [330, 540], "orbit": 20, "push": 0.08, "at": 0, "tr": "punch"}, {"at": ["l", 1, -0.1], "scene": "closeup", "col": "#e0392f", "side": 1, "labels": [["RONDA ROUSEY", 480, 430, 60, "#ffd23a", "#221c22", 0.15], ["CHAMPION \u00b7 12-0", 480, 310, 50, "#fff", "#221c22", 0.05]], "tr": "whip"}, {"at": ["l", 2, -0.1], "scene": "closeup", "col": "#2f63c9", "side": -1, "labels": [["WATCH THE LEFT LEG", 480, 330, 60, "#ffd23a", "#221c22", 0.15]], "push": 0.16, "tr": "whip"}, {"at": ["l", 3, -0.1], "scene": "list", "theme": "red", "title": "LAST 3 FIGHTS", "rows": [["14 SECONDS", null, "#d8312b"], ["16 SECONDS", null, "#d8312b"], ["34 SECONDS", null, "#d8312b"]], "tr": "whip"}, {"at": ["l", 4, -0.1], "scene": "counter", "value": 56214, "land": ["w", "stadium", 0, 0.0], "label": "UFC RECORD CROWD", "theme": "gold", "dark": "#221c22", "size": 110, "col": "#e0392f", "tr": "punch"}, {"at": ["l", 5, -0.1], "scene": "closeup", "col": "#2f63c9", "side": -1, "labels": [["HOLLY HOLM", 480, 430, 60, "#ffd23a", "#221c22", 0.15], ["THE CHALLENGER", 480, 310, 50, "#fff", "#221c22", 0.05]], "tr": "whip"}, {"at": ["w", "former", 0, -0.1], "scene": "tape", "a": "#e0392f", "b": "#2f63c9", "names": ["ROUSEY", "HOLM"], "rows": [["RECORD", "12-0", "9-0"], ["BASE", "JUDO", "BOXING"], ["ODDS", "FAVORITE", "UNDERDOG"]], "tr": "whip"}, {"at": ["l", 6, -0.1], "scene": "fight", "kind": "punch", "a": "#2f63c9", "b": "#e0392f", "hit": ["w", "left", 1, 0.05], "labels": [["HOLM", 250, 300, 56, "#ffd23a", "#221c22", 0.1], ["ROUSEY", 800, 300, 56, "#fff", "#221c22", 0.2]], "pop": "STRAIGHT LEFT", "popSize": 110, "popY": 560, "orbit": 70, "tr": "cut"}, {"at": ["l", 7, -0.1], "scene": "fight", "kind": "kick", "a": "#2f63c9", "b": "#e0392f", "hit": ["w", "kick", 1, 0.0], "labels": [["HOLM", 250, 300, 56, "#ffd23a", "#221c22", 0.1]], "pop": "HEAD KICK", "popSize": 130, "popY": 560, "orbit": 40, "tr": "cut"}, {"at": ["w", "Lights", 0, 0.0], "scene": "stat", "theme": "red", "lines": [["KO!", 640, 380, "#fff", 0.0], ["R2 \u00b7 0:59", 920, 100, "#ffd23a", 0.2]], "flash": 0.9, "tr": "whip"}, {"at": ["l", 8, -0.1], "scene": "streak", "theme": "red", "value": 12, "suffix": "-0", "land": ["l", 8, 0.25], "break": ["w", "shatters", 0, 0.15], "after": "12-1", "title": "THE STREAK", "tr": "whip"}, {"at": ["l", 9, -0.1], "scene": "stat", "theme": "gold", "lines": [["BIGGEST UPSET", 560, 130, "#fff", 0.0], ["IN UFC HISTORY?", 740, 100, "#ffd23a", 0.25]], "icon": "trophy", "iconAt": [480, 1150, 1], "tr": "punch"}, {"at": ["l", 10, -0.1], "scene": "cta", "q": ["BIGGEST UPSET EVER", "OR OVERRATED?"], "tr": "cut"}, {"scene": "fight", "kind": "kick", "poster": true, "hit": 0, "a": "#2f63c9", "b": "#e0392f", "lines": [["12-0", "#ffd23a"], ["ONE KICK", "#ff4d4d"]], "sizes": [250, 170], "ys": [330, 540], "orbit": 20, "push": 0.08, "at": ["e", -0.55], "tr": "cut", "loopEnd": true}], "sfx": [["impact", 0.0, 1.0], ["rattle", 0.05, 0.6], ["crash", 0.1, 0.5], ["whoosh", ["l", 1, -0.25], 0.5], ["ticks", ["l", 3, 0.2], 0.4], ["swell", ["l", 4, -0.1], 0.5], ["roar", ["w", "stadium", 0, 0.0], 0.6], ["whoosh2", ["l", 5, -0.2], 0.45], ["whoosh", ["l", 2, -0.2], 0.45], ["impact", ["w", "left", 1, 0.05], 0.7], ["swell", ["w", "kick", 1, -1.9], 0.6], ["impact", ["w", "kick", 1, 0.0], 1.0], ["crash", ["w", "kick", 1, 0.05], 0.5], ["stamp", ["w", "Lights", 0, 0.0], 0.85], ["bell", ["w", "out", 0, 0.0], 0.5], ["impact", ["w", "shatters", 0, 0.15], 0.8], ["crash", ["w", "shatters", 0, 0.15], 0.6], ["whoosh", ["l", 9, -0.2], 0.45], ["whoosh", ["l", 10, -0.2], 0.5], ["chime", ["w", "like", -1, 0.0], 0.35], ["chime", ["w", "follow", -1, 0.0], 0.35], ["chime", ["w", "share", -1, 0.0], 0.35], ["chime", ["w", "comment", -1, 0.0], 0.35], ["chime", ["w", "tomorrow", -1, 0.0], 0.4], ["impact", ["e", -0.55], 0.7]]};
+SHOTS.push(buildShot(SPEC.shots[0], 0));
+SHOTS.push(buildShot(SPEC.shots[1], 1));
+SHOTS.push(buildShot(SPEC.shots[2], 2));
+SHOTS.push(buildShot(SPEC.shots[3], 3));
+SHOTS.push(buildShot(SPEC.shots[4], 4));
+SHOTS.push(buildShot(SPEC.shots[5], 5));
+SHOTS.push(buildShot(SPEC.shots[6], 6));
+SHOTS.push(buildShot(SPEC.shots[7], 7));
+SHOTS.push(buildShot(SPEC.shots[8], 8));
+SHOTS.push(buildShot(SPEC.shots[9], 9));
+SHOTS.push(buildShot(SPEC.shots[10], 10));
+SHOTS.push(buildShot(SPEC.shots[11], 11));
+SHOTS.push(buildShot(SPEC.shots[12], 12));
+SHOTS.push(buildShot(SPEC.shots[13], 13));
