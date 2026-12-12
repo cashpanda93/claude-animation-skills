@@ -1,0 +1,29 @@
+{
+ "keys": {"13":"r","18":"y","10":"y","thirteen":"r","seconds":"r","aldo":"y","mcgregor":"y","eighteen":"y","ten":"y","record":"y","over":"r","fell":"r","knockout":"r","champion":"y","fastest":"y"},
+ "pulse": ["l",5,-0.1], "resolve": ["l",8,-0.1], "root": 38,
+ "shots": [
+  {"at":0,"scene":"hook","tr":"cut","lines":[["13","#ff4d4d"],["SECONDS","#fff"],["TITLE FIGHT","#ffd23a"]],"sizes":[360,170,120],"ys":[330,560,740]},
+  {"at":["l",1,-0.1],"scene":"closeup","col":"#2f9a5a","side":1,"labels":[["JOSE ALDO",300,860,62,"#ffd23a","#221c22",0.15],["CHAMPION",300,740,52,"#fff","#221c22",0.05]]},
+  {"at":["w","18",0,-0.1],"scene":"stat","theme":"gold","lines":[["18",620,420,"#fff",0.0],["WINS IN A ROW",930,92,"#fff",0.2]],"icon":"belt","iconAt":[480,1320,1]},
+  {"at":["l",2,-0.1],"scene":"stat","theme":"blue","lines":[["10",600,420,"#fff",0.0],["YEARS WITHOUT",900,84,"#fff",0.2],["A LOSS",1010,110,"#ffd23a",0.35]],"icon":"trophy","iconAt":[480,1420,1]},
+  {"at":["l",3,-0.1],"scene":"closeup","col":"#3fa35b","side":-1,"pose":"point","shades":false,"labels":[["CONOR MCGREGOR",480,860,56,"#ffd23a","#221c22",0.15],["CHALLENGER",480,740,52,"#fff","#221c22",0.05]]},
+  {"at":["l",4,-0.1],"scene":"versus","a":"#3fa35b","b":"#2f9a5a","labels":[["UFC 194",480,1500,64,"#fff","#221c22",0.4],["LAS VEGAS · DEC 2015",480,1620,48,"#ffd23a","#221c22",0.55]]},
+  {"at":["l",5,-0.1],"scene":"fight","kind":"punch","a":"#3fa35b","b":"#2f9a5a","hit":["w","hand",0,0.0],"labels":[["MCGREGOR",250,300,56,"#ffd23a","#221c22",0.1],["ALDO",800,300,56,"#fff","#221c22",0.2]]},
+  {"at":["l",6,-0.1],"scene":"stat","theme":"red","lines":[["KO!",800,420,"#fff",0.0]],"flash":0.9},
+  {"at":["l",7,-0.1],"scene":"clock","value":13,"stop":["w","seconds",1,0.0],"title":"UFC 194","sub":"FASTEST TITLE FIGHT EVER"},
+  {"at":["w","broke",0,-0.1],"scene":"stat","theme":"green","lines":[["RECORD",560,190,"#fff",0.0],["13 SECONDS",780,130,"#ffd23a",0.2],["FASTEST TITLE FIGHT",960,64,"#fff",0.4]],"icon":"trophy","iconAt":[480,1400,1]},
+  {"at":["l",8,-0.1],"scene":"crowd","col":"#3fa35b","labels":[["NEW CHAMPION",480,360,68,"#ffd23a","#221c22",0.2]]},
+  {"at":["e",-0.95],"scene":"loop","tr":"cut"}
+ ],
+ "sfx": [
+  ["door_slam",0.18,1.0],
+  ["impact",["w","hand",0,0.02],1.0],
+  ["stamp",["l",6,-0.05],0.8],
+  ["ticks",["l",7,-0.05],0.7],
+  ["bell",["w","seconds",1,0.0],0.7],
+  ["stamp",["w","broke",0,0.0],0.7],
+  ["roar",["l",8,-0.1],0.75],
+  ["whoosh",["e",-1.05],0.6],
+  ["whoosh2",["e",-0.9],0.4]
+ ]
+}

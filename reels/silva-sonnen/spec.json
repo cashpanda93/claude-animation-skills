@@ -1,0 +1,26 @@
+{
+ "keys": {"4":"r","losing":"r","one":"y","silva":"y","sonnen":"y","triangle":"r","choke":"r","dominated":"r","belt":"y","tapped":"r","move":"y","champion":"y"},
+ "pulse": ["l",3,-0.1], "resolve": ["l",7,-0.1], "root": 38,
+ "shots": [
+  {"at":0,"scene":"hook","tr":"cut","lines":[["4 ROUNDS","#fff"],["LOSING","#ff4d4d"],["THEN THIS","#ffd23a"]],"sizes":[170,230,130],"ys":[360,580,760],"a":"#f2b52a","b":"#2f63c9"},
+  {"at":["l",1,-0.1],"scene":"versus","a":"#f2b52a","b":"#2f63c9","labels":[["UFC 117",480,1500,64,"#fff","#221c22",0.4],["AUGUST 2010 · OAKLAND",480,1620,48,"#ffd23a","#221c22",0.55]]},
+  {"at":["l",2,-0.1],"scene":"closeup","col":"#2f63c9","side":-1,"pose":"point","labels":[["CHAEL SONNEN",480,860,60,"#ffd23a","#221c22",0.15],["WRESTLER",480,740,52,"#fff","#221c22",0.05]]},
+  {"at":["l",3,-0.1],"scene":"stat","theme":"blue","lines":[["4",600,440,"#fff",0.0],["ROUNDS",900,120,"#fff",0.2],["DOMINATED",1040,100,"#ff4d4d",0.4]],"icon":"glove","iconAt":[480,1450,1]},
+  {"at":["l",4,-0.1],"scene":"closeup","col":"#f2b52a","side":1,"labels":[["ANDERSON SILVA",300,860,56,"#ffd23a","#221c22",0.15],["CHAMPION",300,740,52,"#fff","#221c22",0.05]]},
+  {"at":["l",5,-0.1],"scene":"fight","kind":"sub","a":"#f2b52a","b":"#2f63c9","hit":["w","triangle",0,0.35],"labels":[["SILVA",250,300,56,"#ffd23a","#221c22",0.1],["SONNEN",800,300,56,"#fff","#221c22",0.2]],"pop":"TRIANGLE","popSize":120,"popY":560},
+  {"at":["l",6,-0.1],"scene":"stat","theme":"red","lines":[["TAP!",640,300,"#fff",0.0],["3:10 · ROUND 5",960,92,"#ffd23a",0.3]],"flash":0.9},
+  {"at":["l",7,-0.1],"scene":"stat","theme":"gold","lines":[["1 MOVE",660,200,"#fff",0.0],["ERASED 4 ROUNDS",900,86,"#221c22",0.3]],"icon":"trophy","iconAt":[480,1400,1]},
+  {"at":["l",8,-0.1],"scene":"crowd","col":"#f2b52a","labels":[["STILL CHAMPION",480,360,64,"#ffd23a","#221c22",0.2]]},
+  {"at":["e",-0.95],"scene":"loop","tr":"cut","a":"#f2b52a","b":"#2f63c9"}
+ ],
+ "sfx": [
+  ["door_slam",0.18,1.0],
+  ["impact",["l",5,0.0],0.6],
+  ["stamp",["l",6,-0.05],0.85],
+  ["bell",["l",6,0.0],0.5],
+  ["stamp",["l",7,0.0],0.6],
+  ["roar",["l",8,-0.1],0.75],
+  ["whoosh",["e",-1.05],0.6],
+  ["whoosh2",["e",-0.9],0.4]
+ ]
+}

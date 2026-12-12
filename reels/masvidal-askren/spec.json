@@ -1,0 +1,28 @@
+{
+ "keys": {"5":"r","seconds":"r","knockout":"r","fastest":"y","masvidal":"y","askren":"y","knee":"r","6":"y","bmf":"y","superstar":"y","record":"y","dropped":"r"},
+ "pulse": ["l",3,-0.1], "resolve": ["l",8,-0.1], "root": 40,
+ "shots": [
+  {"at":0,"scene":"hook","tr":"cut","lines":[["5","#ff4d4d"],["SECONDS","#fff"],["KNOCKOUT","#ffd23a"]],"sizes":[360,170,120],"ys":[330,560,740],"a":"#e0392f","b":"#2f63c9"},
+  {"at":["l",1,-0.1],"scene":"versus","a":"#e0392f","b":"#2f63c9","labels":[["UFC 239",480,1500,64,"#fff","#221c22",0.4],["JULY 2019 · LAS VEGAS",480,1620,48,"#ffd23a","#221c22",0.55]]},
+  {"at":["l",2,-0.1],"scene":"closeup","col":"#e0392f","side":1,"pose":"point","labels":[["JORGE MASVIDAL",300,860,56,"#ffd23a","#221c22",0.15],["THE PLAN",300,740,52,"#fff","#221c22",0.05]]},
+  {"at":["l",3,-0.1],"scene":"fight","kind":"knee","a":"#e0392f","b":"#2f63c9","hit":["w","knee",0,0.12],"labels":[["MASVIDAL",250,300,56,"#ffd23a","#221c22",0.1],["ASKREN",800,300,56,"#fff","#221c22",0.2]]},
+  {"at":["l",5,-0.1],"scene":"stat","theme":"red","lines":[["KO!",800,420,"#fff",0.0]],"flash":0.9},
+  {"at":["l",6,-0.1],"scene":"clock","value":5,"stop":["w","seconds",1,0.0],"title":"UFC 239","sub":"FASTEST KO IN UFC HISTORY","dec":0},
+  {"at":["l",7,-0.1],"scene":"stat","theme":"blue","lines":[["OLD RECORD",520,120,"#fff",0.0],["6 SECONDS",760,160,"#ffd23a",0.2]],"icon":"trophy","iconAt":[480,1380,1]},
+  {"at":["l",8,-0.1],"scene":"stat","theme":"gold","lines":[["BMF",600,330,"#fff",0.0],["TITLE",900,110,"#221c22",0.25]],"icon":"belt","iconAt":[480,1300,1]},
+  {"at":["l",9,-0.1],"scene":"crowd","col":"#e0392f","shades":true,"labels":[["JORGE MASVIDAL",480,360,60,"#ffd23a","#221c22",0.2]]},
+  {"at":["e",-0.95],"scene":"loop","tr":"cut"}
+ ],
+ "sfx": [
+  ["door_slam",0.18,1.0],
+  ["impact",["w","knee",0,0.14],1.0],
+  ["stamp",["l",5,-0.05],0.8],
+  ["ticks",["l",6,-0.05],0.7],
+  ["bell",["w","seconds",1,0.0],0.7],
+  ["stamp",["w","old",0,0.0],0.6],
+  ["cash",["l",8,0.4],0.5],
+  ["roar",["l",9,-0.1],0.75],
+  ["whoosh",["e",-1.05],0.6],
+  ["whoosh2",["e",-0.9],0.4]
+ ]
+}
