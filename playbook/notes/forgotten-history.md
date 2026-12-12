@@ -23,3 +23,17 @@ Newest at the bottom. Format: playbook/README.md.
   - `drawLantern` takes a normal scale (about 1 to 2), not a tiny one.
   - Render stills at 6 to 20 timestamps and tile them into one contact sheet before the full build: it caught a black background, an empty fire scene and characters in the caption band in one look.
 - Audience numbers: not posted yet.
+
+## 2026-12-12 01-rome: The Day Rome Fell (painterly, drawn in code; long, 97.2 s = 89.3 s story + call to action + loop)
+- Measured: 19 cuts detected, average 4.86 s, longest 21.8 s. Scene detection misses cuts between the dark gold scenes: there are 30 planned shots, averaging 3.0 s, and the longest is shot 29 at 5.5 s. Loudness -14.8 LUFS, peak -1.1 dBTP. Flags: first visual change at 3.8 s (the first cut is at 3.84 s; the camera moves from frame 1), average shot length (a detection artefact). Last frame vs first frame: SSIM 0.94, so the loop is close to seamless.
+- Scorecard: hook 4, pacing 4, visuals 4, captions 4, sound 3, story 4, ending 4 = 27/35 (Library launch: 23)
+  - Pacing 4: a new visual every ~3 s with maps, counters, stamps and tags as interrupts. Sound 3: procedural strings and taiko work but are thin next to real scoring.
+- Better than last time: 30 shots instead of 17; three map routes and four counters; hook text on frame 1; gold key words in captions; MYTH/RECORD tags; a two-card comment question; the call-to-action card fades back to the opening frame.
+- Still weak: silhouettes are blocky (rectangle torsos, stick limbs) and read as flat in close shots (13, 25); the lower third of many frames is empty dark ground; the myth shot's warriors hide most of the fire.
+- Change for the next painterly reel (topic 3): rounder silhouettes (tapered limbs, draped cloth curves, cloaks that move), with foreground detail filling the bottom third.
+- Technical lessons:
+  - make.sh counted shots with `grep SHOTS.push`, so a `shot()` helper rendered 1 of 30 and still reported done. Fixed: render.js `count` asks the page.
+  - Keep every title out of y 1250 to 1420 (the caption band). Two first drafts collided.
+  - For map shots, compute the camera offset that centres the route's midpoint (x = 540 - mid_x; solve y), not by eye.
+  - Atmosphere helpers (godRays, motes/dust/embers, smoke, haze) plus a parallax `layer()` camera make the painterly look cheap to reuse. They're in this reel's shots.js.
+- Audience numbers: not posted yet.

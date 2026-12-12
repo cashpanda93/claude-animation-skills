@@ -56,7 +56,9 @@ echo "== music + sfx mix"
 if [ "${AUDIO_ONLY:-0}" != "1" ] || [ ! -f silent.mp4 ]; then
   echo "== rendering shots with $WORKERS workers"
   rm -rf seg; mkdir -p seg
-  N=$(grep -c "SHOTS.push" web/shots.js)
+  N=$(node "$ENGINE/tools/render.js" count | sed -n 's/^SHOTS=//p')   # ask the page, so helper functions that push shots are counted too
+  [ -n "$N" ] && [ "$N" -gt 0 ] || { echo "could not count shots (does web/index.html load?)"; exit 1; }
+  echo "   $N shots"
   pids=()
   for ((w = 0; w < WORKERS; w++)); do
     ids=""; for ((i = w; i < N; i += WORKERS)); do ids="${ids:+$ids,}$i"; done
