@@ -48,9 +48,14 @@ function cageScene(ctx, cam, t, doorK, o = {}) {
   drawOctagon(ctx, 540, 1230, 580, 210, 620, 'front', { rail: false });
   drawCageDoor(ctx, 285, 640, 500, 640, doorK);
 }
+// the crowd layer is drawn sharp to an offscreen canvas and blurred ONCE (a filter set on the main context
+// blurs every crowd shape separately: ~10 s a frame in software rendering)
 function arena(ctx, cam, t, o = {}) {
-  ctx.save(); if (o.blur !== 0) ctx.filter = 'blur(6px)';
-  applyCam(ctx, cam, .3); arenaBG(ctx, t, Object.assign({ glowY: 1000 }, ARENA)); applyCam(ctx, cam, .6); flashes(ctx, t, 12, 4, .9); drawCrowd(ctx, t, 560, 3, { excite: o.ex || .9, seed: o.seed || 8, sc: 1.2, armsP: o.armsP == null ? .2 : o.armsP, dy: 70 }); ctx.restore();
+  const paint = c => { applyCam(c, cam, .3); arenaBG(c, t, Object.assign({ glowY: 1000 }, ARENA)); applyCam(c, cam, .6); flashes(c, t, 12, 4, .9); drawCrowd(c, t, 560, 3, { excite: o.ex || .9, seed: o.seed || 8, sc: 1.2, armsP: o.armsP == null ? .2 : o.armsP, dy: 70 }); };
+  if (o.blur === 0) { ctx.save(); paint(ctx); ctx.restore(); return; }
+  const oc = arena._c || (arena._c = Object.assign(document.createElement('canvas'), { width: W, height: H })), c2 = oc.getContext('2d');
+  c2.setTransform(1, 0, 0, 1, 0, 0); c2.clearRect(0, 0, W, H); c2.save(); paint(c2); c2.restore();
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.filter = 'blur(6px)'; ctx.drawImage(oc, 0, 0); ctx.restore();
 }
 function stopwatch(ctx, x, y, r, frac, col = '#fff') {
   rrect(ctx, x - 26, y - r - 52, 52, 40, 8); fillStroke(ctx, '#8a8f99', 6);
