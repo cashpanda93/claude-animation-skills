@@ -52,6 +52,7 @@ reel starts better than this one.
 - V14. (from #7) Labels at least 48 px (pills) and card text at least 30 px; check the QA sheet at phone size. A true-scale pan with a live counter (`counter(..., {max: panDuration})`) is a great scale set piece: reuse it.
 - V15. (from #8) The engine clips every scene to y 470-1190. Big shapes may extend past it; still fade fills toward the bottom so the hard edge isn't seen. Never use an SVG mask over a full scene: it made rendering 5x slower.
 - V16. (from #8) For a darkness beat, use `["word","hush"]` (bed drops on the word and stays down) with `interrupt('black', at(word)-.05, .9)`.
+- V17. (from #10) A prop builder (station, probe, galaxy) must return a plain wrapper `<g>` with no transform attribute; put its translate/scale/rotate on an inner group. Any GSAP x/y/scale/rotation on a group that has a `transform` attribute throws the prop to the origin, so it silently vanishes from the shot (reel 10: the station was missing from the poster frame). Check frame 1 of qa.jpg for the hero prop.
 - V10. Prompts in brief.md carry the style lock and the hard bans automatically; write each one like a director: subject, lens, light, motion.
 
 ## Audio standard (from reel 2 A/B, owner feedback: "inconsistent, too loud and jarring")

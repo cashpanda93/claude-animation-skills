@@ -5,14 +5,14 @@ function earth(parent, cx, cy, r, o) { return sphere(parent, cx, cy, r, EARTH, O
 function txt(parent, x, y, s, size, col, w) { const t = el('text', { x, y, 'text-anchor': 'middle', fill: col || '#fff', 'font-size': size, 'font-family': 'Inter Tight', 'font-weight': w || 800 }, parent); t.textContent = s; return t; }
 // a generic space station silhouette centred on (0,0); scale with a wrapper
 function station(parent, x, y, s) {
-  const o = el('g', { transform: `translate(${x} ${y})` }, parent), g = el('g', { transform: `scale(${s || 1})` }, o);
+  const w = el('g', {}, parent), o = el('g', { transform: `translate(${x} ${y})` }, w), g = el('g', { transform: `scale(${s || 1})` }, o);
   el('rect', { x: -230, y: -7, width: 460, height: 14, fill: '#cfd3e6' }, g);
   [-205, -150, 150, 205].forEach(px => { [-1, 1].forEach(sy => { el('rect', { x: px - 24, y: sy < 0 ? -110 : 12, width: 48, height: 98, fill: '#2a4fae', stroke: '#ffcf8a', 'stroke-width': 2 }, g); for (let k = 1; k < 4; k++) el('line', { x1: px - 24, y1: (sy < 0 ? -110 : 12) + k * 24.5, x2: px + 24, y2: (sy < 0 ? -110 : 12) + k * 24.5, stroke: '#6f8fe0', 'stroke-width': 1.5 }, g); }); });
   el('rect', { x: -70, y: -22, width: 140, height: 44, rx: 18, fill: '#e2e4f0' }, g);
   el('rect', { x: -22, y: -60, width: 44, height: 120, rx: 14, fill: '#d6d9e8' }, g);
   el('rect', { x: 60, y: -14, width: 70, height: 28, rx: 12, fill: '#c8cbdc' }, g);
   el('rect', { x: -60, y: -22, width: 50, height: 44, fill: '#ffcf8a', opacity: .25 }, g);
-  return o;
+  return w;
 }
 // Earth's limb: a huge glowing arc at the bottom of the zone, fading downward
 function limb(parent, cy, r, sunX) {

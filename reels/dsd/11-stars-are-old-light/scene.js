@@ -13,13 +13,13 @@ function bright(parent, cx, cy, r, col) {
   return g;
 }
 function galaxy(parent, cx, cy, s, tilt) {
-  const g = el('g', { transform: `rotate(${tilt || -32} ${cx} ${cy})` }, parent);
+  const w = el('g', {}, parent), g = el('g', { transform: `rotate(${tilt || -32} ${cx} ${cy})` }, w);
   el('ellipse', { cx, cy, rx: 420 * s, ry: 140 * s, fill: '#9cb8ff', opacity: .18, filter: 'url(#glowBig)' }, g);
   el('ellipse', { cx, cy, rx: 300 * s, ry: 90 * s, fill: '#c9b8ff', opacity: .22, filter: 'url(#glow)' }, g);
   el('ellipse', { cx, cy, rx: 90 * s, ry: 40 * s, fill: '#ffe7b0', opacity: .85, filter: 'url(#glow)' }, g);
   el('ellipse', { cx, cy, rx: 34 * s, ry: 16 * s, fill: '#fff6dc' }, g);
   for (let k = 0; k < 260; k++) { const arm = k % 2, t = rnd() * 3.4, rr = (50 + t * 105) * s, a = t * 1.1 + arm * Math.PI; el('circle', { cx: (cx + rr * Math.cos(a)).toFixed(1), cy: (cy + rr * .32 * Math.sin(a)).toFixed(1), r: (.8 + rnd() * 2.2).toFixed(1), fill: rnd() < .65 ? '#cfd8ff' : '#ffe2b0', opacity: (.4 + rnd() * .6).toFixed(2) }, g); }
-  return g;
+  return w;
 }
 
 // ------------------------------------------------ OPENING: a hill under a sky of streaming starlight
