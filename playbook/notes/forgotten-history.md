@@ -67,3 +67,12 @@ Newest at the bottom. Format: playbook/README.md.
 - Still weak: figures are still the same bean body with one head style; several shots leave the lower third as plain floor; the storm-drain child is too small.
 - Change for the next reel (one, specific): topic 5 is painterly: tapered limbs on the silhouettes, fill every lower third. A second stick-figure head style for topic 6.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-12 05-dino (long, 128.07 s)
+- Measured: 26 cuts, average shot 4.74 s, longest 9.27 s, -14.1 LUFS, peak -1.6 dBTP. Flags: first visual change, average shot length.
+- Scorecard: hook 4, pacing 3, visuals 4, captions 4, sound 4, story 4, ending 4 = 27/35 (first-change 5.2 s is the first cut of the hook scene; average shot 4.74 s is long because the painterly scenes carry long camera moves)
+- Better than last time: painterly dusk palette with a single hot light source (the asteroid); data shots (dot grid for 50% of species, iridium layer strip, MYTH/RECORD bar for minutes against years); lower third filled with fern and herd silhouettes; loop returns to the herd under the falling rock.
+- Still weak: ElevenLabs credits ran out (189 left, about 1,800 needed per story), so the voice is the free Kokoro am_michael, flatter than the Magellan voice; a few mid-story shots (the starving scene, the dark winter) are quiet and could use a stronger focal object; limbs on animals are still plain silhouettes.
+- Change for the next reel (one, specific): topic 6 is stick-figure: a second head style and varied backgrounds; cut the average shot to 4 s or under. Re-voice 5 onward with Magellan once credits return (warp.json maps timings).
+- Technical lessons: Kokoro works offline (kokoro-onnx, model in kit/models); align.py asserts word count, so delete words_ref.json when the script changes.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
