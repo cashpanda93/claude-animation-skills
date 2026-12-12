@@ -94,3 +94,12 @@ Newest at the bottom. Format: playbook/README.md.
 - Change for the next reel (one, specific): topic 8 is stick-figure: a crowd of varied silhouettes and a different background in every scene; topic 9 (painterly) uses a different foreground subject than a single walking figure.
 - Technical lessons: Kokoro takes about 1 s per word of render time; paint at least one non-figure foreground prop per shot.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-12 08-rome (long, 147.99 s)
+- Measured: 28 cuts, average shot 5.1 s, longest 12.33 s, -14.0 LUFS, peak -1.7 dBTP. Flags: first visual change, average shot length.
+- Scorecard: hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35 (QA flags are detection artefacts on a slow camera)
+- Better than last time: laurel, crown and plumed-helmet hats on the bean head; a big visual for each of the five numbered problems (coin, throne, plague faces, map, river crossing); bar chart for silver in coins; gear shot for the lesson; every shot has a different background colour.
+- Still weak: the same bean body in every shot; battle shots are rows of identical figures; the numbered-badge opener repeats five times.
+- Change for the next reel (one, specific): topic 9 (painterly, 90 s): keep it short with shots of 3 s or less, and use a non-silhouette focal object (gold, a caravan) in every shot. Topic 10 (stick-figure): vary figure scale and pose per shot and avoid repeating the badge opener.
+- Technical lesson: head -N on a body file to reuse helpers is fragile; keep CAM, FIG and RUN in a shared helpers file.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
