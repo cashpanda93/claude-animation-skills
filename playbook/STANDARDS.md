@@ -24,6 +24,7 @@ The bar every reel must meet, any skill or channel. Each rule says where it came
 
 ## Sound
 - Voice clearly on top; music ducked under it; effects only on big beats. Master at -14 LUFS integrated, true peak at or below -1 dBTP. *(UFC PLAN; stick-figure make.sh)*
+- **Soft palette, few effects** (owner: whooshes "annoying", effects "too loud and jarring", on two channels): one fixed set of soft sounds with gentle attacks (sub, whoosh, ping, swell, tick, pop, shimmer). No booms, glitches, buzz or raw-noise whoosh on every cut. Loudest effect at least 6 dB under the voice peak; at most one story effect every 3 s; a calm pad bed about 20 dB under the voice, no rhythmic pulse. One or two reveals per reel: the bed dips for 0.75 s, then a swell on the word. Master with one fixed gain plus an oversampled limiter (no loudnorm pumping). *(Deep Space LEARNINGS A1-A5; stick-figure `engine/tools/softsound.py`)*
 
 ## Facts
 - Every claim source-checked before the script is locked. Correct the brief when it is wrong and tell the owner. Hedge what is uncertain ("scientists think", "so far"). *(all three sessions)*

@@ -34,7 +34,7 @@ A reel is one folder:
 - `captions.json`: optional text swaps for captions (`{"twenty five": "25"}`).
 - `web/shots.js`: the shot list. Each shot is `SHOTS.push({start, end, tr, draw(ctx, lt, t)})` in seconds of the voiceover; `lt` is time inside the shot, `tr` is the transition out (`'whip'` or `'cut'`).
 - `web/lib.js` (easing, keyframes `kf`, shapes, text), `web/chars.js` (the stick rig `drawStick`, hats, faces, arm IK, the eye patch), `web/env.js` (sky, clouds, sea, ships, deck, barrels, cannon, lantern, below deck), `web/main.js` (whip blur, vignette, grain, captions). Add new props to `env.js` or a new `env2.js` (list it in `web/index.html`).
-- `audio.py`: music and SFX, all synthesised in code and placed in voiceover seconds.
+- `audio.py`: a short list of sound cues; the soft palette, music bed, ducking and mastering live in `engine/tools/softsound.py`.
 - `cta.json`: the call to action every reel ends with (see below).
 
 `make.sh` makes the voice, aligns every word (`audio/words_new.json`), mixes the sound, renders the shots in parallel and writes `<folder>/<folder name>.mp4`.
@@ -55,7 +55,7 @@ Every reel closes with a spoken line asking viewers to **like, comment, share an
 4. **Voice.** In the folder: `"$PY" "$ENGINE/tools/tts_kokoro.py"` (free) or the user's own recording, or ElevenLabs with `ELEVENLABS_API_KEY` (`"$PY" "$ENGINE/tools/tts_elevenlabs.py" audio/vo_el.mp3`). Put the take at `audio/vo.wav`, then `"$PY" "$ENGINE/tools/align.py" audio/vo.wav` and read the word times in `audio/words_new.json`.
 5. **Shots.** Rewrite `web/shots.js`: about 10 to 12 setups, most 2 to 4 s, the explainer shot longer. A new idea gets a new setup. Start the hook in action on frame 1. Keep faces and key props out of the caption band (y about 1250 to 1420) and inside Instagram's safe area (x 100 to 980, y 220 to 1500).
 6. **Stills.** From the folder: `node "$ENGINE/tools/render.js" stills 1.5,4.2,9.0` writes `stills/`. Look at the busiest moments and fix them before a full render.
-7. **Sound.** Edit the cues in `audio.py` against the word times.
+7. **Sound.** Edit the cues in `audio.py` against the word times (`word_time('word')`). Few effects: a sub on frame 1, pings on big facts, a whoosh only into a new section, one or two reveals. No whoosh on every cut.
 8. **Build.** `bash "$ENGINE/make.sh" <reel>` (keeps `audio/vo.wav`; pass `kokoro`, `elevenlabs` or a file to replace it). `WORKERS=8` on a machine with more cores. `AUDIO_ONLY=1` remixes the sound without re-rendering.
 9. **QA and retro.** `python3 kit/reel_qa.py <reel>/<name>.mp4 --channel <channel> --log` from the repo root, fix every FAIL, fill in the retro.
 10. **Hand over** `<reel>/<name>.mp4`.
@@ -63,4 +63,4 @@ Every reel closes with a spoken line asking viewers to **like, comment, share an
 ## Style
 - Captions: Poppins Bold, white with a dark outline, 1 to 2 words, lowercase, no punctuation (`capText()` in `main.js` does it; digits and `%` stay). No em dashes anywhere on screen.
 - Bright saturated palette, ink outlines (`#221c22`), soft contact shadows, slow push-ins with handheld drift, whip transitions with motion blur. An impact is a burst, a shake and a flash.
-- SFX sit under the voice (gain about 0.38). The music is a quiet plucked underscore, ducked under the voice, never a loud loop at the start.
+- Sound follows `engine/tools/softsound.py`: soft palette (sub, whoosh, ping, swell, tick, pop, shimmer), the loudest effect at least 6 dB under the voice and at most one every 3 s, a calm pad about 20 dB under the voice with no pulse, mastered to -14 LUFS with true peak near -1.9 dBTP.

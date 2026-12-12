@@ -51,7 +51,7 @@ fi
 "$PY" "$ENGINE/tools/cta.py"
 
 echo "== music + sfx mix"
-"$PY" audio.py
+ENGINE_TOOLS="$ENGINE/tools" "$PY" audio.py
 
 if [ "${AUDIO_ONLY:-0}" != "1" ] || [ ! -f silent.mp4 ]; then
   echo "== rendering shots with $WORKERS workers"
@@ -71,8 +71,9 @@ if [ "${AUDIO_ONLY:-0}" != "1" ] || [ ! -f silent.mp4 ]; then
 fi
 
 echo "== final mux"
-ffmpeg -v error -y -i silent.mp4 -i audio/mix.wav -map 0:v -map 1:a -c:v copy \
-  -af "alimiter=limit=0.8:attack=2:release=60,loudnorm=I=-14:TP=-1.5:LRA=9" \
+# 3:1 voice compression, one fixed gain to -14 LUFS, oversampled limiter (tools/softsound.py master): no pumping
+"$PY" "$ENGINE/tools/softsound.py" master audio/mix.wav audio/master.wav
+ffmpeg -v error -y -i silent.mp4 -i audio/master.wav -map 0:v -map 1:a -c:v copy \
   -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart "$NAME.part.mp4"
 mv "$NAME.part.mp4" "$NAME.mp4"
 echo "done: $DIR/$NAME.mp4"

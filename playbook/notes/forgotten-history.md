@@ -37,3 +37,8 @@ Newest at the bottom. Format: playbook/README.md.
   - For map shots, compute the camera offset that centres the route's midpoint (x = 540 - mid_x; solve y), not by eye.
   - Atmosphere helpers (godRays, motes/dust/embers, smoke, haze) plus a parallax `layer()` camera make the painterly look cheap to reuse. They're in this reel's shots.js.
 - Audience numbers: not posted yet.
+
+## 2026-12-12 sound remix (owner: "an annoying whooshing in the soundtrack")
+- Cause: both reels put a raw-noise whoosh on every cut (29 in Rome, plus booms, clangs, heartbeats and a plucked loop).
+- Fix: adopted the Deep Space audio standard as the engine's `tools/softsound.py` (soft palette, ≤ 1 effect per 3 s, loudest effect -6.9 dB under the voice, calm pad, reveal dips, fixed-gain mastering). Rome went from about 60 effects to 12; Library to 10 plus the call-to-action pops.
+- Measured: loudest moment over normal speech, Rome +6.5 → +4.4 dB, Library +6.7 → +4.7 dB; both master at -14.0 LUFS, -1.9 dBTP.
