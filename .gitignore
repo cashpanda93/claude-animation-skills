@@ -21,3 +21,5 @@ reels/*/web/warp.js
 reels/*/web/shots.js
 reels/*/audio.py
 reels/*/*.part.mp4
+!reels/ufc-history/web/shots.js
+!reels/ufc-history/audio.py
