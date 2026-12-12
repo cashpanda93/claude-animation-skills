@@ -36,6 +36,7 @@ reel starts better than this one.
 | 8 | If the Sun vanished | 5/5 (Sun + light stream to Earth) | 4/5 (61.6 s) | 5/5 (light band + 8:20 clock; silent black "darkness"; merger; true race lanes; cutaway descent to vents) | 3→5/5 (cutaway and globe spilled into the bottom safe zone) | 5/5 (new `hush` cue) | V15-V16 |
 | 9 | Neutron star teaspoon | 5/5 (spoon + pulsar beams poster) | 5/5 (61.0 s) | 5/5 (collapse to neutrons; Manhattan overlay; balance scale vs 8 billion; pulsar lighthouse; NICER timing) | 5/5 (clipPath zone held; render 7 min vs 29 with mask) | 5/5 | scenes must not reuse engine globals (`NS`) |
 | 10 | Why astronauts float | 4→5/5 (station was missing from the poster: transform clobbered) | 5/5 (61.3 s) | 5/5 (gravity bars; cable-snap elevator; Newton's cannon; inverse-square curve; 16 sunrises) | 5/5 | 5/5 | V17 |
+| 11 | Stars are old light | 5/5 (starlight beams over a hill) | 5/5 (60.4 s) | 5/5 (Polaris timeline; Andromeda; flicker-then-hold; parallax orbit; Gaia map; endless highway) | 3→5/5 (labels at 32-40 px and touching the button column; re-rendered) | 5/5 | V18 |
 
 ## Cinematic standard (owner's upgraded brief; engine support in shell.html)
 - V1. Frame one is a movie poster: hero object + `rays()` + `flare()`, hook headline (line 0 `head`) max 6 words, shown at 124 px. No fade-in, no logo.
@@ -55,6 +56,7 @@ reel starts better than this one.
 - V16. (from #8) For a darkness beat, use `["word","hush"]` (bed drops on the word and stays down) with `interrupt('black', at(word)-.05, .9)`.
 - V17. (from #10) A prop builder (station, probe, galaxy) must return a plain wrapper `<g>` with no transform attribute; put its translate/scale/rotate on an inner group. Any GSAP x/y/scale/rotation on a group that has a `transform` attribute throws the prop to the origin, so it silently vanishes from the shot (reel 10: the station was missing from the poster frame). Check frame 1 of qa.jpg for the hero prop.
 - V18. (from #11) `check.js` now lints every prep: scene text under 44 px or reaching into the button column (x > 955) for 1.5 s or more is listed under LAYOUT WARNINGS. Fix every warning before rendering (reel 11 had to be re-rendered for this).
+- V19. (from #16) Engine globals a scene must not redeclare include `INK`, `PURPLE`, `GOLD`, `ACCENT`, `NS`, `S`, `E`, `H`. `draw()` works only on a single path/line/ellipse, never a `<g>`; fade groups instead.
 - V10. Prompts in brief.md carry the style lock and the hard bans automatically; write each one like a director: subject, lens, light, motion.
 
 ## Audio standard (from reel 2 A/B, owner feedback: "inconsistent, too loud and jarring")
