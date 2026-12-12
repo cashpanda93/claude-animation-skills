@@ -16,6 +16,7 @@ from pathlib import Path
 
 import numpy as np
 import soundfile as sf
+from scipy import signal as sig
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
@@ -110,68 +111,162 @@ def bandnoise(n, lo, hi):
     return y / (np.abs(y).max() + 1e-9)
 
 
+def _fade(y, a=.012, r=.06):
+    """soft attack and release so nothing clicks or snaps"""
+    n = len(y); ia = max(1, int(a * SR)); ir = max(1, int(r * SR))
+    y = y.copy(); y[:ia] *= np.linspace(0, 1, ia) ** 2; y[-ir:] *= np.linspace(1, 0, ir) ** 2
+    return y
+
+
+def _lowpass(y, hz, order=2):
+    b, a = sig.butter(order, hz / (SR / 2), 'low'); return sig.lfilter(b, a, y)
+
+
+def _band(y, lo, hi):
+    b, a = sig.butter(2, [lo / (SR / 2), hi / (SR / 2)], 'band'); return sig.lfilter(b, a, y)
+
+
+_IR = None
+
+
+def _reverb(y, wet=.3, tail=1.6):
+    """a soft hall: convolve with dark, exponentially decaying noise"""
+    global _IR
+    if _IR is None:
+        n = int(tail * SR); r = np.random.default_rng(3)
+        _IR = _lowpass(r.standard_normal(n) * np.exp(-np.arange(n) / SR * 4.2), 3500)
+        _IR /= np.sqrt((_IR ** 2).sum())
+    w = sig.fftconvolve(y, _IR)
+    out = np.zeros(len(w)); out[:len(y)] = y * (1 - wet)
+    return out + wet * w
+
+
 def sfx(kind):
+    """the series sound palette: soft, airy, nothing percussive or buzzy. Every sound is peak-normalised
+    so a kind sounds the same in every reel; loudness is then set in one place (LEVEL)."""
     t = lambda d: np.arange(int(d * SR)) / SR  # noqa: E731
-    if kind == 'pop':
-        x = t(.14); f = 1300 * np.exp(-x * 9) + 420
-        return .55 * np.sin(2 * np.pi * np.cumsum(f) / SR) * env_exp(len(x), 32)
-    if kind == 'tick':
-        x = t(.035); return .35 * np.sin(2 * np.pi * 2600 * x) * env_exp(len(x), 160)
-    if kind == 'whoosh':
-        n = int(.55 * SR); e = np.sin(np.pi * (np.arange(n) / n) ** .7) ** 2
-        return .45 * bandnoise(n, 350, 4200) * e
-    if kind == 'boom':
-        x = t(1.8); f = 75 * np.exp(-x * 1.6) + 34
-        body = np.sin(2 * np.pi * np.cumsum(f) / SR) * env_exp(len(x), 2.2)
-        hit = bandnoise(len(x), 40, 900) * env_exp(len(x), 14)
-        return .9 * body + .35 * hit
-    if kind == 'ping':
-        x = t(1.4); return .32 * (np.sin(2 * np.pi * 1568 * x) + .5 * np.sin(2 * np.pi * 2352 * x)) * env_exp(len(x), 3.5)
-    if kind == 'riser':
-        x = t(1.3); f = 180 + 1100 * (x / x[-1]) ** 2
-        e = (x / x[-1]) ** 1.6
-        return .3 * (np.sin(2 * np.pi * np.cumsum(f) / SR) + .8 * bandnoise(len(x), 900, 7000)) * e
-    if kind == 'shimmer':
-        x = t(1.6); y = sum(np.sin(2 * np.pi * fr * x + rng.random() * 6) for fr in (2093, 2637, 3136, 4186))
-        return .12 * y * env_exp(len(x), 2.2) * np.minimum(1, x / .05)
-    if kind == 'rumble':
-        x = t(3.0); return .5 * bandnoise(len(x), 25, 160) * np.sin(np.pi * x / x[-1])
-    if kind == 'glitch':
-        x = t(.25); return .3 * np.sign(np.sin(2 * np.pi * 180 * x)) * (rng.random(len(x)) > .5) * env_exp(len(x), 10)
-    raise ValueError(kind)
+    if kind == 'whoosh':          # air moving past: filtered noise, slow swell, band sweeping upward
+        x = t(1.1); e = np.sin(np.pi * x / x[-1]) ** 3
+        y = _band(rng.standard_normal(len(x)), 300, 2600) * e
+        y = _lowpass(y, 1800) + .25 * _band(rng.standard_normal(len(x)), 2500, 5000) * e ** 2
+        y = _reverb(y, .35)
+    elif kind == 'ping':          # a gentle sonar: pure tone, slow decay, long tail
+        x = t(1.8); y = (np.sin(2 * np.pi * 880 * x) + .3 * np.sin(2 * np.pi * 1320 * x)) * np.exp(-x * 3.2)
+        y = _reverb(_fade(y, .006, .3), .45, 2.2)
+    elif kind == 'swell':         # the payoff: a warm low chord blooming over ~2 s
+        x = t(3.2); e = np.sin(np.pi * np.minimum(1, x / 2.2) / 2) ** 2 * np.minimum(1, (x[-1] - x) / 1.0)
+        y = sum(np.sin(2 * np.pi * f * x + i) / (1 + i * .5) for i, f in enumerate((110, 164.8, 220, 277.2, 329.6)))
+        y = _lowpass(y * e, 2000) + .15 * _band(rng.standard_normal(len(x)), 1500, 5000) * e
+        y = _reverb(y, .3)
+    elif kind == 'sub':           # the opening: a soft, deep bloom (no click, no crack)
+        x = t(2.4); f = 58 * np.exp(-x * .6) + 38
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * 1.8) * np.minimum(1, x / .04)
+        y += .3 * _lowpass(rng.standard_normal(len(x)), 300) * np.exp(-x * 3) * np.minimum(1, x / .06)
+        y = _reverb(y, .25)
+    elif kind == 'tick':          # counters: a soft wooden tick
+        x = t(.08); y = np.sin(2 * np.pi * 1400 * x) * np.exp(-x * 70)
+        y = _reverb(_fade(y, .003, .02), .2, .6)
+    elif kind == 'pop':           # CTA pills: a rounded bubble, falling in pitch
+        x = t(.22); f = 520 * np.exp(-x * 14) + 300
+        y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-x * 18)
+        y = _reverb(_fade(y, .008, .04), .3, .9)
+    elif kind == 'shimmer':       # 'see you tomorrow': soft high chimes
+        x = t(2.2); y = sum(np.sin(2 * np.pi * fr * x + i) * np.exp(-x * (2 + i * .4)) for i, fr in enumerate((1046.5, 1318.5, 1568, 2093)))
+        y = _reverb(_fade(y, .02, .3), .45, 2.2)
+    else:
+        raise ValueError(kind)
+    y = _fade(y)
+    return y / (np.abs(y).max() + 1e-9)
+
+
+# the old kinds map onto the soft palette; 'glitch' is retired
+ALIAS = {'boom': 'sub', 'rumble': 'sub', 'riser': 'swell', 'glitch': None}
+# peak level of each kind relative to the voice's peak (1.0 = as loud as the voice). Effects sit well under speech.
+LEVEL = {'whoosh': .22, 'ping': .2, 'swell': .3, 'sub': .45, 'tick': .12, 'pop': .2, 'shimmer': .16}
+MIN_GAP = 3.0   # seconds between story effects (CTA pops are exempt)
 
 
 def bed(n, mood):
-    """an evolving ambient drone: detuned low partials, slow swells, airy noise"""
+    """a calm pad: slow detuned chord, gently breathing, low-passed air. No pulse, nothing below 60 Hz."""
     x = np.arange(n) / SR
-    roots = {'dark': [55, 82.4, 110, 130.8], 'awe': [65.4, 98, 130.8, 164.8], 'tense': [55, 77.8, 110, 116.5]}[mood]
+    roots = {'dark': [65.4, 98, 130.8, 155.6], 'awe': [65.4, 98, 130.8, 164.8], 'tense': [61.7, 92.5, 123.5, 146.8]}[mood]
     y = np.zeros(n)
     for i, f in enumerate(roots):
-        lfo = .55 + .45 * np.sin(2 * np.pi * (.05 + .023 * i) * x + i)
-        y += (.5 / (1 + i * .4)) * lfo * (np.sin(2 * np.pi * f * x) + .4 * np.sin(2 * np.pi * f * 1.003 * x + 1))
-    y += .25 * bandnoise(n, 2000, 6000) * (.5 + .5 * np.sin(2 * np.pi * .07 * x))
-    # a slow pulse on the beat (~100 bpm) gives forward motion under the voice
-    beat = (x * 100 / 60) % 1
-    y += .35 * np.sin(2 * np.pi * 55 * x) * np.exp(-beat * 9)
+        lfo = .6 + .4 * np.sin(2 * np.pi * (.03 + .017 * i) * x + i * 1.7)
+        y += (1 / (1 + i * .5)) * lfo * (np.sin(2 * np.pi * f * x) + .5 * np.sin(2 * np.pi * f * 1.004 * x + 1) + .5 * np.sin(2 * np.pi * f * .996 * x + 2))
+    y = _lowpass(y, 900)
+    air = _lowpass(_band(rng.standard_normal(n), 400, 6000), 3000) * (.5 + .5 * np.sin(2 * np.pi * .045 * x))
+    y = y / np.abs(y).max() + .12 * air / np.abs(air).max()
+    b, a = sig.butter(2, 60 / (SR / 2), 'high'); y = sig.lfilter(b, a, y)
     return y / np.abs(y).max()
 
 
-def mix(vo, total, cues, mood):
+def _env(v, win):
+    k = int(win * SR); return np.convolve(np.abs(v), np.ones(k) / k, mode='same')
+
+
+def mix(vo, total, cues, mood, dips=()):
+    """voice on top; bed at about -20 dB under it and ducked while he speaks; effects at their LEVEL, ducked
+    a further 40% under speech, never closer than MIN_GAP. dips: times of a reveal, where the bed falls
+    away for ~0.7 s just before (a breath of near-silence) and blooms back."""
     n = int(total * SR)
     v = np.zeros(n); v[:len(vo)] = vo[:n]
-    m = bed(n, mood)
-    # duck the bed under the voice
-    envv = np.convolve(np.abs(v), np.ones(int(.25 * SR)) / int(.25 * SR), mode='same')
-    duck = 1 - .55 * np.clip(envv / .04, 0, 1)
-    fade = np.minimum(1, (n - np.arange(n)) / (.25 * SR))
-    out = v + .16 * m * duck * fade
-    for t0, kind, gain in cues:
-        s = sfx(kind) * gain
+    vpeak = np.percentile(np.abs(v[np.abs(v) > 1e-3]), 99.5)
+    speech = np.clip(_env(v, .3) / (.25 * vpeak), 0, 1)
+    speech = np.convolve(speech, np.ones(int(.15 * SR)) / int(.15 * SR), mode='same')   # smooth the gain moves
+    g = (1 - .6 * speech) * np.minimum(1, np.arange(n) / (.05 * SR)) * np.minimum(1, (n - np.arange(n)) / (.4 * SR))
+    for t0 in dips:
+        a, b = int((t0 - .75) * SR), int(t0 * SR)
+        if a > 0:
+            ramp = np.ones(n); ramp[a:b] = np.linspace(1, .08, b - a); ramp[b:b + int(.6 * SR)] = np.linspace(.08, 1, len(ramp[b:b + int(.6 * SR)]))
+            g *= ramp
+    out = v + .1 * vpeak * bed(n, mood) * g
+    fx = np.zeros(n)
+    # priority: the opening and reveals, then word-anchored cues, then line-change whooshes; each must
+    # keep MIN_GAP from every story effect already placed (CTA effects are exempt)
+    kept, placed = [], []
+    pri = {'sub': 0, 'swell': 0}
+    order = sorted(range(len(cues)), key=lambda q: (cues[q][3], pri.get(ALIAS.get(cues[q][1], cues[q][1]), 1 + (len(cues[q]) > 4 and cues[q][4] == 'line'))))
+    for q in order:
+        t0, kind, gain, cta = cues[q][:4]
+        kind = ALIAS.get(kind, kind)
+        if kind is None or (not cta and any(abs(t0 - p) < MIN_GAP for p in placed)):
+            continue
+        if not cta:
+            placed.append(t0)
+        s = sfx(kind) * LEVEL[kind] * min(gain, 1) * vpeak
         i = int(t0 * SR)
         if i >= n:
             continue
-        j = min(n, i + len(s)); out[i:j] += s[:j - i]
-    return (out / max(1, np.abs(out).max() / .95)).astype(np.float32)
+        j = min(n, i + len(s)); fx[i:j] += s[:j - i]; kept.append((round(t0, 2), kind)); kept.sort()
+    out += fx * (1 - .4 * speech)
+    rep = {'kept': kept, 'voice_peak': float(vpeak), 'fx_peak_db_vs_voice': float(20 * np.log10(np.abs(fx).max() / vpeak + 1e-9))}
+    return (out / max(1, np.abs(out).max() / .9)).astype(np.float32), rep
+
+
+def loudness(path):
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', str(path), '-af', 'ebur128=peak=true', '-f', 'null', '-'],
+                       capture_output=True, text=True).stderr
+    tail = r[r.rfind('Summary'):]
+    li = re.search(r'I:\s+(-?[\d.]+) LUFS', tail); tp = re.search(r'Peak:\s+(-?[\d.]+) dBFS', tail)
+    return float(li.group(1)), float(tp.group(1))
+
+
+def master(src, dst):
+    """broadcast voice compression (3:1, soft knee), then one fixed gain to -14 LUFS and an oversampled limiter at about -1.9 dBTP"""
+    comp = src.with_name('comp.wav')
+    anim.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', 'acompressor=threshold=-26dB:ratio=3:attack=4:release=150:knee=6:makeup=4,alimiter=limit=0.89:attack=2:release=60:level=false', comp])
+    src = comp
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-i', str(src), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'],
+                       capture_output=True, text=True).stderr
+    m = json.loads(r[r.rfind('{'):r.rfind('}') + 1])
+    # one fixed gain to the target, then a transparent peak limiter (oversampled) for the true-peak ceiling;
+    # the limiter shaves a little loudness, so measure once and correct
+    gain = -14 - float(m['input_i'])
+    for _ in range(2):
+        af = f"volume={gain:.2f}dB,aresample=96000,alimiter=limit=0.8:attack=1:release=50:level=false,aresample=48000"
+        anim.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-af', af, dst])
+        gain += -14 - loudness(dst)[0]
 
 
 # ------------------------------------------------------------------------------------------- main
@@ -241,24 +336,36 @@ def main():
         anim.render(work / 'render', silent)
 
     # ---------------- sound: bed + cues (line cues, word cues, CTA pops, loop whoosh)
-    cues = [(0.0, 'boom', 1.0)]
+    cues, dips = [(0.0, 'sub', 1.0, False)], []
     for i, l in enumerate(L):
-        for c in l.get('sfx_at', []):            # [word, kind] or [word, kind, gain]
+        for c in l.get('sfx_at', []):            # [word, kind] or [word, kind, gain]; kind 'reveal' = dip then swell
             ws = [w for w in words if w['l'] == i and re.sub(r'[^a-z0-9]', '', w['w'].lower()).startswith(c[0].lower())]
-            cues.append((ws[0]['s'] if ws else meta[i]['start'], c[1], c[2] if len(c) > 2 else .8))
+            t0 = ws[0]['s'] if ws else meta[i]['start']
+            if c[1] == 'reveal':
+                dips.append(t0); cues.append((t0, 'swell', 1, False))
+            else:
+                cues.append((t0, c[1], c[2] if len(c) > 2 else 1, False))
         if l.get('sfx') and i:
-            k = l['sfx']; lead = {'whoosh': .25, 'riser': 1.2}.get(k, 0)
-            cues.append((max(0, meta[i]['start'] - lead), k, .8))
+            k = ALIAS.get(l['sfx'], l['sfx']); lead = {'whoosh': .45, 'swell': 1.4}.get(k, 0)
+            cues.append((max(0, meta[i]['start'] - lead), k, 1, False, 'line'))
     for k in ('like', 'follow', 'share', 'comment'):
-        cues.append((cta[k], 'pop', .9))
-    cues.append((cta['tomorrow'], 'shimmer', 1))
-    cues.append((cta['loopAt'] - .2, 'whoosh', .8))
-    audio = mix(vo, total, cues, reel.get('mood', 'awe'))
+        cues.append((cta[k], 'pop', 1, True))
+    cues.append((cta['tomorrow'], 'shimmer', 1, True))
+    cues.append((cta['loopAt'] - .45, 'whoosh', .8, True))
+    audio, rep = mix(vo, total, cues, reel.get('mood', 'awe'), dips)
     sf.write(adir / 'mix.wav', audio, SR)
+    master(adir / 'mix.wav', adir / 'master.wav')
     final = d / f'{slug}.mp4'
-    anim.run(['ffmpeg', '-v', 'error', '-y', '-i', silent, '-i', adir / 'mix.wav', '-map', '0:v', '-map', '1:a',
+    anim.run(['ffmpeg', '-v', 'error', '-y', '-i', silent, '-i', adir / 'master.wav', '-map', '0:v', '-map', '1:a',
               '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart',
-              '-af', 'loudnorm=I=-14:TP=-1.5', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', f'{total}', final])
+              '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', f'{total}', final])
+    li, tp = loudness(final)
+    aq = [f'integrated {li:.1f} LUFS (target -14), true peak {tp:.1f} dBTP (max -1.0)',
+          f'loudest effect {rep["fx_peak_db_vs_voice"]:.1f} dB vs voice peak (target <= -6)',
+          'effects kept: ' + ', '.join(f'{t}s {k}' for t, k in rep['kept'])]
+    if abs(li + 14) > 1 or tp > -1 or rep['fx_peak_db_vs_voice'] > -6:
+        aq.append('AUDIO QA FAILED')
+    print('\n'.join(aq)); (d / 'audio-qa.txt').write_text('\n'.join(aq) + '\n')
     qa(d, final, meta, total)
     print('done:', final)
 

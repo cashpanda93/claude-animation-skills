@@ -53,7 +53,7 @@ Which sounds worse to you: the glass rain, or the wind?
 | 0:42.4–0:45.1 | Nearly ten times faster than a passenger jet. | A passenger jet crawls along while the wind streak races past ten times as far | 10× A JET | Track left to right |  |
 | 0:45.2–0:48.7 | So glass rain wouldn't fall down. It would fly sideways. | Droplets start to fall, then whip sideways across the planet | IT FLIES SIDEWAYS | Push-in |  |
 | 0:48.8–0:50.5 | Blue doesn't always mean water. | Split screen: Earth on the left, the glass planet on the right | BLUE ≠ WATER | Slow push |  |
-| 0:50.6–0:53.7 | Which sounds worse to you: the glass rain, or the wind? | Two choice cards: GLASS RAIN vs WIND, pulsing | WHICH IS WORSE? | Slow push-in | riser |
+| 0:50.6–0:53.7 | Which sounds worse to you: the glass rain, or the wind? | Two choice cards: GLASS RAIN vs WIND, pulsing | WHICH IS WORSE? | Slow push-in |  |
 | 0:54.1–0:59.6 | Like it, follow, share it with a friend, and comment your pick. Another one tomorrow! | Stage clears; LIKE, FOLLOW, SHARE, COMMENT pills pop on their words; then cut back to the opening frame for the loop | NEW REEL TOMORROW | Slow ring rotation | Pops on each pill, shimmer, whoosh into loop |
 
 Layout: headline at y 250–500, visuals at y 520–1180, captions at y 1210–1410; nothing in the bottom 20% (y > 1536) or the right button column.

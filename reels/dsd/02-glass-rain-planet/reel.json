@@ -33,8 +33,7 @@
    "sfx_at": [
     [
      "not",
-     "glitch",
-     0.9
+     "reveal"
     ]
    ],
    "shot": "Glitch hit: the calm surface erupts into violent streaks",
@@ -128,8 +127,7 @@
    "sfx_at": [
     [
      "eight",
-     "riser",
-     0.6
+     "ping"
     ]
    ],
    "shot": "A speedometer needle slams to 8,700 km/h",
@@ -169,12 +167,17 @@
    "head": "BLUE ≠ *WATER*",
    "shot": "Split screen: Earth on the left, the glass planet on the right",
    "cam": "Slow push",
-   "prompt": "Split composition: a calm blue Earth beside a stormy cobalt gas giant"
+   "prompt": "Split composition: a calm blue Earth beside a stormy cobalt gas giant",
+   "sfx_at": [
+    [
+     "blue",
+     "reveal"
+    ]
+   ]
   },
   {
    "say": "Which sounds worse to you: the glass rain, or the wind?",
    "head": "WHICH IS *WORSE*?",
-   "sfx": "riser",
    "shot": "Two choice cards: GLASS RAIN vs WIND, pulsing",
    "cam": "Slow push-in",
    "prompt": "Two glowing panels over a blue storm planet, one showing glass droplets and one showing wind streaks"

@@ -29,3 +29,11 @@ reel starts better than this one.
 | 1 | Gaia black holes | 4/5 (curiosity gap, clear) | 4/5 (57.8 s, lines ≤3.7 s) | 4/5 (word-synced counters, reveal hit) | 3→4/5 (fixed broken headline/caption spacing after first render) | 3/5 (synth bed + hits; flat) | Visual zone often half-empty; add foreground parallax dust, camera shake and flash helpers; bigger hero objects |
 | 2 | Glass-rain planet | 5/5 (visual + impossible claim) | 4/5 (59.6 s) | 4/5 (glitch hit, speedometer, bars) | 3→4/5 (light bars overlapped the star; flat blue limb) | 4/5 (shake + flash on hits) | Clear old hero before charts; no big flat fills |
 | 3 | Falling into a black hole | 5/5 | 4/5 (58.6 s) | 4/5 (stretch, frozen-fade) | 3→4/5 (disk under captions; pop() reset a scaled suit) | 4/5 | Visual bounds y<=1170; nest before pop |
+
+## Audio standard (from reel 2 A/B, owner feedback: "inconsistent, too loud and jarring")
+- A1. One fixed palette for the whole series: sub (opening), whoosh, ping, swell (payoff/reveal), tick, pop (CTA), shimmer. Soft attacks, reverb tails. No boom, no glitch, no buzz (old names alias automatically).
+- A2. Effects sit under the voice: loudest effect at least 6 dB below the voice peak, and ducked a further 40% while speaking. Bed about 20 dB under the voice, calm pad, no rhythmic pulse, nothing below 60 Hz.
+- A3. At most one story effect every 3 s. Priority: opening and reveals, then word cues, then line whooshes.
+- A4. Reveals use `["word", "reveal"]`: the bed dips to near silence for 0.75 s, then a swell blooms on the word. One or two per reel: the twist and the payoff.
+- A5. Master: 3:1 voice compression, fixed gain to -14 LUFS, true peak at or below -1.5 dBTP. `audio-qa.txt` must not say FAILED.
+- Measured on reel 2: opening jump over speech went from +8.4 dB to +2.6 dB at most; integrated from -16.0 to -14.2 LUFS.
