@@ -1,0 +1,15 @@
+{
+ "keys": {"chance":"r","anyway":"y","serra":"y","st-pierre":"y","stpierre":"y","favorite":"r","upsets":"r","stopped":"r","title":"y"},
+ "pulse": ["l",3,-0.1], "resolve": ["l",6,-0.1], "root": 40,
+ "shots": [
+  {"at":0,"scene":"hook","tr":"cut","lines":[["NO CHANCE","#ff4d4d"],["HE WON","#fff"],["ANYWAY","#ffd23a"]],"sizes":[160,170,150],"ys":[330,510,680],"a":"#ef7d3a","b":"#2f63c9"},
+  {"at":["l",1,-0.1],"scene":"versus","a":"#ef7d3a","b":"#2f63c9","labels":[["SERRA vs ST-PIERRE",480,300,58,"#fff","#221c22",0.4],["UFC 69 · APRIL 2007",480,410,50,"#ffd23a","#221c22",0.55]]},
+  {"at":["l",2,-0.1],"scene":"stat","theme":"blue","lines":[["7 TO 1",620,230,"#fff",0.0],["FAVORITE: ST-PIERRE",860,72,"#ffd23a",0.25]],"char":{"col":"#ef7d3a","x":150,"eyes":"wide","mouth":"o"}},
+  {"at":["l",3,-0.1],"scene":"tv","theme":"purple","year":"2006","labels":[["THE ULTIMATE FIGHTER",480,1190,58,"#fff","#7a2cc8",0.25]],"inside":[["#ef7d3a",0]]},
+  {"at":["l",4,-0.1],"scene":"fight","kind":"punch","a":"#ef7d3a","b":"#2f63c9","hit":["w","right",0,0.2],"labels":[["SERRA",250,300,56,"#ffd23a","#221c22",0.1],["ST-PIERRE",800,300,52,"#fff","#221c22",0.2]],"pop":"BOOM","popSize":160,"popY":560},
+  {"at":["l",5,-0.1],"scene":"stat","theme":"red","lines":[["TKO",640,300,"#fff",0.0],["3:25 · ROUND 1",960,92,"#ffd23a",0.3]],"flash":0.9},
+  {"at":["l",6,-0.1],"scene":"crowd","col":"#ef7d3a","labels":[["MATT SERRA",480,300,64,"#ffd23a","#221c22",0.2],["NEW CHAMPION",480,410,50,"#fff","#221c22",0.35]]},
+  {"at":["e",-0.95],"scene":"loop","tr":"cut","a":"#ef7d3a","b":"#2f63c9"}
+ ],
+ "sfx": [["door_slam",0.18,1.0],["impact",["w","right",0,0.22],1.0],["stamp",["l",5,-0.05],0.85],["bell",["l",5,0.0],0.5],["roar",["l",6,-0.1],0.75],["whoosh",["e",-1.05],0.6],["whoosh2",["e",-0.9],0.4]]
+}

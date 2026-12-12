@@ -1,0 +1,16 @@
+{
+ "keys": {"banned":"r","legal":"y","garden":"y","mcgregor":"y","alvarez":"y","two":"y","first":"y","record":"y","million":"y","out":"r"},
+ "pulse": ["l",3,-0.1], "resolve": ["l",6,-0.1], "root": 38,
+ "shots": [
+  {"at":0,"scene":"hook","tr":"cut","lines":[["BANNED","#ff4d4d"],["20 YEARS","#fff"],["THEN THIS","#ffd23a"]],"sizes":[190,160,120],"ys":[330,520,680],"a":"#3fa35b","b":"#e0392f","stamp":{"cue":["w","banned",0,0.0],"text":"BANNED"}},
+  {"at":["l",1,-0.1],"scene":"calendar","year":"2016","sub":"NEW YORK","theme":"green","chars":[{"col":"#2a3f8f","x":220,"suit":true},{"col":"#7a4bc4","x":760,"suit":true}],"labels":[["MMA LEGAL",480,960,70,"#fff","#1f7a3d",0.3]]},
+  {"at":["l",2,-0.1],"scene":"crowd","col":"#3fa35b","s":800,"labels":[["MADISON SQUARE GARDEN",480,300,50,"#ffd23a","#221c22",0.2],["UFC 205 · NOV 2016",480,410,48,"#fff","#221c22",0.35]]},
+  {"at":["l",3,-0.1],"scene":"versus","a":"#3fa35b","b":"#e0392f","labels":[["MCGREGOR vs ALVAREZ",480,300,56,"#fff","#221c22",0.4],["LIGHTWEIGHT TITLE",480,410,50,"#ffd23a","#221c22",0.55]]},
+  {"at":["l",4,-0.1],"scene":"stat","theme":"gold","lines":[["ALREADY",560,130,"#fff",0.0],["FEATHERWEIGHT",720,100,"#221c22",0.2],["CHAMPION",840,100,"#221c22",0.3]],"icon":"belt","iconAt":[480,1630,1]},
+  {"at":["l",5,-0.1],"scene":"fight","kind":"punch","a":"#3fa35b","b":"#e0392f","hit":["w","knocked",0,0.15],"labels":[["MCGREGOR",250,300,56,"#ffd23a","#221c22",0.1],["ALVAREZ",800,300,56,"#fff","#221c22",0.2]],"pop":"KO","popSize":180,"popY":560},
+  {"at":["l",6,-0.1],"scene":"stat","theme":"gold","lines":[["2 BELTS",560,210,"#fff",0.0],["AT THE SAME TIME",760,90,"#221c22",0.25]],"char":{"col":"#3fa35b","x":150,"at":0.3}},
+  {"at":["l",7,-0.1],"scene":"counter","value":17700000,"prefix":"$","land":["w","gate",0,0.0],"label":"MSG GATE RECORD","theme":"green","size":100,"icon":"cash"},
+  {"at":["e",-0.95],"scene":"loop","tr":"cut","a":"#3fa35b","b":"#e0392f"}
+ ],
+ "sfx": [["door_slam",0.18,1.0],["stamp",["w","banned",0,0.12],0.9],["roar",["l",2,0.0],0.6],["impact",["w","knocked",0,0.17],1.0],["stamp",["l",6,0.0],0.6],["cash",["w","gate",0,0.0],0.7],["coins",["w","gate",0,0.0],0.4],["whoosh",["e",-1.05],0.6],["whoosh2",["e",-0.9],0.4]]
+}

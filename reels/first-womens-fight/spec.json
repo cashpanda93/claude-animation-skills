@@ -1,0 +1,15 @@
+{
+ "keys": {"never":"r","women":"y","rousey":"y","carmouche":"y","first":"y","armbar":"r","olympic":"y","tapped":"r","main":"y"},
+ "pulse": ["l",3,-0.1], "resolve": ["l",6,-0.1], "root": 40,
+ "shots": [
+  {"at":0,"scene":"hook","tr":"cut","lines":[["WOMEN?","#fff"],["NEVER","#ff4d4d"]],"sizes":[170,230],"ys":[360,580],"a":"#e0392f","b":"#2f63c9","stamp":{"cue":["w","never",0,0.0],"text":"NEVER"}},
+  {"at":["l",1,-0.1],"scene":"closeup","col":"#e0392f","side":1,"labels":[["RONDA ROUSEY",480,430,60,"#ffd23a","#221c22",0.15],["OLYMPIC JUDO MEDALIST",480,310,44,"#fff","#221c22",0.05]]},
+  {"at":["l",2,-0.1],"scene":"versus","a":"#e0392f","b":"#2f63c9","labels":[["ROUSEY vs CARMOUCHE",480,300,56,"#fff","#221c22",0.4],["UFC 157 · FEB 2013",480,410,50,"#ffd23a","#221c22",0.55]]},
+  {"at":["l",3,-0.1],"scene":"stat","theme":"pink","lines":[["FIRST",560,200,"#fff",0.0],["WOMEN’S FIGHT",770,110,"#fff",0.2],["MAIN EVENT",920,90,"#ffd23a",0.4]],"icon":"belt","iconAt":[480,1630,1]},
+  {"at":["l",4,-0.1],"scene":"fight","kind":"sub","a":"#e0392f","b":"#2f63c9","hit":["w","armbar",0,0.2],"labels":[["ROUSEY",250,300,56,"#ffd23a","#221c22",0.1],["CARMOUCHE",800,300,52,"#fff","#221c22",0.2]],"pop":"ARMBAR","popSize":140,"popY":560},
+  {"at":["l",5,-0.1],"scene":"stat","theme":"red","lines":[["TAP!",640,300,"#fff",0.0],["4:49 · ROUND 1",960,92,"#ffd23a",0.3]],"flash":0.9},
+  {"at":["l",6,-0.1],"scene":"stat","theme":"purple","lines":[["WOMEN",560,190,"#fff",0.0],["HEADLINE",740,130,"#ffd23a",0.2],["WORLDWIDE",900,110,"#fff",0.35]],"icon":"globe","iconAt":[480,1500,0.8]},
+  {"at":["e",-0.95],"scene":"loop","tr":"cut","a":"#e0392f","b":"#2f63c9"}
+ ],
+ "sfx": [["door_slam",0.18,1.0],["stamp",["w","never",0,0.12],0.9],["roar",["l",3,0.0],0.5],["impact",["w","armbar",0,0.22],0.7],["stamp",["l",5,-0.05],0.8],["chime",["l",6,0.0],0.5],["whoosh",["e",-1.05],0.6],["whoosh2",["e",-0.9],0.4]]
+}
