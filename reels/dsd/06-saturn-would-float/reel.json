@@ -44,13 +44,6 @@
   {
    "say": "So on average, it's less dense than water.",
    "head": "LESS DENSE THAN *WATER*",
-   "sfx_at": [
-    [
-     "water",
-     "ping",
-     0.6
-    ]
-   ],
    "shot": "A density bar: Saturn's marker sits below WATER's line",
    "cam": "Push-in",
    "prompt": "A glowing scale with water level marked and Saturn sitting below it"
@@ -75,7 +68,13 @@
    "head": "WATCH ITS *MOONS*",
    "shot": "Moons appear circling Saturn",
    "cam": "Orbit",
-   "prompt": "Several small moons orbiting a ringed gas giant, glowing orbital paths"
+   "prompt": "Several small moons orbiting a ringed gas giant, glowing orbital paths",
+   "sfx_at": [
+    [
+     "moons",
+     "reveal"
+    ]
+   ]
   },
   {
    "say": "A moon's speed and distance reveal the planet's mass.",
@@ -112,8 +111,7 @@
    "sfx_at": [
     [
      "five",
-     "boom",
-     0.5
+     "ping"
     ]
    ],
    "shot": "Earth's needle swings way past; rock-and-iron icon",
@@ -148,8 +146,7 @@
    "sfx_at": [
     [
      "hydrogen",
-     "ping",
-     0.6
+     "reveal"
     ]
    ],
    "shot": "Zoom into the cup: tiny H and He atoms bouncing",
@@ -236,5 +233,8 @@
   "#Astronomy",
   "#Space",
   "#DeepSpaceDaily"
- ]
+ ],
+ "accent": "#3fe0d0",
+ "climax": 16,
+ "direction_note": "Accent: water teal (#3fe0d0), building to the hydrogen-and-helium reveal. Transitions: lens zoom from the floating Saturn into the line-up; whip to the Earth-filled outline; collapse into the balance scale and into the water tank; whip to the bathroom scale; lens zoom past Titan to the probe; collapse into the density equation; whip to the cup; lens zoom into the cup; whip to the dissolving Saturn; collapse to Jupiter. Pattern interrupts: freeze as Saturn floats on \"water\", black beat + silence before \"moons\", accent shift on \"grams\", black beat + silence before \"hydrogen\"."
 }

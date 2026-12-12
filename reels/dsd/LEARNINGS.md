@@ -31,6 +31,7 @@ reel starts better than this one.
 | 3 | Falling into a black hole | 5/5 | 4/5 (58.6 s) | 4/5 (stretch, frozen-fade) | 3→4/5 (disk under captions; pop() reset a scaled suit) | 4/5 | Visual bounds y<=1170; nest before pop |
 | 4 | Voyager 1 | 4/5 (hook 5.4 s → shortened) | 4/5 (60.2 s) | 4/5 | 4/5 | 4/5 after remix | Budget spoken years in the hook |
 | 5 | Venus backwards day (first on the cinematic standard) | 5/5 (poster frame: rays + flare + 124 px hook) | 4/5 (60.9 s) | 5/5 (lens/whip/collapse, freeze on "backwards", black beats before "Radar" and "Honestly") | 3→4/5 (flat orange limb into safe zone; tiny bars/labels; colour shift on an already-orange shot) | 5/5 (whoosh on every transition, two reveal dips) | V7-V9 below |
+| 6 | Saturn would float | 5/5 (Saturn afloat on a glowing ocean) | 4/5 (58.3 s) | 5/5 (11 transitions; tank where every other planet sinks; self-drawing moon orbits; gauge) | 3→4/5 (labels leaked into the CTA; line-up ran off-frame; counter over the gauge; props waiting in the headline zone) | 5/5 | V11-V13 below; engine now clears scene overlays at the CTA |
 
 ## Cinematic standard (owner's upgraded brief; engine support in shell.html)
 - V1. Frame one is a movie poster: hero object + `rays()` + `flare()`, hook headline (line 0 `head`) max 6 words, shown at 124 px. No fade-in, no logo.
@@ -42,6 +43,9 @@ reel starts better than this one.
 - V7. (from #5) No big flat fills, even for a planet surface: draw the limb with a gradient that fades to dark well above y 1180.
 - V8. (from #5) Labels at least 40 px; chart bars at least 100 px tall.
 - V9. (from #5) Don't use the accent colour shift on a shot already in the accent colour; put it on a contrasting shot.
+- V11. (from #6) Lay out rows of objects with a computed width check: sum of diameters + gaps must fit 60-1020 px, including any later scale-up.
+- V12. (from #6) Counters never overlap a chart: put the number above the chart (y ~620) or below it, never on top.
+- V13. (from #6) Props that enter later start hidden (opacity 0) and never wait inside the headline zone (y < 520).
 - V10. Prompts in brief.md carry the style lock and the hard bans automatically; write each one like a director: subject, lens, light, motion.
 
 ## Audio standard (from reel 2 A/B, owner feedback: "inconsistent, too loud and jarring")

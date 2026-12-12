@@ -58,29 +58,38 @@ So, would Jupiter sink, or float?
 
 Layout: headline at y 250–500, visuals at y 520–1180, captions at y 1210–1410; nothing in the bottom 20% (y > 1536) or the right button column.
 
-## 4. Image / video prompts
+## 4. Image / video prompts (director level)
 
-Style suffix for every prompt: *cinematic CGI space imagery, deep blue and purple nebula palette with gold accents, volumetric light, slow push-in with layered parallax depth, vertical 9:16, no text, no logos, no human faces, no agency insignia*
+Style lock (on every prompt): *cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical*
 
-1. Ringed Saturn floating on the surface of a vast cosmic ocean, gentle ripples around it, golden light, deep purple sky
-2. The planets lined up by size against deep space, Saturn second largest
-3. Hundreds of tiny Earths filling the outline of Saturn
-4. A cosmic balance scale with Saturn on one side and a heap of small Earths on the other
-5. A glowing scale with water level marked and Saturn sitting below it
-6. Eight planets arranged along a glowing density scale, only Saturn below a water line
-7. Saturn resting on an enormous scale, playful surreal composition
-8. Several small moons orbiting a ringed gas giant, glowing orbital paths
-9. A large orange moon on a glowing orbit around Saturn with motion trail
-10. A generic spacecraft threading the gap between Saturn and its rings, no insignia
-11. Abstract glowing equation shapes over Saturn
-12. A glowing gauge needle pointing to a low value with Saturn behind
-13. A small dense rocky Earth beside a huge airy Saturn
-14. A glass measuring cup filled with swirling golden-beige gas, Saturn behind
-15. A measuring cup of glowing gas sitting on a kitchen scale
-16. Two measuring cups on two kitchen scales, one of water and one of golden gas
-17. Tiny glowing atoms bouncing inside a golden gas, macro, soft light
-18. Saturn floating like a bath toy in a giant tub, whimsical but cinematic
-19. Jupiter hovering above a vast glowing ocean surface, mysterious
+Hard bans: *no text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds*
+
+Continuity: same Deep Space Daily look across the series: purple-blue nebula haze, gold rim light, drifting dust in the foreground, and this story's accent colour (#3fe0d0) growing stronger toward the climax.
+
+1. **SATURN WOULD FLOAT** (Slow push-in): Ringed Saturn floating on the surface of a vast cosmic ocean, gentle ripples around it, golden light, deep purple sky cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+2. **#2 BIGGEST** (Pan along the line-up): The planets lined up by size against deep space, Saturn second largest cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+3. **700+ EARTHS INSIDE** (Static): Hundreds of tiny Earths filling the outline of Saturn cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+4. **WEIGHS LIKE 95** (Static): A cosmic balance scale with Saturn on one side and a heap of small Earths on the other cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+5. **LESS DENSE THAN WATER** (Push-in): A glowing scale with water level marked and Saturn sitting below it cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+6. **THE ONLY ONE** (Pan along the bar): Eight planets arranged along a glowing density scale, only Saturn below a water line cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+7. **HOW DO YOU WEIGH IT?** (Static): Saturn resting on an enormous scale, playful surreal composition cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+8. **WATCH ITS MOONS** (Orbit): Several small moons orbiting a ringed gas giant, glowing orbital paths cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+9. **SPEED → MASS** (Static): A large orange moon on a glowing orbit around Saturn with motion trail cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+10. **MEASURED UP CLOSE** (Fly-through): A generic spacecraft threading the gap between Saturn and its rings, no insignia cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+11. **MASS ÷ SIZE = DENSITY** (Static): Abstract glowing equation shapes over Saturn cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+12. **0.7 G/CM³** (Push-in): A glowing gauge needle pointing to a low value with Saturn behind cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+13. **EARTH: 5.5** (Static): A small dense rocky Earth beside a huge airy Saturn cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+14. **A CUP OF SATURN** (Push-in): A glass measuring cup filled with swirling golden-beige gas, Saturn behind cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+15. **160 G** (Static): A measuring cup of glowing gas sitting on a kitchen scale cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+16. **WATER: 240 G** (Static): Two measuring cups on two kitchen scales, one of water and one of golden gas cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+17. **MOSTLY H + He** (Macro push-in): Tiny glowing atoms bouncing inside a golden gas, macro, soft light cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+18. **ON PAPER ONLY** (Static): Saturn floating like a bath toy in a giant tub, whimsical but cinematic cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+19. **JUPITER: SINK OR FLOAT?** (Slow push-in): Jupiter hovering above a vast glowing ocean surface, mysterious cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+
+## 4b. Pattern interrupts and transitions
+
+Accent: water teal (#3fe0d0), building to the hydrogen-and-helium reveal. Transitions: lens zoom from the floating Saturn into the line-up; whip to the Earth-filled outline; collapse into the balance scale and into the water tank; whip to the bathroom scale; lens zoom past Titan to the probe; collapse into the density equation; whip to the cup; lens zoom into the cup; whip to the dissolving Saturn; collapse to Jupiter. Pattern interrupts: freeze as Saturn floats on "water", black beat + silence before "moons", accent shift on "grams", black beat + silence before "hydrogen".
+
 
 ## 5. Fact-check
 

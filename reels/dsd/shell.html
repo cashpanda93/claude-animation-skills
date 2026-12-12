@@ -288,7 +288,10 @@ function counter(cx, cy, t, dur, from, to, o) {
 }
 
 // ================================================================= THE REEL'S SCENE (scene.js)
+const __ovBefore = new Set(root.querySelectorAll('.ov'));
 /*SCENE_JS*/
+// every overlay the scene made clears when the CTA starts (labels must never leak into the end card or the loop frame)
+root.querySelectorAll('.ov').forEach(d => { if (!__ovBefore.has(d)) tl.set(d, { visibility: 'hidden' }, CTA.start - .05); });
 // ================================================================= series furniture: headline, kinetic captions, CTA, loop
 
 // headline: one block per run of identical heads; *word* = gold
