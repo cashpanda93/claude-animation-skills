@@ -12,4 +12,5 @@ m=open(R+'/ufc-history/web/main.js').read()
 m=re.sub(r"^const KEYS = .*$", "const KEYS = (() => { const k = {}; const SK = (typeof SPEC !== 'undefined' && SPEC.keys) || {}; Object.keys(SK).forEach(w => k[w] = SK[w] === 'r' ? '#ff4d4d' : '#ffd23a'); return new Proxy(k, { get: (o, w) => o[w] || (/[0-9$]/.test(w) ? '#ffd23a' : undefined) }); })();", m, flags=re.M)
 open(D+'/web/main.js','w').write(m)
 PY
+python3 "$S/patch_main.py" "$D"
 echo "scaffolded $D"

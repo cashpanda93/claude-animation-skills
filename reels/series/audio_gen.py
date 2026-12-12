@@ -127,8 +127,16 @@ def ticks(n=6, gap=.5):
     out = np.zeros(int((n * gap + .2) * SR))
     for i in range(n): j = int(i * gap * SR); x = tick() * 1.3; out[j:j + len(x)] += x
     return out
+def rattle():
+    n = int(.9 * SR); out = np.zeros(n); r2 = np.random.default_rng(11)
+    for i in range(26):
+        j = int(r2.uniform(0, .55) * SR); x = clang(r2.uniform(900, 2600), .18)[:int(.18 * SR)] * r2.uniform(.15, .4); out[j:j + len(x)] += x[:n - j]
+    t = T(n); out += hp(rng.standard_normal(n), 2500) * np.exp(-t * 7) * .35
+    return out
+def swell():
+    n = int(2.0 * SR); t = T(n); x = bp(rng.standard_normal(n), 300, 2600) * (t / 2.0) ** 2 * 1.4; return x
 KINDS = {'door_slam': door_slam, 'stamp': stamp_hit, 'cash': cash_reg, 'roar': lambda: (lambda a, b: a[:min(len(a), len(b))] + b[:min(len(a), len(b))])(roar(2.4), np.pad(crash(1.4) * .6, (0, int(1.0 * SR)))),
-         'whoosh': lambda: whoosh(.5), 'whoosh2': lambda: whoosh(.45, False), 'impact': impact, 'bell': bell, 'coins': coins, 'ticks': ticks, 'chime': lambda: chime(1568, .9), 'crash': lambda: crash(1.4), 'thud': lambda: thud(50, .5, 1.0)}
+         'whoosh': lambda: whoosh(.5), 'whoosh2': lambda: whoosh(.45, False), 'impact': impact, 'bell': bell, 'coins': coins, 'ticks': ticks, 'chime': lambda: chime(1568, .9), 'crash': lambda: crash(1.4), 'thud': lambda: thud(50, .5, 1.0), 'rattle': rattle, 'swell': swell}
 sfx = np.zeros(N)
 for kind, cue, g in SPEC['sfx']:
     x = KINDS[kind](); place(sfx, x, CUE(cue), g)
@@ -157,6 +165,12 @@ if PULSE:
 pad((ROOT + 12, ROOT + 16, ROOT + 19), RES, tot - RES - .2, .5, 1600); pad((ROOT + 24, ROOT + 28, ROOT + 31, ROOT + 36), RES, tot - RES - .2, .3, 2400)
 place(music, crash(2.0), RES, .35)
 music = lp(music, 5000)
+for hc in SPEC.get('hush', []):
+    c = CUE(hc); i1 = int(toNew(c) * SR); i0 = int(toNew(c - .5) * SR); r = int(.08 * SR)
+    g = np.ones(N); g[max(0, i0):min(N, i1)] = 0.0
+    if i0 - r > 0: g[i0 - r:i0] = np.linspace(1, 0, r)
+    if i1 + r < N: g[i1:i1 + r] = np.linspace(0, 1, r)
+    music *= g
 vo, vsr = sf.read('audio/vo.wav')
 if vo.ndim > 1: vo = vo.mean(1)
 vo = signal.resample_poly(vo, SR, vsr)
