@@ -311,6 +311,25 @@ const SCENE = {
     if (p.after) { const k = pk(lt, b + .1, .3); if (k > 0) { ctx.save(); ctx.translate(CX, 1130); ctx.scale(k, k); ctx.rotate(-.05); text(ctx, p.after, 0, 0, p.afterSize || 110, p.afterCol || '#ff4d4d', '#000', 20, 'Poppins', 700); ctx.restore(); } }
     flash(ctx, lt > b && lt < b + .07 ? .6 : 0);
   },
+  // NEW v2.4: flight route. dashed arc draws from A to B, jet with contrail, destination pin pulses on arrival
+  route(ctx, lt, t, p, S) {
+    scr(ctx); bgTheme(ctx, p.theme || 'blue', t, 900);
+    ctx.save(); ctx.strokeStyle = 'rgba(255,210,58,.10)'; ctx.lineWidth = 2; for (let x = 60; x < 900; x += 90) { ctx.beginPath(); ctx.moveTo(x, 380); ctx.lineTo(x, 1480); ctx.stroke(); } for (let y = 380; y < 1500; y += 90) { ctx.beginPath(); ctx.moveTo(40, y); ctx.lineTo(900, y); ctx.stroke(); } ctx.restore();
+    const A = p.from, B = p.to, C = [(A[0] + B[0]) / 2 + (p.bend || 260), (A[1] + B[1]) / 2], b = CUE(p.land) - S.start;
+    const q = lt >= b ? 1 : kf(lt, [[.25, 0], [b, 1, ease]]), P = u => [(1 - u) * (1 - u) * A[0] + 2 * (1 - u) * u * C[0] + u * u * B[0], (1 - u) * (1 - u) * A[1] + 2 * (1 - u) * u * C[1] + u * u * B[1]];
+    ctx.save(); ctx.setLineDash([22, 16]); ctx.lineDashOffset = -t * 60; ctx.lineWidth = 9; ctx.strokeStyle = '#ffd23a'; ctx.beginPath(); for (let i = 0; i <= 60; i++) { const u = q * i / 60, [x, y] = P(u); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } ctx.stroke(); ctx.restore();
+    const pin = (x, y, col, lab, k, pulse) => { if (pulse > 0) { ctx.save(); ctx.globalAlpha = 1 - pulse; circle(ctx, x, y, 30 + pulse * 140); ctx.lineWidth = 8; ctx.strokeStyle = col; ctx.stroke(); ctx.restore(); }
+      circle(ctx, x, y, 30); fillStroke(ctx, col, 8, '#0b0607'); banner(ctx, lab, Math.min(760, Math.max(200, x)), y + (y > 1000 ? 90 : -90), 44, k, '#fff', '#221c22'); };
+    pin(A[0], A[1], '#ff4d4d', p.fromLab, kf(lt, [[.05, 0], [.3, 1]]), 0);
+    pin(B[0], B[1], '#ffd23a', p.toLab, kf(lt, [[b - .2, 0], [b + .1, 1]]), lt > b ? ((lt - b) % 1) : 0);
+    if (q < 1) { const [x, y] = P(q), [x2, y2] = P(Math.min(1, q + .01)), ang = Math.atan2(y2 - y, x2 - x);
+      for (let i = 1; i < 14; i++) { const [cx, cy] = P(Math.max(0, q - i * .012)); ctx.save(); ctx.globalAlpha = .5 * (1 - i / 14); circle(ctx, cx, cy, 14 - i * .6); ctx.fillStyle = '#fff'; ctx.fill(); ctx.restore(); }
+      ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.scale(2.4, 2.4); ctx.beginPath(); ctx.moveTo(44, 0); ctx.lineTo(-30, -9); ctx.lineTo(-30, 9); ctx.closePath(); fillStroke(ctx, '#fff', 5, '#0b0607');
+      ctx.beginPath(); ctx.moveTo(8, 0); ctx.lineTo(-12, -40); ctx.lineTo(-22, -40); ctx.lineTo(-12, 0); ctx.lineTo(-22, 40); ctx.lineTo(-12, 40); ctx.closePath(); fillStroke(ctx, '#fff', 5, '#0b0607'); ctx.restore(); }
+    if (p.title) banner(ctx, p.title, CX, 270, 60, kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.after) { const k = pk(lt, b + .1, .3); if (k > 0) { ctx.save(); ctx.translate(CX, p.afterY || 820); ctx.scale(k, k); ctx.rotate(-.05); text(ctx, p.after, 0, 0, p.afterSize || 120, p.afterCol || '#ffd23a', '#000', 22, 'Poppins', 700); ctx.restore(); } }
+    flash(ctx, lt > b && lt < b + .07 ? .5 : 0);
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
