@@ -51,3 +51,11 @@ Newest at the bottom. Format: playbook/README.md.
 - Change for the next reel (one, specific): the next stick-figure reel (topic 4) gets a second head style and a varied background in every scene so no two consecutive shots look alike. Topic 3 (painterly): rounder silhouettes and a filled bottom third.
 - Technical lessons: deliver a CRF 23 encode (about 33 MB), not the CRF 17 master; contact-sheet the stills twice before the full build; the first-visual-change warning is a detection artefact on a one-scene hook.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-12 03-berlin (long, 106.4 s)
+- Measured: 72 cuts, average shot 1.46 s, longest 12.3 s, -14.1 LUFS, peak -1.6 dBTP. Flags: first visual change.
+- Scorecard: hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35 (QA flags are detection artefacts: first change 4.2 s is the hook scene's first cut at 4.24 s; loop SSIM 0.92)
+- Better than last time: a cold-night palette with one warm light colour makes the crowd/gate shots glow; a modern-coat silhouette helper (hats, scarves, signs, cameras); papers, stamps, TV set, podium and clock as reusable props; the bottom third is filled with crowds.
+- Still weak: limbs are still straight lines, so close-ups look stick-like; the maps are simple blobs; shots 6, 7 and 27 leave the lower half empty.
+- Change for the next reel (one, specific): topic 4 is stick-figure: give figures a second head style and vary every background. For painterly reel 5: tapered limbs and fill every shot's lower half.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
