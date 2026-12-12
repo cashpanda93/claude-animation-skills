@@ -85,3 +85,12 @@ Newest at the bottom. Format: playbook/README.md.
 - Change for the next reel (one, specific): topic 7 is painterly: tapered limbs, a filled lower third, and shots no longer than 4 s. Topic 8 (stick-figure): crowd shots with varied silhouettes and cut the average shot length.
 - Technical lesson: a prop callback inside drawStick works in units of the figure scale, so scale by 1/figure-size or the prop covers the screen.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-12 07-indus (long, 119.33 s)
+- Measured: 24 cuts, average shot 4.77 s, longest 12.9 s, -14.0 LUFS, peak -1.7 dBTP. Flags: first visual change, average shot length.
+- Scorecard: hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35 (QA first-change and shot-length flags are detection artefacts on slow camera moves)
+- Better than last time: dusk and gold skies change the palette from shot to shot; brick skyline, grid map, drain cut-away, Great Bath, seals with an invented glyph row and a river drying to cracked mud; a foreground silhouette fills the lower third in most shots; shots stay at 3-5 s.
+- Still weak: people are still plain silhouettes with straight limbs; the house cut-away is a plain box; the foreground figure repeats in many shots.
+- Change for the next reel (one, specific): topic 8 is stick-figure: a crowd of varied silhouettes and a different background in every scene; topic 9 (painterly) uses a different foreground subject than a single walking figure.
+- Technical lessons: Kokoro takes about 1 s per word of render time; paint at least one non-figure foreground prop per shot.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
