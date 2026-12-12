@@ -1,0 +1,215 @@
+{
+ "title": "15 · Sagittarius B2, the cloud full of alcohol",
+ "voice": "am_michael",
+ "speed": 1.14,
+ "mood": "awe",
+ "seed": 207,
+ "accent": "#9dff6b",
+ "climax": 13,
+ "hooks": [
+  "Near the heart of our galaxy floats a cloud full of alcohol.",
+  "There's a cloud in space laced with the molecule in hand sanitiser.",
+  "We read this cloud's chemistry from twenty-six thousand light-years away."
+ ],
+ "cta": "Like, follow, share it with a science fan, and comment. Back tomorrow!",
+ "lines": [
+  {
+   "say": "Near the heart of our galaxy floats a cloud full of alcohol.",
+   "head": "A CLOUD OF *ALCOHOL*",
+   "shot": "A vast glowing molecular cloud near the bright galactic centre, molecules sparkling inside",
+   "cam": "Slow push into the cloud",
+   "prompt": "A vast dark-and-glowing molecular cloud near the brilliant crowded core of the Milky Way, faint sparkling molecules drifting inside",
+   "sfx": "boom"
+  },
+  {
+   "say": "Sagittarius B2, about twenty-six thousand light-years away.",
+   "head": "*SAGITTARIUS B2*",
+   "shot": "Galaxy map: our Sun to the galactic centre",
+   "cam": "Fly along the galaxy",
+   "prompt": "A spiral galaxy seen from above with a glowing path from an outer arm to the bright core"
+  },
+  {
+   "say": "A giant nursery of gas and dust, forming new stars.",
+   "head": "A STAR *NURSERY*",
+   "shot": "Young stars igniting inside dusty filaments",
+   "cam": "Drift through filaments",
+   "prompt": "Young stars igniting inside dark dusty filaments of a giant gas cloud"
+  },
+  {
+   "say": "Roughly a hundred and fifty light-years across.",
+   "head": "~*150* LIGHT-YEARS WIDE",
+   "shot": "Scale bar across the cloud",
+   "cam": "Pull back",
+   "prompt": "An immense gas cloud with a faint glowing scale line drawn across it"
+  },
+  {
+   "say": "Inside: ethanol, the same molecule in hand sanitiser.",
+   "head": "*ETHANOL* IN SPACE",
+   "shot": "A 3D ethanol molecule assembling from atoms",
+   "cam": "Orbit the molecule",
+   "prompt": "A glowing ball-and-stick ethanol molecule floating inside a nebula",
+   "sfx_at": [
+    [
+     "ethanol",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "And dozens more, even a simple sugar.",
+   "head": "EVEN A *SUGAR*",
+   "shot": "Many molecules swirl; one sugar molecule highlighted",
+   "cam": "Swirl",
+   "prompt": "Dozens of glowing molecules swirling in a cosmic cloud, one simple sugar molecule highlighted"
+  },
+  {
+   "say": "How do we know? Nobody went there with a test tube.",
+   "head": "HOW DO WE *KNOW*?",
+   "shot": "A test tube shrinking to nothing against the galaxy",
+   "cam": "Lens zoom",
+   "prompt": "A tiny glass test tube floating against the vast galactic core",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Spinning molecules give off radio waves.",
+   "head": "MOLECULES *SPIN*",
+   "shot": "A spinning molecule emitting radio wave rings",
+   "cam": "Close orbit",
+   "prompt": "A spinning molecule emitting concentric rings of radio waves"
+  },
+  {
+   "say": "Each kind at its own exact frequencies, like a barcode.",
+   "head": "A RADIO *BARCODE*",
+   "shot": "A spectrum of lines forming a barcode",
+   "cam": "Scan",
+   "prompt": "A glowing radio spectrum of sharp lines arranged like a barcode"
+  },
+  {
+   "say": "In 1975, radio telescopes caught ethanol's barcode.",
+   "head": "MATCH: *1975*",
+   "shot": "A radio dish under the night sky; barcode lines match",
+   "cam": "Tilt up the dish",
+   "prompt": "A large radio telescope dish under a starry night sky aimed at the galactic centre, no people, no logos",
+   "sfx_at": [
+    [
+     "barcode",
+     "ping"
+    ]
+   ]
+  },
+  {
+   "say": "But how does chemistry happen in freezing space?",
+   "head": "CHEMISTRY IN THE *COLD*",
+   "shot": "Frosty dust grains drifting in the dark",
+   "cam": "Macro drift",
+   "prompt": "Tiny frost-coated dust grains drifting in cold dark space",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Atoms meet on icy dust grains, link up, then get warmed free.",
+   "head": "ICE GRAINS = *KITCHENS*",
+   "shot": "Atoms land on a grain, bond, and float off when warmed",
+   "cam": "Macro",
+   "prompt": "Atoms landing on an icy dust grain, bonding into molecules, then drifting away as starlight warms the grain"
+  },
+  {
+   "say": "Shrink our solar system to a coin: this cloud would span four kilometres.",
+   "head": "COIN → *4 KM* CLOUD",
+   "shot": "A coin beside a cloud spanning a city",
+   "cam": "Huge pull back",
+   "prompt": "A small coin on the ground beneath a glowing cloud stretching across a whole city skyline at night"
+  },
+  {
+   "say": "Some of these molecules are steps toward the chemistry of life.",
+   "head": "STEPS TOWARD *LIFE*",
+   "shot": "Molecules link into longer chains",
+   "cam": "Rise",
+   "prompt": "Simple glowing molecules linking into longer chains, rising like a staircase of light",
+   "sfx_at": [
+    [
+     "chemistry",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "How far that chemistry goes, no one knows yet.",
+   "head": "HOW FAR? *UNKNOWN*",
+   "shot": "Chains fade into the dark cloud",
+   "cam": "Hold",
+   "prompt": "Faint molecular chains fading into a dark mysterious cloud"
+  },
+  {
+   "say": "Which molecule would you search for next in space?",
+   "head": "WHAT *NEXT*?",
+   "shot": "The cloud with molecules glittering",
+   "cam": "Slow push",
+   "prompt": "A vast molecular cloud near the galactic core, sparkling with molecules"
+  }
+ ],
+ "facts": [
+  [
+   "Sagittarius B2 is a giant molecular cloud near the Milky Way's centre",
+   "Radio surveys",
+   "Measured"
+  ],
+  [
+   "Distance ~26,000-27,000 light-years",
+   "Galactic centre distance (GRAVITY, VLBI parallax ~7.8-8.3 kpc)",
+   "Measured"
+  ],
+  [
+   "It is actively forming stars",
+   "Radio/IR observations",
+   "Measured"
+  ],
+  [
+   "Size roughly 150 light-years (~45 pc)",
+   "Literature",
+   "Approximate"
+  ],
+  [
+   "Ethanol detected in Sgr B2 in 1975",
+   "Zuckerman et al. 1975, ApJ 196",
+   "Measured"
+  ],
+  [
+   "Glycolaldehyde, a simple sugar, detected in Sgr B2",
+   "Hollis, Lovas & Jewell 2000, ApJ 540",
+   "Measured"
+  ],
+  [
+   "Many interstellar molecules were first identified in Sgr B2",
+   "Literature",
+   "Established"
+  ],
+  [
+   "Rotating molecules emit at characteristic radio frequencies, matched to lab spectra",
+   "Molecular spectroscopy",
+   "Established"
+  ],
+  [
+   "Complex molecules form on icy grain surfaces and are released when warmed",
+   "Astrochemistry models + lab work",
+   "Leading explanation"
+  ],
+  [
+   "Scale: Neptune's orbit ~60 AU across vs ~9.5 million AU; coin 2.4 cm → ~3.8 km",
+   "Arithmetic",
+   "Calculated"
+  ],
+  [
+   "Prebiotic relevance is open; no life implied",
+   "Consensus",
+   "Flagged honestly"
+  ]
+ ],
+ "caption": "Sagittarius B2, a star-forming cloud near the centre of our galaxy, holds ethanol, a simple sugar and dozens of other molecules, all identified by their radio fingerprints. Which molecule would you search for next in space?",
+ "hashtags": [
+  "#Astrochemistry",
+  "#MilkyWay",
+  "#Astronomy",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}

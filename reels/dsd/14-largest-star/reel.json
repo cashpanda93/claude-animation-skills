@@ -1,79 +1,211 @@
 {
  "title": "14 · The star that could swallow Saturn's orbit",
  "voice": "am_michael",
- "speed": 1.1,
+ "speed": 1.05,
  "mood": "epic",
  "seed": 193,
  "accent": "#ff5a4d",
  "climax": 12,
  "hooks": [
-  "One star might be wide enough to swallow Saturn's orbit.",
+  "One star may be big enough to swallow Saturn's orbit.",
   "Put this star where the Sun is. Goodbye, Jupiter.",
   "The biggest known star is so big, we can't agree how big."
  ],
  "cta": "Like, follow, share this with a friend, and comment below. New one tomorrow!",
  "lines": [
-  {"say": "There may be a star so big it would swallow Saturn's orbit.", "head": "BIGGER THAN *SATURN'S ORBIT*",
-   "shot": "A colossal red star whose edge reaches past ringed Saturn", "cam": "Slow push",
-   "prompt": "A colossal churning red supergiant star filling the frame, its glowing edge reaching past a tiny ringed planet", "sfx": "boom"},
-  {"say": "Its name is Stephenson two eighteen, a red supergiant.", "head": "*STEPHENSON 2-18*",
-   "shot": "The star as a red point, then its true scale blooms", "cam": "Push in",
-   "prompt": "A deep red supergiant star with a mottled, boiling surface"},
-  {"say": "It sits about nineteen thousand light-years away, in a cluster packed with red supergiants.", "head": "~*19,000* LIGHT-YEARS",
-   "shot": "A cluster of red stars deep in the Milky Way", "cam": "Pull through dust",
-   "prompt": "A dense cluster of red supergiant stars glowing through dark dust lanes of the Milky Way"},
-  {"say": "Drop it where our Sun is, and its surface could pass Saturn.", "head": "SWAP IT FOR *THE SUN*",
-   "shot": "Solar system orbits; the star swells from the centre", "cam": "Top-down",
-   "prompt": "A top-down view of the solar system's orbits with a red star swelling outward from the centre", "sfx": "whoosh"},
-  {"say": "Mercury, Venus, Earth, Mars, Jupiter: all inside the star.", "head": "ALL *INSIDE*",
-   "shot": "Each planet's orbit swallowed in turn", "cam": "Hold as the star grows",
-   "prompt": "Planetary orbits disappearing one by one inside a vast red glowing star", "sfx_at": [["inside", "reveal"]]},
-  {"say": "Light would take almost three hours to cross it.", "head": "LIGHT: *3 HOURS* ACROSS",
-   "shot": "A light pulse crossing the star's disk with a clock", "cam": "Track the pulse",
-   "prompt": "A thin pulse of light racing across the face of an enormous red star"},
-  {"say": "Its volume? Roughly ten billion Suns.", "head": "*10 BILLION* SUNS",
-   "shot": "Tiny suns pouring into the giant", "cam": "Pull back",
-   "prompt": "Countless tiny yellow suns pouring into an enormous red sphere"},
-  {"say": "How do we know its size? Not with a ruler.", "head": "HOW DO WE *KNOW*?",
-   "shot": "A ruler shrinks to nothing against the star", "cam": "Lens zoom",
-   "prompt": "A glowing measuring ruler dwarfed by the curve of a giant red star", "sfx": "whoosh"},
-  {"say": "Astronomers measure how bright it truly is, and how cool its surface glows.", "head": "BRIGHTNESS + *COLOUR*",
-   "shot": "Two dials: brightness high, temperature low", "cam": "Gauges",
-   "prompt": "A spectrum of starlight spread into colours beside a glowing red star"},
-  {"say": "A star that cool and that bright must be enormous. Physics demands it.", "head": "COOL + BRIGHT = *HUGE*",
-   "shot": "Two stars: hot and small vs cool and giant, same brightness", "cam": "Side by side",
-   "prompt": "A small hot blue-white star beside a vast cool red star of equal brightness"},
-  {"say": "The catch: its distance and temperature are uncertain, so its size is too.", "head": "THE *CATCH*",
-   "shot": "The star's edge flickers between several sizes", "cam": "Glitch",
-   "prompt": "A red supergiant drawn with several faint outlines of different sizes, uncertain edges", "sfx": "whoosh"},
-  {"say": "Some estimates make it smaller, and stars like this have no sharp edge.", "head": "*NO* SHARP EDGE",
-   "shot": "The fuzzy, gas-shedding edge of the star", "cam": "Close on the limb",
-   "prompt": "The diffuse edge of a red supergiant fading into shed gas and dust"},
-  {"say": "If our Sun were a one-centimetre bead, this star would be twenty metres wide.", "head": "BEAD → *20 M* GIANT",
-   "shot": "A tiny bead beside a red ball taller than a building", "cam": "Tilt up",
-   "prompt": "A tiny golden bead on the ground beside an enormous red glowing sphere taller than a building, night", "sfx_at": [["twenty", "reveal"]]},
-  {"say": "And Earth? A speck of dust beside it.", "head": "EARTH: *A SPECK*",
-   "shot": "A dust speck labelled Earth", "cam": "Macro",
-   "prompt": "A single speck of dust glinting in a beam of red light"},
-  {"say": "Giants like this burn out fast, and likely end as supernovae.", "head": "LIVE FAST, *DIE BRIGHT*",
-   "shot": "The giant collapses and flashes into a supernova", "cam": "Flash",
-   "prompt": "A red supergiant collapsing and erupting into a brilliant supernova explosion", "sfx_at": [["supernovae", "ping"]]},
-  {"say": "What surprised you more: its size, or that we can't be sure?", "head": "SIZE, OR *DOUBT*?",
-   "shot": "The giant beside the solar system's orbits", "cam": "Slow push",
-   "prompt": "A colossal red supergiant beside faint orbit lines of planets"}
+  {
+   "say": "One star may be big enough to swallow Saturn's orbit.",
+   "head": "BIGGER THAN *SATURN'S ORBIT*",
+   "shot": "A colossal red star whose edge reaches past ringed Saturn",
+   "cam": "Slow push",
+   "prompt": "A colossal churning red supergiant star filling the frame, its glowing edge reaching past a tiny ringed planet",
+   "sfx": "boom"
+  },
+  {
+   "say": "Stephenson two eighteen, a red supergiant.",
+   "head": "*STEPHENSON 2-18*",
+   "shot": "The star as a red point, then its true scale blooms",
+   "cam": "Push in",
+   "prompt": "A deep red supergiant star with a mottled, boiling surface"
+  },
+  {
+   "say": "It's about nineteen thousand light-years away.",
+   "head": "~*19,000* LIGHT-YEARS",
+   "shot": "A cluster of red stars deep in the Milky Way's dust",
+   "cam": "Pull through dust",
+   "prompt": "A dense cluster of red supergiant stars glowing through dark dust lanes of the Milky Way"
+  },
+  {
+   "say": "Put it where our Sun is, and its surface could pass Saturn.",
+   "head": "SWAP IT FOR *THE SUN*",
+   "shot": "Solar system orbits; the star swells from the centre",
+   "cam": "Top-down",
+   "prompt": "A top-down view of the solar system's orbits with a red star swelling outward from the centre",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Mercury, Venus, Earth, Mars, Jupiter: all inside the star.",
+   "head": "ALL *INSIDE*",
+   "shot": "Each planet's orbit swallowed in turn",
+   "cam": "Hold as the star grows",
+   "prompt": "Planetary orbits disappearing one by one inside a vast red glowing star",
+   "sfx_at": [
+    [
+     "inside",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Light would take almost three hours to cross it.",
+   "head": "LIGHT: *3 HOURS* ACROSS",
+   "shot": "A light pulse crossing the star's disk with a clock",
+   "cam": "Track the pulse",
+   "prompt": "A thin pulse of light racing across the face of an enormous red star"
+  },
+  {
+   "say": "Its volume? Roughly ten billion Suns.",
+   "head": "*10 BILLION* SUNS",
+   "shot": "Tiny suns pouring into the giant",
+   "cam": "Pull back",
+   "prompt": "Countless tiny yellow suns pouring into an enormous red sphere"
+  },
+  {
+   "say": "How do we know its size? Not with a ruler.",
+   "head": "HOW DO WE *KNOW*?",
+   "shot": "A ruler shrinks to nothing against the star",
+   "cam": "Lens zoom",
+   "prompt": "A glowing measuring ruler dwarfed by the curve of a giant red star",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Astronomers measure its true brightness, and how cool its surface glows.",
+   "head": "BRIGHTNESS + *COLOUR*",
+   "shot": "Two dials: brightness high, temperature low",
+   "cam": "Gauges",
+   "prompt": "A spectrum of starlight spread into colours beside a glowing red star"
+  },
+  {
+   "say": "Cool, yet that bright? It must be enormous.",
+   "head": "COOL + BRIGHT = *HUGE*",
+   "shot": "Two stars: hot and small vs cool and giant, same brightness",
+   "cam": "Side by side",
+   "prompt": "A small hot blue-white star beside a vast cool red star of equal brightness"
+  },
+  {
+   "say": "The catch: distance and temperature are uncertain, so size is too.",
+   "head": "THE *CATCH*",
+   "shot": "The star's edge flickers between several sizes",
+   "cam": "Glitch",
+   "prompt": "A red supergiant drawn with several faint outlines of different sizes, uncertain edges",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Other estimates are smaller, and it has no sharp edge.",
+   "head": "*NO* SHARP EDGE",
+   "shot": "The fuzzy, gas-shedding edge of the star",
+   "cam": "Close on the limb",
+   "prompt": "The diffuse edge of a red supergiant fading into shed gas and dust"
+  },
+  {
+   "say": "Shrink the Sun to a one-centimetre bead: this star is twenty metres wide.",
+   "head": "BEAD → *20 M* GIANT",
+   "shot": "A tiny bead beside a red ball taller than a building",
+   "cam": "Tilt up",
+   "prompt": "A tiny golden bead on the ground beside an enormous red glowing sphere taller than a building, night",
+   "sfx_at": [
+    [
+     "twenty",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "And Earth? A speck of dust beside it.",
+   "head": "EARTH: *A SPECK*",
+   "shot": "A dust speck labelled Earth",
+   "cam": "Macro",
+   "prompt": "A single speck of dust glinting in a beam of red light"
+  },
+  {
+   "say": "Giants like this burn fast, and likely end as supernovae.",
+   "head": "LIVE FAST, *DIE BRIGHT*",
+   "shot": "The giant collapses and flashes into a supernova",
+   "cam": "Flash",
+   "prompt": "A red supergiant collapsing and erupting into a brilliant supernova explosion",
+   "sfx_at": [
+    [
+     "supernovae",
+     "ping"
+    ]
+   ]
+  },
+  {
+   "say": "What surprised you more: its size, or that we can't be sure?",
+   "head": "SIZE, OR *DOUBT*?",
+   "shot": "The giant beside the solar system's orbits",
+   "cam": "Slow push",
+   "prompt": "A colossal red supergiant beside faint orbit lines of planets"
+  }
  ],
  "facts": [
-  ["Stephenson 2-18 radius ~2,150 solar radii (≈10 AU)", "Davies et al. 2007 luminosity/temperature; widely quoted", "Highly uncertain; other estimates are smaller"],
-  ["Saturn's orbit radius ≈ 9.5 AU ≈ 2,050 solar radii", "Arithmetic", "Calculated"],
-  ["Distance ~19,000 light-years (~5.8 kpc), in the cluster Stephenson 2 (many red supergiants)", "Davies et al. 2007", "Estimate"],
-  ["At ~10 AU, it would enclose the orbits of Mercury through Jupiter", "Arithmetic", "Calculated on the largest estimate"],
-  ["Light crossing ~3 billion km diameter ≈ 2.8 hours", "Arithmetic", "Calculated"],
-  ["Volume ≈ 2,150³ ≈ 10 billion Suns", "Arithmetic", "Calculated"],
-  ["Radius is inferred from luminosity and temperature: L = 4πR²σT⁴", "Stefan-Boltzmann law", "Established method"],
-  ["Uncertain distance and temperature give uncertain radius; red supergiants have extended, diffuse atmospheres", "Literature", "Flagged honestly"],
-  ["Scale: Sun 1 cm → star ~21.5 m; Earth ~0.09 mm", "Arithmetic", "Calculated"],
-  ["Red supergiants usually end in core-collapse supernovae", "Stellar evolution", "Likely; voice says 'likely'"]
+  [
+   "Stephenson 2-18 radius ~2,150 solar radii (≈10 AU)",
+   "Davies et al. 2007 luminosity/temperature; widely quoted",
+   "Highly uncertain; other estimates are smaller"
+  ],
+  [
+   "Saturn's orbit radius ≈ 9.5 AU ≈ 2,050 solar radii",
+   "Arithmetic",
+   "Calculated"
+  ],
+  [
+   "Distance ~19,000 light-years (~5.8 kpc), in the cluster Stephenson 2 (many red supergiants)",
+   "Davies et al. 2007",
+   "Estimate"
+  ],
+  [
+   "At ~10 AU, it would enclose the orbits of Mercury through Jupiter",
+   "Arithmetic",
+   "Calculated on the largest estimate"
+  ],
+  [
+   "Light crossing ~3 billion km diameter ≈ 2.8 hours",
+   "Arithmetic",
+   "Calculated"
+  ],
+  [
+   "Volume ≈ 2,150³ ≈ 10 billion Suns",
+   "Arithmetic",
+   "Calculated"
+  ],
+  [
+   "Radius is inferred from luminosity and temperature: L = 4πR²σT⁴",
+   "Stefan-Boltzmann law",
+   "Established method"
+  ],
+  [
+   "Uncertain distance and temperature give uncertain radius; red supergiants have extended, diffuse atmospheres",
+   "Literature",
+   "Flagged honestly"
+  ],
+  [
+   "Scale: Sun 1 cm → star ~21.5 m; Earth ~0.09 mm",
+   "Arithmetic",
+   "Calculated"
+  ],
+  [
+   "Red supergiants usually end in core-collapse supernovae",
+   "Stellar evolution",
+   "Likely; voice says 'likely'"
+  ]
  ],
  "caption": "Stephenson 2-18 might be so wide that, swapped for our Sun, its surface could reach past Saturn, though its true size is still debated. What surprised you more: its size, or that we can't be sure?",
- "hashtags": ["#Stars", "#Astronomy", "#RedSupergiant", "#Space", "#DeepSpaceDaily"]
+ "hashtags": [
+  "#Stars",
+  "#Astronomy",
+  "#RedSupergiant",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
 }
