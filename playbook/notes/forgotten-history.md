@@ -42,3 +42,12 @@ Newest at the bottom. Format: playbook/README.md.
 - Cause: both reels put a raw-noise whoosh on every cut (29 in Rome, plus booms, clangs, heartbeats and a plucked loop).
 - Fix: adopted the Deep Space audio standard as the engine's `tools/softsound.py` (soft palette, ≤ 1 effect per 3 s, loudest effect -6.9 dB under the voice, calm pad, reveal dips, fixed-gain mastering). Rome went from about 60 effects to 12; Library to 10 plus the call-to-action pops.
 - Measured: loudest moment over normal speech, Rome +6.5 → +4.4 dB, Library +6.7 → +4.7 dB; both master at -14.0 LUFS, -1.9 dBTP.
+
+## 2026-12-12 02-sarajevo (long, 121.27 s)
+- Measured: 26 cuts, average shot 4.49 s, longest 12.47 s, -14.1 LUFS, peak -1.5 dBTP. Flags: first visual change at 10.5 s (scene detection: the hook scene is one continuous shot with the camera moving and the text changing; 41 planned shots, average about 2.9 s). Last frame vs first frame: SSIM 0.93, so the loop is close to seamless. Master encode 257 MB (CRF 17); a CRF 23 delivery encode is 33 MB.
+- Scorecard (1-5, see playbook/SCORECARD.md): hook 4, pacing 4, visuals 3, captions 4, sound 4, story 4, ending 4 = 27/35
+- Better than last time: first reel on the soft sound palette from the start (17 effects, loudest -6.9 dB under the voice); animated route maps (planned route against wrong turn); MYTH/RECORD tags; a stack of crates for the tension build; gold key words and the call-to-action fade built into the template.
+- Still weak: stick figures are the same two faces in different colours, so crowd and close-up shots feel samey; the small title lines have a heavy outline; the map shots are plain blocks.
+- Change for the next reel (one, specific): the next stick-figure reel (topic 4) gets a second head style and a varied background in every scene so no two consecutive shots look alike. Topic 3 (painterly): rounder silhouettes and a filled bottom third.
+- Technical lessons: deliver a CRF 23 encode (about 33 MB), not the CRF 17 master; contact-sheet the stills twice before the full build; the first-visual-change warning is a detection artefact on a one-scene hook.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):

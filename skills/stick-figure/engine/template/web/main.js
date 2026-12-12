@@ -31,10 +31,15 @@ const capText = s => s.toLowerCase().replace(/[-\u2013\u2014]/g, ' ').replace(/[
 function drawCaption(ctx, t) {
   const c = CHUNKS.find(c => t >= c.s && t < c.e); if (!c) return;
   const k = clamp((t - c.s) / .1); const sc = .82 + .18 * backOut(k);
+  const KEY = new Set((window.KEYWORDS || []).map(w => w.toLowerCase()));
+  const ws = c.words.map(w => ({ s: capText(w.w).toUpperCase(), key: KEY.has(capText(w.w)), on: t >= w.s }));
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.translate(540, 1345); ctx.scale(sc, sc);
-  ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 5;
-  text(ctx, capText(c.text), 0, 0, 70, '#fff', '#111', 13, 'Poppins', 700);
-  ctx.shadowColor = 'transparent'; text(ctx, capText(c.text), 0, 0, 70, '#fff', '#111', 0, 'Poppins', 700);
+  ctx.font = '700 74px Poppins'; ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.lineJoin = 'round';
+  const gap = 22, widths = ws.map(w => ctx.measureText(w.s).width); let x = -(widths.reduce((a, b) => a + b, 0) + gap * (ws.length - 1)) / 2;
+  ws.forEach((w, i) => {
+    ctx.shadowColor = 'rgba(0,0,0,.7)'; ctx.shadowBlur = 20; ctx.shadowOffsetY = 5; ctx.strokeStyle = '#120a04'; ctx.lineWidth = 14; ctx.strokeText(w.s, x, 0);
+    ctx.shadowColor = 'transparent'; ctx.fillStyle = w.key ? '#f2c15a' : (w.on ? '#fff' : 'rgba(255,255,255,.78)'); ctx.fillText(w.s, x, 0); x += widths[i] + gap;
+  });
   ctx.restore();
 }
 function renderShot(ctx, i, t) {

@@ -14,10 +14,10 @@ function ctaBadge(ctx, kind, x, y, sc) {
   ctx.restore();
 }
 function drawCTA(ctx, tNew) {
-  const C = window.CTA; const lt = tNew - C.start;
+  const C = window.CTA; const lt = tNew - C.start; const fo = clamp((DUR - tNew - .15) / .55);  // fade out so the last frame matches the first (clean loop)
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
-  ctx.globalAlpha = .55 * clamp(lt / .4); ctx.fillStyle = '#0a0610'; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1;
-  const ta = clamp(lt / .4);
+  ctx.globalAlpha = .55 * clamp(lt / .4) * fo; ctx.fillStyle = '#0a0610'; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1;
+  const ta = clamp(lt / .4) * fo;
   if (C.title) { ctx.globalAlpha = ta; text(ctx, C.title, 540, 330, 70, '#fff', INK, 12, 'Poppins', 700); }
   if (C.tagline) { ctx.globalAlpha = ta; text(ctx, C.tagline, 540, 420, 46, '#fff', INK, 9, 'Poppins', 700); }
   ctx.globalAlpha = 1;
@@ -26,9 +26,9 @@ function drawCTA(ctx, tNew) {
   for (const [n, k] of kinds.entries()) {
     const pos = { [k]: slots[n] };
     const at = C.times[k] - C.start;
-    const a = clamp((lt - at + .05) / .35); if (a <= 0) continue;
+    const a = clamp((lt - at + .05) / .35) * fo; if (a <= 0) continue;
     const sc = backOut(a) * (1 + .06 * Math.sin((lt - at) * 6) * Math.exp(-Math.max(0, lt - at) * 2));
-    ctaBadge(ctx, k, pos[k][0], pos[k][1], sc);
+    ctx.globalAlpha = fo; ctaBadge(ctx, k, pos[k][0], pos[k][1], sc);
     ctx.globalAlpha = a; text(ctx, k.toUpperCase(), pos[k][0], pos[k][1] + 150, 54, '#fff', INK, 10, 'Poppins', 700); ctx.globalAlpha = 1;
   }
   ctx.restore();
