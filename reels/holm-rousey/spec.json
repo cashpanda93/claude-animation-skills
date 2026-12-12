@@ -1,0 +1,26 @@
+{
+ "keys": {"lose":"r","kick":"r","rousey":"y","holm":"y","undefeated":"y","record":"y","knocked":"r","upset":"r","star":"y","boxing":"y","fell":"r"},
+ "pulse": ["l",4,-0.1], "resolve": ["l",7,-0.1], "root": 40,
+ "shots": [
+  {"at":0,"scene":"hook","tr":"cut","lines":[["UNBEATEN","#ffd23a"],["CHAMPION","#fff"],["KNOCKED OUT","#ff4d4d"]],"sizes":[150,150,120],"ys":[330,490,650],"a":"#2f63c9","b":"#e0392f"},
+  {"at":["l",1,-0.1],"scene":"closeup","col":"#e0392f","side":1,"labels":[["RONDA ROUSEY",300,860,60,"#ffd23a","#221c22",0.15],["CHAMPION · 2015",300,740,50,"#fff","#221c22",0.05]]},
+  {"at":["l",2,-0.1],"scene":"stat","theme":"red","lines":[["UNDEFEATED",560,140,"#fff",0.0],["FIGHTS OVER",780,90,"#fff",0.3],["IN UNDER 1 MIN",900,90,"#ffd23a",0.45]],"icon":"belt","iconAt":[480,1330,1]},
+  {"at":["l",3,-0.1],"scene":"counter","value":56000,"prefix":"","suffix":"+","land":["w","watch",0,0.0],"label":"UFC RECORD CROWD","theme":"blue","dark":"#1f3f8f","size":110,"col":"#f2b52a"},
+  {"at":["l",4,-0.1],"scene":"closeup","col":"#2f63c9","side":-1,"labels":[["HOLLY HOLM",480,860,60,"#ffd23a","#221c22",0.15],["FORMER BOXING CHAMP",480,740,46,"#fff","#221c22",0.05]]},
+  {"at":["l",5,-0.1],"scene":"fight","kind":"kick","a":"#2f63c9","b":"#e0392f","hit":["w","kick",0,0.1],"labels":[["HOLM",250,300,56,"#ffd23a","#221c22",0.1],["ROUSEY",800,300,56,"#fff","#221c22",0.2]],"pop":"HEAD KICK","popSize":120,"popY":560},
+  {"at":["l",6,-0.1],"scene":"stat","theme":"red","lines":[["KO!",700,420,"#fff",0.0],["ROUND 2 · UFC 193",1000,80,"#ffd23a",0.3]],"flash":0.9},
+  {"at":["l",7,-0.1],"scene":"quote","theme":"purple","char":{"suit":true,"col":"#3a3a46","tie":"#d8312b"},"quote":["“BIGGEST UPSET","IN UFC HISTORY”"],"qsize":76,"labels":[["JOE ROGAN",480,880,56,"#ffd23a","#221c22",0.4]]},
+  {"at":["e",-0.95],"scene":"loop","tr":"cut","a":"#2f63c9","b":"#e0392f"}
+ ],
+ "sfx": [
+  ["door_slam",0.18,1.0],
+  ["coins",["w","watch",0,0.0],0.3],
+  ["roar",["w","watch",0,0.0],0.5],
+  ["impact",["w","kick",0,0.12],1.0],
+  ["stamp",["l",6,-0.05],0.8],
+  ["bell",["l",6,0.0],0.5],
+  ["roar",["l",7,-0.1],0.6],
+  ["whoosh",["e",-1.05],0.6],
+  ["whoosh2",["e",-0.9],0.4]
+ ]
+}
