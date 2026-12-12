@@ -24,8 +24,10 @@ sys.path.insert(0, str(REPO / 'kit'))
 import anim  # noqa: E402
 
 SR = 24000
-STYLE = ('cinematic CGI space imagery, deep blue and purple nebula palette with gold accents, volumetric light, '
-         'slow push-in with layered parallax depth, vertical 9:16, no text, no logos, no human faces, no agency insignia')
+STYLE = ('cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, '
+         'particle fields, ultra-detailed, 9:16 vertical')
+BANS = ('no text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, '
+        'no flat cartoon look, no empty black backgrounds')
 
 
 def clean(s):
@@ -299,7 +301,8 @@ def main():
         h = l.get('head', prev); heads.append(h); prev = h
     heads.append('')
     spec = {'starts': [m['start'] for m in meta], 'durs': [m['dur'] for m in meta], 'words': words, 'heads': heads,
-            'cta': cta, 'duration': total, 'seed': reel.get('seed', 11), 'data': reel.get('data', {})}
+            'cta': cta, 'duration': total, 'seed': reel.get('seed', 11),
+            'data': {**reel.get('data', {}), **({'accent': reel['accent']} if reel.get('accent') else {}), **({'climax': reel['climax']} if 'climax' in reel else {})}}
 
     # ---------------- automatic checks (feed the learnings log)
     script_words = sum(len(clean(l['say']).split()) for l in L)
@@ -307,6 +310,11 @@ def main():
     checks = [f'script words (without CTA): {script_words}  (target 140-160)',
               f'voice ends {vo_end:.1f}s, CTA {vo_end - c0:.1f}s, video {total:.1f}s',
               f'longest line: #{longest} {meta[longest]["dur"]:.1f}s' + ('  <-- needs a mid-line visual change' if meta[longest]['dur'] > 5 else '')]
+    hook = re.sub(r'[*]', '', L[0].get('head', ''))
+    if len(hook.split()) > 6:
+        checks.append(f'HOOK TEXT has {len(hook.split())} words (max 6)')
+    if not reel.get('accent'):
+        checks.append('no accent colour set (reel.json "accent")')
     for i, l in enumerate(L):
         h = clean(l.get('head', '') or '')
         if len(h.split()) > 5:
@@ -329,6 +337,8 @@ def main():
         r = subprocess.run(['node', HERE / 'check.js', work / 'render' / 'index.html', *[str(x) for x in a if x.startswith('--at=')]],
                            capture_output=True, text=True, cwd=REPO / 'kit')
         print(r.stdout.strip(), r.stderr.strip()[-2000:])
+        m = re.search(r'^transitions (.*)$', r.stdout, re.M)
+        (work / 'marks.json').write_text(json.dumps({'transitions': json.loads(m.group(1)) if m else []}))
         if r.returncode:
             sys.exit('page check failed')
         if '--prep' in a:
@@ -348,6 +358,9 @@ def main():
         if l.get('sfx') and i:
             k = ALIAS.get(l['sfx'], l['sfx']); lead = {'whoosh': .45, 'swell': 1.4}.get(k, 0)
             cues.append((max(0, meta[i]['start'] - lead), k, 1, False, 'line'))
+    marks = work / 'marks.json'                   # every visual transition gets a soft whoosh landing on the cut
+    for kind, t0 in (json.loads(marks.read_text())['transitions'] if marks.exists() else []):
+        cues.append((max(0, t0 - .5), 'whoosh', 1, False, 'line'))
     for k in ('like', 'follow', 'share', 'comment'):
         cues.append((cta[k], 'pop', 1, True))
     cues.append((cta['tomorrow'], 'shimmer', 1, True))
@@ -400,10 +413,14 @@ def write_brief(d, reel, lines, meta, words, total):
         o.append(f"| {ts(a)}–{ts(b)} | {clean(l['say'])} | {l.get('shot', '')} | {clean(l.get('head', '') or '(same)')} | {l.get('cam', '')} | {l.get('sfx_note', l.get('sfx', ''))} |")
     o.append(f"| {ts(meta[-1]['start'])}–{ts(total)} | {reel['cta']} | Stage clears; LIKE, FOLLOW, SHARE, COMMENT pills pop on their words; then cut back to the opening frame for the loop | NEW REEL TOMORROW | Slow ring rotation | Pops on each pill, shimmer, whoosh into loop |")
     o += ['', 'Layout: headline at y 250–500, visuals at y 520–1180, captions at y 1210–1410; nothing in the bottom 20% (y > 1536) or the right button column.', '']
-    o += ['## 4. Image / video prompts', '', f'Style suffix for every prompt: *{STYLE}*', '']
+    o += ['## 4. Image / video prompts (director level)', '',
+          f'Style lock (on every prompt): *{STYLE}*', '', f'Hard bans: *{BANS}*', '',
+          'Continuity: same Deep Space Daily look across the series: purple-blue nebula haze, gold rim light, drifting dust in the '
+          f'foreground, and this story\'s accent colour ({reel.get("accent", "n/a")}) growing stronger toward the climax.', '']
     for i, l in enumerate(L):
         if l.get('prompt'):
-            o.append(f"{i + 1}. {l['prompt']}")
+            o.append(f"{i + 1}. **{clean(l.get('head', '') or '').strip() or 'Shot'}** ({l.get('cam', 'slow push-in')}): {l['prompt']} {STYLE}. {BANS[0].upper() + BANS[1:]}.")
+    o += ['', '## 4b. Pattern interrupts and transitions', '', reel.get('direction_note', '(see scene.js: interrupt() and transition calls; check.js prints their times)'), '']
     o += ['', '## 5. Fact-check', '', '| Claim | Verify against | Status |', '|---|---|---|']
     for f in reel['facts']:
         o.append(f"| {f[0]} | {f[1]} | {f[2]} |")

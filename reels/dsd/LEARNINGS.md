@@ -29,6 +29,20 @@ reel starts better than this one.
 | 1 | Gaia black holes | 4/5 (curiosity gap, clear) | 4/5 (57.8 s, lines ≤3.7 s) | 4/5 (word-synced counters, reveal hit) | 3→4/5 (fixed broken headline/caption spacing after first render) | 3/5 (synth bed + hits; flat) | Visual zone often half-empty; add foreground parallax dust, camera shake and flash helpers; bigger hero objects |
 | 2 | Glass-rain planet | 5/5 (visual + impossible claim) | 4/5 (59.6 s) | 4/5 (glitch hit, speedometer, bars) | 3→4/5 (light bars overlapped the star; flat blue limb) | 4/5 (shake + flash on hits) | Clear old hero before charts; no big flat fills |
 | 3 | Falling into a black hole | 5/5 | 4/5 (58.6 s) | 4/5 (stretch, frozen-fade) | 3→4/5 (disk under captions; pop() reset a scaled suit) | 4/5 | Visual bounds y<=1170; nest before pop |
+| 4 | Voyager 1 | 4/5 (hook 5.4 s → shortened) | 4/5 (60.2 s) | 4/5 | 4/5 | 4/5 after remix | Budget spoken years in the hook |
+| 5 | Venus backwards day (first on the cinematic standard) | 5/5 (poster frame: rays + flare + 124 px hook) | 4/5 (60.9 s) | 5/5 (lens/whip/collapse, freeze on "backwards", black beats before "Radar" and "Honestly") | 3→4/5 (flat orange limb into safe zone; tiny bars/labels; colour shift on an already-orange shot) | 5/5 (whoosh on every transition, two reveal dips) | V7-V9 below |
+
+## Cinematic standard (owner's upgraded brief; engine support in shell.html)
+- V1. Frame one is a movie poster: hero object + `rays()` + `flare()`, hook headline (line 0 `head`) max 6 words, shown at 124 px. No fade-in, no logo.
+- V2. Every second moves: the engine pushes the whole stage 1.00→1.07 across the story; each shot adds its own move (zoom, drift, orbit, draw).
+- V3. Depth on every shot: nebula wisps, accent nebula, three star layers and foreground dust are automatic. Add god rays or a flare to the hero light source.
+- V4. Transitions tell the story: use `lensZoom`, `whip`, `collapse` (or a match cut) between ideas, not plain cuts. Every transition gets an automatic whoosh.
+- V5. Pattern interrupt every 10-15 s: `interrupt('freeze'|'black'|'shift', t)`. Pair every `black` with a `["word","reveal"]` sound cue so the black beat is also silent. check.js prints the gaps and warns over 15 s.
+- V6. Colour script: set `"accent"` in reel.json (one colour per story); it grows automatically toward the climax (`"climax"`: line index, default 4 lines before the end).
+- V7. (from #5) No big flat fills, even for a planet surface: draw the limb with a gradient that fades to dark well above y 1180.
+- V8. (from #5) Labels at least 40 px; chart bars at least 100 px tall.
+- V9. (from #5) Don't use the accent colour shift on a shot already in the accent colour; put it on a contrasting shot.
+- V10. Prompts in brief.md carry the style lock and the hard bans automatically; write each one like a director: subject, lens, light, motion.
 
 ## Audio standard (from reel 2 A/B, owner feedback: "inconsistent, too loud and jarring")
 - A1. One fixed palette for the whole series: sub (opening), whoosh, ping, swell (payoff/reveal), tick, pop (CTA), shimmer. Soft attacks, reverb tails. No boom, no glitch, no buzz (old names alias automatically).

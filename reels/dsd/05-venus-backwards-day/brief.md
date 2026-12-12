@@ -50,34 +50,43 @@ Which do you think did it: a massive collision, or the air itself?
 | 0:39.0–0:41.2 | About six and a half kilometers an hour. | Speed counter to 6.5 km/h | 6.5 KM/H | Push-in |  |
 | 0:41.3–0:44.1 | Earth's equator spins at over sixteen hundred. | Bar race: Venus bar tiny, Earth bar shoots across; counter to 1,670 | EARTH: 1,670 KM/H | Static |  |
 | 0:44.2–0:47.2 | Why does it spin backwards? Honestly, we're not sure. | Venus with a big question mark, both spin arrows flickering | WHY? NOT SURE | Slow push-in |  |
-| 0:47.3–0:50.6 | A giant impact, or its heavy atmosphere, may have flipped it. | Left: a giant rock hits young Venus. Right: thick air dragging its spin | IMPACT OR AIR? | Split | riser |
+| 0:47.3–0:50.6 | A giant impact, or its heavy atmosphere, may have flipped it. | Left: a giant rock hits young Venus. Right: thick air dragging its spin | IMPACT OR AIR? | Split |  |
 | 0:50.7–0:54.3 | Which do you think did it: a massive collision, or the air itself? | Two choice cards: IMPACT vs AIR | WHICH DO YOU THINK? | Slow push-in |  |
 | 0:54.8–1:00.9 | Like, follow, share, and vote in the comments: impact or air? New reel tomorrow! | Stage clears; LIKE, FOLLOW, SHARE, COMMENT pills pop on their words; then cut back to the opening frame for the loop | NEW REEL TOMORROW | Slow ring rotation | Pops on each pill, shimmer, whoosh into loop |
 
 Layout: headline at y 250–500, visuals at y 520–1180, captions at y 1210–1410; nothing in the bottom 20% (y > 1536) or the right button column.
 
-## 4. Image / video prompts
+## 4. Image / video prompts (director level)
 
-Style suffix for every prompt: *cinematic CGI space imagery, deep blue and purple nebula palette with gold accents, volumetric light, slow push-in with layered parallax depth, vertical 9:16, no text, no logos, no human faces, no agency insignia*
+Style lock (on every prompt): *cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical*
 
-1. Venus wrapped in thick golden-cream clouds filling the frame, a glowing curved arrow circling it the 'wrong' way, deep purple space
-2. Top-down view of Venus on a glowing orbit ring around the Sun
-3. Venus slowly rotating on its axis with an axis line through it
-4. Two planets side by side with spin arrows pointing in opposite directions
-5. An orange hazy alien horizon with a dim Sun rising through thick clouds
-6. Diving into thick swirling yellow clouds, the surface invisible below
-7. Dense layered yellowish cloud deck with tiny glinting droplets
-8. A cloud-covered planet in silhouette with a mysterious glow
-9. A large radar dish firing a beam into the night sky
-10. Radio wave pulses passing through thick clouds and reflecting off a rocky surface, cross-section view
-11. A radar echo from a rotating planet visualised as a stretched glowing wave
-12. A generic orbiter sweeping over Venus as a radar surface map paints on in strips, no insignia
-13. A tiny silhouetted walker on a curved planetary horizon, sense of slow motion
-14. A glowing speed readout over a hazy orange planet horizon
-15. Two glowing bars, a tiny one for Venus and a huge one for Earth
-16. Venus in shadow with a large glowing question mark beside it
-17. Split: a huge asteroid striking a young planet; thick swirling atmosphere dragging a planet's rotation
-18. Two glowing panels, an impact flash and a swirling atmosphere
+Hard bans: *no text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds*
+
+Continuity: same Deep Space Daily look across the series: purple-blue nebula haze, gold rim light, drifting dust in the foreground, and this story's accent colour (#ff7a3d) growing stronger toward the climax.
+
+1. **ITS DAY BEATS ITS YEAR** (Slow push-in): Venus wrapped in thick golden-cream clouds filling the frame, a glowing curved arrow circling it the 'wrong' way, deep purple space cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+2. **YEAR: 225 DAYS** (Top-down wide): Top-down view of Venus on a glowing orbit ring around the Sun cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+3. **ONE SPIN: 243 DAYS** (Static): Venus slowly rotating on its axis with an axis line through it cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+4. **IT SPINS BACKWARDS** (Split): Two planets side by side with spin arrows pointing in opposite directions cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+5. **SUNRISE IN THE WEST** (Slow tilt up): An orange hazy alien horizon with a dim Sun rising through thick clouds cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+6. **NO ONE SEES THE GROUND** (Dive): Diving into thick swirling yellow clouds, the surface invisible below cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+7. **ACID CLOUDS** (Drift): Dense layered yellowish cloud deck with tiny glinting droplets cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+8. **HOW DO WE KNOW?** (Static): A cloud-covered planet in silhouette with a mysterious glow cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+9. **RADAR** (Snap zoom): A large radar dish firing a beam into the night sky cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+10. **THROUGH THE CLOUDS** (Cutaway): Radio wave pulses passing through thick clouds and reflecting off a rocky surface, cross-section view cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+11. **1960s: SPIN REVEALED** (Static): A radar echo from a rotating planet visualised as a stretched glowing wave cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+12. **98% MAPPED** (Orbit): A generic orbiter sweeping over Venus as a radar surface map paints on in strips, no insignia cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+13. **WALKING SPEED** (Track): A tiny silhouetted walker on a curved planetary horizon, sense of slow motion cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+14. **6.5 KM/H** (Push-in): A glowing speed readout over a hazy orange planet horizon cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+15. **EARTH: 1,670 KM/H** (Static): Two glowing bars, a tiny one for Venus and a huge one for Earth cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+16. **WHY? NOT SURE** (Slow push-in): Venus in shadow with a large glowing question mark beside it cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+17. **IMPACT OR AIR?** (Split): Split: a huge asteroid striking a young planet; thick swirling atmosphere dragging a planet's rotation cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+18. **WHICH DO YOU THINK?** (Slow push-in): Two glowing panels, an impact flash and a swirling atmosphere cinematic CGI space imagery, deep blue and purple nebula palette, gold accents, volumetric light, layered depth, particle fields, ultra-detailed, 9:16 vertical. No text in the image, no logos, no real astronaut faces, nothing implying NASA/ESA endorsement, no flat cartoon look, no empty black backgrounds.
+
+## 4b. Pattern interrupts and transitions
+
+Accent: molten orange (#ff7a3d), building to the "not sure" climax. Transitions: lens zoom from the hook into the orbit; whip pan year→spin; collapse spin→Earth-vs-Venus; lens zoom sunrise→cloud dive; whip mapping→walking; collapse bars→mystery. Pattern interrupts: freeze on "backwards" (~10.8 s), black beat + silence before "Radar" (~21.8 s), accent colour shift on "walking speed" (~35 s), black beat + silence before "Honestly" (~45.7 s). God rays behind the opening Venus and from the rising Sun; lens flare on the Sun in the orbit shot.
+
 
 ## 5. Fact-check
 

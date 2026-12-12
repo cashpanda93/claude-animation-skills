@@ -14,6 +14,15 @@ const { chromium } = require('playwright');
   const info = await p.evaluate(() => { const tl = window.__timelines && window.__timelines.main; if (!tl) return null;
     const d = tl.duration(); for (let t = 0; t <= d; t += 0.5) tl.seek(t); tl.seek(0); return d; });
   console.log('timeline duration', info);
+  const qa = await p.evaluate(() => window.__qa || null);
+  if (qa) {
+    console.log('transitions', JSON.stringify(qa.transitions));
+    console.log('interrupts', JSON.stringify(qa.interrupts));
+    const ts = [3, ...qa.interrupts.map(x => x[1]).sort((a, b) => a - b)], cta = await p.evaluate(() => window.__ctaStart);
+    const gaps = ts.slice(1).map((t, k) => t - ts[k]); if (cta) gaps.push(cta - ts[ts.length - 1]);
+    const bad = gaps.filter(g => g > 15.5);
+    console.log('interrupt gaps', gaps.map(g => g.toFixed(1)).join(' '), bad.length ? '  <-- WARNING: gap over 15 s' : 'ok');
+  }
   for (const t of at) {
     await p.evaluate(t => window.__timelines.main.seek(t), t);
     await p.waitForTimeout(50);

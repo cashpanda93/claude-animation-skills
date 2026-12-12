@@ -16,6 +16,9 @@ svg.full{position:absolute;left:0;top:0}
 .head{left:90px;width:840px;top:250px;height:250px;display:flex;align-items:center;justify-content:center;text-align:center;white-space:normal;
   font:800 92px/1.0 'Inter Tight';color:#fff;letter-spacing:-.02em;text-transform:uppercase}
 .head b{color:#ffc93b;font-weight:800}
+/* frame-one hook: movie-poster size, max 6 words */
+.head.hook{top:170px;height:350px;font-size:124px;line-height:.94;letter-spacing:-.03em}
+.fx{position:absolute;left:0;top:0;width:1080px;height:1920px;visibility:hidden;pointer-events:none}
 .cap{left:80px;width:860px;top:1210px;height:200px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center;white-space:normal;
   font:800 70px/1.12 'Inter Tight';color:#fff;letter-spacing:-.01em}
 .cap span{display:inline-block;transform-origin:50% 60%;margin:0 .15em}
@@ -43,6 +46,8 @@ svg.full{position:absolute;left:0;top:0}
   </defs>
   <rect width="1080" height="1920" fill="url(#bg)"/>
   <g id="nebula"><rect width="1080" height="1920" fill="url(#neb1)"/><rect width="1080" height="1920" fill="url(#neb2)"/><rect width="1080" height="1920" fill="url(#neb3)"/></g>
+  <g id="wisps"></g>
+  <g id="accentNeb"></g>
   <g id="stars0"></g><g id="stars1"></g><g id="stars2"></g>
   <g id="stage"></g>
   <g id="dust"></g>
@@ -60,6 +65,9 @@ const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag)
 let seed = SPEC.seed || 11;
 const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 const GOLD = '#ffc93b', PURPLE = '#7d4fff', BLUE = '#3d8bff', CYAN = '#5fe3ff', PINK = '#ff4fa3', INK = '#05031a', WHITE = '#ffffff';
+const ACCENT = (SPEC.data && SPEC.data.accent) || '#ff7a3d';
+window.__qa = { interrupts: [], transitions: [], accent: ACCENT };
+window.__ctaStart = SPEC.cta.start;
 const S = SPEC.starts, D = SPEC.durs, N = S.length, CTA = SPEC.cta, LOOP = CTA.loopAt, DURATION = SPEC.duration;
 const E = i => S[i] + D[i];
 const WORDS = SPEC.words;          // [{w, s, e, l}]
@@ -88,6 +96,36 @@ layers.forEach((g, k) => {
   tl.set(g, { x: 0, y: 0 }, LOOP);
 });
 tl.fromTo('#nebula', { opacity: 1 }, { opacity: .75, duration: 6, yoyo: true, repeat: Math.max(1, Math.floor(LOOP / 6) - 1), ease: 'sine.inOut' }, 0);
+
+// layered nebula: long soft wisps in purple/blue/gold drifting at their own depth (no flat black anywhere)
+(function () {
+  const g = document.getElementById('wisps'), defs = document.querySelector('defs');
+  const cols = ['#6a3df0', '#2d6cf0', '#b04be0', '#3a8bff', '#ffb54a'];
+  cols.forEach((c, k) => { const rg = el('radialGradient', { id: 'wisp' + k }, defs);
+    el('stop', { offset: 0, 'stop-color': c, 'stop-opacity': k === 4 ? .22 : .34 }, rg); el('stop', { offset: .55, 'stop-color': c, 'stop-opacity': k === 4 ? .06 : .12 }, rg); el('stop', { offset: 1, 'stop-color': c, 'stop-opacity': 0 }, rg); });
+  for (let i = 0; i < 14; i++) {
+    const cx = rnd() * 1080, cy = rnd() * 1920, rx = 260 + rnd() * 420, ry = 60 + rnd() * 140;
+    el('ellipse', { cx: cx.toFixed(0), cy: cy.toFixed(0), rx: rx.toFixed(0), ry: ry.toFixed(0), fill: `url(#wisp${i % 5})`,
+      transform: `rotate(${(-40 + rnd() * 80).toFixed(0)} ${cx.toFixed(0)} ${cy.toFixed(0)})` }, g);
+  }
+  tl.fromTo(g, { x: 0, y: 0 }, { x: -30, y: 40, duration: LOOP, ease: 'none' }, 0);
+  tl.set(g, { x: 0, y: 0 }, LOOP);
+  // the story's accent colour: present from the start, intensifying to the climax, then easing for the CTA
+  const a = document.getElementById('accentNeb'), ag = el('radialGradient', { id: 'accG', cx: .5, cy: .5, r: .5 }, defs);
+  el('stop', { offset: 0, 'stop-color': ACCENT, 'stop-opacity': .55 }, ag); el('stop', { offset: 1, 'stop-color': ACCENT, 'stop-opacity': 0 }, ag);
+  el('ellipse', { cx: 540, cy: 860, rx: 620, ry: 760, fill: 'url(#accG)' }, a);
+  el('ellipse', { cx: 180, cy: 1500, rx: 420, ry: 300, fill: 'url(#accG)' }, a);
+  el('ellipse', { cx: 940, cy: 300, rx: 360, ry: 260, fill: 'url(#accG)' }, a);
+  const climax = (SPEC.data && SPEC.data.climax !== undefined) ? S[SPEC.data.climax] : S[Math.max(1, N - 4)];
+  gsap.set(a, { opacity: .18 });
+  tl.fromTo(a, { opacity: .18 }, { opacity: .62, duration: climax, ease: 'power1.in', immediateRender: false }, 0);
+  tl.to(a, { opacity: .3, duration: 1.2 }, CTA.start);
+  tl.set(a, { opacity: .18 }, LOOP);
+})();
+
+// the camera never stops: a slow push on the whole stage across the story (reset for the loop frame)
+tl.fromTo('#stage', { scale: 1, svgOrigin: '540 845' }, { scale: 1.07, svgOrigin: '540 845', duration: CTA.start, ease: 'none', immediateRender: false }, 0);
+tl.set('#stage', { scale: 1, svgOrigin: '540 845' }, LOOP);
 
 // foreground dust: big soft out-of-focus motes drifting faster than the stars (parallax depth)
 (function () {
@@ -152,6 +190,77 @@ function sphere(parent, cx, cy, r, cols, opts) {
 // a glowing star point
 function starPt(parent, cx, cy, r, grad) { const g = el('g', {}, parent); el('circle', { cx, cy, r: r * 3.2, fill: `url(#${grad || 'starGlow'})` }, g); el('circle', { cx, cy, r: r * .55, fill: '#fff' }, g); return g; }
 
+// god rays: soft light wedges fanning from (cx,cy), slowly turning. opts {n, len, col, op, spread, spin}
+function rays(parent, cx, cy, o) {
+  o = o || {}; const n = o.n || 9, len = o.len || 900, col = o.col || GOLD, id = 'ray' + Math.floor(rnd() * 1e9);
+  const rg = el('radialGradient', { id, gradientUnits: 'userSpaceOnUse', cx, cy, r: len }, parent);
+  el('stop', { offset: 0, 'stop-color': col, 'stop-opacity': o.op || .32 }, rg); el('stop', { offset: 1, 'stop-color': col, 'stop-opacity': 0 }, rg);
+  const g = el('g', {}, parent);
+  for (let k = 0; k < n; k++) {
+    const a = (o.from || 0) + k * (o.spread || 360) / n + rnd() * 10, w = 3 + rnd() * 6, r = a * Math.PI / 180, r1 = (a - w) * Math.PI / 180, r2 = (a + w) * Math.PI / 180;
+    const L = len * (.6 + rnd() * .4);
+    el('path', { d: `M${cx},${cy} L${(cx + Math.cos(r1) * L).toFixed(1)},${(cy + Math.sin(r1) * L).toFixed(1)} L${(cx + Math.cos(r2) * L).toFixed(1)},${(cy + Math.sin(r2) * L).toFixed(1)}Z`, fill: `url(#${id})` }, g);
+  }
+  tl.fromTo(g, { rotation: 0, svgOrigin: `${cx} ${cy}` }, { rotation: o.spin === undefined ? 14 : o.spin, svgOrigin: `${cx} ${cy}`, duration: LOOP, ease: 'none', immediateRender: true }, 0);
+  return g;
+}
+// lens flare: anamorphic streak through a bright source, plus ghosts toward the frame centre
+function flare(parent, cx, cy, o) {
+  o = o || {}; const col = o.col || '#bcd4ff', g = el('g', {}, parent);
+  el('ellipse', { cx, cy, rx: o.w || 420, ry: 5, fill: col, opacity: .55, filter: 'url(#glowSm)' }, g);
+  el('ellipse', { cx, cy, rx: (o.w || 420) * .5, ry: 2, fill: '#fff', opacity: .8 }, g);
+  el('circle', { cx, cy, r: 40, fill: 'url(#starGlow)', opacity: .9 }, g);
+  [[.35, 26, GOLD], [.6, 14, CYAN], [.85, 44, PURPLE], [1.25, 20, GOLD]].forEach(([f, r, c]) =>
+    el('circle', { cx: cx + (540 - cx) * f, cy: cy + (845 - cy) * f, r, fill: c, opacity: .16 }, g));
+  tl.fromTo(g, { opacity: .75 }, { opacity: 1, duration: 1.3, yoyo: true, repeat: Math.max(1, Math.floor(LOOP / 1.3) - 1), ease: 'sine.inOut', immediateRender: true }, 0);
+  return g;
+}
+// story transitions (scene groups should be holders: nothing else may scale them)
+// lens zoom: dive into (cx,cy) of the old shot while the new one settles in from a wide lens
+function lensZoom(gOut, gIn, t, cx, cy) {
+  cx = cx || 540; cy = cy || 845;
+  tl.to(gOut, { scale: 4, svgOrigin: `${cx} ${cy}`, opacity: 0, duration: .45, ease: 'power3.in' }, t - .3);
+  tl.fromTo(gIn, { scale: 1.6, opacity: 0, svgOrigin: '540 845' }, { scale: 1, opacity: 1, svgOrigin: '540 845', duration: .6, ease: 'power3.out', immediateRender: false }, t);
+  flash(t, '#cfe0ff', .35); window.__qa.transitions.push(['lens', +t.toFixed(2)]);
+}
+// collapse: the old shot crushes to a point, the new one bursts from it
+function collapse(gOut, gIn, t, cx, cy) {
+  cx = cx || 540; cy = cy || 845;
+  tl.to(gOut, { scale: 0, svgOrigin: `${cx} ${cy}`, duration: .35, ease: 'power3.in' }, t - .35);
+  tl.set(gOut, { opacity: 0 }, t);
+  tl.fromTo(gIn, { scale: 0, opacity: 1, svgOrigin: `${cx} ${cy}` }, { scale: 1, opacity: 1, svgOrigin: `${cx} ${cy}`, duration: .55, ease: 'back.out(1.6)', immediateRender: false }, t);
+  flash(t, '#fff', .45); window.__qa.transitions.push(['collapse', +t.toFixed(2)]);
+}
+// whip pan: old shot streaks off sideways, new one streaks in
+function whip(gOut, gIn, t, dir) {
+  dir = dir || 1;
+  tl.to(gOut, { x: -1300 * dir, opacity: 0, duration: .28, ease: 'power3.in' }, t - .28);
+  tl.fromTo(gIn, { x: 1300 * dir, opacity: 1 }, { x: 0, opacity: 1, duration: .38, ease: 'power3.out', immediateRender: false }, t);
+  window.__qa.transitions.push(['whip', +t.toFixed(2)]);
+}
+// pattern interrupts (one every 10-15 s; the QA checks the gaps):
+//  black: a beat of pure black (pair with a ["word","reveal"] sound dip so it is silent too), cut back in on the word
+//  freeze: the frame punches in and drains to monochrome with a white frame line, as if paused
+//  shift: the whole picture swings to the accent colour for a moment
+const fxDiv = (css) => { const d = document.createElement('div'); d.className = 'fx'; d.style.cssText += css; root.appendChild(d); return d; };
+function interrupt(kind, t, dur) {
+  window.__qa.interrupts.push([kind, +t.toFixed(2)]);
+  if (kind === 'black') {
+    dur = dur || .4; const d = fxDiv('background:#000;z-index:50');
+    tl.set(d, { visibility: 'visible', opacity: 1 }, t); tl.set(d, { visibility: 'hidden' }, t + dur);
+  } else if (kind === 'freeze') {
+    dur = dur || .7; const d = fxDiv('border:14px solid rgba(255,255,255,.9);box-shadow:inset 0 0 120px rgba(255,255,255,.25);z-index:40');
+    tl.set(d, { visibility: 'visible' }, t); tl.set(d, { visibility: 'hidden' }, t + dur);
+    tl.set(root, { filter: 'grayscale(1) contrast(1.15)' }, t); tl.set(root, { filter: 'none' }, t + dur);
+    tl.fromTo(root, { scale: 1 }, { scale: 1.045, duration: .12, ease: 'power3.out', immediateRender: false }, t); tl.set(root, { scale: 1 }, t + dur);
+    flash(t, '#fff', .5);
+  } else if (kind === 'shift') {
+    dur = dur || 1.1; const d = fxDiv(`background:${ACCENT};mix-blend-mode:color;z-index:40`);
+    tl.set(d, { visibility: 'visible', opacity: 0 }, t); tl.to(d, { opacity: .85, duration: .12 }, t); tl.to(d, { opacity: 0, duration: .5 }, t + dur - .5);
+    tl.set(d, { visibility: 'hidden' }, t + dur);
+  } else throw new Error('interrupt kind ' + kind);
+}
+
 // ---------------------------------------------------------------- HTML overlays: pills, counters, big numbers
 function ov(cls, html, css) {
   const d = document.createElement('div'); d.className = 'ov ' + cls; d.innerHTML = html; if (css) d.style.cssText += css;
@@ -188,7 +297,7 @@ const headDivs = [];
 for (let i = 0; i < N;) {
   let j = i + 1; while (j < N && H[j] === H[i]) j++;
   if (H[i]) {
-    const d = ov('head ink', '<div>' + H[i].replace(/\*(.+?)\*/g, '<b>$1</b>') + '</div>');
+    const d = ov((i === 0 ? 'head hook' : 'head') + ' ink', '<div>' + H[i].replace(/\*(.+?)\*/g, '<b>$1</b>') + '</div>');
     const tOut = j < N ? S[j] - .12 : CTA.start - .1;
     showAt(d, i === 0 ? 0 : S[i] - .05, .55);
     hideAt(d, Math.max(tOut, S[i] + .4));
