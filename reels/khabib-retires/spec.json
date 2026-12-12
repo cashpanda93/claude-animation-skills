@@ -15,7 +15,7 @@
   "like": "y",
   "comment": "y",
   "share": "y",
-  "subscribe": "r"
+  "follow": "r"
  },
  "pulse": [
   "l",
@@ -388,7 +388,7 @@
    "chime",
    [
     "w",
-    "subscribe",
+    "follow",
     -1,
     0.0
    ],

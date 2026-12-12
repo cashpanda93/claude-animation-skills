@@ -184,7 +184,7 @@ const SCENE = {
   cta(ctx, lt, t, p, S) {
     scr(ctx); grad(ctx, '#14123a', '#3a1f6e'); drawStars(ctx, t, 70, 9);
     const pg = pk(lt, 0, .35); if (pg > 0) { ctx.save(); ctx.translate(CX, 250); ctx.scale(pg, pg); rrect(ctx, -400, -85, 800, 170, 40); fillStroke(ctx, '#e0392f', 10, '#fff'); text(ctx, 'MMA IN 30 SECONDS', 0, 6, 68, '#fff', '#fff', 0, 'Poppins', 700); ctx.restore(); }
-    const items = [['LIKE', 'like', '#2f63c9'], ['COMMENT', 'comment', '#3fa35b'], ['SHARE', 'share', '#ef7d3a'], ['SUBSCRIBE', 'subscribe', '#e0392f']];
+    const items = [['LIKE', 'like', '#2f63c9'], ['COMMENT', 'comment', '#3fa35b'], ['SHARE', 'share', '#ef7d3a'], ['FOLLOW', 'follow', '#e0392f']];
     items.forEach(([lab, w, col], i) => {
       let at; try { at = wt(w, -1) - S.start - .05; } catch (e) { at = .3 + i * .45; }
       const k = kf(lt, [[at, 0], [at + .3, 1, backOut]]); if (k <= 0) return;
