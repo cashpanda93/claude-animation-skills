@@ -1,6 +1,6 @@
 # Holm vs Rousey (UFC 193): "12-0. ONE KICK."
 
-The video is `holm-rousey.mp4`: 1080×1920, about 35 s.
+The video is `holm-rousey.mp4`: 1080×1920, about 34 s.
 
 **New this reel:**
 - **Frame one is the knockout frozen mid-impact.** The head kick is caught in slow motion with a burst on the jaw, a movie-poster opening that the reel loops back to.
@@ -15,24 +15,24 @@ The video is `holm-rousey.mp4`: 1080×1920, about 35 s.
 Frame-one hook text: **12-0 / ONE KICK** (3 words).
 
 ## 2. Script
-The story is 79 words; with the question and CTA it is 102.
+The story is 77 words; with the question and CTA it is 97.
 
 | # | Line | Beat |
 |---|---|---|
 | 0 | Twelve and oh, unbeatable. Then one kick ended it. | Hook |
 | 1 | November twenty fifteen. Ronda Rousey is the biggest star in the UFC. | Stakes |
-| 2 | Her last three fights lasted sixty four seconds combined. | Stakes |
-| 3 | Fifty six thousand fans pack a stadium in Melbourne. | Stakes |
-| 4 | Her challenger, Holly Holm, is a former boxing champion and a huge underdog. | Stakes |
-| 5 | Remember her left leg. | **Open loop** (about 18 s; pulled as early as the stakes allow) |
+| 2 | Keep your eye on her challenger's left leg. | **Open loop** (about 7 s) |
+| 3 | Her last three fights lasted sixty four seconds combined. | Stakes |
+| 4 | Fifty six thousand fans pack a stadium in Melbourne. | Stakes |
+| 5 | Challenger Holly Holm: boxing champ, huge underdog. | Stakes |
 | 6 | Round two. Holm lands a straight left. Rousey stumbles. | Moment |
 | 7 | Then that left leg. Head kick. Lights out. | Moment, with half a second of silence before the kick (**loop closed**) |
 | 8 | The streak shatters. Twelve and one. | Payoff |
 | 9 | Biggest upset in UFC history, or was Ronda overrated? | Debate question |
-| 10 | Drop a like, follow for more, share this upset, and comment below. Back tomorrow. | CTA |
+| 10 | Like it, follow, share this upset, and comment below. Back tomorrow. | CTA |
 
 ## 3. Call to action
-- **Spoken:** "Drop a like, follow for more, share this upset, and comment below. Back tomorrow."
+- **Spoken:** "Like it, follow, share this upset, and comment below. Back tomorrow."
 - **On screen:**
   - The pills LIKE → FOLLOW → SHARE → COMMENT pop in on each spoken word.
   - Then the **NEW REEL TOMORROW** banner.
@@ -56,18 +56,18 @@ The story is 79 words; with the question and CTA it is 102.
 |---|---|---|
 | 0.0 | POSTER: Holm's head kick frozen on Rousey's jaw, 12-0 / ONE KICK | Slow-motion freeze, burst, letterbox, impact plus cage rattle |
 | 2.8 | RONDA ROUSEY, CHAMPION · 12-0 | Spotlight iris, push-in |
-| 6.8 | LAST 3 FIGHTS: 14 / 16 / 34 SECONDS | Rows slam in, ticks |
-| 10.1 | 56,214, UFC RECORD CROWD | Counter races, bars rise, swell then roar |
-| 13.2 | HOLLY HOLM, THE CHALLENGER | Iris, push-in |
-| 15.2 | TALE OF THE TAPE: 12-0 vs 9-0, JUDO vs BOXING, FAVORITE vs UNDERDOG | Angled split, rows spring in |
-| 17.7 | WATCH THE LEFT LEG | Iris, push-in |
-| 18.9 | STRAIGHT LEFT | Speed lines, inverted impact frame, slow motion, orbit |
-| 22.0 | HEAD KICK | Music cuts out for 0.5 s, then the kick lands: leg high, inverted impact frame, slow motion |
-| 23.6 | KO! R2 · 0:59 | Hard flash, stamp, bell |
-| 24.2 | THE STREAK: 12-0 cracks, then shatters into 12-1 | Shards with gravity, crash |
-| 26.1 | BIGGEST UPSET IN UFC HISTORY? | Trophy, burst |
-| 29.7 | CTA card | Pills on spoken words |
-| about 34.8 | LOOP: poster frame | Impact |
+| 6.8 | WATCH THE LEFT LEG: challenger close-up | Iris, push-in |
+| 9.1 | LAST 3 FIGHTS: 14 / 16 / 34 SECONDS | Rows slam in, ticks |
+| 12.5 | 56,214, UFC RECORD CROWD | Counter races, bars rise, swell then roar |
+| 15.5 | HOLLY HOLM, THE CHALLENGER | Iris, push-in |
+| 16.8 | TALE OF THE TAPE: 12-0 vs 9-0, JUDO vs BOXING, FAVORITE vs UNDERDOG | Angled split, rows spring in |
+| 18.6 | STRAIGHT LEFT | Speed lines, inverted impact frame, slow motion, orbit |
+| 21.6 | HEAD KICK | Music cuts out for 0.5 s, then the kick lands: leg high, inverted impact frame, slow motion |
+| 23.3 | KO! R2 · 0:59 | Hard flash, stamp, bell |
+| 23.8 | THE STREAK: 12-0 cracks, then shatters into 12-1 | Shards with gravity, crash |
+| 25.7 | BIGGEST UPSET IN UFC HISTORY? | Trophy, burst |
+| 29.0 | CTA card | Pills on spoken words |
+| about 33.5 | LOOP: poster frame | Impact |
 
 **Colour:** black, red and gold base, with **Holm blue** as the one accent. Red wins the finish.
 
