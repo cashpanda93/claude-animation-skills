@@ -33,6 +33,23 @@ ffmpeg -v error -y -i audio/vo.wav -af "silenceremove=start_periods=1:start_thre
 echo "== aligning words to the voice"
 "$PY" "$ENGINE/tools/align.py" audio/vo.wav
 
+echo "== call to action (every reel ends with like, comment, share, subscribe or follow)"
+[ -f cta.json ] || cp "$ENGINE/template/cta.json" cta.json
+[ -f web/cta.js ] || cp "$ENGINE/template/web/cta.js" web/cta.js
+grep -q 'cta.js' web/index.html || sed -i.bak 's#<script src="main.js"></script>#<script src="cta_data.js"></script><script src="cta.js"></script><script src="main.js"></script>#' web/index.html && rm -f web/index.html.bak
+if [ ! -f audio/cta.wav ]; then
+  "$PY" -c 'import json; json.dump([json.load(open("cta.json"))["line"]], open("audio/cta_script.json", "w"))'
+  if [ "$VOICE" = elevenlabs ] || { [ "$VOICE" = keep ] && [ -f audio/vo_el.mp3 ]; }; then
+    TTS_SCRIPT=audio/cta_script.json "$PY" "$ENGINE/tools/tts_elevenlabs.py" audio/cta_el.mp3
+    ffmpeg -v error -y -i audio/cta_el.mp3 -ac 1 -ar 44100 audio/cta.wav
+  elif [ "$VOICE" = keep ] || [ "$VOICE" = kokoro ]; then
+    TTS_SCRIPT=audio/cta_script.json TTS_OUT=audio/cta.wav "$PY" "$ENGINE/tools/tts_kokoro.py"
+  else
+    echo "your own recording: record the line in cta.json and save it as $DIR/audio/cta.wav, then run make.sh again"; exit 1
+  fi
+fi
+"$PY" "$ENGINE/tools/cta.py"
+
 echo "== music + sfx mix"
 "$PY" audio.py
 

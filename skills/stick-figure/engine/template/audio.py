@@ -11,6 +11,9 @@ def toNew(x):
         if x <= A[i + 1][0]: k = (x - A[i][0]) / (A[i + 1][0] - A[i][0]); return A[i][1] + k * (A[i + 1][1] - A[i][1])
     return x - A[-1][0] + A[-1][1]
 DUR = (WARP['new_end'] + 0.6 if WARP else 37.4) + 0.6
+# every reel ends with the like/comment/share/subscribe line (tools/cta.py times it after the story)
+CTA = json.load(open('audio/cta.json')) if _os.path.exists('audio/cta.json') else None
+if CTA: DUR = max(DUR, CTA['end'] + 0.8)
 N = int(DUR * SR)
 rng = np.random.default_rng(3)
 def T(n): return np.arange(n) / SR
@@ -20,6 +23,9 @@ def place(buf, x, at, g=1.0):
     i = int(toNew(at) * SR); j = min(len(buf), i + len(x))
     if i < 0 or i >= len(buf): return
     buf[i:j] += x[:j - i] * g
+def place_at(buf, x, at, g=1.0):  # like place(), but `at` is already in final (new-take) seconds
+    i = int(at * SR); j = min(len(buf), i + len(x))
+    if 0 <= i < len(buf): buf[i:j] += x[:j - i] * g
 def bp(x, lo, hi, order=2):
     b, a = signal.butter(order, [lo / (SR / 2), min(hi / (SR / 2), .99)], 'band'); return signal.lfilter(b, a, x)
 def lp(x, f, order=2):
@@ -212,6 +218,10 @@ for k, m in enumerate([62, 65, 69, 72, 74, 77, 81, 84, 86, 89]): place(music, gl
 playful(28.95, 36.9, DMAJ, .9)
 place(music, strings((50, 57, 62, 66), 1.4, .5), 36.85)
 for m in (62, 66, 69, 74): place(music, pizz(m - 12, .8, .5), 36.9); place(music, glock(m + 12, 1.3, .25), 36.9)
+# call to action: a held chord under the line and a pop on each badge
+if CTA:
+    place_at(music, strings((50, 57, 62, 66), CTA['dur'] + 1.2, .35), CTA['start'] - .3)
+    for k, tt in enumerate(CTA['times'].values()): place_at(sfx, pop(520 + k * 110), tt, .5); place_at(sfx, sparkle_sfx(), tt + .05, .25)
 music = lp(music, 6000)
 
 # ---------------- VO + mix ----------------
@@ -224,6 +234,11 @@ envv = np.abs(signal.hilbert(vo)); envv = lp(envv, 20)
 gain = np.where(envv > .15, (.15 / np.maximum(envv, 1e-6)) ** .4, 1.0); vo = vo * gain
 vo = vo / np.max(np.abs(vo)) * .9
 VO = np.zeros(N); VO[:min(N, len(vo))] = vo[:N]
+if CTA:  # the call to action, recorded on its own, goes in after the story (start is already in final seconds)
+    cv, csr = sf.read('audio/cta.wav')
+    if cv.ndim > 1: cv = cv.mean(1)
+    cv = hp(signal.resample_poly(cv, SR, csr), 90); cv = cv / np.max(np.abs(cv)) * .9
+    i0 = int(CTA['start'] * SR); j0 = min(N, i0 + len(cv)); VO[i0:j0] += cv[:j0 - i0]
 # duck music under VO
 venv = lp(np.abs(VO), 6); vtrack = np.clip(venv / .05, 0, 1)
 duck = 1 - .55 * vtrack
