@@ -164,8 +164,8 @@ function hidePill(d, t) { tl.to(d, { scale: 0, duration: .22, ease: 'power2.in' 
   el('path', { d: `M610,${base} L760,580 L910,${base} Z`, fill: 'url(#marsBody)' }, oly);
   el('path', { d: `M610,${base} L760,580`, fill: 'none', stroke: GOLD, 'stroke-width': 4, opacity: .85 }, oly);
   el('line', { x1: 120, y1: base, x2: 980, y2: base, stroke: '#4a3e86', 'stroke-width': 3, opacity: .6 }, g);
-  gsap.set(everest, { transformOrigin: `380px ${base}px`, scaleY: 0 });
-  gsap.set(oly, { transformOrigin: `760px ${base}px`, scaleY: 0 });
+  gsap.set(everest, { svgOrigin: `380 ${base}`, scaleY: 0 });
+  gsap.set(oly, { svgOrigin: `760 ${base}`, scaleY: 0 });
   const tEverest = tagEl(380, 1050, 'EVEREST', '#5a6a9e', 30);
   const tOly = tagEl(760, 545, 'OLYMPUS MONS', PURPLE, 30);
   const tBadge = tagEl(540, 820, '2.5× TALLER', GOLD, 34); tBadge.style.color = '#2a1250';
@@ -200,7 +200,7 @@ function hidePill(d, t) { tl.to(d, { scale: 0, duration: .22, ease: 'power2.in' 
   const bumps = [];
   [[650, 46], [730, 60], [810, 74], [890, 56]].forEach(([x, hh]) => {
     const b = el('path', { d: `M${x - 34},${topY} L${x},${topY - hh} L${x + 34},${topY} Z`, fill: MARS1 }, chain);
-    gsap.set(b, { transformOrigin: `${x}px ${topY}px`, scaleY: 0 }); bumps.push(b);
+    gsap.set(b, { svgOrigin: `${x} ${topY}`, scaleY: 0 }); bumps.push(b);
   });
   // no-entry / locked icon (Mars state)
   const lock = el('g', { opacity: 0 }, g);
@@ -212,7 +212,7 @@ function hidePill(d, t) { tl.to(d, { scale: 0, duration: .22, ease: 'power2.in' 
   for (let k = 0; k < 9; k++) {
     const ww = 300 - k * 20, yy = topY - 22 - k * 24;
     const r = el('rect', { x: 540 - ww / 2, y: yy, width: ww, height: 22, rx: 6, fill: stackCols[k % 2] }, g);
-    gsap.set(r, { transformOrigin: `540px ${yy + 22}px`, scaleY: 0 }); stack.push(r);
+    gsap.set(r, { svgOrigin: `540 ${yy + 22}`, scaleY: 0 }); stack.push(r);
   }
 
   show(g, S[3], .3);
