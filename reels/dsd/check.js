@@ -23,6 +23,26 @@ const { chromium } = require('playwright');
     const bad = gaps.filter(g => g > 15.5);
     console.log('interrupt gaps', gaps.map(g => g.toFixed(1)).join(' '), bad.length ? '  <-- WARNING: gap over 15 s' : 'ok');
   }
+  // V14/V11 lint: scene text under 44 px (in screen pixels) or reaching into the right button column (x > 955)
+  const lint = await p.evaluate(() => {
+    const tl = window.__timelines.main, d = tl.duration(), out = new Map(), cta = window.__ctaStart || d;
+    for (let t = 0.5; t < cta; t += 0.5) {
+      tl.seek(t);
+      document.querySelectorAll('#stage text, .pill, .num').forEach(n => {
+        const cs = getComputedStyle(n); if (cs.visibility === 'hidden' || cs.display === 'none') return;
+        let o = 1; for (let e = n; e && e.nodeType === 1; e = e.parentNode) o *= +getComputedStyle(e).opacity;
+        if (o < .5) return;
+        const r = n.getBoundingClientRect(); if (!r.width || r.bottom < 470 || r.top > 1190 || r.right < 0 || r.left > 1080) return;
+        const s = n.tagName === 'text' ? r.height * .8 : parseFloat(cs.fontSize), txt = (n.textContent || '').trim().slice(0, 30);
+        if (!txt) return;
+        const add = (k, m) => { const e = out.get(k) || { n: 0, m }; e.n++; out.set(k, e); };   // must persist: a transition shrinks things briefly
+        if (s < 44) add('small ' + txt, `small text (${s.toFixed(0)}px) at ${t}s: "${txt}"`);
+        if (r.right > 955 && r.left > 540) add('edge ' + txt, `text in button column (right ${r.right.toFixed(0)}) at ${t}s: "${txt}"`);
+      });
+    }
+    tl.seek(0); return [...out.values()].filter(e => e.n >= 3).map(e => e.m);
+  });
+  console.log(lint.length ? 'LAYOUT WARNINGS:\n  ' + lint.join('\n  ') : 'layout lint ok');
   for (const t of at) {
     await p.evaluate(t => window.__timelines.main.seek(t), t);
     await p.waitForTimeout(50);

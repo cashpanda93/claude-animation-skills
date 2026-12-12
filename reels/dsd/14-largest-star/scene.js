@@ -32,7 +32,7 @@ let prev = s0;
   const G = OPENING(s0);
   tl.fromTo(G, { scale: .97, svgOrigin: '300 980' }, { scale: 1.03, svgOrigin: '300 980', duration: 1.4, yoyo: true, repeat: 1, ease: 'sine.inOut', immediateRender: false }, 0);
   zoom(s0, 700, 800, 0, S[1], 1, 1.07);
-  const sl = label(880, 760, 'SATURN', '#2a1a10', '#e8cf9a', 48); showAt(sl, at(0, 'saturn') - .1); hideAt(sl, S[1] - .1);
+  const sl = label(800, 760, 'SATURN', '#2a1a10', '#e8cf9a', 48); showAt(sl, at(0, 'saturn') - .1); hideAt(sl, S[1] - .1);
 })();
 
 // ------------------------------------------------ beats 1-2: name it; 19,000 light-years away in a red cluster
@@ -120,7 +120,7 @@ let prev = s0;
   whip(g, m, S[8] - .02, 1);
   tl.to(b, { attr: { y: 1060 - 440 * bf, height: 440 * bf }, duration: .8, ease: 'power2.out' }, at(8, 'brightness') - .3);
   tl.to(t, { attr: { y: 1060 - 440 * tf, height: 440 * tf }, duration: .8, ease: 'power2.out' }, at(8, 'cool') - .2);
-  const hi = label(330, 580, 'HUGE', '#3b2a10', '#ffd560', 48), lo = label(750, 900, 'COOL ~3,200 °C', '#3b1010', '#ffb3a8', 44);
+  const hi = label(330, 580, 'HUGE', '#3b2a10', '#ffd560', 48), lo = label(750, 900, '~2,900 °C', '#3b1010', '#ffb3a8', 48);
   showAt(hi, at(8, 'brightness')); showAt(lo, at(8, 'cool') + .3); hideAt(hi, S[9] - .1); hideAt(lo, S[9] - .1);
   interrupt('shift', at(8, 'glows') - .1, .9);
   // beat 9: same brightness: small hot star vs huge cool one
@@ -160,9 +160,9 @@ let prev = s0;
   const bld = el('g', {}, g);
   el('rect', { x: 70, y: 760, width: 150, height: 350, fill: '#1e1a4a', stroke: '#5a6080', 'stroke-width': 3 }, bld);
   for (let r = 0; r < 6; r++) for (let c = 0; c < 3; c++) el('rect', { x: 88 + c * 44, y: 780 + r * 55, width: 26, height: 30, fill: '#ffd27a', opacity: rnd() < .6 ? .8 : .2 }, bld);
-  txt(g, 145, 740, '6 FLOORS', 36, '#cfd5e6', 700);
+  txt(g, 145, 735, '6 FLOORS', 48, '#cfd5e6', 700);
   const bead = el('g', {}, g); el('circle', { cx: 300, cy: 1100, r: 22, fill: '#ffd560', opacity: .5, filter: 'url(#glow)' }, bead); el('circle', { cx: 300, cy: 1100, r: 6, fill: '#fff3c0' }, bead);
-  const bl = label(300, 1040, 'SUN · 1 cm', '#3b2a10', '#ffd560', 40);
+  const bl = label(330, 1040, 'SUN · 1 cm', '#3b2a10', '#ffd560', 48);
   const ball = el('g', {}, g); giant(ball, 720, 860, 300);
   gsap.set(ball, { opacity: 0 });
   collapse(prev, g, S[12] - .02, 300, 1100);

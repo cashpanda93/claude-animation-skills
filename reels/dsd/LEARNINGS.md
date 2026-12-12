@@ -54,6 +54,7 @@ reel starts better than this one.
 - V15. (from #8) The engine clips every scene to y 470-1190. Big shapes may extend past it; still fade fills toward the bottom so the hard edge isn't seen. Never use an SVG mask over a full scene: it made rendering 5x slower.
 - V16. (from #8) For a darkness beat, use `["word","hush"]` (bed drops on the word and stays down) with `interrupt('black', at(word)-.05, .9)`.
 - V17. (from #10) A prop builder (station, probe, galaxy) must return a plain wrapper `<g>` with no transform attribute; put its translate/scale/rotate on an inner group. Any GSAP x/y/scale/rotation on a group that has a `transform` attribute throws the prop to the origin, so it silently vanishes from the shot (reel 10: the station was missing from the poster frame). Check frame 1 of qa.jpg for the hero prop.
+- V18. (from #11) `check.js` now lints every prep: scene text under 44 px or reaching into the button column (x > 955) for 1.5 s or more is listed under LAYOUT WARNINGS. Fix every warning before rendering (reel 11 had to be re-rendered for this).
 - V10. Prompts in brief.md carry the style lock and the hard bans automatically; write each one like a director: subject, lens, light, motion.
 
 ## Audio standard (from reel 2 A/B, owner feedback: "inconsistent, too loud and jarring")
