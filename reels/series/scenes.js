@@ -537,6 +537,35 @@ const SCENE = {
     if (p.lines) { const ys = p.ys || [230, 380]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
     if (!p.poster && lt > land && lt < land + .07) flash(ctx, .5);
   },
+  // NEW v2.13: hot mic. a stage microphone in a spotlight, equalizer bars pumping either side, a speech
+  // bubble whose words are censor bars, a BLEEP stamp on cue and BOOs drifting up (poster: all shown)
+  mic(ctx, lt, t, p, S) {
+    if (p.poster) lt = 9;
+    scr(ctx); const g0 = ctx.createLinearGradient(0, 0, 0, H); g0.addColorStop(0, '#08040a'); g0.addColorStop(1, '#2a0b0f'); ctx.fillStyle = g0; ctx.fillRect(0, 0, W, H);
+    const sp = ctx.createRadialGradient(CX, 1000, 40, CX, 1000, 700); sp.addColorStop(0, 'rgba(255,236,190,.28)'); sp.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = sp; ctx.fillRect(0, 0, W, H);
+    const bt = p.bleep != null ? (p.poster ? 0 : CUE(p.bleep) - S.start) : 1e9, loud = lt > bt ? 1 : .55;
+    for (let side = -1; side <= 1; side += 2) for (let i = 0; i < 7; i++) { const h = 40 + (90 + i * 22) * loud * (.5 + .5 * Math.abs(Math.sin(t * (7 + i) + i * 1.7))), x = CX + side * (230 + i * 52);
+      rrect(ctx, x - 18, 1000 - h, 36, h * 2, 14); ctx.fillStyle = i < 3 ? '#ffd23a' : i < 5 ? '#ff8a3d' : '#ff3b30'; ctx.fill(); }
+    ctx.save(); ctx.translate(CX, 1060); ctx.rotate(Math.sin(t * 1.6) * .04);
+    rrect(ctx, -34, 40, 68, 380, 30); fillStroke(ctx, '#1d1a20', 8, '#0b0607'); rrect(ctx, -46, 10, 92, 50, 12); fillStroke(ctx, '#3a3540', 8, '#0b0607');
+    circle(ctx, 0, -90, 120); fillStroke(ctx, '#bdb7c4', 10, '#0b0607');
+    ctx.save(); circle(ctx, 0, -90, 112); ctx.clip(); for (let k = -130; k < 130; k += 22) { line(ctx, k, -220, k + 60, 40, 4, 'rgba(40,36,48,.55)'); line(ctx, k, -220, k - 60, 40, 4, 'rgba(40,36,48,.55)'); } ctx.restore();
+    ctx.beginPath(); ctx.arc(-40, -140, 30, Math.PI * 1.1, Math.PI * 1.6); ctx.lineWidth = 10; ctx.strokeStyle = 'rgba(255,255,255,.6)'; ctx.stroke(); ctx.restore();
+    const kb = p.poster ? 1 : pk(lt, .15, .3);
+    if (kb > 0) { ctx.save(); ctx.translate(CX, 560); ctx.scale(kb, kb); rrect(ctx, -400, -130, 800, 260, 50); fillStroke(ctx, '#fff', 12, '#0b0607');
+      ctx.beginPath(); ctx.moveTo(-40, 125); ctx.lineTo(10, 210); ctx.lineTo(60, 125); ctx.closePath(); ctx.fillStyle = '#fff'; ctx.fill();
+      const words = p.words || [3, 2, 4, 3, 2, 3], R = rng(9); let x = -350, y = -60, n = 0;
+      words.forEach((len, i) => { const w = len * 38, shown = p.poster || lt > .3 + i * .22; if (x + w > 350) { x = -350; y += 90; } if (shown) { rrect(ctx, x, y - 30, w, 60, 12); ctx.fillStyle = '#0b0607'; ctx.fill(); if (R() > .55) text(ctx, '#@!', x + w / 2, y + 4, 40, '#ff4d4d', '#ff4d4d', 0, 'Poppins', 700); } x += w + 22; n++; });
+      ctx.restore(); }
+    if (lt >= bt) { const q = clamp((lt - bt) / .18), sk = lt - bt < .4 ? shake(t * 3, 20 * Math.exp(-(lt - bt) * 9), 1, 1) : [0, 0];
+      ctx.save(); ctx.translate(CX + 10 + sk[0], 620 + sk[1]); ctx.rotate(-.14); const z = lerp(2.2, 1, easeOut(q)); ctx.scale(z, z); ctx.globalAlpha = Math.min(1, q * 1.5);
+      rrect(ctx, -300, -90, 600, 180, 26); ctx.lineWidth = 16; ctx.strokeStyle = '#ff3b30'; ctx.stroke(); ctx.fillStyle = 'rgba(255,59,48,.15)'; ctx.fill(); text(ctx, p.stamp || 'BLEEP!', 0, 8, 120, '#ff3b30', 'rgba(0,0,0,.6)', 10, 'Poppins', 700); ctx.restore();
+      if (!p.poster && lt - bt < .07) flash(ctx, .5); }
+    if (lt > bt) for (let i = 0; i < 8; i++) { const q = ((lt - bt) * .6 + i * .13) % 1, x = 120 + (i * 137) % 760, y = 1700 - q * 900; ctx.save(); ctx.globalAlpha = Math.sin(q * Math.PI); text(ctx, 'BOO', x, y, 56 + (i % 3) * 14, '#ff8a3d', '#000', 10, 'Poppins', 700); ctx.restore(); }
+    labelsIn(ctx, lt, p.labels);
+    if (p.title) banner(ctx, p.title, CX, 300, 58, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.lines) { const ys = p.ys || [200, 340]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 130, c || '#fff', '#000', 26, 'Poppins', 700)); }
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
