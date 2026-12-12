@@ -479,6 +479,38 @@ const SCENE = {
     if (p.title) banner(ctx, p.title, CX, 200, 58, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
     if (p.lines) { const ys = p.ys || [220, 380]; p.lines.forEach(([s2, cc], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, cc || '#fff', '#000', 26, 'Poppins', 700)); }
   },
+  // NEW v2.11: journey map with camera follow. a tall world (land / strait / land), pins pop as the traveller
+  // arrives on each cue, the dashed path draws behind him, he walks on land and rides a bobbing boat at sea;
+  // the camera pans to keep him framed (poster: zoomed out, whole route drawn)
+  journey(ctx, lt, t, p, S) {
+    const st = p.stops, WH = 2900, SEA = p.sea || [1470, 1640];
+    const arr = st.map(s => s[3] == null ? -1 : (s[3] === 0 ? 0 : CUE(s[3]) - S.start));
+    let seg = st.length - 2, u = 1;
+    if (!p.poster) { seg = 0; u = 0; for (let i = 1; i < st.length; i++) { if (lt < arr[i]) { seg = i - 1; const a0 = Math.max(arr[i - 1], arr[i] - (p.travel || 2.2)); u = clamp((lt - a0) / (arr[i] - a0)); break; } seg = i - 1; u = 1; } }
+    const P = (i, q) => { const [x0, y0] = st[i], [x1, y1] = st[i + 1]; return [lerp(x0, x1, q), lerp(y0, y1, q)]; };
+    const [hx, hy] = P(seg, ease(u));
+    ident(ctx); ctx.fillStyle = '#07050a'; ctx.fillRect(0, 0, W, H);
+    let z = 1, camY = clamp(hy - 980, 0, WH - H); if (p.poster) { z = p.pz || .58; camY = 0; }
+    scr(ctx); ctx.save(); if (p.poster) { ctx.translate(CX - CX * z, p.py || 250); ctx.scale(z, z); } else ctx.translate(0, -camY);
+    const land = (y0, y1, seed) => { const R = rng(seed); ctx.beginPath(); ctx.moveTo(-1300, y0); for (let x = -1300; x <= W + 1300; x += 60) ctx.lineTo(x, y0 + (R() - .5) * 50); ctx.lineTo(W + 1300, y1); ctx.lineTo(-1300, y1); ctx.closePath(); };
+    land(SEA[0], -200, 3); ctx.fillStyle = '#2a1418'; ctx.fill(); land(SEA[1], WH + 200, 9); ctx.fillStyle = '#3a1a12'; ctx.fill();
+    ctx.fillStyle = '#0c1d2b'; ctx.fillRect(-1300, SEA[0] + 20, W + 2600, SEA[1] - SEA[0] - 20);
+    for (let r = 0; r < 4; r++) { ctx.beginPath(); for (let x = -1300; x <= W + 1300; x += 20) ctx.lineTo(x, SEA[0] + 50 + r * 38 + Math.sin(x * .03 + t * 3 + r) * 8); ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(120,190,220,.35)'; ctx.stroke(); }
+    const R2 = rng(4); for (let i = 0; i < 60; i++) { const x = R2() * W, y = R2() * WH; if (y > SEA[0] - 10 && y < SEA[1] + 10) continue; circle(ctx, x, y, 3 + R2() * 4); ctx.fillStyle = 'rgba(255,210,58,.08)'; ctx.fill(); }
+    if (p.regions) p.regions.forEach(([s2, x, y]) => text(ctx, s2, x, y, 70, 'rgba(255,255,255,.14)', 'rgba(0,0,0,0)', 0, 'Poppins', 700));
+    ctx.setLineDash([26, 20]); ctx.beginPath(); ctx.moveTo(st[0][0], st[0][1]); for (let i = 0; i < seg; i++) ctx.lineTo(st[i + 1][0], st[i + 1][1]); ctx.lineTo(hx, hy); ctx.lineWidth = 12; ctx.strokeStyle = '#ffd23a'; ctx.stroke(); ctx.setLineDash([]);
+    st.forEach(([x, y, lab], i) => { const reached = i <= seg || (i === seg + 1 && u >= 1); if (!reached) return; const k = p.poster ? 1 : (i === 0 ? 1 : pk(lt, arr[i], .3)), pulse = i === seg + (u >= 1 ? 1 : 0) && !p.poster ? 1 + .25 * Math.sin(t * 8) : 1;
+      circle(ctx, x, y, 22 * pulse); fillStroke(ctx, i === st.length - 1 ? '#ffd23a' : '#ff4d4d', 7, '#0b0607');
+      if (k > 0) { ctx.save(); ctx.translate(x, y + (p.poster ? 60 / z : 78)); ctx.scale(k / (p.poster ? z * 1.25 : 1), k / (p.poster ? z * 1.25 : 1)); banner(ctx, lab, 0, 0, 54, 1, i === st.length - 1 ? '#ffd23a' : '#fff', '#221c22'); ctx.restore(); } });
+    if (!p.poster) { const boat = st[seg + 1] && st[seg + 1][4] === 'boat' && u < 1 && u > 0;
+      if (boat) { ctx.save(); ctx.translate(hx, hy + Math.sin(t * 5) * 8); ctx.rotate(Math.sin(t * 4) * .08); ctx.beginPath(); ctx.moveTo(-80, -10); ctx.lineTo(80, -10); ctx.lineTo(55, 30); ctx.lineTo(-55, 30); ctx.closePath(); fillStroke(ctx, '#e0392f', 7, '#0b0607'); ctx.restore();
+        drawStick(ctx, mkF(p.col || '#2f63c9', { x: hx, y: hy - 8 + Math.sin(t * 5) * 8, s: 220, shadow: false, legs: { L: [.1, -.05], R: [.1, -.05] }, arms: { L: [.6, -.3], R: [.6, -.3] }, face: { eyes: 'squint', mouth: 'flat', browAng: .3 } })); }
+      else drawStick(ctx, mkF(p.col || '#2f63c9', { x: hx, y: hy + 10, s: 240, shadow: false, flip: st[seg + 1] && st[seg + 1][0] < st[seg][0] ? -1 : 1, legs: u > 0 && u < 1 ? { L: [.12 + Math.sin(lt * 12) * .35, -.05], R: [.12 - Math.sin(lt * 12) * .35, -.05] } : { L: [.12, -.05], R: [.12, -.05] }, arms: guardArms(t), face: { eyes: 'squint', mouth: 'teeth', browAng: .4 } })); }
+    ctx.restore();
+    labelsIn(ctx, lt, p.labels);
+    if (p.title) banner(ctx, p.title, CX, 200, 58, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.lines) { const ys = p.ys || [220, 380]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
