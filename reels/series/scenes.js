@@ -445,6 +445,40 @@ const SCENE = {
     if (p.after) { const k = pk(lt, ot + .5, .3); if (k > 0) { ctx.save(); ctx.translate(CX, p.afterY || 300); ctx.scale(k, k); ctx.rotate(-.04); text(ctx, p.after, 0, 0, p.afterSize || 100, p.afterCol || '#ffd23a', '#000', 22, 'Poppins', 700); ctx.restore(); } }
     if (p.lines) { const ys = p.ys || [230, 400]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
   },
+  // NEW v2.10: city skyline under a giant padlock. on p.crack the lock shatters into tumbling shards and
+  // fireworks open over the towers; a round arena with a lit marquee sits in front (poster: lock intact)
+  skyline(ctx, lt, t, p, S) {
+    scr(ctx); const g0 = ctx.createLinearGradient(0, 0, 0, H); g0.addColorStop(0, '#05030a'); g0.addColorStop(.7, '#1f0a12'); g0.addColorStop(1, '#3a0f14'); ctx.fillStyle = g0; ctx.fillRect(0, 0, W, H);
+    for (let i = 0; i < 80; i++) { const x = (i * 157) % W, y = (i * 293) % 700; ctx.fillStyle = `rgba(255,255,255,${.2 + .25 * Math.sin(t * 2 + i)})`; ctx.fillRect(x, y, 3, 3); }
+    const ct = p.crack ? CUE(p.crack) - S.start : 1e9, c = p.poster ? 0 : clamp((lt - ct) / 1.2), open = lt >= ct && !p.poster;
+    for (let i = 0; i < 3; i++) { const a = -Math.PI / 2 + Math.sin(t * .7 + i * 2) * .5; ctx.save(); ctx.globalAlpha = .12; ctx.beginPath(); ctx.moveTo(200 + i * 300, 1300); ctx.lineTo(200 + i * 300 + Math.cos(a - .06) * 1500, 1300 + Math.sin(a - .06) * 1500); ctx.lineTo(200 + i * 300 + Math.cos(a + .06) * 1500, 1300 + Math.sin(a + .06) * 1500); ctx.fillStyle = '#ffe9a8'; ctx.fill(); ctx.restore(); }
+    if (open) for (let k = 0; k < 7; k++) { const tt = lt - ct - k * .35, cyc = ((tt % 1.6) + 1.6) % 1.6; if (tt < 0) continue; const R = rng(k * 31 + Math.floor(tt / 1.6) * 7), fx = 120 + R() * 760, fy = 250 + R() * 450, col = ['#ffd23a', '#ff4d4d', '#ffffff', '#ff8a3d'][k % 4];
+      if (cyc < .3) { line(ctx, fx, 1100 - (1100 - fy) * cyc / .3, fx, 1100 - (1100 - fy) * cyc / .3 + 40, 5, col); continue; }
+      const q = (cyc - .3) / 1.3; ctx.save(); ctx.globalAlpha = 1 - q; for (let s = 0; s < 18; s++) { const a = s / 18 * Math.PI * 2, r = 40 + 190 * easeOut(q); circle(ctx, fx + Math.cos(a) * r, fy + Math.sin(a) * r + q * q * 60, 7); ctx.fillStyle = col; ctx.fill(); } ctx.restore(); }
+    const R = rng(5); let x = -20; while (x < W + 40) { const bw = 60 + R() * 90, bh = 260 + R() * 420 + (Math.abs(x - 470) < 90 ? 260 : 0), top = 1300 - bh;
+      ctx.fillStyle = '#0d080c'; ctx.fillRect(x, top, bw - 6, bh + 400);
+      if (Math.abs(x - 470) < 90) { ctx.beginPath(); ctx.moveTo(x + bw / 2 - 30, top); ctx.lineTo(x + bw / 2, top - 160); ctx.lineTo(x + bw / 2 + 30 - 6, top); ctx.fill(); }
+      for (let wy = top + 24; wy < 1290; wy += 34) for (let wx = x + 12; wx < x + bw - 20; wx += 22) { const on = R() > (open ? .25 : .62); if (on) { ctx.fillStyle = open ? '#ffd23a' : 'rgba(255,210,120,.55)'; ctx.fillRect(wx, wy, 9, 14); } }
+      x += bw; }
+    const ay = p.arenaY || 1450; ctx.beginPath(); ctx.ellipse(CX, ay, 420, 70, 0, 0, Math.PI * 2); ctx.fillStyle = '#1a0d12'; ctx.fill(); ctx.fillStyle = '#1a0d12'; ctx.fillRect(CX - 420, ay, 840, 260); ctx.beginPath(); ctx.ellipse(CX, ay + 260, 420, 70, 0, 0, Math.PI); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(CX, ay, 420, 70, 0, 0, Math.PI * 2); ctx.lineWidth = 8; ctx.strokeStyle = open ? '#ffd23a' : '#5a2a30'; ctx.stroke();
+    if (p.marquee) { rrect(ctx, CX - 300, ay + 70, 600, 110, 16); fillStroke(ctx, '#0b0607', 8, open ? '#ffd23a' : '#7a3a40');
+      for (let i = 0; i < 24; i++) { circle(ctx, CX - 290 + i * 25.2, ay + 70, 6); ctx.fillStyle = open && Math.sin(t * 12 + i) > 0 ? '#ffd23a' : '#4a2a2e'; ctx.fill(); }
+      text(ctx, p.marquee, CX, ay + 128, 56, open || p.poster ? '#ffd23a' : '#a77', '#000', 6, 'Poppins', 700); }
+    const lx = CX, ly = p.lockY || 640, ls = p.lockS || 1.6;
+    if (!open || c < 1) { ctx.save(); ctx.translate(lx, ly); ctx.scale(ls, ls);
+      if (!open) { ctx.beginPath(); ctx.arc(0, -90, 75, Math.PI, 0); ctx.lineWidth = 34; ctx.strokeStyle = '#c9c2b8'; ctx.stroke(); rrect(ctx, -120, -95, 240, 200, 28); fillStroke(ctx, '#ffd23a', 10, '#0b0607'); circle(ctx, 0, -10, 20); ctx.fillStyle = '#0b0607'; ctx.fill(); ctx.fillRect(-7, -5, 14, 50);
+        if (p.lockText) text(ctx, p.lockText, 0, 70, 44, '#0b0607', '#ffd23a', 0, 'Poppins', 700); }
+      else { const Rs = rng(11); for (let s = 0; s < 14; s++) { const a = Rs() * Math.PI * 2, v = 300 + Rs() * 500, sx = Math.cos(a) * v * c, sy = Math.sin(a) * v * c + 900 * c * c; ctx.save(); ctx.translate(sx, sy); ctx.rotate(c * (Rs() * 10 - 5)); ctx.globalAlpha = 1 - c;
+          ctx.beginPath(); ctx.moveTo(-30, -20); ctx.lineTo(25 + Rs() * 20, -25); ctx.lineTo(10, 30); ctx.closePath(); fillStroke(ctx, s % 3 ? '#ffd23a' : '#c9c2b8', 5, '#0b0607'); ctx.restore(); } }
+      ctx.restore(); }
+    if (open && lt - ct < .08) flash(ctx, .7);
+    if (open && lt - ct < .5) { const sk = shake(t * 3, 20 * Math.exp(-(lt - ct) * 8), 1, 1); ctx.translate(sk[0], sk[1]); }
+    labelsIn(ctx, lt, p.labels);
+    if (p.after) { const k = pk(lt, ct + .2, .3); if (k > 0 && open) { ctx.save(); ctx.translate(CX, p.afterY || 640); ctx.scale(k, k); ctx.rotate(-.04); text(ctx, p.after, 0, 0, p.afterSize || 150, p.afterCol || '#ffd23a', '#000', 26, 'Poppins', 700); ctx.restore(); } }
+    if (p.title) banner(ctx, p.title, CX, 200, 58, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.lines) { const ys = p.ys || [220, 380]; p.lines.forEach(([s2, cc], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, cc || '#fff', '#000', 26, 'Poppins', 700)); }
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
