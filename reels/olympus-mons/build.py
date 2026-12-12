@@ -10,7 +10,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1] / 'kit'))
 import anim  # noqa: E402
 
-DEFAULTS = {'starts': [], 'durs': [], 'caps': [], 'tags': [], 'duration': 60.0}
+DEFAULTS = {'starts': [], 'durs': [], 'caps': [], 'tags': [], 'cta_offsets': [0.0, 0.4, 0.96, 1.76], 'duration': 60.0}
 
 if __name__ == '__main__':
     anim.build(HERE / 'scene.html', DEFAULTS, duration=lambda s: float(s['duration']))
