@@ -42,12 +42,12 @@ svg.full{position:absolute;left:0;top:0}
     <filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="18"/></filter>
     <filter id="glowBig" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="40"/></filter>
     <filter id="glowSm" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="7"/></filter>
-    <!-- every scene lives inside the visual zone: soft fade above y 520 and below y 1110, nothing past 1190 -->
+    <!-- every scene is clipped to the visual zone y 470-1190 (a mask looked softer but rendered 5x slower) -->
     <linearGradient id="zoneFade" x1="0" y1="0" x2="0" y2="1920" gradientUnits="userSpaceOnUse">
       <stop offset="0.235" stop-color="#fff" stop-opacity="0"/><stop offset="0.272" stop-color="#fff" stop-opacity="1"/>
       <stop offset="0.580" stop-color="#fff" stop-opacity="1"/><stop offset="0.620" stop-color="#fff" stop-opacity="0"/>
     </linearGradient>
-    <mask id="zoneMask" maskUnits="userSpaceOnUse" x="0" y="0" width="1080" height="1920"><rect width="1080" height="1920" fill="url(#zoneFade)"/></mask>
+    <clipPath id="zoneClip"><rect x="0" y="470" width="1080" height="720"/></clipPath>
     <filter id="soft" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="4"/></filter>
   </defs>
   <rect width="1080" height="1920" fill="url(#bg)"/>
@@ -147,7 +147,7 @@ tl.set('#stage', { scale: 1, svgOrigin: '540 845' }, LOOP);
 // ---------------------------------------------------------------- scenes: SVG groups on the stage
 const stage = document.getElementById('stage');
 const SCENES = [];
-function scene(visibleAtStart) { const w = el('g', { mask: 'url(#zoneMask)' }, stage), g = el('g', {}, w); gsap.set(g, { opacity: visibleAtStart ? 1 : 0 }); SCENES.push(g); return g; }
+function scene(visibleAtStart) { const w = el('g', { 'clip-path': 'url(#zoneClip)' }, stage), g = el('g', {}, w); gsap.set(g, { opacity: visibleAtStart ? 1 : 0 }); SCENES.push(g); return g; }
 const cut = (g, t, d) => tl.to(g, { opacity: 1, duration: d === undefined ? .2 : d, ease: 'power1.out' }, t);
 const out = (g, t, d) => tl.to(g, { opacity: 0, duration: d === undefined ? .2 : d, ease: 'power1.in' }, t);
 // camera moves on a group: zoom about (cx,cy) from s0 to s1; drift by (dx,dy)

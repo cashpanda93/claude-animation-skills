@@ -33,6 +33,7 @@ reel starts better than this one.
 | 5 | Venus backwards day (first on the cinematic standard) | 5/5 (poster frame: rays + flare + 124 px hook) | 4/5 (60.9 s) | 5/5 (lens/whip/collapse, freeze on "backwards", black beats before "Radar" and "Honestly") | 3→4/5 (flat orange limb into safe zone; tiny bars/labels; colour shift on an already-orange shot) | 5/5 (whoosh on every transition, two reveal dips) | V7-V9 below |
 | 6 | Saturn would float | 5/5 (Saturn afloat on a glowing ocean) | 4/5 (58.3 s) | 5/5 (11 transitions; tank where every other planet sinks; self-drawing moon orbits; gauge) | 3→4/5 (labels leaked into the CTA; line-up ran off-frame; counter over the gauge; props waiting in the headline zone) | 5/5 | V11-V13 below; engine now clears scene overlays at the CTA |
 | 7 | If the Moon disappeared | 5/5 (Moon crumbling over a night ocean) | 4/5 (59.7 s, 160 words) | 5/5 (orbiting tidal bulge; Sun-vs-Moon bars; freeze on the wobble; laser bounce; true-scale 7 m pan with live counter) | 4/5 (labels at 40 px read small on a phone) | 5/5 | V14 below; honest "older vs newer models" card worked well for unsettled science |
+| 8 | If the Sun vanished | 5/5 (Sun + light stream to Earth) | 4/5 (61.6 s) | 5/5 (light band + 8:20 clock; silent black "darkness"; merger; true race lanes; cutaway descent to vents) | 3→5/5 (cutaway and globe spilled into the bottom safe zone) | 5/5 (new `hush` cue) | V15-V16 |
 
 ## Cinematic standard (owner's upgraded brief; engine support in shell.html)
 - V1. Frame one is a movie poster: hero object + `rays()` + `flare()`, hook headline (line 0 `head`) max 6 words, shown at 124 px. No fade-in, no logo.
@@ -48,6 +49,8 @@ reel starts better than this one.
 - V12. (from #6) Counters never overlap a chart: put the number above the chart (y ~620) or below it, never on top.
 - V13. (from #6) Props that enter later start hidden (opacity 0) and never wait inside the headline zone (y < 520).
 - V14. (from #7) Labels at least 48 px (pills) and card text at least 30 px; check the QA sheet at phone size. A true-scale pan with a live counter (`counter(..., {max: panDuration})`) is a great scale set piece: reuse it.
+- V15. (from #8) The engine clips every scene to y 470-1190. Big shapes may extend past it; still fade fills toward the bottom so the hard edge isn't seen. Never use an SVG mask over a full scene: it made rendering 5x slower.
+- V16. (from #8) For a darkness beat, use `["word","hush"]` (bed drops on the word and stays down) with `interrupt('black', at(word)-.05, .9)`.
 - V10. Prompts in brief.md carry the style lock and the hard bans automatically; write each one like a director: subject, lens, light, motion.
 
 ## Audio standard (from reel 2 A/B, owner feedback: "inconsistent, too loud and jarring")
