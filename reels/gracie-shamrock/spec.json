@@ -1,16 +1,23 @@
 {
  "keys": {
   "36": "y",
-  "minutes": "y",
-  "nobody": "r",
   "won": "r",
-  "rematch": "y",
-  "draw": "r",
-  "judges": "r",
-  "longest": "y",
+  "nobody": "r",
   "gracie": "y",
   "shamrock": "y",
-  "finish": "r",
+  "1995": "y",
+  "rematch": "y",
+  "tap": "r",
+  "forgot": "r",
+  "down": "r",
+  "30": "y",
+  "5": "y",
+  "overtime": "r",
+  "right": "r",
+  "cut": "r",
+  "judges": "r",
+  "draw": "y",
+  "longest": "y",
   "like": "y",
   "comment": "y",
   "share": "y",
@@ -19,7 +26,7 @@
  },
  "pulse": [
   "l",
-  3,
+  4,
   -0.1
  ],
  "resolve": [
@@ -28,19 +35,21 @@
   -0.1
  ],
  "root": 36,
+ "hush": [
+  [
+   "w",
+   "Judges",
+   0,
+   0.0
+  ]
+ ],
  "shots": [
   {
-   "at": 0,
    "scene": "hook",
-   "tr": "cut",
    "lines": [
     [
-     "36",
+     "36 MIN",
      "#ffd23a"
-    ],
-    [
-     "MINUTES",
-     "#fff"
     ],
     [
      "NO WINNER",
@@ -48,17 +57,29 @@
     ]
    ],
    "sizes": [
-    330,
-    160,
-    120
+    230,
+    150
    ],
    "ys": [
-    320,
-    540,
-    710
+    340,
+    560
    ],
-   "a": "#e0392f",
-   "b": "#f2b52a"
+   "a": "#f0ede4",
+   "b": "#e0392f",
+   "stamp": {
+    "cue": [
+     "w",
+     "won",
+     0,
+     0.0
+    ],
+    "text": "DRAW",
+    "size": 220,
+    "col": "#d8312b"
+   },
+   "push": 0.12,
+   "at": 0,
+   "tr": "punch"
   },
   {
    "at": [
@@ -67,28 +88,30 @@
     -0.1
    ],
    "scene": "versus",
-   "a": "#f2b52a",
+   "a": "#f0ede4",
    "b": "#e0392f",
    "labels": [
     [
-     "ROYCE GRACIE vs KEN SHAMROCK",
+     "UFC 5",
      480,
      300,
-     44,
+     64,
      "#fff",
      "#221c22",
-     0.35
+     0.3
     ],
     [
-     "UFC 5 · APRIL 1995",
+     "APRIL 1995 \u00b7 SUPERFIGHT",
      480,
      410,
-     52,
+     48,
      "#ffd23a",
      "#221c22",
-     0.55
+     0.45
     ]
-   ]
+   ],
+   "orbit": 80,
+   "tr": "whip"
   },
   {
    "at": [
@@ -96,30 +119,26 @@
     2,
     -0.1
    ],
-   "scene": "stat",
-   "theme": "blue",
-   "lines": [
+   "scene": "tape",
+   "a": "#f0ede4",
+   "b": "#e0392f",
+   "names": [
+    "GRACIE",
+    "SHAMROCK"
+   ],
+   "rows": [
     [
-     "REMATCH",
-     600,
-     170,
-     "#fff",
-     0.0
+     "AT UFC 1",
+     "WON",
+     "TAPPED"
     ],
     [
-     "UFC 1: GRACIE WON",
-     820,
-     76,
-     "#ffd23a",
-     0.3
+     "STYLE",
+     "JIU-JITSU",
+     "SHOOTFIGHTER"
     ]
    ],
-   "icon": "glove",
-   "iconAt": [
-    480,
-    1600,
-    1
-   ]
+   "tr": "whip"
   },
   {
    "at": [
@@ -127,17 +146,33 @@
     3,
     -0.1
    ],
-   "scene": "clock",
-   "value": 30,
-   "unit": " MIN",
-   "stop": [
-    "w",
-    "limit",
-    0,
-    0.0
+   "scene": "stat",
+   "theme": "purple",
+   "lines": [
+    [
+     "THE UFC",
+     560,
+     120,
+     "#fff",
+     0.0
+    ],
+    [
+     "FORGOT",
+     720,
+     170,
+     "#ff4d4d",
+     0.2
+    ],
+    [
+     "ONE THING...",
+     880,
+     90,
+     "#ffd23a",
+     0.45
+    ]
    ],
-   "title": "UFC 5",
-   "sub": "TIME LIMIT"
+   "push": 0.15,
+   "tr": "whip"
   },
   {
    "at": [
@@ -145,29 +180,81 @@
     4,
     -0.1
    ],
-   "scene": "closeup",
-   "col": "#e0392f",
-   "side": 1,
+   "scene": "fight",
+   "kind": "punch",
+   "a": "#e0392f",
+   "b": "#f0ede4",
+   "hit": [
+    "w",
+    "down",
+    0,
+    0.0
+   ],
    "labels": [
     [
-     "KEN SHAMROCK",
-     480,
-     430,
-     60,
+     "SHAMROCK",
+     250,
+     300,
+     56,
      "#ffd23a",
      "#221c22",
-     0.15
+     0.1
+    ]
+   ],
+   "pop": "TAKEDOWN",
+   "popSize": 130,
+   "popY": 560,
+   "orbit": 80,
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "w",
+    "For",
+    0,
+    -0.1
+   ],
+   "scene": "timeline",
+   "theme": "gold",
+   "total": 2160,
+   "from": 0,
+   "to": 1800,
+   "land": [
+    "w",
+    "minutes",
+    1,
+    0.1
+   ],
+   "segs": [
+    [
+     0,
+     1800,
+     "#ffd23a"
     ],
     [
-     "ON TOP",
-     480,
-     310,
-     56,
-     "#fff",
-     "#221c22",
-     0.05
+     1800,
+     2160,
+     "#ff4d4d"
     ]
-   ]
+   ],
+   "marks": [
+    [
+     0,
+     "START"
+    ],
+    [
+     1800,
+     "30:00 LIMIT",
+     "#ffd23a"
+    ],
+    [
+     2160,
+     "+OVERTIME",
+     "#ff4d4d"
+    ]
+   ],
+   "title": "ON THE GROUND",
+   "tr": "cut"
   },
   {
    "at": [
@@ -175,19 +262,49 @@
     5,
     -0.1
    ],
-   "scene": "clock",
-   "value": 5,
-   "unit": " MIN",
-   "stop": [
+   "scene": "timeline",
+   "theme": "red",
+   "total": 2160,
+   "from": 1800,
+   "to": 2160,
+   "land": [
     "w",
     "minutes",
-    1,
-    0.0
+    2,
+    0.1
+   ],
+   "segs": [
+    [
+     0,
+     1800,
+     "#ffd23a"
+    ],
+    [
+     1800,
+     2160,
+     "#ff4d4d"
+    ]
+   ],
+   "marks": [
+    [
+     0,
+     "START"
+    ],
+    [
+     1800,
+     "30:00 LIMIT",
+     "#ffd23a"
+    ],
+    [
+     2160,
+     "+OVERTIME",
+     "#ff4d4d"
+    ]
    ],
    "title": "OVERTIME",
-   "sub": "+5 MINUTES",
-   "bg1": "#3a0f14",
-   "bg2": "#7a1f2a"
+   "col": "#ff4d4d",
+   "after": "STILL GOING",
+   "tr": "whip"
   },
   {
    "at": [
@@ -195,31 +312,41 @@
     6,
     -0.1
    ],
-   "scene": "list",
-   "theme": "purple",
-   "title": "UFC 5",
-   "rows": [
+   "scene": "fight",
+   "kind": "punch",
+   "a": "#e0392f",
+   "b": "#f0ede4",
+   "hit": [
+    "w",
+    "right",
+    0,
+    0.1
+   ],
+   "labels": [
     [
-     "NO FINISH",
-     [
-      "w",
-      "finish",
-      0,
-      0.0
-     ],
-     "#d8312b"
+     "SHAMROCK",
+     250,
+     300,
+     56,
+     "#ffd23a",
+     "#221c22",
+     0.1
     ],
     [
-     "NO JUDGES",
-     [
-      "w",
-      "judges",
-      0,
-      0.0
-     ],
-     "#d8312b"
+     "GRACIE",
+     800,
+     300,
+     56,
+     "#fff",
+     "#221c22",
+     0.2
     ]
-   ]
+   ],
+   "pop": "RIGHT HAND",
+   "popSize": 120,
+   "popY": 560,
+   "orbit": 50,
+   "tr": "whip"
   },
   {
    "at": [
@@ -228,66 +355,99 @@
     -0.1
    ],
    "scene": "stat",
-   "theme": "red",
+   "theme": "purple",
    "lines": [
     [
-     "DRAW",
-     720,
-     300,
+     "THE BELL",
+     560,
+     140,
      "#fff",
      0.0
+    ],
+    [
+     "THE THING",
+     720,
+     90,
+     "#fff",
+     0.6
+    ],
+    [
+     "THEY FORGOT?",
+     830,
+     100,
+     "#ffd23a",
+     0.8
     ]
    ],
-   "flash": 0.9
+   "tr": "cut"
   },
   {
    "at": [
-    "l",
-    8,
-    -0.1
+    "w",
+    "Judges",
+    0,
+    -0.05
+   ],
+   "scene": "stat",
+   "theme": "red",
+   "lines": [
+    [
+     "NO",
+     520,
+     300,
+     "#fff",
+     0.0
+    ],
+    [
+     "JUDGES",
+     780,
+     190,
+     "#ff4d4d",
+     0.1
+    ]
+   ],
+   "flash": 0.9,
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "w",
+    "draw",
+    0,
+    -0.2
    ],
    "scene": "stat",
    "theme": "gold",
    "lines": [
     [
-     "36 MIN",
+     "DRAW",
      560,
-     220,
+     280,
      "#fff",
      0.0
     ],
     [
-     "LONGEST UFC",
-     780,
-     100,
-     "#221c22",
-     0.25
+     "36 MINUTES",
+     790,
+     110,
+     "#ffd23a",
+     0.2
     ],
     [
-     "FIGHT EVER",
-     900,
-     100,
-     "#221c22",
-     0.35
+     "LONGEST IN UFC HISTORY",
+     920,
+     64,
+     "#fff",
+     0.6
     ]
    ],
    "icon": "trophy",
    "iconAt": [
     480,
-    1600,
-    1
-   ]
-  },
-  {
-   "at": [
-    "l",
-    9,
-    -1.05
+    1170,
+    0.8
    ],
-   "scene": "loop",
-   "tr": "cut",
-   "a": "#f2b52a",
-   "b": "#e0392f"
+   "tr": "whip"
   },
   {
    "at": [
@@ -295,8 +455,75 @@
     9,
     -0.1
    ],
+   "scene": "tape",
+   "a": "#f0ede4",
+   "b": "#e0392f",
+   "names": [
+    "GRACIE",
+    "SHAMROCK"
+   ],
+   "rows": [
+    [
+     "WHO WON?",
+     "?",
+     "?"
+    ]
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    10,
+    -0.1
+   ],
    "scene": "cta",
+   "q": [
+    "WHO REALLY WON?",
+    "GRACIE OR SHAMROCK"
+   ],
    "tr": "cut"
+  },
+  {
+   "scene": "hook",
+   "lines": [
+    [
+     "36 MIN",
+     "#ffd23a"
+    ],
+    [
+     "NO WINNER",
+     "#ff4d4d"
+    ]
+   ],
+   "sizes": [
+    230,
+    150
+   ],
+   "ys": [
+    340,
+    560
+   ],
+   "a": "#f0ede4",
+   "b": "#e0392f",
+   "stamp": {
+    "cue": [
+     "w",
+     "won",
+     0,
+     0.0
+    ],
+    "text": "DRAW",
+    "size": 220,
+    "col": "#d8312b"
+   },
+   "push": 0.12,
+   "at": [
+    "e",
+    -0.55
+   ],
+   "tr": "cut",
+   "loopEnd": true
   }
  ],
  "sfx": [
@@ -306,23 +533,76 @@
    1.0
   ],
   [
-   "ticks",
-   [
-    "l",
-    3,
-    0.0
-   ],
-   0.6
+   "rattle",
+   0.12,
+   0.7
   ],
   [
-   "bell",
+   "stamp",
    [
     "w",
-    "limit",
+    "won",
     0,
     0.0
    ],
-   0.6
+   0.9
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    1,
+    -0.25
+   ],
+   0.5
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    2,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    3,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "down",
+    0,
+    0.0
+   ],
+   0.75
+  ],
+  [
+   "ticks",
+   [
+    "w",
+    "For",
+    0,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "minutes",
+    1,
+    0.1
+   ],
+   0.7
   ],
   [
    "ticks",
@@ -331,33 +611,95 @@
     5,
     0.0
    ],
-   0.6
+   0.5
   ],
   [
    "bell",
    [
     "w",
+    "Overtime",
+    0,
+    0.0
+   ],
+   0.45
+  ],
+  [
+   "stamp",
+   [
+    "w",
     "minutes",
-    1,
+    2,
+    0.1
+   ],
+   0.7
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "right",
+    0,
+    0.1
+   ],
+   0.85
+  ],
+  [
+   "bell",
+   [
+    "w",
+    "bell",
+    0,
     0.0
    ],
    0.6
   ],
   [
-   "stamp",
+   "swell",
    [
-    "l",
-    7,
-    -0.05
+    "w",
+    "Judges",
+    0,
+    -1.6
+   ],
+   0.5
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "Judges",
+    0,
+    0.0
    ],
    0.9
   ],
   [
+   "crash",
+   [
+    "w",
+    "Judges",
+    0,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "draw",
+    0,
+    0.0
+   ],
+   0.8
+  ],
+  [
    "roar",
    [
-    "l",
-    8,
-    -0.1
+    "w",
+    "longest",
+    0,
+    0.0
    ],
    0.5
   ],
@@ -366,44 +708,24 @@
    [
     "l",
     9,
-    -1.15
+    -0.2
    ],
-   0.6
+   0.45
   ],
   [
-   "whoosh2",
+   "whoosh",
    [
     "l",
-    9,
-    -1.0
+    10,
+    -0.2
    ],
-   0.4
+   0.5
   ],
   [
    "chime",
    [
     "w",
     "like",
-    -1,
-    0.0
-   ],
-   0.35
-  ],
-  [
-   "chime",
-   [
-    "w",
-    "comment",
-    -1,
-    0.0
-   ],
-   0.35
-  ],
-  [
-   "chime",
-   [
-    "w",
-    "share",
     -1,
     0.0
    ],
@@ -423,11 +745,39 @@
    "chime",
    [
     "w",
+    "share",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "comment",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
     "tomorrow",
     -1,
     0.0
    ],
    0.4
+  ],
+  [
+   "door_slam",
+   [
+    "e",
+    -0.45
+   ],
+   0.6
   ]
  ]
 }
