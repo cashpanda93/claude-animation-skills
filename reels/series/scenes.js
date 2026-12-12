@@ -370,6 +370,32 @@ const SCENE = {
     if (p.pop) { const k = pk(lt, .1, .25); if (k > 0) { ctx.save(); ctx.translate(CX, p.popY || 520); ctx.scale(k, k); ctx.rotate(-.05); text(ctx, p.pop, 0, 0, p.popSize || 130, '#ffd23a', '#000', 24, 'Poppins', 700); ctx.restore(); } }
     if (p.lines) { const ys = p.ys || [330, 520]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 150, c || '#fff', '#000', 26, 'Poppins', 700)); }
   },
+  // NEW v2.7: booking-room height chart. two fighters drawn to true scale against ruler lines, a scan line
+  // measures each head, height + age tags pop with a camera flash (poster: everything already measured)
+  lineup(ctx, lt, t, p, S) {
+    if (p.poster) lt = 9;
+    scr(ctx); const g0 = ctx.createLinearGradient(0, 0, 0, H); g0.addColorStop(0, '#0c0709'); g0.addColorStop(.6, '#1d0c10'); g0.addColorStop(1, '#2c0f12'); ctx.fillStyle = g0; ctx.fillRect(0, 0, W, H);
+    const PPI = p.ppi || 11, FY = p.fy || 1480, Y = inch => FY - inch * PPI;
+    const cone = ctx.createRadialGradient(CX, 300, 20, CX, 700, 900); cone.addColorStop(0, 'rgba(255,235,200,.22)'); cone.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = cone; ctx.fillRect(0, 0, W, H);
+    for (let i = 48; i <= 90; i += 2) { const y = Y(i), major = i % 6 === 0; line(ctx, 0, y, W, y, major ? 4 : 2, major ? 'rgba(255,210,58,.38)' : 'rgba(255,255,255,.12)');
+      if (major) text(ctx, Math.floor(i / 12) + "'" + (i % 12) + '"', 62, y - 20, 38, 'rgba(255,210,58,.75)', '#000', 6, 'Poppins', 700); }
+    ctx.fillStyle = 'rgba(0,0,0,.55)'; ctx.fillRect(0, FY, W, H - FY);
+    const F = p.fighters || [{ col: '#e0392f', h: 74, x: 270, tag: "6'2\"", age: 'AGE 43' }, { col: '#2f63c9', h: 80, x: 690, tag: "6'8\"", age: 'AGE 30' }];
+    const scan = kf(lt, [[.35, 0], [1.25, 1]]), scanY = lerp(FY, Y(F.reduce((m, f) => Math.max(m, f.h), 0)) - 20, scan);
+    F.forEach((f, i) => { const s = f.h * PPI / .955, inK = easeOut(clamp(lt / .4)), x = lerp(i ? W + 300 : -300, f.x, inK);
+      drawStick(ctx, mkF(f.col, { x, y: FY, s, flip: i ? -1 : 1, shadow: false, legs: { L: [.05, -.02], R: [.05, -.02] }, arms: { L: [.15, -.05], R: [.15, -.05] },
+        face: { eyes: i ? 'normal' : 'squint', mouth: i ? 'flat' : 'teeth', browAng: i ? 0 : .45, look: [i ? -1 : 1, 0] } })); });
+    if (scan > 0 && scan < 1) { line(ctx, 0, scanY, W, scanY, 8, '#ff4d4d'); ctx.save(); ctx.globalAlpha = .25; ctx.fillStyle = '#ff4d4d'; ctx.fillRect(0, scanY, W, 40); ctx.restore(); }
+    let fl = 0;
+    F.forEach((f, i) => { const top = Y(f.h), hitT = .35 + .9 * (FY - top) / (FY - Y(Math.max(...F.map(q => q.h))) + 20), k = pk(lt, hitT, .25);
+      if (lt > hitT) { line(ctx, f.x - 230, top, f.x + 230, top, 7, '#ffd23a'); if (lt < hitT + .12) fl = .35; }
+      if (k > 0) { ctx.save(); ctx.translate(f.x, top - 62); ctx.scale(k, k); banner(ctx, f.tag, 0, 0, 58, 1, i ? '#fff' : '#ffd23a', '#221c22'); ctx.restore(); }
+      const ka = pk(lt, (p.ageAt || 1.45) + i * .25, .28); if (ka > 0 && f.age) { ctx.save(); ctx.translate(f.x, FY - f.h * PPI * .42); ctx.scale(ka, ka); ctx.rotate(i ? .05 : -.05); banner(ctx, f.age, 0, 0, 62, 1, i ? '#fff' : '#ff4d4d', '#221c22'); ctx.restore(); } });
+    if (p.after) { const k = pk(lt, p.afterAt || 2.0, .3); if (k > 0) { ctx.save(); ctx.translate(CX, p.afterY || 300); ctx.scale(k, k); ctx.rotate(-.04); text(ctx, p.after, 0, 0, p.afterSize || 110, p.afterCol || '#ffd23a', '#000', 22, 'Poppins', 700); ctx.restore(); } }
+    if (p.title) banner(ctx, p.title, CX, 200, 56, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.lines) { const ys = p.ys || [220, 370]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
+    if (!p.poster) flash(ctx, fl);
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
