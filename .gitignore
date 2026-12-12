@@ -17,3 +17,6 @@ reels/*/audio/line_*.words.json
 reels/*/audio/vo_kokoro.wav
 # hyperframes render scratch folders
 reels/*/work-*/
+# rendered reel outputs (rebuild with build.py + ffmpeg mux)
+reels/*/*.mp4
+reels/*/*.sheet.jpg
