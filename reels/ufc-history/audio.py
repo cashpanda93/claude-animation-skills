@@ -86,7 +86,6 @@ def wt(w, n=0):
     k = [x for x in W if ''.join(c for c in x['w'].lower() if c.isalnum()) == ''.join(c for c in w.lower() if c.isalnum())]
     return k[min(n, len(k) - 1)]['s']
 def LS(i): return next(x['s'] for x in W if x['line'] == i)
-BND = [0] + [LS(i) - .1 for i in range(1, 8)] + [wt('biggest') - .14]
 def crowd(dur, bright=.5):
     n = int(dur * SR); t = T(n); x = bp(rng.standard_normal(n), 300, 2200) * (.6 + .4 * np.sin(2 * np.pi * .7 * t + 1)); return x * bright * np.minimum(1, t / .4) * np.minimum(1, (dur - t) / .5)
 def roar(dur=2.2):
@@ -103,103 +102,49 @@ def clunk(): return thud(120, .25, .8) + clang(260, .6) * .25
 def cash_reg():
     out = np.zeros(int(1.0 * SR)); place(out, tick() * 1.2, 0); place(out, chime(2093, .9), .06); place(out, chime(2637, .9), .13); place(out, bp(rng.standard_normal(int(.25 * SR)), 2500, 9000) * np.exp(-T(int(.25 * SR)) * 14) * .5, 0); return out
 def swish(dur=.25): return whoosh(dur, True) * .7
-sfx = np.zeros(N)
-# whips between shots
-for b in BND[1:]: place(sfx, whoosh(.36), b - .22, .38)
-# --- A: arena, eight fighters, no rules
-place(sfx, crowd(BND[1], .22), 0, .5)
-for i in range(8): place(sfx, thud(95 + (i % 3) * 12, .1, .3), wt('eight') - .35 + i * .2 + .55, .5)
-nr = wt('no'); place(sfx, thud(50, .45, .9), nr + .12, .8); place(sfx, clang(300, .6), nr + .12, .35); place(sfx, whoosh(.3), nr - .05, .35)
-for i in range(14): place(sfx, thud(130 + (i % 4) * 25, .08, .3), nr + .5 + i * .06, .55)
-place(sfx, sparkle_sfx(), nr + .7, .25)
-# --- B: Royce
-b0 = BND[1]; sl = wt('beat') - .02
-place(sfx, crowd(BND[2] - b0, .22), b0, .6)
-place(sfx, whoosh(.3), b0 + 1.1, .45); place(sfx, swish(.2), b0 + 1.3, .35); place(sfx, whoosh(.5), b0 + 1.75, .4)
-place(sfx, thud(48, .6, 1.0), sl, 1.0); place(sfx, clang(220, .8), sl, .3); place(sfx, hp(rng.standard_normal(int(.3 * SR)), 600) * np.exp(-T(int(.3 * SR)) * 14) * .5, sl)
-for d in (.5, .9, 1.3): place(sfx, tick() * 1.4, sl + d, .6)
-place(sfx, chime(1568, .8), sl + .4, .2)
-# --- C: politicians
-c0 = BND[2]; ck = wt('cockfighting') - .05; bn = wt('banned') - .04
-place(sfx, boing(260, .45), wt('human'), .35)
-for i in range(4): place(sfx, thud(150, .12, .45), ck + .15 + i * .42, .7)
-place(sfx, hp(rng.standard_normal(int(.5 * SR)), 1200) * np.exp(-T(int(.5 * SR)) * 7) * .4, bn + .02, .6)
-place(sfx, thud(46, .6, 1.0), bn + .17, 1.0); place(sfx, clang(190, .6), bn + .17, .35)
-# --- D: the sale
-d0 = BND[3]; two = wt('two', 1); bo = wt('bought')
-place(sfx, pop(520), d0 + .1, .4)
-for tt in (wt('Dana'), wt('Fertitta'), wt('Fertitta') + .25): place(sfx, pop(640), tt - .15, .4)
-place(sfx, whoosh(.5, False), bo - .1, .3); place(sfx, thud(70, .2, .5), bo + .5, .5); place(sfx, chime(1760, .6), bo + .85, .25)
-place(sfx, cash_reg(), two + .3, .7)
-for i in range(9): place(sfx, bp(rng.standard_normal(int(.08 * SR)), 2500, 8000) * np.exp(-T(int(.08 * SR)) * 40) * .4, two + i * .05, .5)
-# --- E: rules
-e0 = BND[4]
-for tt, ff in ((wt('weight') - .08, 600), (wt('gloves') - .08, 720), (wt('rules', 1) - .08, 880)): place(sfx, whoosh(.25), tt - .05, .35); place(sfx, pop(ff), tt + .25, .5); place(sfx, thud(70, .2, .6), tt + .27, .5)
-ru = wt('rules', 1)
-for i in range(3): place(sfx, chime(1046 * 2 ** (i / 4), .5), ru + .2 + i * .12, .35)
-# --- F: reality show
-f0 = BND[5]; st = wt('stars') - .05
-place(sfx, crowd(BND[6] - f0, .3), f0, .6)
-R2 = np.random.default_rng(7)
-for i in range(16): place(sfx, tick() * 1.3, f0 + .4 + R2.random() * 1.7, .4)
-place(sfx, sparkle_sfx(), st, .5); place(sfx, riser(.9), f0 + .1, .3)
-# --- G: four billion
-g0 = BND[6]; sold = wt('sold'); four = wt('four'); bil = wt('billion')
-place(sfx, pop(700), g0 + .1, .4)
-cnt0 = four - .05
-for i in range(int((bil + .7 - cnt0) / .045)): place(sfx, tick(), cnt0 + i * .045, .3 + .2 * i / 24)
-for i in range(15): place(sfx, thud(110 + i * 4, .08, .4), sold - .05 + i * (bil - sold + .75) / 15, .35)
-place(sfx, cash_reg(), bil + .7, .8); place(sfx, sparkle_sfx(), bil + .2, .45)
-for i in range(7): place(sfx, chime(1400 + 120 * i, .4), bil + .3 + i * .07, .2)
-# --- H: the biggest
-h0 = BND[7]; bec = wt('became') - .05
-place(sfx, crowd(.0 + bec - h0 + .5, .1), h0, .4); place(sfx, riser(bec - h0 + .1), h0 + .0, .5)
-place(sfx, roar(2.8), bec, .8); place(sfx, crash(1.8), bec, .8); place(sfx, thud(46, .5, 1.0), bec, .9)
-bg = BND[8]
-for i in range(8): place(sfx, pop(500 + i * 70), bg + .1 + i * .1 + .1, .35)
-place(sfx, sparkle_sfx(), bg + .9, .45); place(sfx, chime(1568, 1.2), bg + 1.0, .35); place(sfx, roar(1.6), bg + .1, .45)
 
-# ---------------- music: driving groove, E minor, 112 BPM ----------------
-BPM = 112; BT = 60 / BPM
+END = W[-1]['e'] + .6
+BND = [0, LS(1) - .1, wt('bigger') - .1, LS(2) - .1, wt('human') - .1, LS(3) - .1, LS(4) - .1, wt('bought') - .1, LS(5) - .1, LS(6) - .1, wt('ultimate') - .15, wt('made') - .1, LS(7) - .1, wt('sold') - .1, LS(8) - .1, wt('became') - .1, END - .95, END]
+def stamp_hit():
+    return thud(46, .6, 1.0) + clang(190, .6)[:int(.6*SR)] * .35 + hp(rng.standard_normal(int(.6 * SR)), 1500) * np.exp(-T(int(.6 * SR)) * 9) * .3
+def door_slam():
+    n = int(.9 * SR); t = T(n); x = thud(60, .9, 1.0)[:n] + clang(150, .9)[:n] * .5 + hp(rng.standard_normal(n), 800) * np.exp(-t * 18) * .5
+    return x
+sfx = np.zeros(N)
+# ONLY the big beats (voice carries everything else)
+place(sfx, door_slam(), BND[0] + .18, 1.0)                        # cage door slam (hook)
+place(sfx, stamp_hit(), wt('banned') + .12, .9)                   # BANNED stamp (hook)
+place(sfx, stamp_hit(), wt('banned', 1) + .14, .85)               # BANNED stamp (states)
+place(sfx, cash_reg(), wt('two', 1) + .05, .8)                    # $2 million
+place(sfx, roar(2.4), wt('stars') - .05, .75); place(sfx, crash(1.4), wt('stars') - .05, .45)   # crowd cheer, reality show
+cnt_end = BND[13] + (BND[14] - BND[13]) - .6
+for i in range(10): place(sfx, chime(1400 + 110 * i, .5), cnt_end + i * .05, .16)             # coins as the counter lands on $4B
+place(sfx, cash_reg(), cnt_end, .6)
+place(sfx, whoosh(.55), BND[16] - .1, .6); place(sfx, whoosh(.5, False), BND[16] + .05, .4)    # final whoosh into the door opening
+
+# ---------------- music: quiet suspense bed, resolves at the end ----------------
+BT = .6
 def midi(m): return 440 * 2 ** ((m - 69) / 12)
-def sawnote(m, dur, g=1.0, cut=900, det=.006):
-    n = int(dur * SR); t = T(n); f = midi(m); x = np.zeros(n)
-    for d in (-det, 0, det): ph = (np.cumsum(np.full(n, f * (1 + d))) / SR) % 1; x += 2 * ph - 1
-    x = lp(x / 3, cut) * np.minimum(1, t / .01) * np.exp(-t * 4) * np.minimum(1, (dur - t) / .02); return x * g
-def stab(ms, dur=.22, g=1.0): return sum(sawnote(m, dur, 1.0, 2200) for m in ms) / len(ms) * g
 music = np.zeros(N)
-RIFF = [40, 40, 43, 40, 45, 40, 43, 47]   # bass eighths over a bar of 4/4
-CH = [(52, 59, 64), (52, 59, 64), (55, 62, 67), (57, 64, 69)]
-def groove(t0, t1, kick_on=True, snare_on=True, hats=True, bass=True, stabs=True, lead=False, g=1.0):
-    t = t0; bar = 0
-    while t < t1 - .02:
-        for b in range(8):
-            tt = t + b * BT / 2
-            if tt >= t1: break
-            if kick_on and b in (0, 3, 4): place(music, kick(.9), tt, g)
-            if snare_on and b in (2, 6): place(music, snare(.7), tt, g)
-            if hats: place(music, hat(.6 if b % 2 else .9), tt, g)
-            if bass: place(music, sawnote(RIFF[b] if bar % 2 == 0 else RIFF[b] + (2 if b > 5 else 0), BT / 2 * .9, .5, 420), tt, g)
-        if stabs:
-            ch = CH[bar % 4]; place(music, stab(ch, .2, .5), t + BT * 1.5, g); place(music, stab(ch, .2, .5), t + BT * 3, g)
-        if lead:
-            for b, m in ((0, 76), (1.5, 79), (2, 76), (3, 74)): place(music, sawnote(m + 0, BT * .45, .22, 3000), t + b * BT, g)
-        t += 4 * BT; bar += 1
-# A: tension, toms + low drone, riser to Royce
-n = int((BND[1]) * SR); tt = T(n); place(music, (np.sin(2 * np.pi * 41.2 * tt) + .4 * np.sin(2 * np.pi * 82.4 * tt)) * .25 * np.minimum(1, tt / .8), 0, 1)
-t = .3
-while t < BND[1] - .3: place(music, thud(70, .3, .8), t, .8); t += BT
-for k in range(3): place(music, thud(60, .5, 1.0), BND[1] - .3 + 0, .0)
-# B-C: groove in
-groove(BND[1], BND[3], True, True, True, True, False, False, .85)
-# D: lighter, bouncy
-groove(BND[3], BND[4], True, False, True, True, True, False, .65)
-# E-G: full
-groove(BND[4], BND[7], True, True, True, True, True, True, .9)
-# H: finale big
-groove(BND[7], BND[9] if False else N / SR - .8, True, True, True, True, True, True, 1.0)
-place(music, crash(2.0), BND[1], .5); place(music, crash(1.5), BND[4], .4); place(music, crash(2.2), BND[7] + (wt('became') - BND[7]) - .05, .8)
-music = lp(music, 7000)
+def pad(ms, t0, dur, g=1.0, cut=900):
+    n = int(dur * SR); t = T(n); x = np.zeros(n)
+    for m in ms:
+        for d in (-.004, 0, .004):
+            ph = np.cumsum(midi(m) * (1 + d) * (1 + .003 * np.sin(2 * np.pi * 4.5 * t))) / SR; x += 2 * (ph % 1) - 1
+    x = lp(x / (len(ms) * 3), cut) * np.minimum(1, t / .8) * np.minimum(1, (dur - t) / .8); place(music, x, t0, g)
+def trem(m, t0, dur, g=1.0):
+    n = int(dur * SR); t = T(n); x = np.sin(2 * np.pi * midi(m) * t) * (.55 + .45 * np.sin(2 * np.pi * 7 * t)) * np.minimum(1, t / 1.0) * np.minimum(1, (dur - t) / .6); place(music, x * .5, t0, g)
+tot = N / SR
+pad((38, 45), 0, tot - 1.0, .55, 500)                       # low D drone (D2 + A2)
+pad((50, 53, 57), 0, BND[13], .3, 900)                      # D minor pad, tense
+t = .0
+while t < BND[13]: place(music, thud(52, .35, .55), t, 1); place(music, thud(52, .3, .35), t + BT * .5, 1); t += BT * 2   # slow heartbeat
+for k, m in enumerate((74, 77, 81)): trem(m, 2.0 + k * 4.5, 4.5, .35 + k * .08)    # high tremolo strings creep in
+for i in range(int((BND[13] - BND[8]) / (BT / 2))): place(music, hat(.35), BND[8] + i * BT / 2, 1)   # light ticking pulse from the $2M beat on
+# resolve to D major as the counter lands, then ring out
+pad((50, 54, 57), cnt_end, tot - cnt_end - .2, .5, 1600); pad((62, 66, 69, 74), cnt_end, tot - cnt_end - .2, .3, 2400)
+place(music, crash(2.0), cnt_end, .35)
+music = lp(music, 5000)
 
 # ---------------- VO + mix ----------------
 vo, vsr = sf.read('audio/vo.wav')
@@ -213,8 +158,8 @@ vo = vo / np.max(np.abs(vo)) * .9
 VO = np.zeros(N); VO[:min(N, len(vo))] = vo[:N]
 # duck music under VO
 venv = lp(np.abs(VO), 6); vtrack = np.clip(venv / .05, 0, 1)
-duck = 1 - .55 * vtrack
-mixL = VO * 1.0 + music * .24 * duck + sfx * .7
+duck = 1 - .65 * vtrack
+mixL = VO * 1.0 + music * .17 * duck + sfx * .7
 mixR = mixL.copy()
 out = np.stack([mixL, mixR], 1)
 fade = np.ones(N); fl = int(.5 * SR); fade[-fl:] = np.linspace(1, 0, fl); out *= fade[:, None]

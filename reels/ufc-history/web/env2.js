@@ -205,3 +205,11 @@ function banner(ctx, str, x, y, size, k = 1, col = '#ffd23a', tc = '#221c22') {
   if (k <= 0) return; ctx.save(); ctx.translate(x, y); const sc = backOut(Math.min(1, k)); ctx.scale(sc, sc); ctx.font = `700 ${size}px Poppins`; const w = ctx.measureText(str).width + size * 1.1;
   rrect(ctx, -w / 2, -size * .8, w, size * 1.6, size * .22); fillStroke(ctx, col, size * .1); text(ctx, str, 0, size * .04, size, tc, tc, 0, 'Poppins', 700); ctx.restore();
 }
+// cage door: hinged at the left edge, k = how far it has swung shut (1 = closed)
+function drawCageDoor(ctx, x, y, w, h, k) {
+  ctx.save(); ctx.translate(x, y); const pw = Math.max(10, w * k);
+  const q = [[0, 0], [pw, 0], [pw, h], [0, h]];
+  path(ctx, q); ctx.fillStyle = 'rgba(15,12,35,.5)'; ctx.fill(); lattice(ctx, q, 30, 'rgba(225,235,250,.9)', 3.5); path(ctx, q); fillStroke(ctx, null, 16, '#2a2733');
+  line(ctx, 0, 0, pw, 0, 28, '#d8312b'); line(ctx, 0, 0, pw, 0, 8, '#ff7a6e'); line(ctx, 0, -30, 0, h + 30, 24, '#2a2733'); ctx.restore();
+}
+function officeBG(ctx, a = '#ffe9a8', b = '#f2d98a', floorY = 1500) { ctx.fillStyle = a; ctx.fillRect(-300, -300, 1700, 2500); ctx.fillStyle = b; ctx.fillRect(-300, floorY, 1700, 900); line(ctx, -300, floorY, 1400, floorY, 8); }

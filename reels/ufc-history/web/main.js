@@ -13,26 +13,45 @@ const TOTAL_FRAMES = Math.round(DUR * FPS);
 const grains = [];
 for (let k = 0; k < 4; k++) { const g = document.createElement('canvas'); g.width = g.height = 256; const gc = g.getContext('2d'); const id = gc.createImageData(256, 256); const R = rng(k + 11); for (let i = 0; i < id.data.length; i += 4) { const v = 128 + (R() - .5) * 120; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 255; } gc.putImageData(id, 0, 0); grains.push(g); }
 
-// captions: 1-3 word chunks
+// captions: 2-4 word chunks, key word highlighted
+const KEYS = { banned: '#ff4d4d', ban: '#ff4d4d', forever: '#ff4d4d', cockfighting: '#ff4d4d', royce: '#ffd23a', gracie: '#ffd23a', jiujitsu: '#ffd23a', mccain: '#ffd23a', fertitta: '#ffd23a', million: '#ffd23a', billion: '#ffd23a', stars: '#ffd23a', rules: '#ffd23a', fighter: '#ffd23a', global: '#ffd23a', wanted: '#ffd23a', '1993': '#ffd23a', '2001': '#ffd23a', '2005': '#ffd23a', '2016': '#ffd23a' };
+const keyOf = w => KEYS[w.toLowerCase().replace(/[^a-z0-9]/g, '')];
 const CHUNKS = (() => {
   const ch = []; let cur = null;
   WORDS.forEach((w, i) => {
     const prev = WORDS[i - 1];
-    const brk = !cur || cur.words.length >= 2 || (cur.text + ' ' + w.w).length > 13 || /[.,?!]$/.test(prev ? prev.w : '') || (prev && prev.line !== w.line);
-    if (brk) { cur = { words: [w], text: w.w, s: w.s, e: w.e }; ch.push(cur); } else { cur.words.push(w); cur.text += ' ' + w.w; cur.e = w.e; }
+    const sentEnd = prev && /[.?!]$/.test(prev.w);
+    const full = cur && (cur.words.length >= 4 || (cur.words.length >= 2 && (cur.text + ' ' + w.w).length > 17) || (cur.words.length >= 3 && /[,]$/.test(prev.w)));
+    if (!cur || sentEnd || full) { cur = { words: [w], text: w.w, s: w.s, e: w.e }; ch.push(cur); } else { cur.words.push(w); cur.text += ' ' + w.w; cur.e = w.e; }
   });
+  // no single-word chunks: merge a lone word into the neighbour that fits
+  for (let i = 0; i < ch.length; i++) {
+    const c = ch[i]; if (c.words.length > 1) continue;
+    const p = ch[i - 1], n = ch[i + 1];
+    if (p && p.words.length < 4 && p.e >= c.s - .01) { p.words.push(...c.words); p.text += ' ' + c.text; p.e = c.e; ch.splice(i, 1); i--; }
+    else if (n && n.words.length < 4) { n.words.unshift(...c.words); n.text = c.text + ' ' + n.text; n.s = c.s; ch.splice(i, 1); i--; }
+  }
   ch.forEach((c, i) => { const n = ch[i + 1]; c.e = n && n.s - c.e < .5 ? n.s : c.e + .25; });
   return ch;
 })();
-// caption style: all lowercase, no punctuation (hyphens become spaces; letters, digits and % stay)
-const capText = s => s.toLowerCase().replace(/[-\u2013\u2014]/g, ' ').replace(/[^\p{L}\p{N}% ]/gu, '').replace(/\s+/g, ' ').trim();
+const capText = s => s.toLowerCase().replace(/[-–—]/g, ' ').replace(/[^\p{L}\p{N}% ]/gu, '').replace(/\s+/g, ' ').trim();
+const CAP_X = 470, CAP_Y = 1300, CAP_MAXW = 800;   // clear of the right button column and the bottom 20%
 function drawCaption(ctx, t) {
   const c = CHUNKS.find(c => t >= c.s && t < c.e); if (!c) return;
-  const k = clamp((t - c.s) / .1); const sc = .82 + .18 * backOut(k);
-  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.translate(540, 1345); ctx.scale(sc, sc);
-  ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 5;
-  text(ctx, capText(c.text), 0, 0, 70, '#fff', '#111', 13, 'Poppins', 700);
-  ctx.shadowColor = 'transparent'; text(ctx, capText(c.text), 0, 0, 70, '#fff', '#111', 0, 'Poppins', 700);
+  const k = clamp((t - c.s) / .1); const sc0 = .86 + .14 * backOut(k);
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  let size = 72; const measure = () => { ctx.font = `700 ${size}px Poppins`; return c.words.map(w => ctx.measureText(capText(w.w)).width); };
+  let ws = measure(); const sp = () => size * .28;
+  let total = ws.reduce((a, b) => a + b, 0) + sp() * (ws.length - 1);
+  while (total > CAP_MAXW / sc0 && size > 40) { size -= 3; ws = measure(); total = ws.reduce((a, b) => a + b, 0) + sp() * (ws.length - 1); }
+  ctx.translate(CAP_X, CAP_Y); ctx.scale(sc0, sc0);
+  ctx.shadowColor = 'rgba(0,0,0,.5)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 5;
+  let x = -total / 2;
+  c.words.forEach((w, i) => { const str = capText(w.w), hi = keyOf(w.w) && t >= w.s - .02;
+    ctx.font = `700 ${size}px Poppins`; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+    ctx.lineWidth = size * .2; ctx.strokeStyle = '#000'; ctx.strokeText(str, x, 0);
+    ctx.shadowColor = 'transparent'; ctx.fillStyle = hi ? keyOf(w.w) : '#fff'; ctx.fillText(str, x, 0); ctx.shadowColor = 'rgba(0,0,0,.5)';
+    x += ws[i] + sp(); });
   ctx.restore();
 }
 function renderShot(ctx, i, t) {
