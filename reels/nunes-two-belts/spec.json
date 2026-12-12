@@ -368,7 +368,7 @@
     "W",
     "W"
    ],
-   "y": 640,
+   "y": 700,
    "title": "CYBORG SINCE 2005",
    "lines": [
     [
@@ -390,7 +390,9 @@
    ],
    "orbit": 15,
    "at": 0,
-   "tr": "punch"
+   "tr": "punch",
+   "cols": 7,
+   "ts": 0.8
   },
   {
    "at": [
@@ -536,7 +538,7 @@
     "W",
     "W"
    ],
-   "y": 440,
+   "y": 520,
    "fill": [
     "w",
     "2005",
@@ -544,7 +546,9 @@
     -0.2
    ],
    "title": "UNBEATEN SINCE 2005",
-   "tr": "whip"
+   "tr": "whip",
+   "cols": 7,
+   "ts": 0.8
   },
   {
    "at": [
@@ -622,7 +626,7 @@
     "W",
     "W"
    ],
-   "y": 440,
+   "y": 520,
    "smash": [
     "l",
     7,
@@ -631,7 +635,9 @@
    "title": "13 YEARS UNBEATEN",
    "after": "51 SECONDS",
    "afterY": 1000,
-   "tr": "whip"
+   "tr": "whip",
+   "cols": 7,
+   "ts": 0.8
   },
   {
    "at": [
@@ -758,7 +764,7 @@
     "W",
     "W"
    ],
-   "y": 640,
+   "y": 700,
    "title": "CYBORG SINCE 2005",
    "lines": [
     [
@@ -784,7 +790,9 @@
     -0.55
    ],
    "tr": "cut",
-   "loopEnd": true
+   "loopEnd": true,
+   "cols": 7,
+   "ts": 0.8
   }
  ]
 }

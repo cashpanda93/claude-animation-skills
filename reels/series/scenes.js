@@ -575,7 +575,7 @@ const SCENE = {
   // runs through it and every tile drops with gravity and spin (poster: full wall with the crack already in it)
   wall(ctx, lt, t, p, S) {
     scr(ctx); bgTheme(ctx, p.theme || 'red', t, 860);
-    const tiles = p.tiles || [], cols = p.cols || 5, tw = 150, th = 120, gx = 18, gy = 18, rows = Math.ceil(tiles.length / cols);
+    const tiles = p.tiles || [], cols = p.cols || 5, TS = p.ts || 1, tw = 150 * TS, th = 120 * TS, gx = 18 * TS, gy = 18 * TS, rows = Math.ceil(tiles.length / cols);
     const x0 = CX - (cols * tw + (cols - 1) * gx) / 2, y0 = p.y || 600, fe = p.fill ? CUE(p.fill) - S.start : -1, sm = p.smash ? CUE(p.smash) - S.start : 1e9;
     const R = rng(21), drops = tiles.map(() => [R() * .35, (R() - .5) * 500, (R() - .5) * 8]);
     tiles.forEach((lab, i) => { const c = i % cols, r = Math.floor(i / cols), x = x0 + c * (tw + gx), y = y0 + r * (th + gy);
@@ -583,7 +583,7 @@ const SCENE = {
       const q = lt - sm - drops[i][0]; if (q > 0 && !p.poster) { dx = drops[i][1] * q; dy = 2400 * q * q - 200 * q; rot = drops[i][2] * q; }
       ctx.save(); ctx.translate(x + tw / 2 + dx, y + th / 2 + dy); ctx.rotate(rot);
       rrect(ctx, -tw / 2, -th / 2, tw, th, 16); fillStroke(ctx, on ? (lab === 'W' ? '#ffd23a' : '#9a8f9e') : '#2a2024', 8, '#0b0607');
-      if (on) text(ctx, lab, 0, 6, lab.length > 1 ? 52 : 74, '#1a1216', '#1a1216', 0, 'Poppins', 700); ctx.restore(); });
+      if (on) text(ctx, lab, 0, 6 * TS, (lab.length > 1 ? 52 : 74) * TS, '#1a1216', '#1a1216', 0, 'Poppins', 700); ctx.restore(); });
     if (p.poster || (lt > sm - .05 && lt < sm + .35)) { const k = p.poster ? 1 : clamp((lt - sm + .05) / .12), H2 = rows * (th + gy), Rc = rng(3);
       ctx.save(); ctx.globalAlpha = p.poster ? 1 : 1 - clamp((lt - sm - .15) / .2); ctx.beginPath(); let cx = CX + 40, cy = y0 - 30; ctx.moveTo(cx, cy);
       for (let i = 0; i < 9; i++) { cx += (Rc() - .5) * 160; cy += (H2 + 60) / 9; if (i / 9 > k) break; ctx.lineTo(cx, cy); }
