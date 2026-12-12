@@ -1,15 +1,401 @@
 {
- "keys": {"sand":"y","mine":"y","ngannou":"y","cameroon":"y","homeless":"r","morocco":"y","spain":"y","paris":"y","miocic":"y","champion":"y","knocked":"r","nothing":"r"},
- "pulse": ["l",3,-0.1], "resolve": ["l",7,-0.1], "root": 36,
- "shots": [
-  {"at":0,"scene":"hook","tr":"cut","lines":[["SAND MINE","#ffd23a"],["TO","#fff"],["CHAMPION","#ff4d4d"]],"sizes":[170,110,170],"ys":[330,490,650],"a":"#27a9a3","b":"#e0392f"},
-  {"at":["l",1,-0.1],"scene":"closeup","col":"#27a9a3","side":1,"labels":[["FRANCIS NGANNOU",480,430,56,"#ffd23a","#221c22",0.15],["CAMEROON",480,310,52,"#fff","#221c22",0.05]]},
-  {"at":["l",2,-0.1],"scene":"stat","theme":"orange","lines":[["LEFT FOR",560,130,"#fff",0.0],["EUROPE",740,190,"#ffd23a",0.2]],"icon":"globe","iconAt":[480,1500,0.8]},
-  {"at":["l",3,-0.1],"scene":"list","theme":"blue","title":"THE ROAD","rows":[["MOROCCO",["w","morocco",0,0.0],"#221c22"],["SPAIN",["w","spain",0,0.0],"#221c22"],["PARIS",["w","paris",0,0.0],"#221c22"]]},
-  {"at":["l",5,-0.1],"scene":"closeup","col":"#27a9a3","side":-1,"pose":"point","labels":[["PARIS",480,430,64,"#ffd23a","#221c22",0.15],["STARTS TRAINING",480,310,50,"#fff","#221c22",0.05]]},
-  {"at":["l",6,-0.1],"scene":"fight","kind":"punch","a":"#27a9a3","b":"#e0392f","hit":["w","knocked",0,0.15],"labels":[["NGANNOU",250,300,56,"#ffd23a","#221c22",0.1],["MIOCIC",800,300,56,"#fff","#221c22",0.2]],"pop":"KO","popSize":180,"popY":560},
-  {"at":["l",7,-0.1],"scene":"crowd","col":"#27a9a3","labels":[["HEAVYWEIGHT CHAMPION",480,300,52,"#ffd23a","#221c22",0.2],["UFC 260 · 2021",480,410,48,"#fff","#221c22",0.35]]},
-  {"at":["e",-0.95],"scene":"loop","tr":"cut","a":"#27a9a3","b":"#e0392f"}
+ "keys": {
+  "sand": "y",
+  "mine": "y",
+  "ngannou": "y",
+  "cameroon": "y",
+  "homeless": "r",
+  "morocco": "y",
+  "spain": "y",
+  "paris": "y",
+  "miocic": "y",
+  "champion": "y",
+  "knocked": "r",
+  "nothing": "r",
+  "like": "y",
+  "comment": "y",
+  "share": "y",
+  "subscribe": "r"
+ },
+ "pulse": [
+  "l",
+  3,
+  -0.1
  ],
- "sfx": [["door_slam",0.18,1.0],["chime",["w","morocco",0,0.0],0.4],["chime",["w","spain",0,0.0],0.4],["chime",["w","paris",0,0.0],0.4],["impact",["w","knocked",0,0.17],1.0],["roar",["l",7,-0.1],0.75],["whoosh",["e",-1.05],0.6],["whoosh2",["e",-0.9],0.4]]
+ "resolve": [
+  "l",
+  7,
+  -0.1
+ ],
+ "root": 36,
+ "shots": [
+  {
+   "at": 0,
+   "scene": "hook",
+   "tr": "cut",
+   "lines": [
+    [
+     "SAND MINE",
+     "#ffd23a"
+    ],
+    [
+     "TO",
+     "#fff"
+    ],
+    [
+     "CHAMPION",
+     "#ff4d4d"
+    ]
+   ],
+   "sizes": [
+    170,
+    110,
+    170
+   ],
+   "ys": [
+    330,
+    490,
+    650
+   ],
+   "a": "#27a9a3",
+   "b": "#e0392f"
+  },
+  {
+   "at": [
+    "l",
+    1,
+    -0.1
+   ],
+   "scene": "closeup",
+   "col": "#27a9a3",
+   "side": 1,
+   "labels": [
+    [
+     "FRANCIS NGANNOU",
+     480,
+     430,
+     56,
+     "#ffd23a",
+     "#221c22",
+     0.15
+    ],
+    [
+     "CAMEROON",
+     480,
+     310,
+     52,
+     "#fff",
+     "#221c22",
+     0.05
+    ]
+   ]
+  },
+  {
+   "at": [
+    "l",
+    2,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "orange",
+   "lines": [
+    [
+     "LEFT FOR",
+     560,
+     130,
+     "#fff",
+     0.0
+    ],
+    [
+     "EUROPE",
+     740,
+     190,
+     "#ffd23a",
+     0.2
+    ]
+   ],
+   "icon": "globe",
+   "iconAt": [
+    480,
+    1500,
+    0.8
+   ]
+  },
+  {
+   "at": [
+    "l",
+    3,
+    -0.1
+   ],
+   "scene": "list",
+   "theme": "blue",
+   "title": "THE ROAD",
+   "rows": [
+    [
+     "MOROCCO",
+     [
+      "w",
+      "morocco",
+      0,
+      0.0
+     ],
+     "#221c22"
+    ],
+    [
+     "SPAIN",
+     [
+      "w",
+      "spain",
+      0,
+      0.0
+     ],
+     "#221c22"
+    ],
+    [
+     "PARIS",
+     [
+      "w",
+      "paris",
+      0,
+      0.0
+     ],
+     "#221c22"
+    ]
+   ]
+  },
+  {
+   "at": [
+    "l",
+    5,
+    -0.1
+   ],
+   "scene": "closeup",
+   "col": "#27a9a3",
+   "side": -1,
+   "pose": "point",
+   "labels": [
+    [
+     "PARIS",
+     480,
+     430,
+     64,
+     "#ffd23a",
+     "#221c22",
+     0.15
+    ],
+    [
+     "STARTS TRAINING",
+     480,
+     310,
+     50,
+     "#fff",
+     "#221c22",
+     0.05
+    ]
+   ]
+  },
+  {
+   "at": [
+    "l",
+    6,
+    -0.1
+   ],
+   "scene": "fight",
+   "kind": "punch",
+   "a": "#27a9a3",
+   "b": "#e0392f",
+   "hit": [
+    "w",
+    "knocked",
+    0,
+    0.15
+   ],
+   "labels": [
+    [
+     "NGANNOU",
+     250,
+     300,
+     56,
+     "#ffd23a",
+     "#221c22",
+     0.1
+    ],
+    [
+     "MIOCIC",
+     800,
+     300,
+     56,
+     "#fff",
+     "#221c22",
+     0.2
+    ]
+   ],
+   "pop": "KO",
+   "popSize": 180,
+   "popY": 560
+  },
+  {
+   "at": [
+    "l",
+    7,
+    -0.1
+   ],
+   "scene": "crowd",
+   "col": "#27a9a3",
+   "labels": [
+    [
+     "HEAVYWEIGHT CHAMPION",
+     480,
+     300,
+     52,
+     "#ffd23a",
+     "#221c22",
+     0.2
+    ],
+    [
+     "UFC 260 · 2021",
+     480,
+     410,
+     48,
+     "#fff",
+     "#221c22",
+     0.35
+    ]
+   ]
+  },
+  {
+   "at": [
+    "l",
+    8,
+    -1.05
+   ],
+   "scene": "loop",
+   "tr": "cut",
+   "a": "#27a9a3",
+   "b": "#e0392f"
+  },
+  {
+   "at": [
+    "l",
+    8,
+    -0.1
+   ],
+   "scene": "cta",
+   "tr": "cut"
+  }
+ ],
+ "sfx": [
+  [
+   "door_slam",
+   0.18,
+   1.0
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "morocco",
+    0,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "spain",
+    0,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "paris",
+    0,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "knocked",
+    0,
+    0.17
+   ],
+   1.0
+  ],
+  [
+   "roar",
+   [
+    "l",
+    7,
+    -0.1
+   ],
+   0.75
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    8,
+    -1.15
+   ],
+   0.6
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    8,
+    -1.0
+   ],
+   0.4
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "like",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "comment",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "share",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "subscribe",
+    -1,
+    0.0
+   ],
+   0.35
+  ]
+ ]
 }

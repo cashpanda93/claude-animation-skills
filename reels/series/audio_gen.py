@@ -10,7 +10,7 @@ def toNew(x):
     for i in range(len(A) - 1):
         if x <= A[i + 1][0]: k = (x - A[i][0]) / (A[i + 1][0] - A[i][0]); return A[i][1] + k * (A[i + 1][1] - A[i][1])
     return x - A[-1][0] + A[-1][1]
-DUR = (WARP['new_end'] + 0.6 if WARP else 37.4) + 0.6
+DUR = (WARP['new_end'] + 1.4 if WARP else 37.4) + 0.6
 N = int(DUR * SR)
 rng = np.random.default_rng(3)
 def T(n): return np.arange(n) / SR
@@ -104,7 +104,7 @@ def cash_reg():
 def swish(dur=.25): return whoosh(dur, True) * .7
 
 SPEC = json.load(open('spec.json'))
-END = W[-1]['e'] + .6
+END = W[-1]['e'] + 1.4
 def CUE(c):
     if c == 'end': return END
     if isinstance(c, (int, float)): return float(c)

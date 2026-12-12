@@ -1,8 +1,8 @@
 // ===== MMA in 30 Seconds: series scene library. A reel is spec.json -> scenes below. =====
 const nz = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-const wt = (w, n = 0) => { const k = WORDS.filter(x => nz(x.w) === nz(w)); if (!k.length) throw new Error('no word ' + w); return k[Math.min(n, k.length - 1)].s; };
+const wt = (w, n = 0) => { const k = WORDS.filter(x => nz(x.w) === nz(w)); if (!k.length) throw new Error('no word ' + w); return k[n < 0 ? k.length + n : Math.min(n, k.length - 1)].s; };
 const LS = i => WORDS.find(x => x.line === i).s;
-const END = WORDS[WORDS.length - 1].e + .6;
+const END = WORDS[WORDS.length - 1].e + 1.4;
 // cue: number = seconds, ['w',word,nth,off], ['l',line,off], 'end'
 const CUE = c => c === 'end' ? END : c[0] === 'e' ? END + c[1] : typeof c === 'number' ? c : c[0] === 'w' ? wt(c[1], c[2] || 0) + (c[3] || 0) : LS(c[1]) + (c[2] || 0);
 const CX = 480, FCOL = ['#e0392f', '#2f63c9', '#f2b52a', '#3fa35b', '#7a4bc4', '#ef7d3a', '#27a9a3', '#d95aa0'];
@@ -178,6 +178,30 @@ const SCENE = {
     const c = p.char || {}; drawStick(ctx, (c.suit ? suit : mkF)(c.col || '#e0392f', { tie: c.tie || '#fff', x: CX, y: 1850, s: 1000, shades: c.shades, armLen: 1.1, bob: Math.sin(t * 8) * .006, arms: { L: [.3, -.2], R: [2.3 + Math.sin(t * 8) * .1, .1] }, face: { eyes: 'normal', mouth: 'teeth', browAng: .3 } }));
     scr(ctx); const k = pk(lt, .2, .3); if (k > 0) { ctx.save(); ctx.translate(CX, 560); ctx.scale(k, k); rrect(ctx, -420, -190, 840, 380, 60); fillStroke(ctx, '#fff', 12); (p.quote || []).forEach((s, i, a) => text(ctx, s, 0, (i - (a.length - 1) / 2) * 120, p.qsize || 92, '#221c22', '#221c22', 0, 'Poppins', 700)); ctx.restore(); }
     labelsIn(ctx, lt, p.labels);
+  },
+
+  // end card: like / comment / share / subscribe, each pops on its spoken word
+  cta(ctx, lt, t, p, S) {
+    scr(ctx); grad(ctx, '#14123a', '#3a1f6e'); drawStars(ctx, t, 70, 9);
+    const pg = pk(lt, 0, .35); if (pg > 0) { ctx.save(); ctx.translate(CX, 250); ctx.scale(pg, pg); rrect(ctx, -400, -85, 800, 170, 40); fillStroke(ctx, '#e0392f', 10, '#fff'); text(ctx, 'MMA IN 30 SECONDS', 0, 6, 68, '#fff', '#fff', 0, 'Poppins', 700); ctx.restore(); }
+    const items = [['LIKE', 'like', '#2f63c9'], ['COMMENT', 'comment', '#3fa35b'], ['SHARE', 'share', '#ef7d3a'], ['SUBSCRIBE', 'subscribe', '#e0392f']];
+    items.forEach(([lab, w, col], i) => {
+      let at; try { at = wt(w, -1) - S.start - .05; } catch (e) { at = .3 + i * .45; }
+      const k = kf(lt, [[at, 0], [at + .3, 1, backOut]]); if (k <= 0) return;
+      const y = 520 + i * 200, on = lt > at + .35;
+      ctx.save(); ctx.translate(CX, y); ctx.scale(k, k);
+      rrect(ctx, -330, -75, 660, 150, 75); fillStroke(ctx, on ? col : '#fff', 10, '#221c22');
+      circle(ctx, -250, 0, 50); fillStroke(ctx, on ? '#fff' : col, 8, '#221c22');
+      if (i === 0) { rrect(ctx, -275, -12, 50, 44, 8); fillStroke(ctx, on ? col : '#fff', 6, '#221c22'); rrect(ctx, -262, -40, 22, 36, 8); fillStroke(ctx, on ? col : '#fff', 6, '#221c22'); }
+      else if (i === 1) { rrect(ctx, -282, -26, 64, 44, 12); fillStroke(ctx, on ? col : '#fff', 6, '#221c22'); }
+      else if (i === 2) { line(ctx, -275, 18, -228, -20, 10, '#221c22'); line(ctx, -228, -20, -250, -24, 10, '#221c22'); line(ctx, -228, -20, -232, 2, 10, '#221c22'); }
+      else { ctx.beginPath(); ctx.moveTo(-262, -24); ctx.lineTo(-228, 0); ctx.lineTo(-262, 24); ctx.closePath(); ctx.fillStyle = on ? col : '#fff'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = '#221c22'; ctx.stroke(); }
+      text(ctx, lab, 40, 6, 72, on ? '#fff' : '#221c22', '#221c22', 0, 'Poppins', 700);
+      ctx.restore();
+      if (lt > at + .3 && lt < at + .9) { const q = (lt - at - .3) / .6; ctx.save(); ctx.globalAlpha = 1 - q; circle(ctx, CX + 230, y + 20, 40 + q * 110); ctx.lineWidth = 8; ctx.strokeStyle = '#fff'; ctx.stroke(); ctx.restore(); }
+    });
+    drawStick(ctx, mkF('#e0392f', { x: 860, y: 1780, s: 360, shadow: false, arms: { L: POSE.idle.arms.L, R: [2.6 + Math.sin(t * 9) * .35, .2] }, face: { eyes: 'happy', mouth: 'grin' } }));
+    confetti(ctx, t, 30, 3, -100, 2200);
   },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
