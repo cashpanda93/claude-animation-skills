@@ -353,6 +353,8 @@ def main():
             t0 = ws[0]['s'] if ws else meta[i]['start']
             if c[1] == 'reveal':
                 dips.append(t0); cues.append((t0, 'swell', 1, False))
+            elif c[1] == 'hush':                   # the bed falls silent ON the word and stays down ~0.9 s (a darkness beat)
+                dips.append(t0 + .85)
             else:
                 cues.append((t0, c[1], c[2] if len(c) > 2 else 1, False))
         if l.get('sfx') and i:

@@ -1,0 +1,4 @@
+script: isnt  |  heard: is an
+script: lightyears  |  heard: light years
+script: arrived  |  heard: arrive
+script: deepsea  |  heard: deep sea
