@@ -511,6 +511,32 @@ const SCENE = {
     if (p.title) banner(ctx, p.title, CX, 200, 58, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
     if (p.lines) { const ys = p.ys || [220, 380]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
   },
+  // NEW v2.12: mechanical odometer. groups of digit wheels roll (with motion smear) and lock onto a value,
+  // left group first; brass housing, unit labels under each group, a gold lock-in flash per group
+  odometer(ctx, lt, t, p, S) {
+    if (p.poster) lt = 9;
+    scr(ctx); bgTheme(ctx, p.theme || 'red', t, 860);
+    const parts = p.parts || [[23, 2, 'YEARS'], [243, 3, 'DAYS']], cw = p.cw || 120, ch = cw * 1.5, gap = 10, ggap = 70, y = p.y || 820;
+    const nd = parts.reduce((a, q) => a + q[1], 0), tw = nd * (cw + gap) + (parts.length - 1) * ggap - gap; let x = CX - tw / 2;
+    rrect(ctx, CX - tw / 2 - 40, y - ch / 2 - 40, tw + 80, ch + 80, 30); fillStroke(ctx, '#2a2024', 12, '#ffd23a');
+    const land = p.land ? CUE(p.land) - S.start : 1.6;
+    parts.forEach(([val, dg, lab], gi) => { const gEnd = land - (parts.length - 1 - gi) * .35, gx = x;
+      const str = String(val).padStart(dg, '0');
+      for (let d = 0; d < dg; d++) { const target = +str[d], spins = 3 + (dg - d), q = clamp((lt - .1) / Math.max(.2, gEnd - .1)), e = 1 - Math.pow(1 - q, 3), pos = (target + spins * 10) * e, frac = pos % 1, cur = Math.floor(pos) % 10, nxt = (cur + 1) % 10, moving = q < 1;
+        ctx.save(); rrect(ctx, x, y - ch / 2, cw, ch, 12); ctx.fillStyle = '#f4efe6'; ctx.fill(); ctx.clip();
+        const off = moving ? frac * ch : 0; ctx.save(); if (moving && (1 - e) > .05) ctx.filter = `blur(${Math.min(6, 14 * (1 - e))}px)`;
+        text(ctx, String(cur), x + cw / 2, y + 8 - off, ch * .78, '#1a1216', '#1a1216', 0, 'Poppins', 700); text(ctx, String(nxt), x + cw / 2, y + 8 - off + ch, ch * .78, '#1a1216', '#1a1216', 0, 'Poppins', 700); ctx.restore();
+        const sh = ctx.createLinearGradient(0, y - ch / 2, 0, y + ch / 2); sh.addColorStop(0, 'rgba(0,0,0,.45)'); sh.addColorStop(.25, 'rgba(0,0,0,0)'); sh.addColorStop(.75, 'rgba(0,0,0,0)'); sh.addColorStop(1, 'rgba(0,0,0,.45)'); ctx.fillStyle = sh; ctx.fillRect(x, y - ch / 2, cw, ch);
+        ctx.restore(); rrect(ctx, x, y - ch / 2, cw, ch, 12); ctx.lineWidth = 6; ctx.strokeStyle = '#0b0607'; ctx.stroke(); x += cw + gap; }
+      const gw = dg * (cw + gap) - gap, k = pk(lt, gEnd, .3);
+      if (k > 0) { ctx.save(); ctx.translate(gx + gw / 2, y + ch / 2 + 90); ctx.scale(k, k); banner(ctx, lab, 0, 0, 52, 1, '#ffd23a', '#221c22'); ctx.restore(); }
+      if (lt > gEnd && lt < gEnd + .3) { ctx.save(); ctx.globalAlpha = 1 - (lt - gEnd) / .3; rrect(ctx, gx - 8, y - ch / 2 - 8, gw + 16, ch + 16, 16); ctx.lineWidth = 14; ctx.strokeStyle = '#ffd23a'; ctx.stroke(); ctx.restore(); }
+      x += ggap - gap; });
+    if (p.title) banner(ctx, p.title, CX, p.titleY || 520, 60, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.after) { const k = pk(lt, land + .15, .3); if (k > 0) { ctx.save(); ctx.translate(CX, p.afterY || 1140); ctx.scale(k, k); ctx.rotate(-.04); text(ctx, p.after, 0, 0, p.afterSize || 90, p.afterCol || '#ffd23a', '#000', 18, 'Poppins', 700); ctx.restore(); } }
+    if (p.lines) { const ys = p.ys || [230, 380]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
+    if (!p.poster && lt > land && lt < land + .07) flash(ctx, .5);
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));

@@ -1,318 +1,100 @@
 {
  "keys": {
-  "late": "r",
-  "replacement": "r",
-  "youngest": "y",
+  "title": "y",
   "jones": "y",
-  "rua": "y",
-  "hurt": "r",
-  "stopped": "r",
-  "record": "y",
+  "2011": "y",
+  "23": "y",
   "champion": "y",
+  "shogun": "y",
+  "rua": "y",
+  "youngest": "y",
+  "history": "y",
+  "record": "y",
+  "stands": "y",
+  "greatest": "y",
   "like": "y",
-  "comment": "y",
   "share": "y",
+  "comment": "y",
+  "tomorrow": "y",
+  "thief": "r",
+  "hurt": "r",
+  "evans": "r",
+  "batters": "r",
+  "third": "r",
+  "stops": "r",
+  "referee": "r",
   "follow": "r",
-  "tomorrow": "y"
+  "no": "r"
  },
  "pulse": [
   "l",
-  3,
+  1,
   -0.1
  ],
  "resolve": [
   "l",
-  6,
+  7,
   -0.1
  ],
  "root": 38,
- "shots": [
-  {
-   "at": 0,
-   "scene": "hook",
-   "tr": "cut",
-   "lines": [
-    [
-     "LATE",
-     "#fff"
-    ],
-    [
-     "REPLACEMENT",
-     "#ffd23a"
-    ],
-    [
-     "YOUNGEST EVER",
-     "#ff4d4d"
-    ]
-   ],
-   "sizes": [
-    150,
-    130,
-    110
-   ],
-   "ys": [
-    330,
-    500,
-    660
-   ],
-   "a": "#2f63c9",
-   "b": "#e0392f"
-  },
-  {
-   "at": [
-    "l",
-    1,
-    -0.1
-   ],
-   "scene": "stat",
-   "theme": "red",
-   "lines": [
-    [
-     "INJURED",
-     580,
-     180,
-     "#fff",
-     0.0
-    ],
-    [
-     "RASHAD EVANS OUT",
-     780,
-     80,
-     "#ffd23a",
-     0.3
-    ]
-   ],
-   "char": {
-    "col": "#7a4bc4",
-    "x": 150,
-    "eyes": "wide",
-    "mouth": "o"
-   }
-  },
-  {
-   "at": [
-    "l",
-    2,
-    -0.1
-   ],
-   "scene": "versus",
-   "a": "#2f63c9",
-   "b": "#e0392f",
-   "labels": [
-    [
-     "JONES vs SHOGUN",
-     480,
-     300,
-     60,
-     "#fff",
-     "#221c22",
-     0.4
-    ],
-    [
-     "UFC 128 · MARCH 2011",
-     480,
-     410,
-     50,
-     "#ffd23a",
-     "#221c22",
-     0.55
-    ]
-   ]
-  },
-  {
-   "at": [
-    "l",
-    3,
-    -0.1
-   ],
-   "scene": "closeup",
-   "col": "#2f63c9",
-   "side": 1,
-   "labels": [
-    [
-     "JON JONES",
-     480,
-     430,
-     62,
-     "#ffd23a",
-     "#221c22",
-     0.15
-    ],
-    [
-     "AGE 23",
-     480,
-     310,
-     56,
-     "#fff",
-     "#221c22",
-     0.05
-    ]
-   ]
-  },
-  {
-   "at": [
-    "l",
-    4,
-    -0.1
-   ],
-   "scene": "fight",
-   "kind": "punch",
-   "a": "#2f63c9",
-   "b": "#e0392f",
-   "hit": [
-    "w",
-    "stopped",
-    0,
-    0.0
-   ],
-   "labels": [
-    [
-     "JONES",
-     250,
-     300,
-     56,
-     "#ffd23a",
-     "#221c22",
-     0.1
-    ],
-    [
-     "RUA",
-     800,
-     300,
-     56,
-     "#fff",
-     "#221c22",
-     0.2
-    ]
-   ],
-   "pop": "TKO",
-   "popSize": 180,
-   "popY": 560
-  },
-  {
-   "at": [
-    "l",
-    6,
-    -0.1
-   ],
-   "scene": "counter",
-   "value": 23,
-   "suffix": " YEARS",
-   "land": [
-    "w",
-    "days",
-    0,
-    0.0
-   ],
-   "label": "+ 243 DAYS",
-   "theme": "gold",
-   "dark": "#221c22",
-   "size": 120,
-   "col": "#2f63c9"
-  },
-  {
-   "at": [
-    "l",
-    7,
-    -0.1
-   ],
-   "scene": "stat",
-   "theme": "blue",
-   "lines": [
-    [
-     "YOUNGEST",
-     560,
-     170,
-     "#fff",
-     0.0
-    ],
-    [
-     "UFC CHAMP EVER",
-     760,
-     100,
-     "#ffd23a",
-     0.2
-    ]
-   ],
-   "icon": "belt",
-   "iconAt": [
-    480,
-    1630,
-    1
-   ]
-  },
-  {
-   "at": [
-    "l",
-    8,
-    -1.05
-   ],
-   "scene": "loop",
-   "tr": "cut",
-   "a": "#2f63c9",
-   "b": "#e0392f"
-  },
-  {
-   "at": [
-    "l",
-    8,
-    -0.1
-   ],
-   "scene": "cta",
-   "tr": "cut"
-  }
+ "hush": [
+  [
+   "w",
+   "stops",
+   0,
+   -0.05
+  ]
  ],
  "sfx": [
   [
-   "door_slam",
-   0.18,
-   1.0
+   "impact",
+   0.0,
+   0.7
+  ],
+  [
+   "ticks",
+   0.0,
+   0.4
   ],
   [
    "stamp",
+   0.1,
+   0.5
+  ],
+  [
+   "whoosh",
    [
     "l",
     1,
-    0.3
-   ],
-   0.6
-  ],
-  [
-   "impact",
-   [
-    "w",
-    "stopped",
-    0,
-    0.02
-   ],
-   1.0
-  ],
-  [
-   "bell",
-   [
-    "w",
-    "stopped",
-    0,
-    0.1
+    -0.25
    ],
    0.5
   ],
   [
-   "coins",
+   "swell",
    [
-    "w",
-    "days",
-    0,
+    "l",
+    1,
     0.0
    ],
    0.4
   ],
   [
-   "roar",
+   "whoosh2",
    [
     "l",
-    7,
-    -0.1
+    2,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "crash",
+   [
+    "w",
+    "hurt",
+    0,
+    0.0
    ],
    0.6
   ],
@@ -320,45 +102,186 @@
    "whoosh",
    [
     "l",
-    8,
-    -1.15
+    3,
+    -0.2
    ],
-   0.6
+   0.45
+  ],
+  [
+   "bell",
+   [
+    "w",
+    "Rua",
+    0,
+    0.0
+   ],
+   0.45
   ],
   [
    "whoosh2",
    [
     "l",
-    8,
-    -1.0
+    4,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "thud",
+   [
+    "w",
+    "thief",
+    -1,
+    0.0
+   ],
+   0.8
+  ],
+  [
+   "roar",
+   [
+    "w",
+    "park",
+    0,
+    0.0
    ],
    0.4
+  ],
+  [
+   "impact",
+   [
+    "l",
+    5,
+    0.2
+   ],
+   0.5
+  ],
+  [
+   "impact",
+   [
+    "l",
+    5,
+    0.55
+   ],
+   0.5
+  ],
+  [
+   "impact",
+   [
+    "l",
+    5,
+    0.9
+   ],
+   0.5
+  ],
+  [
+   "impact",
+   [
+    "l",
+    5,
+    1.25
+   ],
+   0.5
+  ],
+  [
+   "roar",
+   [
+    "l",
+    5,
+    0.4
+   ],
+   0.6
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "stops",
+    0,
+    -0.05
+   ],
+   1.0
+  ],
+  [
+   "bell",
+   [
+    "w",
+    "stops",
+    0,
+    0.2
+   ],
+   0.6
+  ],
+  [
+   "ticks",
+   [
+    "l",
+    7,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "crash",
+   [
+    "w",
+    "champion",
+    -1,
+    0.0
+   ],
+   0.7
+  ],
+  [
+   "roar",
+   [
+    "w",
+    "champion",
+    -1,
+    0.15
+   ],
+   0.7
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    8,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "stands",
+    0,
+    0.0
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    9,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    10,
+    -0.2
+   ],
+   0.5
   ],
   [
    "chime",
    [
     "w",
     "like",
-    -1,
-    0.0
-   ],
-   0.35
-  ],
-  [
-   "chime",
-   [
-    "w",
-    "comment",
-    -1,
-    0.0
-   ],
-   0.35
-  ],
-  [
-   "chime",
-   [
-    "w",
-    "share",
     -1,
     0.0
    ],
@@ -378,11 +301,454 @@
    "chime",
    [
     "w",
+    "share",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "comment",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
     "tomorrow",
     -1,
     0.0
    ],
    0.4
+  ],
+  [
+   "impact",
+   [
+    "e",
+    -0.55
+   ],
+   0.7
   ]
+ ],
+ "shots": [
+  {
+   "scene": "odometer",
+   "poster": true,
+   "theme": "red",
+   "parts": [
+    [
+     23,
+     2,
+     "YEARS"
+    ],
+    [
+     243,
+     3,
+     "DAYS"
+    ]
+   ],
+   "y": 860,
+   "title": "UFC CHAMPION AT",
+   "titleY": 600,
+   "lines": [
+    [
+     "THIEF STOPPED.",
+     "#fff"
+    ],
+    [
+     "TITLE WON.",
+     "#ffd23a"
+    ]
+   ],
+   "sizes": [
+    100,
+    125
+   ],
+   "ys": [
+    220,
+    370
+   ],
+   "orbit": 20,
+   "at": 0,
+   "tr": "punch",
+   "cw": 135,
+   "afterY": 420
+  },
+  {
+   "at": [
+    "l",
+    1,
+    -0.1
+   ],
+   "scene": "closeup",
+   "col": "#2f63c9",
+   "side": 1,
+   "labels": [
+    [
+     "THE WILDEST PART",
+     480,
+     320,
+     60,
+     "#ffd23a",
+     "#221c22",
+     0.15
+    ],
+    [
+     "COMES LATER",
+     480,
+     430,
+     56,
+     "#fff",
+     "#221c22",
+     0.5
+    ]
+   ],
+   "push": 0.18,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    2,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "red",
+   "lines": [
+    [
+     "MARCH 2011",
+     520,
+     150,
+     "#fff",
+     0.0
+    ],
+    [
+     "RASHAD EVANS",
+     690,
+     100,
+     "#ffd23a",
+     0.5
+    ],
+    [
+     "INJURED",
+     810,
+     120,
+     "#ff4d4d",
+     0.8
+    ]
+   ],
+   "flash": 0.6,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    3,
+    -0.1
+   ],
+   "scene": "closeup",
+   "col": "#2f63c9",
+   "side": -1,
+   "labels": [
+    [
+     "LATE REPLACEMENT",
+     480,
+     300,
+     58,
+     "#fff",
+     "#221c22",
+     0.1
+    ],
+    [
+     "AGE 23",
+     480,
+     410,
+     70,
+     "#ffd23a",
+     "#221c22",
+     0.4
+    ]
+   ],
+   "push": 0.14,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "w",
+    "against",
+    0,
+    -0.1
+   ],
+   "scene": "versus",
+   "a": "#2f63c9",
+   "b": "#e0392f",
+   "labels": [
+    [
+     "vs THE CHAMPION",
+     480,
+     300,
+     58,
+     "#fff",
+     "#221c22",
+     0.2
+    ],
+    [
+     "JONES vs SHOGUN",
+     480,
+     410,
+     56,
+     "#ffd23a",
+     "#221c22",
+     0.4
+    ]
+   ],
+   "orbit": 80,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    4,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "blue",
+   "lines": [
+    [
+     "SAME DAY:",
+     520,
+     110,
+     "#fff",
+     0.0
+    ],
+    [
+     "THIEF",
+     680,
+     180,
+     "#ff4d4d",
+     0.4
+    ],
+    [
+     "TAKEN DOWN",
+     840,
+     110,
+     "#ffd23a",
+     0.9
+    ]
+   ],
+   "char": {
+    "col": "#2f63c9",
+    "x": 160,
+    "y": 1800,
+    "s": 660,
+    "at": 1.6
+   },
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    5,
+    -0.1
+   ],
+   "scene": "brawl",
+   "a": "#2f63c9",
+   "b": "#e0392f",
+   "rounds": 3,
+   "per": 0.35,
+   "pop": "THAT NIGHT",
+   "popY": 470,
+   "orbit": 60,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    6,
+    -0.1
+   ],
+   "scene": "fight",
+   "kind": "punch",
+   "hit": [
+    "w",
+    "stops",
+    0,
+    -0.05
+   ],
+   "a": "#2f63c9",
+   "b": "#e0392f",
+   "labels": [
+    [
+     "ROUND 3",
+     480,
+     300,
+     60,
+     "#fff",
+     "#221c22",
+     0.1
+    ]
+   ],
+   "pop": "TKO",
+   "popY": 520,
+   "tr": "cut"
+  },
+  {
+   "at": [
+    "l",
+    7,
+    -0.1
+   ],
+   "scene": "odometer",
+   "theme": "gold",
+   "parts": [
+    [
+     23,
+     2,
+     "YEARS"
+    ],
+    [
+     243,
+     3,
+     "DAYS"
+    ]
+   ],
+   "y": 860,
+   "title": "YOUNGEST CHAMPION",
+   "titleY": 600,
+   "land": [
+    "w",
+    "champion",
+    -1,
+    0.0
+   ],
+   "after": "IN UFC HISTORY",
+   "afterY": 420,
+   "tr": "whip",
+   "cw": 135
+  },
+  {
+   "at": [
+    "l",
+    8,
+    -0.1
+   ],
+   "scene": "streak",
+   "tr": "punch",
+   "value": 15,
+   "land": [
+    "w",
+    "stands",
+    0,
+    0.0
+   ],
+   "title": "YEARS LATER",
+   "label": "RECORD STILL STANDS",
+   "size": 300
+  },
+  {
+   "at": [
+    "l",
+    9,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "GREATEST",
+     540,
+     140,
+     "#fff",
+     0.0
+    ],
+    [
+     "LIGHT HEAVYWEIGHT",
+     690,
+     80,
+     "#ffd23a",
+     0.3
+    ],
+    [
+     "EVER?",
+     820,
+     140,
+     "#ffd23a",
+     0.5
+    ]
+   ],
+   "icon": "belt",
+   "iconAt": [
+    480,
+    1100,
+    0.9
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    10,
+    -0.1
+   ],
+   "scene": "cta",
+   "q": [
+    "GREATEST LIGHT",
+    "HEAVYWEIGHT EVER?"
+   ],
+   "tr": "cut"
+  },
+  {
+   "scene": "odometer",
+   "poster": true,
+   "theme": "red",
+   "parts": [
+    [
+     23,
+     2,
+     "YEARS"
+    ],
+    [
+     243,
+     3,
+     "DAYS"
+    ]
+   ],
+   "y": 860,
+   "title": "UFC CHAMPION AT",
+   "titleY": 600,
+   "lines": [
+    [
+     "THIEF STOPPED.",
+     "#fff"
+    ],
+    [
+     "TITLE WON.",
+     "#ffd23a"
+    ]
+   ],
+   "sizes": [
+    100,
+    125
+   ],
+   "ys": [
+    220,
+    370
+   ],
+   "orbit": 20,
+   "at": [
+    "e",
+    -0.55
+   ],
+   "tr": "cut",
+   "loopEnd": true,
+   "cw": 135,
+   "afterY": 420
+  }
  ]
 }
