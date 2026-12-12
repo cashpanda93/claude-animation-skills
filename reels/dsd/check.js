@@ -24,7 +24,7 @@ const { chromium } = require('playwright');
     console.log('interrupt gaps', gaps.map(g => g.toFixed(1)).join(' '), bad.length ? '  <-- WARNING: gap over 15 s' : 'ok');
   }
   // V14/V11 lint: scene text under 44 px (in screen pixels) or reaching into the right button column (x > 955)
-  const lint = await p.evaluate(() => {
+  const lint = info === null ? [] : await p.evaluate(() => {
     const tl = window.__timelines.main, d = tl.duration(), out = new Map(), cta = window.__ctaStart || d;
     for (let t = 0.5; t < cta; t += 0.5) {
       tl.seek(t);

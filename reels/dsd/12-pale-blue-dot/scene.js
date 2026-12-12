@@ -37,7 +37,7 @@ function probe(parent, x, y, s) {
 // ------------------------------------------------ beat 0: poster: one pale blue dot in a band of sunlight
 const s0 = scene(true);
 let prev = s0;
-function OPENING(g) { field(g, 170, .7); beam(g, 600, 840, 300); return dot(g, 600, 830, 6); }
+function OPENING(g) { field(g, 170, .7); beam(g, 600, 840, 300); beam(g, 600, 840, 120); flare(g, 600, 830, { col: '#cdeeff', w: 360 }); return dot(g, 600, 830, 9); }
 (function () {
   const d = OPENING(s0);
   const ring = el('circle', { cx: 600, cy: 830, r: 30, fill: 'none', stroke: ACCENT, 'stroke-width': 3, opacity: 0 }, s0);
@@ -85,12 +85,12 @@ function OPENING(g) { field(g, 170, .7); beam(g, 600, 840, 300); return dot(g, 6
   // beat 4: crash into one frame → a pixel grid with one faint blue cell
   const px = scene();
   const grid = el('g', {}, px);
-  for (let i = 0; i < 9; i++) for (let j = 0; j < 7; j++) el('rect', { x: 180 + i * 80, y: 560 + j * 80, width: 78, height: 78, fill: `rgb(${30 + rnd() * 25 | 0},${26 + rnd() * 20 | 0},${60 + rnd() * 40 | 0})` }, grid);
+  for (let i = 0; i < 9; i++) for (let j = 0; j < 5; j++) el('rect', { x: 180 + i * 80, y: 640 + j * 80, width: 78, height: 78, fill: `rgb(${30 + rnd() * 25 | 0},${26 + rnd() * 20 | 0},${60 + rnd() * 40 | 0})` }, grid);
   const cell = el('rect', { x: 500, y: 800, width: 78, height: 78, fill: '#233a66', stroke: ACCENT, 'stroke-width': 4 }, px);
   const speck = el('circle', { cx: 539, cy: 839, r: 12, fill: ACCENT, filter: 'url(#glowSm)', opacity: 0 }, px);
   collapse(g, px, S[4] - .02, 539, 839);
   zoom(px, 539, 839, S[4], D[4] + .2, 1.3, 1);
-  const km = counter(CX, 640, at(4, 'six') - .2, 1, 0, 6, { suf: ' billion km', sub: 'from the Sun', size: 92, color: '#cfe8ff' });
+  const km = counter(CX, 1100, at(4, 'six') - .2, 1, 0, 6, { suf: ' billion km', sub: 'from the Sun', size: 92, color: '#cfe8ff' });
   hideAt(km, at(4, 'earth') + .2);
   tl.to(speck, { opacity: 1, duration: .3 }, at(4, 'pixel') - .1); pulse(cell, 539, 839, at(4, 'pixel'), .2);
   const pl = label(CX, 1110, '≈ 0.12 OF A PIXEL', '#0a2a40', ACCENT, 52); showAt(pl, at(4, 'pixel') + .05); hideAt(pl, S[5] - .1);
@@ -128,8 +128,8 @@ function OPENING(g) { field(g, 170, .7); beam(g, 600, 840, 300); return dot(g, 6
   const pl = [[70, 0.8, '#c9a27a', 6], [110, 2.4, ACCENT, 9], [160, 4.1, '#ff7a5a', 7], [240, 1.6, '#e8c08a', 14], [320, 3.3, '#f0d7a0', 12]];
   let earthXY;
   pl.forEach(([r, a, c, pr]) => { el('ellipse', { cx: SX, cy: SY, rx: r, ry: r * .55, fill: 'none', stroke: '#8a93c8', 'stroke-width': 2, opacity: .4 }, g); const x = SX + r * Math.cos(a), y = SY + r * .55 * Math.sin(a); el('circle', { cx: x, cy: y, r: pr, fill: c }, g); if (c === ACCENT) earthXY = [x, y]; });
-  const P = probe(g, 900, 640, .42);
-  const aim = el('line', { x1: 880, y1: 660, x2: earthXY[0], y2: earthXY[1], stroke: GOLD, 'stroke-width': 4, 'stroke-dasharray': '10 8' }, g);
+  const P = probe(g, 800, 640, .42);
+  const aim = el('line', { x1: 780, y1: 660, x2: earthXY[0], y2: earthXY[1], stroke: GOLD, 'stroke-width': 4, 'stroke-dasharray': '10 8' }, g);
   const ret = el('circle', { cx: earthXY[0], cy: earthXY[1], r: 34, fill: 'none', stroke: GOLD, 'stroke-width': 4 }, g); gsap.set(ret, { opacity: 0 });
   collapse(prev, g, S[7] - .02, CX, 850);
   draw(aim, at(7, 'navigators') - .1, 1.1);
@@ -142,15 +142,15 @@ function OPENING(g) { field(g, 170, .7); beam(g, 600, 840, 300); return dot(g, 6
 (function () {
   const g = scene(); field(g, 80, .5);
   const deck = el('g', {}, g);
-  el('rect', { x: 90, y: 690, width: 360, height: 230, rx: 26, fill: '#1b1f4a', stroke: '#5a6080', 'stroke-width': 4 }, deck);
-  const reels = [[180, 800], [360, 800]].map(([x, y]) => { const r = el('g', {}, deck); el('circle', { cx: x, cy: y, r: 62, fill: '#2b3168', stroke: '#9aa3d0', 'stroke-width': 4 }, r); for (let k = 0; k < 3; k++) el('rect', { x: x - 4, y: y - 54, width: 8, height: 44, fill: '#9aa3d0', transform: `rotate(${k * 120} ${x} ${y})` }, r); el('circle', { cx: x, cy: y, r: 12, fill: '#9aa3d0' }, r); return [r, x, y]; });
-  el('path', { d: 'M180,862 L360,862', stroke: '#6b4a2a', 'stroke-width': 6 }, deck);
-  const e = el('g', {}, g); sphere(e, 920, 900, 60, ['#2f7dff', '#3fd28f'], { haloCol: '#3d8bff', haloOp: .45, spots: 3, night: .4 });
-  const line = el('line', { x1: 450, y1: 820, x2: 860, y2: 890, stroke: ACCENT, 'stroke-width': 3, opacity: .4, 'stroke-dasharray': '6 10' }, g);
-  const pk = []; for (let k = 0; k < 6; k++) pk.push(el('rect', { x: 450, y: 812, width: 22, height: 16, rx: 3, fill: ACCENT, opacity: 0 }, g));
-  lensZoom(prev, g, S[8] - .05, 270, 800);
+  el('rect', { x: 100, y: 660, width: 470, height: 290, rx: 30, fill: '#1b1f4a', stroke: '#5a6080', 'stroke-width': 4 }, deck);
+  const reels = [[220, 800], [450, 800]].map(([x, y]) => { const r = el('g', {}, deck); el('circle', { cx: x, cy: y, r: 84, fill: '#2b3168', stroke: '#9aa3d0', 'stroke-width': 4 }, r); for (let k = 0; k < 3; k++) el('rect', { x: x - 5, y: y - 74, width: 10, height: 60, fill: '#9aa3d0', transform: `rotate(${k * 120} ${x} ${y})` }, r); el('circle', { cx: x, cy: y, r: 12, fill: '#9aa3d0' }, r); return [r, x, y]; });
+  el('path', { d: 'M220,884 L450,884', stroke: '#6b4a2a', 'stroke-width': 7 }, deck);
+  const e = el('g', {}, g); sphere(e, 840, 900, 64, ['#2f7dff', '#3fd28f'], { haloCol: '#3d8bff', haloOp: .45, spots: 3, night: .4 });
+  const line = el('line', { x1: 570, y1: 820, x2: 770, y2: 885, stroke: ACCENT, 'stroke-width': 3, opacity: .4, 'stroke-dasharray': '6 10' }, g);
+  const pk = []; for (let k = 0; k < 6; k++) pk.push(el('rect', { x: 570, y: 812, width: 24, height: 18, rx: 4, fill: ACCENT, opacity: 0 }, g));
+  lensZoom(prev, g, S[8] - .05, 335, 800);
   reels.forEach(([r, x, y]) => tl.fromTo(r, { rotation: 0, svgOrigin: `${x} ${y}` }, { rotation: 720, svgOrigin: `${x} ${y}`, duration: D[8] + .3, ease: 'none', immediateRender: false }, S[8]));
-  pk.forEach((p, k) => { tl.set(p, { opacity: 1 }, at(8, 'trickled') - .3 + k * .32); tl.fromTo(p, { x: 0, y: 0 }, { x: 400, y: 70, duration: 1.1, ease: 'none', immediateRender: false }, at(8, 'trickled') - .3 + k * .32); tl.set(p, { opacity: 0 }, at(8, 'trickled') + .8 + k * .32); });
+  pk.forEach((p, k) => { tl.set(p, { opacity: 1 }, at(8, 'trickled') - .3 + k * .32); tl.fromTo(p, { x: 0, y: 0 }, { x: 200, y: 66, duration: .9, ease: 'none', immediateRender: false }, at(8, 'trickled') - .3 + k * .32); tl.set(p, { opacity: 0 }, at(8, 'trickled') + .8 + k * .32); });
   const mo = label(CX, 1110, 'MARCH → MAY 1990', '#0a2a40', ACCENT, 52); showAt(mo, at(8, 'months') - .1); hideAt(mo, S[9] - .1);
   prev = g;
 })();
