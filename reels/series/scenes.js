@@ -195,11 +195,12 @@ const SCENE = {
       if (i === 0) { rrect(ctx, -275, -12, 50, 44, 8); fillStroke(ctx, on ? col : '#fff', 6, '#221c22'); rrect(ctx, -262, -40, 22, 36, 8); fillStroke(ctx, on ? col : '#fff', 6, '#221c22'); }
       else if (i === 1) { rrect(ctx, -282, -26, 64, 44, 12); fillStroke(ctx, on ? col : '#fff', 6, '#221c22'); }
       else if (i === 2) { line(ctx, -275, 18, -228, -20, 10, '#221c22'); line(ctx, -228, -20, -250, -24, 10, '#221c22'); line(ctx, -228, -20, -232, 2, 10, '#221c22'); }
-      else { ctx.beginPath(); ctx.moveTo(-262, -24); ctx.lineTo(-228, 0); ctx.lineTo(-262, 24); ctx.closePath(); ctx.fillStyle = on ? col : '#fff'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = '#221c22'; ctx.stroke(); }
+      else { line(ctx, -250, -26, -250, 26, 12, '#221c22'); line(ctx, -276, 0, -224, 0, 12, '#221c22'); }
       text(ctx, lab, 40, 6, 72, on ? '#fff' : '#221c22', '#221c22', 0, 'Poppins', 700);
       ctx.restore();
       if (lt > at + .3 && lt < at + .9) { const q = (lt - at - .3) / .6; ctx.save(); ctx.globalAlpha = 1 - q; circle(ctx, CX + 230, y + 20, 40 + q * 110); ctx.lineWidth = 8; ctx.strokeStyle = '#fff'; ctx.stroke(); ctx.restore(); }
     });
+    { let at; try { at = wt('tomorrow', -1) - S.start - .05; } catch (e) { at = 2.5; } banner(ctx, 'NEW REEL TOMORROW', CX, 1450, 56, kf(lt, [[at, 0], [at + .3, 1]]), '#ffd23a', '#221c22'); }
     drawStick(ctx, mkF('#e0392f', { x: 860, y: 1780, s: 360, shadow: false, arms: { L: POSE.idle.arms.L, R: [2.6 + Math.sin(t * 9) * .35, .2] }, face: { eyes: 'happy', mouth: 'grin' } }));
     confetti(ctx, t, 30, 3, -100, 2200);
   },

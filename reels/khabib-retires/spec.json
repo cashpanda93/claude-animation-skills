@@ -15,7 +15,8 @@
   "like": "y",
   "comment": "y",
   "share": "y",
-  "follow": "r"
+  "follow": "r",
+  "tomorrow": "y"
  },
  "pulse": [
   "l",
@@ -393,6 +394,16 @@
     0.0
    ],
    0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "tomorrow",
+    -1,
+    0.0
+   ],
+   0.4
   ]
  ]
 }
