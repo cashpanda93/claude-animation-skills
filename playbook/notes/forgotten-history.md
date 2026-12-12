@@ -76,3 +76,12 @@ Newest at the bottom. Format: playbook/README.md.
 - Change for the next reel (one, specific): topic 6 is stick-figure: a second head style and varied backgrounds; cut the average shot to 4 s or under. Re-voice 5 onward with Magellan once credits return (warp.json maps timings).
 - Technical lessons: Kokoro works offline (kokoro-onnx, model in kit/models); align.py asserts word count, so delete words_ref.json when the script changes.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-12 06-mongols (long, 134.87 s)
+- Measured: 25 cuts, average shot 5.19 s, longest 10.6 s, -14.0 LUFS, peak -1.8 dBTP. Flags: first visual change, average shot length.
+- Scorecard: hook 4, pacing 3, visuals 4, captions 4, sound 4, story 4, ending 4 = 27/35 (first-change 10.6 s is a detection artefact: the hook and the next shot share a steppe background; average shot 5.2 s is long for a 2:15 reel)
+- Better than last time: horse, yurt, wall, tower, catapult and camel props; hats drawn over the bean head (fur cap, khan, helmet) give a second figure look; a different background in almost every shot; org-chart and bar-chart shots for the logistics points.
+- Still weak: the horse is a rigid side view; the lower third of several shots is plain grass because the caption band sits there; secret-number badges look the same each time; Kokoro voice (ElevenLabs credits exhausted).
+- Change for the next reel (one, specific): topic 7 is painterly: tapered limbs, a filled lower third, and shots no longer than 4 s. Topic 8 (stick-figure): crowd shots with varied silhouettes and cut the average shot length.
+- Technical lesson: a prop callback inside drawStick works in units of the figure scale, so scale by 1/figure-size or the prop covers the screen.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
