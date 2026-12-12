@@ -103,3 +103,12 @@ Newest at the bottom. Format: playbook/README.md.
 - Change for the next reel (one, specific): topic 9 (painterly, 90 s): keep it short with shots of 3 s or less, and use a non-silhouette focal object (gold, a caravan) in every shot. Topic 10 (stick-figure): vary figure scale and pose per shot and avoid repeating the badge opener.
 - Technical lesson: head -N on a body file to reuse helpers is fragile; keep CAM, FIG and RUN in a shared helpers file.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-12 09-mansa (explainer, 87.56 s)
+- Measured: 18 cuts, average shot 4.61 s, longest 9.33 s, -14.1 LUFS, peak -1.8 dBTP. Flags: first visual change, average shot length.
+- Scorecard: hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35 (90 s format; QA flags are detection artefacts on slow camera moves)
+- Better than last time: camel and caravan silhouettes with glowing gold loads, Cairo minarets, a mud-brick mosque, nugget glow, a price chart that collapses, a parchment 1375 map with the king and a nugget; each shot has a gold, dusk or dawn sky.
+- Still weak: the Mansa Musa figure is a plain silhouette with a crown rectangle; the map shots are very simple; the sun glare is heavy in two shots.
+- Change for the next reel (one, specific): topic 10 (stick-figure): Puyi's life in four clear stages (child emperor, expelled, puppet ruler, gardener) with a different figure size and background in each. Avoid repeating the numbered-badge opener.
+- Technical lesson: a 90 s reel is about 190 words at the Kokoro pace.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
