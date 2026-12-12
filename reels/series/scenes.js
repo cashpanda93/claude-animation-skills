@@ -396,6 +396,29 @@ const SCENE = {
     if (p.lines) { const ys = p.ys || [220, 370]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
     if (!p.poster) flash(ctx, fl);
   },
+  // NEW v2.8: split-flap odds board. every character cell flips through random glyphs and settles left to right,
+  // row by row; an optional rubber stamp slams across the board on a cue (poster: settled + stamped)
+  board(ctx, lt, t, p, S) {
+    if (p.poster) lt = 9;
+    scr(ctx); const g0 = ctx.createLinearGradient(0, 0, 0, H); g0.addColorStop(0, '#07050a'); g0.addColorStop(1, '#2a0d10'); ctx.fillStyle = g0; ctx.fillRect(0, 0, W, H); atmo(ctx, t, .6);
+    const rows = p.rows || [], cw = p.cw || 72, ch = cw * 1.45, gap = 8, y0 = p.y || 760, GL = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+-';
+    const n = Math.max(...rows.map(r => r[0].length)), bw = n * (cw + gap) + 60, bh = rows.length * (ch + 26) + 40;
+    rrect(ctx, CX - bw / 2, y0 - 40, bw, bh, 26); fillStroke(ctx, '#141118', 10, '#ffd23a');
+    rows.forEach(([s, col], r) => { const sx = CX - (n * (cw + gap) - gap) / 2, y = y0 + r * (ch + 26);
+      for (let i = 0; i < n; i++) { const c = s[i] || ' ', x = sx + i * (cw + gap), ts = (p.at0 != null ? p.at0 : .15) + r * (p.rowDelay || .45) + i * .06, done = lt >= ts;
+        rrect(ctx, x, y, cw, ch, 8); ctx.fillStyle = '#231e27'; ctx.fill(); line(ctx, x, y + ch / 2, x + cw, y + ch / 2, 3, '#0a080c');
+        if (lt < ts - .6) continue;
+        const g = done ? c : GL[Math.floor(t * 20 + i * 7 + r * 13) % GL.length], sq = done ? 1 : Math.abs(Math.cos(t * 31 + i));
+        if (g === ' ') continue; ctx.save(); ctx.translate(x + cw / 2, y + ch / 2 + 4); ctx.scale(1, Math.max(.15, sq));
+        text(ctx, g, 0, 0, ch * .72, done ? (col || '#fff') : '#8d8794', '#000', 0, 'Poppins', 700); ctx.restore(); } });
+    if (p.title) banner(ctx, p.title, CX, y0 - 120, 58, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.stamp) { const sa = p.poster ? 0 : CUE(p.stampAt) - S.start, q = clamp((lt - sa) / .18); if (lt >= sa) {
+      const sk = lt - sa < .4 ? shake(t * 3, 22 * Math.exp(-(lt - sa) * 9), 1, 1) : [0, 0];
+      ctx.save(); ctx.translate(CX + sk[0], (p.stampY || y0 + bh / 2 - 40) + sk[1]); ctx.rotate(-.18); const z = lerp(2.2, 1, easeOut(q)); ctx.scale(z, z); ctx.globalAlpha = Math.min(1, q * 1.5);
+      rrect(ctx, -330, -95, 660, 190, 26); ctx.lineWidth = 16; ctx.strokeStyle = '#ff3b30'; ctx.stroke(); text(ctx, p.stamp, 0, 6, 120, '#ff3b30', 'rgba(0,0,0,.6)', 10, 'Poppins', 700); ctx.restore();
+      if (!p.poster) flash(ctx, lt - sa < .07 ? .5 : 0); } }
+    if (p.lines) { const ys = p.ys || [230, 380]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
