@@ -594,6 +594,60 @@ const SCENE = {
     if (p.after) { const k = pk(lt, sm + .3, .3); if (k > 0) { ctx.save(); ctx.translate(CX, p.afterY || 860); ctx.scale(k, k); ctx.rotate(-.05); text(ctx, p.after, 0, 0, p.afterSize || 150, p.afterCol || '#ffd23a', '#000', 26, 'Poppins', 700); ctx.restore(); } }
     if (p.lines) { const ys = p.ys || [220, 370]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
   },
+  // NEW v2.15: the blueprint. black drafting paper with a faint gold grid; ideas draw themselves as hand-inked
+  // line art (stroke progress by path length). p.sketches = [{kind:'moat'|'fence'|'ring'|'oct', x, y, s, at, x2 (cross cue), label}]
+  // a red X strikes out rejected ideas with a SCRAPPED stamp; p.build (cue) turns the octagon solid: mat, mesh, gold glow
+  blueprint(ctx, lt, t, p, S) {
+    scr(ctx); const g = ctx.createRadialGradient(CX, 700, 80, CX, 800, 1100); g.addColorStop(0, '#231a12'); g.addColorStop(1, '#070506');
+    ctx.fillStyle = g; ctx.fillRect(-400, -400, W + 800, H + 800);
+    ctx.save(); ctx.strokeStyle = 'rgba(255,210,58,.07)'; ctx.lineWidth = 2; for (let x = -400; x < W + 400; x += 48) { ctx.beginPath(); ctx.moveTo(x, -400); ctx.lineTo(x, H + 400); ctx.stroke(); }
+    for (let y = -400; y < H + 400; y += 48) { ctx.beginPath(); ctx.moveTo(-400, y); ctx.lineTo(W + 400, y); ctx.stroke(); } ctx.restore();
+    const z = 1 + .035 * lt; ctx.translate(CX, 760); ctx.scale(z, z); ctx.translate(-CX, -760);
+    const R = rng(7), J = () => (R() - .5) * 5;
+    const poly = (pts, close) => { const o = pts.map(([x, y]) => [x + J(), y + J()]); if (close) o.push(o[0]); return o; };
+    const plat = (w1, w2, d, y0 = 0) => [poly([[-w1, y0 - d], [w1, y0 - d], [w2, y0 + d], [-w2, y0 + d]], 1)];
+    const wave = (rx, ry, n, amp) => { const o = []; for (let i = 0; i <= 96; i++) { const a = i / 96 * Math.PI * 2, r = 1 + amp * Math.sin(a * n); o.push([Math.cos(a) * rx * r, Math.sin(a) * ry * r]); } return [o]; };
+    const gator = (x, y, f) => [poly([[x - 70 * f, y], [x - 20 * f, y - 16], [x + 50 * f, y - 10], [x + 80 * f, y - 2], [x + 50 * f, y + 4], [x - 20 * f, y + 10], [x - 70 * f, y]]),
+      poly([[x + 10 * f, y - 4], [x + 18 * f, y + 4], [x + 26 * f, y - 4], [x + 34 * f, y + 4], [x + 42 * f, y - 4], [x + 50 * f, y + 4]]), poly([[x - 6 * f, y - 22], [x + 2 * f, y - 22]])];
+    const posts = (pts, h) => pts.map(([x, y]) => poly([[x, y], [x, y - h]]));
+    const octPts = (rx, ry) => Array.from({ length: 8 }, (_, i) => { const a = (i + .5) * Math.PI / 4; return [Math.cos(a) * rx, Math.sin(a) * ry]; });
+    const SH = {
+      moat: () => [...plat(90, 120, 40), ...posts([[-90, -40], [90, -40], [-120, 40], [120, 40]], 70), ...wave(250, 125, 9, .04), ...wave(200, 100, 7, .03), ...gator(-150, 95, 1), ...gator(140, -88, -1), ...gator(185, 70, -.8)],
+      fence: () => { const b = [[-170, -50], [170, -50], [220, 60], [-220, 60]], o = [...plat(170, 220, 55, 5), ...posts(b, 150)];
+        [50, 100, 150].forEach(h => o.push(poly([[-220, 60 - h], [220, 60 - h]]), poly([[-170, -50 - h], [-220, 60 - h]]), poly([[170, -50 - h], [220, 60 - h]])));
+        [[-120, -130], [40, -150], [180, -120]].forEach(([x, y]) => o.push(poly([[x, y - 70], [x - 22, y - 20], [x + 10, y - 22], [x - 14, y + 30]]))); return o; },
+      ring: () => { const b = [[-170, -50], [170, -50], [220, 60], [-220, 60]], o = [...plat(170, 220, 55, 5), ...posts(b, 160)];
+        [55, 105, 150].forEach(h => o.push(poly([[-220, 60 - h], [220, 60 - h]], 0), poly([[-170, -50 - h], [170, -50 - h]]), poly([[-170, -50 - h], [-220, 60 - h]]), poly([[170, -50 - h], [220, 60 - h]]))); return o; },
+      oct: () => { const f = octPts(250, 120), o = [poly(f, 1), ...posts(f, 170), poly(f.map(([x, y]) => [x, y - 170]), 1), poly(octPts(150, 72), 1)]; return o; }
+    };
+    const draw = (polys, k, w, col) => { let tot = 0; const L = polys.map(pl => { let s = 0; for (let i = 1; i < pl.length; i++) s += Math.hypot(pl[i][0] - pl[i - 1][0], pl[i][1] - pl[i - 1][1]); tot += s; return s; });
+      let rem = k * tot; ctx.lineCap = ctx.lineJoin = 'round';
+      polys.forEach((pl, j) => { if (rem <= 0) return; ctx.beginPath(); ctx.moveTo(pl[0][0], pl[0][1]); let left = Math.min(rem, L[j]);
+        for (let i = 1; i < pl.length && left > 0; i++) { const d = Math.hypot(pl[i][0] - pl[i - 1][0], pl[i][1] - pl[i - 1][1]); if (d <= left) { ctx.lineTo(pl[i][0], pl[i][1]); left -= d; } else { const f = left / d; ctx.lineTo(pl[i - 1][0] + (pl[i][0] - pl[i - 1][0]) * f, pl[i - 1][1] + (pl[i][1] - pl[i - 1][1]) * f); left = 0; } }
+        rem -= L[j]; ctx.lineWidth = w + 8; ctx.strokeStyle = 'rgba(0,0,0,.55)'; ctx.stroke(); ctx.lineWidth = w; ctx.strokeStyle = col; ctx.stroke(); }); };
+    const bt = p.build != null ? CUE(p.build) - S.start : 1e9, bk = p.poster ? 0 : clamp((lt - bt) / .45);
+    (p.sketches || []).forEach(sk => {
+      const t0 = sk.at != null ? CUE(sk.at) - S.start : 0, k = p.poster ? 1 : clamp((lt - t0) / (sk.dur || 1.1)), polys = SH[sk.kind]();
+      ctx.save(); ctx.translate(sk.x || CX, sk.y || 700); ctx.scale(sk.s || 1, sk.s || 1);
+      if (sk.kind === 'oct' && bk > 0) { const f = octPts(250, 120); ctx.save(); ctx.globalAlpha = bk;
+        ctx.beginPath(); f.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.closePath(); const mg = ctx.createRadialGradient(0, 0, 10, 0, 0, 260); mg.addColorStop(0, '#3a2a1e'); mg.addColorStop(1, '#140d0a'); ctx.fillStyle = mg; ctx.fill();
+        ctx.beginPath(); ctx.ellipse(0, 0, 110, 52, 0, 0, Math.PI * 2); ctx.strokeStyle = '#e0392f'; ctx.lineWidth = 6; ctx.stroke();
+        for (let i = 0; i < 8; i++) { if (f[i][1] > 0) continue; const a = f[i], b = f[(i + 1) % 8]; ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.lineTo(b[0], b[1] - 170); ctx.lineTo(a[0], a[1] - 170); ctx.closePath();
+          ctx.save(); ctx.clip(); ctx.strokeStyle = 'rgba(255,210,58,.35)'; ctx.lineWidth = 2; for (let d = -400; d < 400; d += 16) { ctx.beginPath(); ctx.moveTo(d, -260); ctx.lineTo(d + 200, 60); ctx.stroke(); ctx.beginPath(); ctx.moveTo(d + 200, -260); ctx.lineTo(d, 60); ctx.stroke(); } ctx.restore(); }
+        ctx.restore(); ctx.save(); ctx.globalAlpha = .5 * bk * (1 + .3 * Math.sin(t * 5)); ctx.shadowColor = '#ffd23a'; ctx.shadowBlur = 50; draw(polys, 1, 9, '#ffd23a'); ctx.restore(); }
+      if (k > 0) { ctx.save(); ctx.globalAlpha = .9; draw(polys, k, 10, sk.kind === 'oct' ? '#ffd23a' : '#f3ead8'); ctx.restore(); }
+      if (sk.label) { const lk = p.poster ? 1 : kf(lt - t0, [[.2, 0], [.5, 1]]); if (lk > 0) { ctx.save(); ctx.globalAlpha = lk; text(ctx, sk.label, 0, { moat: 175, fence: 115, ring: 115, oct: 120 }[sk.kind], 50, sk.kind === 'oct' ? '#ffd23a' : '#f3ead8', '#000', 12, 'Poppins', 700); ctx.restore(); } }
+      if (sk.x2 != null) { const x0 = CUE(sk.x2) - S.start, xk = p.poster ? 1 : clamp((lt - x0) / .3);
+        if (xk > 0) { draw([[[-250, -230], [250, 180]], [[250, -230], [-250, 180]]], xk, 22, '#ff3b30');
+          const sp = p.poster ? 1 : pk(lt, x0 + .25, .25); if (sp > 0) { ctx.save(); ctx.translate(0, -20); ctx.rotate(-.12); ctx.scale(sp, sp); rrect(ctx, -170, -50, 340, 100, 14); ctx.fillStyle = 'rgba(10,6,6,.85)'; ctx.fill(); ctx.lineWidth = 8; ctx.strokeStyle = '#ff3b30'; ctx.stroke(); text(ctx, sk.stamp || 'SCRAPPED', 0, 4, 60, '#ff3b30', '#000', 0, 'Poppins', 700); ctx.restore(); } }
+        if (!p.poster && lt > x0 + .25 && lt < x0 + .32) flash(ctx, .25); }
+      ctx.restore(); });
+    if (!p.poster && lt > bt && lt < bt + .08) flash(ctx, .55);
+    ident(ctx);
+    if (p.title) banner(ctx, p.title, CX, p.titleY || 150, 52, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.after) { const k = pk(lt, (p.afterAt != null ? CUE(p.afterAt) - S.start : bt + .3), .3); if (k > 0) { ctx.save(); ctx.translate(CX, p.afterY || 300); ctx.scale(k, k); text(ctx, p.after, 0, 0, p.afterSize || 120, '#ffd23a', '#000', 24, 'Poppins', 700); ctx.restore(); } }
+    if (p.lines) { const ys = p.ys || [220, 370]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
