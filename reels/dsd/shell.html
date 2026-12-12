@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<!-- Deep Space Daily series shell. make.py inserts the reel's scene.js at SCENE_JS and the spec at __SPEC__. -->
+<style>
+@font-face{font-family:'Inter Tight';font-weight:800;src:url(fonts/inter-tight-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:700;src:url(fonts/inter-tight-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:500;src:url(fonts/poppins-latin-500-normal.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#07051c}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#07051c;font-family:'Inter Tight',sans-serif}
+svg.full{position:absolute;left:0;top:0}
+.ov{position:absolute;left:0;top:0;visibility:hidden;white-space:nowrap;transform-origin:50% 50%}
+/* outline + glow for text over imagery */
+.ink{text-shadow:0 0 3px #05031a,3px 3px 0 #05031a,-3px 3px 0 #05031a,3px -3px 0 #05031a,-3px -3px 0 #05031a,0 4px 0 #05031a,0 -4px 0 #05031a,4px 0 0 #05031a,-4px 0 0 #05031a,0 10px 28px rgba(0,0,0,.65)}
+.head{left:90px;width:840px;top:250px;height:250px;display:flex;align-items:center;justify-content:center;text-align:center;white-space:normal;
+  font:800 92px/1.0 'Inter Tight';color:#fff;letter-spacing:-.02em;text-transform:uppercase}
+.head b{color:#ffc93b;font-weight:800}
+.cap{left:80px;width:860px;top:1210px;height:200px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center;white-space:normal;
+  font:800 70px/1.12 'Inter Tight';color:#fff;letter-spacing:-.01em}
+.cap span{display:inline-block;transform-origin:50% 60%;margin:0 .15em}
+.pill{padding:16px 30px 18px;border-radius:999px;font:700 44px/1 'Inter Tight';color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.45);display:flex;align-items:center;gap:16px}
+.num{font:800 120px/1 'Inter Tight';color:#ffc93b;letter-spacing:-.03em;text-align:center}
+.num small{display:block;font:700 40px/1.1 'Inter Tight';color:#fff;letter-spacing:0;margin-top:6px;text-transform:uppercase}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+<svg class="full" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0730"/><stop offset=".5" stop-color="#090622"/><stop offset="1" stop-color="#1a0b38"/>
+    </linearGradient>
+    <radialGradient id="neb1" cx=".3" cy=".35" r=".55"><stop offset="0" stop-color="#5a2bd6" stop-opacity=".42"/><stop offset="1" stop-color="#5a2bd6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="neb2" cx=".75" cy=".7" r=".5"><stop offset="0" stop-color="#1f5bd8" stop-opacity=".34"/><stop offset="1" stop-color="#1f5bd8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="neb3" cx=".55" cy=".15" r=".35"><stop offset="0" stop-color="#c13fd1" stop-opacity=".2"/><stop offset="1" stop-color="#c13fd1" stop-opacity="0"/></radialGradient>
+    <radialGradient id="starGlow"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#ffe7a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffc93b" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blueGlow"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#9cc4ff" stop-opacity=".85"/><stop offset="1" stop-color="#3d6bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vignette" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+    <filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="glowBig" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="glowSm" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="soft" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <g id="nebula"><rect width="1080" height="1920" fill="url(#neb1)"/><rect width="1080" height="1920" fill="url(#neb2)"/><rect width="1080" height="1920" fill="url(#neb3)"/></g>
+  <g id="stars0"></g><g id="stars1"></g><g id="stars2"></g>
+  <g id="stage"></g>
+  <rect width="1080" height="1920" fill="url(#vignette)" pointer-events="none"/>
+</svg>
+<script src="vendor/gsap.min.js"></script>
+<script>
+(function () {
+const SPEC = __SPEC__;
+const gsap = window.gsap;
+const tl = gsap.timeline({ paused: true });
+const root = document.getElementById('root');
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+let seed = SPEC.seed || 11;
+const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const GOLD = '#ffc93b', PURPLE = '#7d4fff', BLUE = '#3d8bff', CYAN = '#5fe3ff', PINK = '#ff4fa3', INK = '#05031a', WHITE = '#ffffff';
+const S = SPEC.starts, D = SPEC.durs, N = S.length, CTA = SPEC.cta, LOOP = CTA.loopAt, DURATION = SPEC.duration;
+const E = i => S[i] + D[i];
+const WORDS = SPEC.words;          // [{w, s, e, l}]
+const norm = w => w.toLowerCase().replace(/[^a-z0-9.%]/g, '');
+// the time word `word` is spoken in line i (k-th match); visuals sync to these
+function at(i, word, k) {
+  let n = k || 0; const q = norm(word);
+  for (const w of WORDS) if (w.l === i && norm(w.w).startsWith(q)) { if (n-- === 0) return w.s; }
+  console.warn('word not found', i, word); return S[i];
+}
+
+// ---------------------------------------------------------------- parallax starfield (3 depths), drifts until the loop point
+const layers = [0, 1, 2].map(k => document.getElementById('stars' + k));
+layers.forEach((g, k) => {
+  const n = [220, 90, 28][k];
+  for (let i = 0; i < n; i++) {
+    const x = rnd() * 1080, y = -120 + rnd() * 2160, r = [.8, 1.6, 2.6][k] + rnd() * [.9, 1.2, 1.6][k];
+    const c = el('circle', { cx: x.toFixed(1), cy: y.toFixed(1), r: r.toFixed(2), fill: rnd() < .7 ? '#e6e0ff' : (rnd() < .5 ? '#ffe2a6' : '#a9c6ff'), opacity: (.35 + rnd() * .55).toFixed(2) }, g);
+    if (i % 5 === 0) { const dd = .6 + rnd() * .9; tl.to(c, { opacity: .1, duration: dd, yoyo: true, repeat: Math.max(1, Math.floor((LOOP - 1) / dd) - 1), ease: 'sine.inOut' }, rnd()); }
+  }
+  if (k === 2) for (let i = 0; i < 6; i++) {        // a few bright flare stars
+    const x = 60 + rnd() * 960, y = 120 + rnd() * 1680;
+    el('circle', { cx: x, cy: y, r: 16, fill: 'url(#starGlow)', opacity: .7 }, g);
+  }
+  tl.fromTo(g, { x: 0, y: 0 }, { x: [-8, -22, -44][k], y: [10, 26, 52][k], duration: LOOP, ease: 'none' }, 0);
+  tl.set(g, { x: 0, y: 0 }, LOOP);
+});
+tl.fromTo('#nebula', { opacity: 1 }, { opacity: .75, duration: 6, yoyo: true, repeat: Math.max(1, Math.floor(LOOP / 6) - 1), ease: 'sine.inOut' }, 0);
+
+// ---------------------------------------------------------------- scenes: SVG groups on the stage
+const stage = document.getElementById('stage');
+const SCENES = [];
+function scene(visibleAtStart) { const g = el('g', {}, stage); gsap.set(g, { opacity: visibleAtStart ? 1 : 0 }); SCENES.push(g); return g; }
+const cut = (g, t, d) => tl.to(g, { opacity: 1, duration: d === undefined ? .2 : d, ease: 'power1.out' }, t);
+const out = (g, t, d) => tl.to(g, { opacity: 0, duration: d === undefined ? .2 : d, ease: 'power1.in' }, t);
+// camera moves on a group: zoom about (cx,cy) from s0 to s1; drift by (dx,dy)
+const zoom = (g, cx, cy, t, dur, s0, s1, ease) => tl.fromTo(g, { scale: s0, svgOrigin: `${cx} ${cy}` }, { scale: s1, svgOrigin: `${cx} ${cy}`, duration: dur, ease: ease || 'none', immediateRender: t === 0 }, t);
+const drift = (g, t, dur, dx, dy, ease) => tl.to(g, { x: '+=' + dx, y: '+=' + (dy || 0), duration: dur, ease: ease || 'none' }, t);
+// pop: scale up from `from` about (cx,cy) with overshoot (SVG)
+const pop = (g, cx, cy, t, from, dur) => tl.fromTo(g, { scale: from === undefined ? 0 : from, svgOrigin: `${cx} ${cy}` }, { scale: 1, svgOrigin: `${cx} ${cy}`, duration: dur || .45, ease: 'back.out(2)', immediateRender: t === 0 }, t);
+const pulse = (g, cx, cy, t, amt) => {
+  tl.to(g, { scale: 1 + (amt || .08), svgOrigin: `${cx} ${cy}`, duration: .12, ease: 'power2.out' }, t);
+  tl.to(g, { scale: 1, svgOrigin: `${cx} ${cy}`, duration: .45, ease: 'back.out(2)' }, t + .12);
+};
+// draw a path progressively (stroke-dashoffset)
+function draw(path, t, dur, ease) {
+  const L = path.getTotalLength(); gsap.set(path, { strokeDasharray: L, strokeDashoffset: L });
+  tl.to(path, { strokeDashoffset: 0, duration: dur, ease: ease || 'power1.inOut' }, t); return path;
+}
+// a flat-shaded sphere: halo, body, bands/blotches, night side, highlight. opts: bands, spots, halo, night, ring
+function sphere(parent, cx, cy, r, cols, opts) {
+  opts = opts || {};
+  const g = el('g', {}, parent), id = 'cp' + Math.floor(rnd() * 1e9);
+  const cp = el('clipPath', { id }, g); el('circle', { cx, cy, r }, cp);
+  if (opts.halo !== false) el('circle', { cx, cy, r: r * 1.18, fill: opts.haloCol || cols[0], opacity: opts.haloOp || .45, filter: 'url(#glow)' }, g);
+  const ringBack = opts.ring ? el('ellipse', { cx, cy, rx: r * 2.05, ry: r * .42, fill: 'none', stroke: opts.ring, 'stroke-width': r * .2, opacity: .55 }, g) : null;
+  if (ringBack) { const rc = 'rc' + Math.floor(rnd() * 1e9); const rcp = el('clipPath', { id: rc }, g); el('rect', { x: cx - r * 3, y: cy - r * 2, width: r * 6, height: r * 2 }, rcp); ringBack.setAttribute('clip-path', `url(#${rc})`); }
+  const body = el('g', { 'clip-path': `url(#${id})` }, g);
+  el('circle', { cx, cy, r, fill: cols[0] }, body);
+  if (opts.bands) for (let k = -4; k <= 4; k++) el('rect', { x: cx - r, y: cy + k * r * .22 - r * .05, width: r * 2, height: r * (.06 + rnd() * .08), fill: cols[1 + (Math.abs(k) % (cols.length - 1))], opacity: .55 }, body);
+  else for (let k = 0; k < (opts.spots === undefined ? 5 : opts.spots); k++) el('ellipse', { cx: cx + (rnd() - .4) * r * 1.3, cy: cy + (rnd() - .5) * r * 1.5, rx: r * (.15 + rnd() * .2), ry: r * (.08 + rnd() * .1), fill: cols[1], opacity: .7 }, body);
+  if (opts.night !== false) el('ellipse', { cx: cx - r * .6, cy: cy + r * .1, rx: r * 1.02, ry: r * 1.3, fill: '#0c0830', opacity: opts.night || .72 }, body);
+  el('circle', { cx: cx + r * .38, cy: cy - r * .4, r: r * .25, fill: '#fff', opacity: .18, filter: 'url(#soft)' }, body);
+  if (opts.ring) { const rf = el('path', { d: `M${cx - r * 2.05},${cy} A${r * 2.05},${r * .42} 0 0 0 ${cx + r * 2.05},${cy}`, fill: 'none', stroke: opts.ring, 'stroke-width': r * .2, opacity: .85 }, g); }
+  return g;
+}
+// a glowing star point
+function starPt(parent, cx, cy, r, grad) { const g = el('g', {}, parent); el('circle', { cx, cy, r: r * 3.2, fill: `url(#${grad || 'starGlow'})` }, g); el('circle', { cx, cy, r: r * .55, fill: '#fff' }, g); return g; }
+
+// ---------------------------------------------------------------- HTML overlays: pills, counters, big numbers
+function ov(cls, html, css) {
+  const d = document.createElement('div'); d.className = 'ov ' + cls; d.innerHTML = html; if (css) d.style.cssText += css;
+  root.appendChild(d); gsap.set(d, { visibility: 'hidden' }); return d;
+}
+function place(d, cx, cy) { gsap.set(d, { x: cx - d.offsetWidth / 2, y: cy - d.offsetHeight / 2 }); return d; }
+function showAt(d, t, from) {
+  if (t === 0) { gsap.set(d, { visibility: 'visible', scale: 1 }); tl.set(d, { visibility: 'visible', scale: 1 }, 0); return d; }
+  tl.set(d, { visibility: 'visible' }, t); tl.fromTo(d, { scale: from === undefined ? .2 : from }, { scale: 1, duration: .32, ease: 'back.out(2.4)', immediateRender: false }, t); return d;
+}
+function hideAt(d, t) { tl.to(d, { scale: .2, duration: .16, ease: 'power2.in' }, t); tl.set(d, { visibility: 'hidden' }, t + .16); return d; }
+function label(cx, cy, text, bg, fg, size) {
+  return place(ov('pill ink-none', text, `background:${bg || PURPLE};color:${fg || '#fff'};${size ? `font-size:${size}px` : ''}`), cx, cy);
+}
+const fmt = (v, dec) => Number(v).toLocaleString('en-US', { minimumFractionDigits: dec || 0, maximumFractionDigits: dec || 0 });
+// a counting number: counter(cx, cy, t, dur, from, to, {pre, suf, sub, dec, size, color})
+function counter(cx, cy, t, dur, from, to, o) {
+  o = o || {}; dur = Math.min(dur, o.max || 1.1);   // land the number fast so it can be read
+  const d = ov('num ink', '', `${o.size ? `font-size:${o.size}px;` : ''}${o.color ? `color:${o.color};` : ''}`);
+  const st = { v: from }, render = () => { d.innerHTML = `${o.pre || ''}${fmt(st.v, o.dec)}${o.suf || ''}${o.sub ? `<small>${o.sub}</small>` : ''}`; };
+  st.v = to; render(); place(d, cx, cy); st.v = from; render();
+  showAt(d, t);
+  tl.to(st, { v: to, duration: dur, ease: o.ease || 'power2.out', onUpdate: render }, t);
+  return d;
+}
+
+// ================================================================= THE REEL'S SCENE (scene.js)
+/*SCENE_JS*/
+// ================================================================= series furniture: headline, kinetic captions, CTA, loop
+
+// headline: one block per run of identical heads; *word* = gold
+const H = SPEC.heads;
+const headDivs = [];
+for (let i = 0; i < N;) {
+  let j = i + 1; while (j < N && H[j] === H[i]) j++;
+  if (H[i]) {
+    const d = ov('head ink', '<div>' + H[i].replace(/\*(.+?)\*/g, '<b>$1</b>') + '</div>');
+    const tOut = j < N ? S[j] - .12 : CTA.start - .1;
+    showAt(d, i === 0 ? 0 : S[i] - .05, .55);
+    hideAt(d, Math.max(tOut, S[i] + .4));
+    headDivs.push([i, d]);
+  }
+  i = j;
+}
+// kinetic captions: chunks of <=3 words, the spoken word in gold
+const chunks = [];
+for (let l = 0; l < N; l++) {
+  const ws = WORDS.filter(w => w.l === l); let cur = [];
+  ws.forEach((w, k) => { cur.push(w); if (cur.length >= 3 || /[.,?!;:]$/.test(w.w) || k === ws.length - 1) { chunks.push(cur); cur = []; } });
+}
+chunks.forEach((c, k) => {
+  const d = ov('cap ink', c.map(w => `<span>${w.w.replace(/[*]/g, '')}</span>`).join(''));
+  const spans = [...d.querySelectorAll('span')];
+  const next = chunks[k + 1];
+  const tIn = k === 0 ? 0 : c[0].s - .04;
+  const sameLine = next && next[0].l === c[0].l;
+  const tOut = next ? (sameLine ? next[0].s - .04 : Math.min(next[0].s - .04, E(c[0].l) + .25)) : LOOP;
+  gsap.set(d, { x: 0, y: 0 });
+  if (k === 0) { gsap.set(d, { visibility: 'visible' }); tl.set(d, { visibility: 'visible' }, 0); }
+  else { tl.set(d, { visibility: 'visible' }, tIn); tl.fromTo(d, { scale: .82 }, { scale: 1, duration: .14, ease: 'back.out(2)', immediateRender: false }, tIn); }
+  tl.set(d, { visibility: 'hidden' }, tOut);
+  c.forEach((w, i) => {
+    const t1 = i + 1 < c.length ? c[i + 1].s : tOut;
+    if (k === 0 && i === 0) gsap.set(spans[i], { color: GOLD, scale: 1.05 });
+    tl.set(spans[i], { color: GOLD, scale: 1.05 }, w.s);
+    tl.set(spans[i], { color: WHITE, scale: 1 }, Math.max(w.s + .05, t1));
+  });
+  if (k === 0) {                    // the loop frame shows the opening caption again
+    tl.set(d, { visibility: 'visible', scale: 1 }, LOOP);
+    tl.set(spans[0], { color: GOLD, scale: 1.05 }, LOOP);
+  }
+});
+
+// CTA: clear the stage, four action pills popping on their spoken words, then "tomorrow"
+(function () {
+  const ICON = {
+    like: 'M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l1-4.6v-.3c0-.4-.2-.8-.4-1.1L13.2 1 6.6 7.6C6.2 7.9 6 8.4 6 9v10c0 1.1.9 2 2 2h9c.8 0 1.5-.5 1.8-1.2l3-7.1c.1-.2.2-.5.2-.7v-2z',
+    follow: 'M15 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2H6zm9 4c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z',
+    share: 'M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z',
+    comment: 'M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z',
+  };
+  const ROWS = [['like', 'LIKE', '#2f8cff', '#fff'], ['follow', 'FOLLOW', GOLD, INK], ['share', 'SHARE', PURPLE, '#fff'], ['comment', 'COMMENT', '#ff3d6e', '#fff']];
+  SCENES.forEach(g => out(g, CTA.start - .05, .25));
+  const ring = el('g', {}, stage); gsap.set(ring, { opacity: 0 });
+  for (let k = 0; k < 3; k++) el('ellipse', { cx: 540, cy: 860, rx: 300 + k * 70, ry: 300 + k * 70, fill: 'none', stroke: [GOLD, PURPLE, BLUE][k], 'stroke-width': 3, opacity: .35 - k * .08, 'stroke-dasharray': '6 14' }, ring);
+  tl.to(ring, { opacity: 1, duration: .3 }, CTA.start);
+  tl.fromTo(ring, { rotation: 0, svgOrigin: '540 860' }, { rotation: 40, svgOrigin: '540 860', duration: LOOP - CTA.start, ease: 'none', immediateRender: false }, CTA.start);
+  tl.set(ring, { opacity: 0 }, LOOP);
+  const ys = [590, 770, 950, 1130];
+  let last;
+  ROWS.forEach(([k, txt, bg, fg], i) => {
+    const d = ov('pill', `<svg width="68" height="68" viewBox="0 0 24 24"><path d="${ICON[k]}" fill="${fg}"/></svg><span>${txt}</span>`,
+      `background:${bg};color:${fg};font-size:66px;padding:22px 50px 24px 34px`);
+    place(d, 540, ys[i]);
+    showAt(d, CTA[k] - .04, 0);
+    tl.set(d, { visibility: 'hidden' }, LOOP);
+    last = d;
+  });
+  tl.to(last, { scale: 1.14, duration: .14, ease: 'power2.out' }, CTA.comment + .6);
+  tl.to(last, { scale: 1, duration: .45, ease: 'back.out(2.5)' }, CTA.comment + .74);
+  const tom = ov('head ink', '<div>NEW REEL <b>TOMORROW</b></div>');
+  showAt(tom, CTA.tomorrow - .1, .5);
+  tl.set(tom, { visibility: 'hidden' }, LOOP);
+})();
+
+// loop: cut back to the opening image (OPENING drawn again, static) with the opening headline
+(function () {
+  const g = el('g', {}, stage); gsap.set(g, { opacity: 0 });
+  OPENING(g);
+  tl.set(g, { opacity: 1 }, LOOP);
+  if (headDivs.length && headDivs[0][0] === 0) tl.set(headDivs[0][1], { visibility: 'visible', scale: 1 }, LOOP);
+})();
+
+tl.set({}, {}, DURATION);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+})();
+</script>
+</div>
+</body></html>

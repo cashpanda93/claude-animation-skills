@@ -1,6 +1,9 @@
 # Reel rules
 
-Every reel built from this repo (any skill, any topic, any channel) ends with a call to action to like, comment, share and subscribe. No exceptions unless the owner says otherwise for a specific reel.
+Every reel built from this repo (any skill, any topic, any channel) ends with a call to action. No exceptions unless the owner says otherwise for a specific reel.
+
+- **Facebook channels (Deep Space Daily):** Like, Follow, Share, Comment, plus "come back tomorrow"; say "follow", never "subscribe"; vary the wording; about 4-5 s; then loop back to the opening frame. Built into `reels/dsd/shell.html` (series engine; read `reels/dsd/LEARNINGS.md` before each reel).
+- **Other channels:** like, comment, share and subscribe, as below.
 
 - **Voice:** the last line of the script is the CTA, spoken after the payoff or closing question, e.g. "Like, comment, share, and subscribe for more <channel name>." Keep it under ~4 seconds.
 - **Visual:** an end card for that last line: four pills, Like, Comment, Share, Subscribe, each with its icon, popping in as its word is spoken (take the word times from `kit/words.py`), with a small final punch on Subscribe. Keep it in the safe area: away from the bottom 20% of the frame and the right-side button column.

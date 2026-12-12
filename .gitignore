@@ -20,3 +20,9 @@ reels/*/work-*/
 # rendered reel outputs (rebuild with build.py + ffmpeg mux)
 reels/*/*.mp4
 reels/*/*.sheet.jpg
+reels/dsd/*/*.mp4
+reels/dsd/*/.work/
+reels/dsd/*/audio/cache/
+reels/dsd/*/qa.jpg
+reels/dsd/*/spec.debug.json
+reels/dsd/*/audio/mix.wav

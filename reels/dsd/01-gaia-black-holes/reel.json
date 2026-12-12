@@ -1,0 +1,245 @@
+{
+ "title": "01 · Invisible black holes found by watching stars dance (ESA Gaia)",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "mood": "dark",
+ "seed": 21,
+ "hooks": [
+  "We found a black hole by watching a star dance around nothing.",
+  "A star is circling something huge, and nothing is there.",
+  "Three giant black holes are hiding near us, completely dark."
+ ],
+ "cta": "Like, follow, share, and drop your guess in the comments. New reel tomorrow!",
+ "lines": [
+  {
+   "say": "We found a black hole by watching a star dance around nothing.",
+   "head": "A STAR ORBITING *NOTHING*",
+   "shot": "Bright gold star sweeping an orbit around an empty crosshair point",
+   "cam": "Slow push-in",
+   "sfx": "boom",
+   "prompt": "A single brilliant golden star tracing a glowing orbital arc around an empty black point in space, faint gravitational shimmer at the centre, dense star field"
+  },
+  {
+   "say": "Most black holes are invisible.",
+   "head": "*INVISIBLE* MONSTERS",
+   "sfx": "whoosh",
+   "shot": "A black hole silhouette with a glowing photon ring that fades until only the star field remains",
+   "cam": "Static, ring fades",
+   "prompt": "A black hole silhouette outlined by a thin glowing photon ring dissolving into darkness against a purple nebula"
+  },
+  {
+   "say": "If they're not swallowing gas, they don't glow.",
+   "head": "NO FOOD, *NO GLOW*",
+   "shot": "Glowing accretion disk around the hole drains away and goes dark",
+   "cam": "Slight drift right",
+   "sfx_at": [
+    [
+     "glow",
+     "whoosh",
+     0.5
+    ]
+   ],
+   "prompt": "A swirling golden accretion disk around a black hole slowly thinning and fading to darkness"
+  },
+  {
+   "say": "Astronomers call them dormant.",
+   "head": "*DORMANT*",
+   "shot": "Dark hole alone, a slow lensing ripple over the stars behind it",
+   "cam": "Slow push-in",
+   "prompt": "Background stars subtly bent into arcs around an unseen dark mass, deep blue space"
+  },
+  {
+   "say": "So how do you find one?",
+   "head": "HOW DO YOU *FIND* ONE?",
+   "sfx": "whoosh",
+   "shot": "Search reticle sweeping across a dense star field",
+   "cam": "Pan with the reticle",
+   "prompt": "Dense Milky Way star field seen through a telescope view, layered depth, purple and blue haze"
+  },
+  {
+   "say": "You watch its neighbors.",
+   "head": "WATCH THE *NEIGHBORS*",
+   "sfx_at": [
+    [
+     "neighbors",
+     "ping",
+     0.6
+    ]
+   ],
+   "shot": "Reticle locks onto one gold star",
+   "cam": "Snap zoom onto the star",
+   "prompt": "Close view of one bright golden star among fainter blue stars, soft lens glow"
+  },
+  {
+   "say": "ESA's Gaia spacecraft mapped nearly two billion stars.",
+   "head": "*1.8 BILLION* STARS",
+   "sfx": "whoosh",
+   "shot": "Stylised star-mapping spacecraft with a scanning beam; counter climbs to 1.8 billion",
+   "cam": "Slow orbit around the craft",
+   "prompt": "A generic disc-shaped space observatory with a golden sunshield scanning a sea of stars, no insignia"
+  },
+  {
+   "say": "Its aim is like spotting a hair from a thousand kilometers.",
+   "head": "A HAIR FROM *1,000 KM*",
+   "shot": "A single hair at one end of a long ruler; distance counter runs to 1,000 km",
+   "cam": "Pull back along the ruler",
+   "prompt": "A single glowing strand of hair at the near end of an immense golden measuring line stretching into space"
+  },
+  {
+   "say": "Some stars were looping around an empty point.",
+   "head": "STARS THAT *WOBBLE*",
+   "sfx": "whoosh",
+   "shot": "Zoom on a star tracing a small loop around an empty crosshair, trail drawing",
+   "cam": "Push-in",
+   "prompt": "A golden star tracing a tight looping path around an empty point, motion trail glowing"
+  },
+  {
+   "say": "The loop's size and speed reveal the partner's weight.",
+   "head": "WEIGH THE *INVISIBLE*",
+   "shot": "Balance scale: a dark question-mark sphere outweighs a stack of suns",
+   "cam": "Static, scale tips",
+   "prompt": "A cosmic balance scale with a dark sphere on one side outweighing several glowing suns on the other"
+  },
+  {
+   "say": "Far too heavy for a star, yet totally dark.",
+   "head": "= A *BLACK HOLE*",
+   "sfx_at": [
+    [
+     "dark",
+     "boom",
+     0.8
+    ]
+   ],
+   "shot": "The empty point is revealed: a black hole with a bright lensed ring",
+   "cam": "Fast push-in, hit on reveal",
+   "prompt": "A black hole revealed with a bright bent ring of light around a perfectly dark centre, golden and violet glow"
+  },
+  {
+   "say": "Gaia has confirmed three of these so far.",
+   "head": "*3* CONFIRMED",
+   "sfx": "whoosh",
+   "shot": "Map of our solar neighbourhood: three gold points light up one by one; counter 1, 2, 3",
+   "cam": "Slow rotation",
+   "prompt": "Top-down map of a galaxy neighbourhood with three faint golden markers glowing around a central sun"
+  },
+  {
+   "say": "The closest is about sixteen hundred light-years away.",
+   "head": "*1,560* LIGHT-YEARS",
+   "shot": "Line drawn from the Sun to the nearest marker; counter to 1,560 light-years",
+   "cam": "Push toward the marker",
+   "prompt": "A thin golden line connecting our Sun to a dark point among the stars"
+  },
+  {
+   "say": "The biggest, Gaia BH3, weighs thirty-three Suns.",
+   "head": "*33×* OUR SUN",
+   "sfx": "riser",
+   "shot": "Thirty-three small suns streaming into one dark point; counter to 33",
+   "cam": "Static, then pulse on impact",
+   "prompt": "Dozens of small glowing suns spiralling into a single black point, streaks of light"
+  },
+  {
+   "say": "All crushed into a ball about two hundred kilometers wide.",
+   "head": "ONLY *200 KM* WIDE",
+   "sfx_at": [
+    [
+     "crushed",
+     "boom",
+     0.7
+    ]
+   ],
+   "shot": "The black hole shrinks to a small sphere above a ruler; counter to ~200 km",
+   "cam": "Pull back",
+   "prompt": "A small perfectly black sphere with a faint ring, floating above a glowing measuring scale"
+  },
+  {
+   "say": "A space you could drive across in two hours.",
+   "head": "A *2-HOUR* DRIVE",
+   "shot": "A tiny car drives along a road straight across the black hole's width; clock counts to 2 hours",
+   "cam": "Track with the car",
+   "prompt": "A highway line stretching across the width of a black hole silhouette, tiny headlights crossing"
+  },
+  {
+   "say": "Estimates say our galaxy may hide a hundred million.",
+   "head": "~*100 MILLION* HIDDEN",
+   "sfx": "whoosh",
+   "shot": "Spiral galaxy fills with faint dark markers; counter to 100,000,000 labelled ESTIMATE",
+   "cam": "Slow zoom out",
+   "prompt": "A spiral galaxy seen from above with countless faint dark specks scattered through its arms, cinematic glow"
+  },
+  {
+   "say": "Each one silently pulling on the stars nearby.",
+   "head": "PULLING IN *SILENCE*",
+   "shot": "Galaxy rotates; small stars visibly bend around dark points",
+   "cam": "Slow rotation, push-in",
+   "prompt": "Stars swirling gently around unseen dark points within a glowing galactic arm"
+  },
+  {
+   "say": "So how close is the nearest one, really?",
+   "head": "HOW *CLOSE* IS THE NEAREST?",
+   "sfx": "riser",
+   "shot": "Sun and Earth small at the centre, a ring of question marks rippling outward",
+   "cam": "Slow push-in",
+   "prompt": "Our small Sun glowing at the centre of expanding faint rings in dark space, a sense of mystery"
+  }
+ ],
+ "facts": [
+  [
+   "Dormant black holes emit essentially no light because they are not accreting gas",
+   "ESA Gaia BH3 release (16 Apr 2024); NASA black hole basics",
+   "Established"
+  ],
+  [
+   "ESA's Gaia mapped nearly two billion stars (DR3: ~1.8 billion sources)",
+   "ESA Gaia DR3 (June 2022)",
+   "Measured; rounded"
+  ],
+  [
+   "Gaia's precision is like seeing a human hair from ~1,000 km (~20 micro-arcseconds)",
+   "ESA Gaia mission overview",
+   "Approximate comparison; best precision applies to bright stars"
+  ],
+  [
+   "Black holes found by a companion star's wobble (astrometric orbit)",
+   "El-Badry et al. 2023 MNRAS (Gaia BH1); Panuzzo et al. 2024 A&A (Gaia BH3)",
+   "Established"
+  ],
+  [
+   "Gaia has confirmed three dormant black holes: BH1, BH2, BH3",
+   "El-Badry et al. 2023 (BH1, BH2); Gaia Collaboration, Panuzzo et al. 2024 (BH3)",
+   "Correct as of these papers. RE-CHECK before posting: Gaia DR4 (planned for Dec 2026) may add more. The brief's '23' and '650 light-years' were not used, because no source supports them"
+  ],
+  [
+   "Nearest, Gaia BH1, ~1,560 light-years (~480 pc), in Ophiuchus",
+   "El-Badry et al. 2023 MNRAS 518, 1057",
+   "Measured; rounded to 'about sixteen hundred' in voice"
+  ],
+  [
+   "Gaia BH3 ~33 solar masses, most massive stellar black hole known in the Milky Way",
+   "Panuzzo et al. 2024, A&A 686, L2; ESA press release",
+   "Measured (~32.7 Msun)"
+  ],
+  [
+   "BH3 event horizon ~200 km across (Schwarzschild radius ≈ 3 km per solar mass → ~97 km radius)",
+   "Standard Schwarzschild radius formula",
+   "Calculated; rounded"
+  ],
+  [
+   "~200 km ≈ a two-hour drive at highway speed",
+   "Arithmetic: 200 km ÷ 100 km/h",
+   "Illustrative"
+  ],
+  [
+   "Milky Way may hold ~100 million stellar black holes",
+   "Commonly cited population estimate (e.g., NASA/ESA outreach; Lamberts et al. 2018 range)",
+   "ESTIMATE: model-based, uncertain by a large factor, so the voice says 'estimate' and 'may'"
+  ]
+ ],
+ "caption": "Some of the heaviest objects in our galaxy give off no light at all, and the only clue is a star circling something that isn't there. If most black holes are invisible, how close do you think the nearest one really is?",
+ "hashtags": [
+  "#BlackHoles",
+  "#Gaia",
+  "#Astronomy",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}
