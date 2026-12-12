@@ -210,9 +210,9 @@ function hidePill(d, t) { tl.to(d, { scale: 0, duration: .22, ease: 'power2.in' 
   const stackCols = [MARS2, '#c14f38'];
   const stack = [];
   for (let k = 0; k < 9; k++) {
-    const ww = 300 - k * 20, yy = topY + h - 14 - k * 24;
+    const ww = 300 - k * 20, yy = topY - 22 - k * 24;
     const r = el('rect', { x: 540 - ww / 2, y: yy, width: ww, height: 22, rx: 6, fill: stackCols[k % 2] }, g);
-    gsap.set(r, { transformOrigin: `540px ${topY + h}px`, scaleY: 0 }); stack.push(r);
+    gsap.set(r, { transformOrigin: `540px ${yy + 22}px`, scaleY: 0 }); stack.push(r);
   }
 
   show(g, S[3], .3);
@@ -223,7 +223,7 @@ function hidePill(d, t) { tl.to(d, { scale: 0, duration: .22, ease: 'power2.in' 
   bumps.forEach((b, i) => tl.to(b, { scaleY: 1, duration: .32, ease: 'back.out(1.7)' }, S[5] + i * (D[5] / bumps.length)));
   // beat6: Mars has no moving plates — swap label, arrow + chain fade, lock icon flashes
   tl.to(arrow, { opacity: 0, duration: .3 }, S[6]);
-  tl.to(chain, { opacity: .5, duration: .3 }, S[6]);
+  tl.to(chain, { opacity: 0, duration: .3 }, S[6]);
   hidePill(label, S[6]);
   const label2 = tagEl(300, topY - 60, 'MARS', MARS2, 30);
   showPill(label2, S[6] + .1);
@@ -368,7 +368,7 @@ function placePill(text) {
 SPEC.tags.forEach((text, i) => {
   if (!text) return;
   let j = i + 1; while (j < SPEC.tags.length && !SPEC.tags[j]) j++;
-  const tOut = j < SPEC.tags.length ? S[j] - .15 : DURATION - .1;
+  const tOut = j < SPEC.tags.length ? S[j] - .3 : DURATION - .1;
   const pos = placePill(text);
   tl.call(() => { pill.textContent = text; gsap.set(pill, { x: pos.x, y: pos.y }); }, null, S[i]);
   showPill(pill, S[i]);
