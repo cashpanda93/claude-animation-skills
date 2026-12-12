@@ -410,7 +410,8 @@
    ],
    "orbit": 0,
    "at": 0,
-   "tr": "punch"
+   "tr": "punch",
+   "py": 60
   },
   {
    "at": [
@@ -1026,7 +1027,8 @@
     -0.55
    ],
    "tr": "cut",
-   "loopEnd": true
+   "loopEnd": true,
+   "py": 60
   }
  ]
 }
