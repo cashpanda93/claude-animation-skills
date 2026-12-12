@@ -1,6 +1,9 @@
 {
  "title": "03 · Falling into a black hole: stretched for you, frozen for everyone else",
- "voice": "am_michael", "speed": 1.08, "mood": "dark", "seed": 47,
+ "voice": "am_michael",
+ "speed": 1.08,
+ "mood": "dark",
+ "seed": 47,
  "hooks": [
   "Fall into a black hole, and no one will ever see you arrive.",
   "You'd be stretched like spaghetti, while your friend sees you freeze.",
@@ -8,75 +11,225 @@
  ],
  "cta": "If this blew your mind: like, follow, share, and comment your choice. Back tomorrow!",
  "lines": [
-  {"say": "Fall into a black hole, and no one will ever see you arrive.", "head": "NO ONE SEES YOU *ARRIVE*", "sfx": "boom",
-   "shot": "Huge black hole, glowing ring; a suited silhouette drifting toward it, already stretched", "cam": "Slow push-in",
-   "prompt": "A colossal black hole with a blazing golden photon ring, a small spacesuit silhouette (visor dark, no face) falling toward it and slightly elongated"},
-  {"say": "What happens depends on who's watching.", "head": "WHO'S *WATCHING*?", "sfx": "whoosh",
-   "shot": "Split frame: YOU on the left, YOUR FRIEND far away on the right", "cam": "Static split",
-   "prompt": "Split composition: a falling spacesuit silhouette on one side, a distant spaceship window glow on the other"},
-  {"say": "First, you.", "head": "FIRST: *YOU*",
-   "shot": "Spotlight on the falling suit", "cam": "Snap zoom",
-   "prompt": "A lone spacesuit silhouette lit by golden rim light against blackness"},
-  {"say": "Gravity pulls harder on your feet than on your head.", "head": "FEET PULLED *HARDER*", "sfx": "whoosh",
-   "shot": "Force arrows: a long arrow at the feet, a short one at the head", "cam": "Static",
-   "prompt": "A spacesuit silhouette with glowing force lines pulling much harder at the feet toward a black hole below"},
-  {"say": "So you're stretched long and squeezed thin.", "head": "STRETCHED & *SQUEEZED*", "sfx_at": [["stretched", "riser", 0.6]],
-   "shot": "The silhouette elongates vertically and narrows", "cam": "Push-in",
-   "prompt": "A figure stretched into a long thin shape by gravity, streaks of light"},
-  {"say": "Physicists really call this spaghettification.", "head": "*SPAGHETTIFICATION*",
-   "shot": "The stretched figure becomes a thin noodle of light spiralling into the hole", "cam": "Spiral follow",
-   "prompt": "A thin ribbon of light spiralling into a black hole like a noodle, golden and violet"},
-  {"say": "Near a small black hole, it starts thousands of kilometers before the edge.", "head": "*1,000s KM* EARLY",
-   "shot": "Distance line from the falling point to the small hole; counter to ~3,000 km", "cam": "Pull back",
-   "prompt": "A small black hole far below with a long glowing measuring line up to a falling silhouette"},
-  {"say": "Now, your friend, watching from far away.", "head": "NOW: YOUR *FRIEND*", "sfx": "whoosh",
-   "shot": "A ship window far from the hole, a silhouette watching", "cam": "Slow push toward the window",
-   "prompt": "A small spaceship with one lit window far from a black hole, observer silhouette with no visible face"},
-  {"say": "Strong gravity slows down time.", "head": "GRAVITY SLOWS *TIME*", "sfx_at": [["time", "ping", 0.6]],
-   "shot": "Two clocks: the one near the hole ticks slowly, the far one ticks fast", "cam": "Static",
-   "prompt": "Two glowing clocks, one near a black hole slowed and distorted, one far away ticking normally"},
-  {"say": "Einstein predicted it, and GPS satellites correct for it every day.", "head": "GPS *CORRECTS* FOR IT",
-   "shot": "Satellite orbiting Earth with a clock icon; counter +45 microseconds per day", "cam": "Orbit follow",
-   "prompt": "A navigation satellite orbiting Earth with a soft glowing clock hologram beside it, no logos"},
-  {"say": "So to your friend, your clock ticks slower and slower.", "head": "YOUR CLOCK *SLOWS*",
-   "shot": "Clock on the falling suit, hand slowing to a crawl", "cam": "Push-in",
-   "prompt": "A clock hand slowing near a black hole edge, time distortion ripples"},
-  {"say": "Your light gets redder and dimmer.", "head": "REDDER, *DIMMER*", "sfx": "whoosh",
-   "shot": "The silhouette shifts from white to deep red and fades", "cam": "Static",
-   "prompt": "A silhouette fading from white to deep red at the edge of a black hole"},
-  {"say": "You seem to freeze at the edge, then fade away.", "head": "FROZEN AT THE *EDGE*",
-   "shot": "The red ghost image stops at the ring and dissolves", "cam": "Slow push-in",
-   "prompt": "A faint red ghost image frozen on the glowing ring of a black hole, dissolving"},
-  {"say": "They never see you cross.", "head": "NEVER SEEN *CROSSING*", "sfx_at": [["cross", "boom", 0.6]],
-   "shot": "Empty ring, nothing left", "cam": "Hold",
-   "prompt": "An empty glowing black hole ring, silent and dark"},
-  {"say": "So how big is that edge?", "head": "HOW BIG IS THE *EDGE*?", "sfx": "whoosh",
-   "shot": "Zoom to the black hole's edge with a ruler appearing", "cam": "Push-in",
-   "prompt": "Close view of a black hole's sharp dark edge against a bright ring"},
-  {"say": "For a black hole ten times our Sun's mass, about sixty kilometers wide.", "head": "*60 KM* WIDE",
-   "shot": "Ruler across the hole, counter to 60 km, label 10 Sun masses", "cam": "Static",
-   "prompt": "A black hole with a glowing scale bar across its dark centre"},
-  {"say": "Roughly the size of a big city.", "head": "A *CITY* WIDE",
-   "shot": "A city map grid with the same-size dark circle laid over it", "cam": "Top-down push-in",
-   "prompt": "Top-down night city lights with a perfectly dark circle the same width laid over it"},
-  {"say": "Fall into a giant one, and you'd cross without even noticing.", "head": "GIANT? *NO STRETCH*", "sfx": "riser",
-   "shot": "A colossal black hole fills the frame; the tiny suit drifts across its edge unstretched", "cam": "Slow drift",
-   "prompt": "A gigantic black hole edge filling the frame, a tiny unstretched spacesuit silhouette drifting across calmly"},
-  {"say": "Tiny black hole or giant one: which would you fall into?", "head": "WHICH WOULD YOU *PICK*?",
-   "shot": "Two cards: TINY vs GIANT", "cam": "Slow push-in",
-   "prompt": "Two glowing panels, a small fierce black hole and a gigantic calm one"}
+  {
+   "say": "Fall into a black hole, and no one will ever see you arrive.",
+   "head": "NO ONE SEES YOU *ARRIVE*",
+   "sfx": "boom",
+   "shot": "Huge black hole, glowing ring; a suited silhouette drifting toward it, already stretched",
+   "cam": "Slow push-in",
+   "prompt": "A colossal black hole with a blazing golden photon ring, a small spacesuit silhouette (visor dark, no face) falling toward it and slightly elongated"
+  },
+  {
+   "say": "What happens depends on who's watching.",
+   "head": "WHO'S *WATCHING*?",
+   "sfx": "whoosh",
+   "shot": "Split frame: YOU on the left, YOUR FRIEND far away on the right",
+   "cam": "Static split",
+   "prompt": "Split composition: a falling spacesuit silhouette on one side, a distant spaceship window glow on the other"
+  },
+  {
+   "say": "First, you.",
+   "head": "FIRST: *YOU*",
+   "shot": "Spotlight on the falling suit",
+   "cam": "Snap zoom",
+   "prompt": "A lone spacesuit silhouette lit by golden rim light against blackness"
+  },
+  {
+   "say": "Gravity pulls harder on your feet than on your head.",
+   "head": "FEET PULLED *HARDER*",
+   "sfx": "whoosh",
+   "shot": "Force arrows: a long arrow at the feet, a short one at the head",
+   "cam": "Static",
+   "prompt": "A spacesuit silhouette with glowing force lines pulling much harder at the feet toward a black hole below"
+  },
+  {
+   "say": "So you're stretched long and squeezed thin.",
+   "head": "STRETCHED & *SQUEEZED*",
+   "sfx_at": [
+    [
+     "stretched",
+     "riser",
+     0.6
+    ]
+   ],
+   "shot": "The silhouette elongates vertically and narrows",
+   "cam": "Push-in",
+   "prompt": "A figure stretched into a long thin shape by gravity, streaks of light"
+  },
+  {
+   "say": "Physicists really call this spaghettification.",
+   "head": "*SPAGHETTIFICATION*",
+   "shot": "The stretched figure becomes a thin noodle of light spiralling into the hole",
+   "cam": "Spiral follow",
+   "prompt": "A thin ribbon of light spiralling into a black hole like a noodle, golden and violet"
+  },
+  {
+   "say": "Near a small black hole, it starts thousands of kilometers before the edge.",
+   "head": "*1,000s KM* EARLY",
+   "shot": "Distance line from the falling point to the small hole; counter to ~3,000 km",
+   "cam": "Pull back",
+   "prompt": "A small black hole far below with a long glowing measuring line up to a falling silhouette"
+  },
+  {
+   "say": "Now, your friend, watching from far away.",
+   "head": "NOW: YOUR *FRIEND*",
+   "sfx": "whoosh",
+   "shot": "A ship window far from the hole, a silhouette watching",
+   "cam": "Slow push toward the window",
+   "prompt": "A small spaceship with one lit window far from a black hole, observer silhouette with no visible face"
+  },
+  {
+   "say": "Strong gravity slows down time.",
+   "head": "GRAVITY SLOWS *TIME*",
+   "sfx_at": [
+    [
+     "time",
+     "ping",
+     0.6
+    ]
+   ],
+   "shot": "Two clocks: the one near the hole ticks slowly, the far one ticks fast",
+   "cam": "Static",
+   "prompt": "Two glowing clocks, one near a black hole slowed and distorted, one far away ticking normally"
+  },
+  {
+   "say": "Einstein predicted it, and GPS satellites correct for it every day.",
+   "head": "GPS *CORRECTS* FOR IT",
+   "shot": "Satellite orbiting Earth with a clock icon; counter +45 microseconds per day",
+   "cam": "Orbit follow",
+   "prompt": "A navigation satellite orbiting Earth with a soft glowing clock hologram beside it, no logos"
+  },
+  {
+   "say": "So to your friend, your clock ticks slower and slower.",
+   "head": "YOUR CLOCK *SLOWS*",
+   "shot": "Clock on the falling suit, hand slowing to a crawl",
+   "cam": "Push-in",
+   "prompt": "A clock hand slowing near a black hole edge, time distortion ripples"
+  },
+  {
+   "say": "Your light gets redder and dimmer.",
+   "head": "REDDER, *DIMMER*",
+   "sfx": "whoosh",
+   "shot": "The silhouette shifts from white to deep red and fades",
+   "cam": "Static",
+   "prompt": "A silhouette fading from white to deep red at the edge of a black hole"
+  },
+  {
+   "say": "You seem to freeze at the edge, then fade away.",
+   "head": "FROZEN AT THE *EDGE*",
+   "shot": "The red ghost image stops at the ring and dissolves",
+   "cam": "Slow push-in",
+   "prompt": "A faint red ghost image frozen on the glowing ring of a black hole, dissolving"
+  },
+  {
+   "say": "They never see you cross.",
+   "head": "NEVER SEEN *CROSSING*",
+   "sfx_at": [
+    [
+     "cross",
+     "reveal"
+    ]
+   ],
+   "shot": "Empty ring, nothing left",
+   "cam": "Hold",
+   "prompt": "An empty glowing black hole ring, silent and dark"
+  },
+  {
+   "say": "So how big is that edge?",
+   "head": "HOW BIG IS THE *EDGE*?",
+   "sfx": "whoosh",
+   "shot": "Zoom to the black hole's edge with a ruler appearing",
+   "cam": "Push-in",
+   "prompt": "Close view of a black hole's sharp dark edge against a bright ring"
+  },
+  {
+   "say": "For a black hole ten times our Sun's mass, about sixty kilometers wide.",
+   "head": "*60 KM* WIDE",
+   "shot": "Ruler across the hole, counter to 60 km, label 10 Sun masses",
+   "cam": "Static",
+   "prompt": "A black hole with a glowing scale bar across its dark centre"
+  },
+  {
+   "say": "Roughly the size of a big city.",
+   "head": "A *CITY* WIDE",
+   "shot": "A city map grid with the same-size dark circle laid over it",
+   "cam": "Top-down push-in",
+   "prompt": "Top-down night city lights with a perfectly dark circle the same width laid over it"
+  },
+  {
+   "say": "Fall into a giant one, and you'd cross without even noticing.",
+   "head": "GIANT? *NO STRETCH*",
+   "shot": "A colossal black hole fills the frame; the tiny suit drifts across its edge unstretched",
+   "cam": "Slow drift",
+   "prompt": "A gigantic black hole edge filling the frame, a tiny unstretched spacesuit silhouette drifting across calmly",
+   "sfx_at": [
+    [
+     "giant",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Tiny black hole or giant one: which would you fall into?",
+   "head": "WHICH WOULD YOU *PICK*?",
+   "shot": "Two cards: TINY vs GIANT",
+   "cam": "Slow push-in",
+   "prompt": "Two glowing panels, a small fierce black hole and a gigantic calm one"
+  }
  ],
  "facts": [
-  ["Tidal forces stretch an infalling body lengthwise and squeeze it sideways ('spaghettification')", "NASA Science, 'Black Hole Basics'; standard GR tidal effects", "Established"],
-  ["Near a stellar-mass black hole, spaghettification begins well outside the horizon (~thousands of km for ~10 solar masses)", "Order-of-magnitude tidal estimate (Δa ≈ 2GML/r³)", "ESTIMATE: the exact distance depends on body size and the 'fatal' threshold"],
-  ["Gravitational time dilation: clocks run slower deeper in gravity", "Einstein (1915); Pound-Rebka 1959; NASA", "Established; measured"],
-  ["GPS satellites correct for relativity daily (gravity makes their clocks gain ~45 μs/day; the net with speed effects is ~38 μs/day)", "Ashby 2003, Living Reviews in Relativity 6:1", "Measured"],
-  ["Distant observers see an infalling object slow, redshift and fade, never seen to cross", "Standard GR (Schwarzschild); NASA", "Established theory"],
-  ["Event horizon of a 10-solar-mass black hole ≈ 59 km across (Rs ≈ 3 km per solar mass)", "Schwarzschild radius formula", "Calculated"],
-  ["~60 km ≈ a large city's width", "e.g., Greater London ~50-60 km across", "Illustrative"],
-  ["For a supermassive black hole, tidal forces at the horizon are small, so you could cross unharmed (initially)", "NASA; Hawking 'A Brief History of Time'; standard GR", "Established theory; deeper inside, tides still win"],
-  ["Note: 'freeze and stretch at once' is two different viewpoints, not one experience", "-", "Kept honest in the script"]
+  [
+   "Tidal forces stretch an infalling body lengthwise and squeeze it sideways ('spaghettification')",
+   "NASA Science, 'Black Hole Basics'; standard GR tidal effects",
+   "Established"
+  ],
+  [
+   "Near a stellar-mass black hole, spaghettification begins well outside the horizon (~thousands of km for ~10 solar masses)",
+   "Order-of-magnitude tidal estimate (Δa ≈ 2GML/r³)",
+   "ESTIMATE: the exact distance depends on body size and the 'fatal' threshold"
+  ],
+  [
+   "Gravitational time dilation: clocks run slower deeper in gravity",
+   "Einstein (1915); Pound-Rebka 1959; NASA",
+   "Established; measured"
+  ],
+  [
+   "GPS satellites correct for relativity daily (gravity makes their clocks gain ~45 μs/day; the net with speed effects is ~38 μs/day)",
+   "Ashby 2003, Living Reviews in Relativity 6:1",
+   "Measured"
+  ],
+  [
+   "Distant observers see an infalling object slow, redshift and fade, never seen to cross",
+   "Standard GR (Schwarzschild); NASA",
+   "Established theory"
+  ],
+  [
+   "Event horizon of a 10-solar-mass black hole ≈ 59 km across (Rs ≈ 3 km per solar mass)",
+   "Schwarzschild radius formula",
+   "Calculated"
+  ],
+  [
+   "~60 km ≈ a large city's width",
+   "e.g., Greater London ~50-60 km across",
+   "Illustrative"
+  ],
+  [
+   "For a supermassive black hole, tidal forces at the horizon are small, so you could cross unharmed (initially)",
+   "NASA; Hawking 'A Brief History of Time'; standard GR",
+   "Established theory; deeper inside, tides still win"
+  ],
+  [
+   "Note: 'freeze and stretch at once' is two different viewpoints, not one experience",
+   "-",
+   "Kept honest in the script"
+  ]
  ],
  "caption": "To you, falling into a black hole means being stretched thin, but to a friend watching from far away you'd seem to freeze at the edge and slowly fade out. Tiny black hole or giant one: which would you fall into?",
- "hashtags": ["#BlackHoles", "#Relativity", "#Physics", "#Space", "#DeepSpaceDaily"]
+ "hashtags": [
+  "#BlackHoles",
+  "#Relativity",
+  "#Physics",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
 }

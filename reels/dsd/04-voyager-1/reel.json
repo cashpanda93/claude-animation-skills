@@ -99,8 +99,7 @@
    "sfx_at": [
     [
      "day",
-     "boom",
-     0.6
+     "reveal"
     ]
    ],
    "shot": "A 24-hour clock sweeps all the way round as the pulse crawls",
@@ -127,7 +126,13 @@
    "head": "VOYAGER: *30 KM* AWAY",
    "shot": "A long road map line from the marble, counter to 30 km",
    "cam": "Pull back along the line",
-   "prompt": "A marble-sized Earth at one end of a very long glowing line across a dark landscape"
+   "prompt": "A marble-sized Earth at one end of a very long glowing line across a dark landscape",
+   "sfx_at": [
+    [
+     "thirty",
+     "ping"
+    ]
+   ]
   },
   {
    "say": "Still racing outward at sixty-one thousand kilometers an hour.",
@@ -160,7 +165,6 @@
   {
    "say": "What one sound would you add to that record?",
    "head": "WHAT *SOUND* WOULD YOU ADD?",
-   "sfx": "riser",
    "shot": "The golden record spinning, sound waves rippling from it",
    "cam": "Slow push-in",
    "prompt": "A golden disc spinning in space with soft sound waves rippling outward"

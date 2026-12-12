@@ -52,7 +52,7 @@ Tiny black hole or giant one: which would you fall into?
 | 0:37.1–0:38.6 | So how big is that edge? | Zoom to the black hole's edge with a ruler appearing | HOW BIG IS THE EDGE? | Push-in | whoosh |
 | 0:38.9–0:43.4 | For a black hole ten times our Sun's mass, about sixty kilometers wide. | Ruler across the hole, counter to 60 km, label 10 Sun masses | 60 KM WIDE | Static |  |
 | 0:43.5–0:45.2 | Roughly the size of a big city. | A city map grid with the same-size dark circle laid over it | A CITY WIDE | Top-down push-in |  |
-| 0:45.3–0:49.0 | Fall into a giant one, and you'd cross without even noticing. | A colossal black hole fills the frame; the tiny suit drifts across its edge unstretched | GIANT? NO STRETCH | Slow drift | riser |
+| 0:45.3–0:49.0 | Fall into a giant one, and you'd cross without even noticing. | A colossal black hole fills the frame; the tiny suit drifts across its edge unstretched | GIANT? NO STRETCH | Slow drift |  |
 | 0:49.1–0:52.5 | Tiny black hole or giant one: which would you fall into? | Two cards: TINY vs GIANT | WHICH WOULD YOU PICK? | Slow push-in |  |
 | 0:52.9–0:58.6 | If this blew your mind: like, follow, share, and comment your choice. Back tomorrow! | Stage clears; LIKE, FOLLOW, SHARE, COMMENT pills pop on their words; then cut back to the opening frame for the loop | NEW REEL TOMORROW | Slow ring rotation | Pops on each pill, shimmer, whoosh into loop |
 

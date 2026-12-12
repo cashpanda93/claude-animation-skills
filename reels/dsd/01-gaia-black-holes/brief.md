@@ -48,12 +48,12 @@ So how close is the nearest one, really?
 | 0:25.9–0:28.8 | Far too heavy for a star, yet totally dark. | The empty point is revealed: a black hole with a bright lensed ring | = A BLACK HOLE | Fast push-in, hit on reveal |  |
 | 0:28.9–0:31.2 | Gaia has confirmed three of these so far. | Map of our solar neighbourhood: three gold points light up one by one; counter 1, 2, 3 | 3 CONFIRMED | Slow rotation | whoosh |
 | 0:31.3–0:34.5 | The closest is about sixteen hundred light-years away. | Line drawn from the Sun to the nearest marker; counter to 1,560 light-years | 1,560 LIGHT-YEARS | Push toward the marker |  |
-| 0:34.6–0:37.9 | The biggest, Gaia BH3, weighs thirty-three Suns. | Thirty-three small suns streaming into one dark point; counter to 33 | 33× OUR SUN | Static, then pulse on impact | riser |
+| 0:34.6–0:37.9 | The biggest, Gaia BH3, weighs thirty-three Suns. | Thirty-three small suns streaming into one dark point; counter to 33 | 33× OUR SUN | Static, then pulse on impact |  |
 | 0:38.0–0:41.3 | All crushed into a ball about two hundred kilometers wide. | The black hole shrinks to a small sphere above a ruler; counter to ~200 km | ONLY 200 KM WIDE | Pull back |  |
 | 0:41.4–0:43.9 | A space you could drive across in two hours. | A tiny car drives along a road straight across the black hole's width; clock counts to 2 hours | A 2-HOUR DRIVE | Track with the car |  |
-| 0:44.0–0:47.0 | Estimates say our galaxy may hide a hundred million. | Spiral galaxy fills with faint dark markers; counter to 100,000,000 labelled ESTIMATE | ~100 MILLION HIDDEN | Slow zoom out | whoosh |
+| 0:44.0–0:47.0 | Estimates say our galaxy may hide a hundred million. | Spiral galaxy fills with faint dark markers; counter to 100,000,000 labelled ESTIMATE | ~100 MILLION HIDDEN | Slow zoom out |  |
 | 0:47.1–0:49.9 | Each one silently pulling on the stars nearby. | Galaxy rotates; small stars visibly bend around dark points | PULLING IN SILENCE | Slow rotation, push-in |  |
-| 0:50.0–0:52.2 | So how close is the nearest one, really? | Sun and Earth small at the centre, a ring of question marks rippling outward | HOW CLOSE IS THE NEAREST? | Slow push-in | riser |
+| 0:50.0–0:52.2 | So how close is the nearest one, really? | Sun and Earth small at the centre, a ring of question marks rippling outward | HOW CLOSE IS THE NEAREST? | Slow push-in |  |
 | 0:52.7–0:57.8 | Like, follow, share, and drop your guess in the comments. New reel tomorrow! | Stage clears; LIKE, FOLLOW, SHARE, COMMENT pills pop on their words; then cut back to the opening frame for the loop | NEW REEL TOMORROW | Slow ring rotation | Pops on each pill, shimmer, whoosh into loop |
 
 Layout: headline at y 250–500, visuals at y 520–1180, captions at y 1210–1410; nothing in the bottom 20% (y > 1536) or the right button column.

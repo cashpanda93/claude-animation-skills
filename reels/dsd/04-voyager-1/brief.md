@@ -51,7 +51,7 @@ What one sound would you add to that record?
 | 0:39.7–0:43.5 | Still racing outward at sixty-one thousand kilometers an hour. | Speed counter to 61,000 km/h, the probe streaking with star streaks | 61,000 KM/H | Track |  |
 | 0:43.6–0:47.7 | Its power is fading, and it may fall silent in the 2030s. | A power bar draining; the signal rings weaken | SILENT BY THE 2030s? | Slow push-in |  |
 | 0:47.8–0:51.7 | Then it drifts on for billions of years, carrying a golden record. | Golden disc glinting as the probe drifts away | A GOLDEN RECORD | Slow orbit |  |
-| 0:51.8–0:53.9 | What one sound would you add to that record? | The golden record spinning, sound waves rippling from it | WHAT SOUND WOULD YOU ADD? | Slow push-in | riser |
+| 0:51.8–0:53.9 | What one sound would you add to that record? | The golden record spinning, sound waves rippling from it | WHAT SOUND WOULD YOU ADD? | Slow push-in |  |
 | 0:54.3–1:00.2 | Like, follow, and share this, then tell me your sound in the comments. See you tomorrow! | Stage clears; LIKE, FOLLOW, SHARE, COMMENT pills pop on their words; then cut back to the opening frame for the loop | NEW REEL TOMORROW | Slow ring rotation | Pops on each pill, shimmer, whoosh into loop |
 
 Layout: headline at y 250–500, visuals at y 520–1180, captions at y 1210–1410; nothing in the bottom 20% (y > 1536) or the right button column.

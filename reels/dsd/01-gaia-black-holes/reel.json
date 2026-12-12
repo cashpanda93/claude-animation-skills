@@ -106,8 +106,7 @@
    "sfx_at": [
     [
      "dark",
-     "boom",
-     0.8
+     "reveal"
     ]
    ],
    "shot": "The empty point is revealed: a black hole with a bright lensed ring",
@@ -132,7 +131,6 @@
   {
    "say": "The biggest, Gaia BH3, weighs thirty-three Suns.",
    "head": "*33×* OUR SUN",
-   "sfx": "riser",
    "shot": "Thirty-three small suns streaming into one dark point; counter to 33",
    "cam": "Static, then pulse on impact",
    "prompt": "Dozens of small glowing suns spiralling into a single black point, streaks of light"
@@ -161,10 +159,15 @@
   {
    "say": "Estimates say our galaxy may hide a hundred million.",
    "head": "~*100 MILLION* HIDDEN",
-   "sfx": "whoosh",
    "shot": "Spiral galaxy fills with faint dark markers; counter to 100,000,000 labelled ESTIMATE",
    "cam": "Slow zoom out",
-   "prompt": "A spiral galaxy seen from above with countless faint dark specks scattered through its arms, cinematic glow"
+   "prompt": "A spiral galaxy seen from above with countless faint dark specks scattered through its arms, cinematic glow",
+   "sfx_at": [
+    [
+     "hundred",
+     "reveal"
+    ]
+   ]
   },
   {
    "say": "Each one silently pulling on the stars nearby.",
@@ -176,7 +179,6 @@
   {
    "say": "So how close is the nearest one, really?",
    "head": "HOW *CLOSE* IS THE NEAREST?",
-   "sfx": "riser",
    "shot": "Sun and Earth small at the centre, a ring of question marks rippling outward",
    "cam": "Slow push-in",
    "prompt": "Our small Sun glowing at the centre of expanding faint rings in dark space, a sense of mystery"
