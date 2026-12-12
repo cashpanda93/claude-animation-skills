@@ -59,3 +59,11 @@ Newest at the bottom. Format: playbook/README.md.
 - Still weak: limbs are still straight lines, so close-ups look stick-like; the maps are simple blobs; shots 6, 7 and 27 leave the lower half empty.
 - Change for the next reel (one, specific): topic 4 is stick-figure: give figures a second head style and vary every background. For painterly reel 5: tapered limbs and fill every shot's lower half.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-12 04-hawaii (long, 117.67 s)
+- Measured: 29 cuts, average shot 3.92 s, longest 10.87 s, -14.0 LUFS, peak -1.6 dBTP. Flags: first visual change.
+- Scorecard: hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35 (first-change flag is the 4.4 s hook cut; loop SSIM 0.85 because the alert phone pulses and shakes)
+- Better than last time: new props (phone alert, monitor with menu, dialog, counters, stamps, paper sheets) make UI-heavy stories easy; backgrounds change in nearly every shot; a tropical palette distinguishes it from the sepia reel.
+- Still weak: figures are still the same bean body with one head style; several shots leave the lower third as plain floor; the storm-drain child is too small.
+- Change for the next reel (one, specific): topic 5 is painterly: tapered limbs on the silhouettes, fill every lower third. A second stick-figure head style for topic 6.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
