@@ -419,6 +419,32 @@ const SCENE = {
       if (!p.poster) flash(ctx, lt - sa < .07 ? .5 : 0); } }
     if (p.lines) { const ys = p.ys || [230, 380]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
   },
+  // NEW v2.9: the forbidden door. a riveted door with a red sign + padlock in a dark corridor; on p.open the lock
+  // snaps off, the door swings toward camera in perspective, gold light floods out and a fighter walks through
+  door(ctx, lt, t, p, S) {
+    scr(ctx); ctx.fillStyle = '#060405'; ctx.fillRect(0, 0, W, H);
+    const dx = CX - 270, dy = 520, dw = 540, dh = 920, ot = p.open ? CUE(p.open) - S.start : 1e9, o = p.poster ? 0 : easeOut(clamp((lt - ot) / .7));
+    for (let i = 0; i < 9; i++) { const u = i / 8; line(ctx, lerp(-300, dx, u * 0) + 0, H - u * 260 + 0, dx + u * dw, dy + dh, 3, 'rgba(255,210,58,.08)'); line(ctx, W - (W - dx - dw) * 0 + 300 - 300 * u, H, dx + u * dw, dy + dh, 3, 'rgba(255,210,58,.08)'); }
+    if (o > 0) { const g = ctx.createRadialGradient(CX, dy + dh * .5, 30, CX, dy + dh * .5, 1100); g.addColorStop(0, `rgba(255,214,110,${.85 * o})`); g.addColorStop(.35, `rgba(255,170,60,${.35 * o})`); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      ctx.save(); ctx.globalAlpha = .25 * o; for (let i = 0; i < 9; i++) { const a = -Math.PI / 2 + (i - 4) * .22 + Math.sin(t + i) * .02; ctx.beginPath(); ctx.moveTo(CX, dy + dh); ctx.lineTo(CX + Math.cos(a - .05) * 2200, dy + dh + Math.sin(a - .05) * 2200); ctx.lineTo(CX + Math.cos(a + .05) * 2200, dy + dh + Math.sin(a + .05) * 2200); ctx.fillStyle = '#ffe9a8'; ctx.fill(); } ctx.restore();
+      rrect(ctx, dx, dy, dw, dh, 4); ctx.fillStyle = `rgba(255,236,180,${o})`; ctx.fill(); }
+    else { rrect(ctx, dx, dy, dw, dh, 4); ctx.fillStyle = '#120a0c'; ctx.fill(); }
+    if (o > .3 && p.walk) { const wk = clamp((lt - ot - .35) / 1.6), s = lerp(300, 760, easeOut(wk));
+      drawStick(ctx, mkF(p.walk, { x: CX, y: lerp(dy + dh - 20, 1560, easeOut(wk)), s, sil: wk < .5 ? '#2a1418' : undefined, shadow: false, legs: { L: [.12 + Math.sin(lt * 9) * .25, -.05], R: [.12 - Math.sin(lt * 9) * .25, -.05] }, arms: wk > .85 ? { L: [2.6, .3], R: [2.6, .3] } : guardArms(t), face: { eyes: 'squint', mouth: 'grin', browAng: .4 } })); }
+    const a = o * 1.35, pw = dw * Math.cos(a), fl = Math.sin(a) * 120;
+    ctx.beginPath(); ctx.moveTo(dx, dy); ctx.lineTo(dx + pw, dy - fl); ctx.lineTo(dx + pw, dy + dh + fl); ctx.lineTo(dx, dy + dh); ctx.closePath(); fillStroke(ctx, mix('#4a1418', '#000000', o * .5), 10, '#0b0607');
+    if (pw > 60) { ctx.save(); ctx.transform(pw / dw, -fl / dw, 0, 1 + (2 * fl / dh) * 0, dx, dy); [[.5, .5]].forEach(() => {});
+      for (let i = 0; i < 4; i++) for (let j = 0; j < 7; j++) { circle(ctx, 50 + i * 147, 50 + j * 136, 10); ctx.fillStyle = '#2a0a0d'; ctx.fill(); }
+      if (p.sign) { rrect(ctx, 50, 230, dw - 100, 150, 20); fillStroke(ctx, '#d8312b', 10, '#0b0607'); text(ctx, p.sign, dw / 2, 310, 110, '#fff', '#0b0607', 12, 'Poppins', 700); }
+      ctx.restore(); }
+    const lk = p.poster ? 0 : clamp((lt - ot + .15) / .6), lx = dx + dw - 90, ly = dy + dh * .55 + lk * lk * 900;
+    if (ly < H + 100) { ctx.save(); ctx.translate(lx, ly); ctx.rotate(lk * 2.5); ctx.beginPath(); ctx.arc(0, -40 - lk * 30, 38, Math.PI, 0); ctx.lineWidth = 16; ctx.strokeStyle = '#c9c2b8'; ctx.stroke(); rrect(ctx, -55, -40, 110, 95, 14); fillStroke(ctx, '#ffd23a', 8, '#0b0607'); circle(ctx, 0, 0, 10); ctx.fillStyle = '#0b0607'; ctx.fill(); ctx.restore(); }
+    rrect(ctx, dx - 24, dy - 24, dw + 48, dh + 24, 8); ctx.lineWidth = 22; ctx.strokeStyle = '#ffd23a'; ctx.stroke();
+    if (!p.poster && lt > ot && lt < ot + .08) flash(ctx, .6);
+    labelsIn(ctx, lt, p.labels);
+    if (p.after) { const k = pk(lt, ot + .5, .3); if (k > 0) { ctx.save(); ctx.translate(CX, p.afterY || 300); ctx.scale(k, k); ctx.rotate(-.04); text(ctx, p.after, 0, 0, p.afterSize || 100, p.afterCol || '#ffd23a', '#000', 22, 'Poppins', 700); ctx.restore(); } }
+    if (p.lines) { const ys = p.ys || [230, 400]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
