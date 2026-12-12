@@ -37,6 +37,11 @@ reel starts better than this one.
 | 9 | Neutron star teaspoon | 5/5 (spoon + pulsar beams poster) | 5/5 (61.0 s) | 5/5 (collapse to neutrons; Manhattan overlay; balance scale vs 8 billion; pulsar lighthouse; NICER timing) | 5/5 (clipPath zone held; render 7 min vs 29 with mask) | 5/5 | scenes must not reuse engine globals (`NS`) |
 | 10 | Why astronauts float | 4→5/5 (station was missing from the poster: transform clobbered) | 5/5 (61.3 s) | 5/5 (gravity bars; cable-snap elevator; Newton's cannon; inverse-square curve; 16 sunrises) | 5/5 | 5/5 | V17 |
 | 11 | Stars are old light | 5/5 (starlight beams over a hill) | 5/5 (60.4 s) | 5/5 (Polaris timeline; Andromeda; flicker-then-hold; parallax orbit; Gaia map; endless highway) | 3→5/5 (labels at 32-40 px and touching the button column; re-rendered) | 5/5 | V18 |
+| 12 | Pale Blue Dot | 4→5/5 (first render's poster beam was thin; doubled beam and flare) | 5/5 (59.7 s) | 5/5 (60-frame mosaic; pixel grid; tape deck; sand grain at 500 m; Polaroid) | 4→5/5 (pixel grid and counter overlapped; re-laid) | 5/5 | — |
+| 13 | Europa's ocean | 5/5 (cutaway moon beside Jupiter) | 5/5 (58.9 s) | 5/5 (depth bars; paper-clip flex; magnetic field lines; crater compare; 1 tub vs 2) | 5/5 (lint caught small bar labels before render) | 5/5 | — |
+| 15 | Sagittarius B2 alcohol cloud | 5/5 (spinning ethanol in nebula) | 5/5 (59.1 s) | 5/5 (radio barcode match; sugar molecules; ice-grain kitchens; coin → 4 km cloud) | 5/5 | 5/5 | V20 |
+
+V20. `mood` must be one the music engine knows: dark, awe or tense. 'epic' crashed reel 14's render at the music step (after prep passed, since prep skips music). Check it when writing reel.json.
 
 ## Cinematic standard (owner's upgraded brief; engine support in shell.html)
 - V1. Frame one is a movie poster: hero object + `rays()` + `flare()`, hook headline (line 0 `head`) max 6 words, shown at 124 px. No fade-in, no logo.

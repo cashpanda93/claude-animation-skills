@@ -1,0 +1,2 @@
+script: dayside  |  heard: day side
+script: pick  |  heard: pic

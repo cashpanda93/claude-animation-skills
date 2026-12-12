@@ -1,0 +1,1 @@
+function OPENING(g){}

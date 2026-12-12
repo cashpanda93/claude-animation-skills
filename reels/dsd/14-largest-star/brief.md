@@ -93,6 +93,7 @@ Continuity: same Deep Space Daily look across the series: purple-blue nebula haz
 | Light crossing ~3 billion km diameter ≈ 2.8 hours | Arithmetic | Calculated |
 | Volume ≈ 2,150³ ≈ 10 billion Suns | Arithmetic | Calculated |
 | Radius is inferred from luminosity and temperature: L = 4πR²σT⁴ | Stefan-Boltzmann law | Established method |
+| Surface temperature ~3,200 K (~2,900 °C), cool for a star | Davies et al. 2007 | Estimate |
 | Uncertain distance and temperature give uncertain radius; red supergiants have extended, diffuse atmospheres | Literature | Flagged honestly |
 | Scale: Sun 1 cm → star ~21.5 m; Earth ~0.09 mm | Arithmetic | Calculated |
 | Red supergiants usually end in core-collapse supernovae | Stellar evolution | Likely; voice says 'likely' |
