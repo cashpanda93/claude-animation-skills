@@ -41,8 +41,6 @@ reel starts better than this one.
 | 13 | Europa's ocean | 5/5 (cutaway moon beside Jupiter) | 5/5 (58.9 s) | 5/5 (depth bars; paper-clip flex; magnetic field lines; crater compare; 1 tub vs 2) | 5/5 (lint caught small bar labels before render) | 5/5 | — |
 | 15 | Sagittarius B2 alcohol cloud | 5/5 (spinning ethanol in nebula) | 5/5 (59.1 s) | 5/5 (radio barcode match; sugar molecules; ice-grain kitchens; coin → 4 km cloud) | 5/5 | 5/5 | V20 |
 
-V20. `mood` must be one the music engine knows: dark, awe or tense. 'epic' crashed reel 14's render at the music step (after prep passed, since prep skips music). Check it when writing reel.json.
-
 ## Cinematic standard (owner's upgraded brief; engine support in shell.html)
 - V1. Frame one is a movie poster: hero object + `rays()` + `flare()`, hook headline (line 0 `head`) max 6 words, shown at 124 px. No fade-in, no logo.
 - V2. Every second moves: the engine pushes the whole stage 1.00→1.07 across the story; each shot adds its own move (zoom, drift, orbit, draw).
@@ -62,6 +60,7 @@ V20. `mood` must be one the music engine knows: dark, awe or tense. 'epic' crash
 - V17. (from #10) A prop builder (station, probe, galaxy) must return a plain wrapper `<g>` with no transform attribute; put its translate/scale/rotate on an inner group. Any GSAP x/y/scale/rotation on a group that has a `transform` attribute throws the prop to the origin, so it silently vanishes from the shot (reel 10: the station was missing from the poster frame). Check frame 1 of qa.jpg for the hero prop.
 - V18. (from #11) `check.js` now lints every prep: scene text under 44 px or reaching into the button column (x > 955) for 1.5 s or more is listed under LAYOUT WARNINGS. Fix every warning before rendering (reel 11 had to be re-rendered for this).
 - V19. (from #16) Engine globals a scene must not redeclare include `INK`, `PURPLE`, `GOLD`, `ACCENT`, `NS`, `S`, `E`, `H`. `draw()` works only on a single path/line/ellipse, never a `<g>`; fade groups instead.
+- V20. (from #14) `mood` must be one the music engine knows: dark, awe or tense. 'epic' crashed the render at the music step after prep had passed (prep skips music). Check it when writing reel.json.
 - V10. Prompts in brief.md carry the style lock and the hard bans automatically; write each one like a director: subject, lens, light, motion.
 
 ## Audio standard (from reel 2 A/B, owner feedback: "inconsistent, too loud and jarring")
