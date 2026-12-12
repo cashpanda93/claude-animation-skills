@@ -45,6 +45,7 @@ svg.full{position:absolute;left:0;top:0}
   <g id="nebula"><rect width="1080" height="1920" fill="url(#neb1)"/><rect width="1080" height="1920" fill="url(#neb2)"/><rect width="1080" height="1920" fill="url(#neb3)"/></g>
   <g id="stars0"></g><g id="stars1"></g><g id="stars2"></g>
   <g id="stage"></g>
+  <g id="dust"></g>
   <rect width="1080" height="1920" fill="url(#vignette)" pointer-events="none"/>
 </svg>
 <script src="vendor/gsap.min.js"></script>
@@ -88,6 +89,17 @@ layers.forEach((g, k) => {
 });
 tl.fromTo('#nebula', { opacity: 1 }, { opacity: .75, duration: 6, yoyo: true, repeat: Math.max(1, Math.floor(LOOP / 6) - 1), ease: 'sine.inOut' }, 0);
 
+// foreground dust: big soft out-of-focus motes drifting faster than the stars (parallax depth)
+(function () {
+  const g = document.getElementById('dust');
+  for (let i = 0; i < 22; i++) {
+    el('circle', { cx: (rnd() * 1080).toFixed(0), cy: (-100 + rnd() * 2100).toFixed(0), r: (5 + rnd() * 16).toFixed(1),
+      fill: rnd() < .5 ? '#b9a8ff' : '#ffd98a', opacity: (.06 + rnd() * .12).toFixed(2), filter: 'url(#soft)' }, g);
+  }
+  tl.fromTo(g, { x: 0, y: 0 }, { x: -90, y: 140, duration: LOOP, ease: 'none' }, 0);
+  tl.set(g, { x: 0, y: 0 }, LOOP);
+})();
+
 // ---------------------------------------------------------------- scenes: SVG groups on the stage
 const stage = document.getElementById('stage');
 const SCENES = [];
@@ -103,6 +115,18 @@ const pulse = (g, cx, cy, t, amt) => {
   tl.to(g, { scale: 1 + (amt || .08), svgOrigin: `${cx} ${cy}`, duration: .12, ease: 'power2.out' }, t);
   tl.to(g, { scale: 1, svgOrigin: `${cx} ${cy}`, duration: .45, ease: 'back.out(2)' }, t + .12);
 };
+// impact helpers: camera shake of the whole stage, and a screen flash
+function shake(t, amt, dur) {
+  amt = amt || 14; dur = dur || .35; const n = 7, st = document.getElementById('stage');
+  for (let k = 0; k < n; k++) { const f = 1 - k / n; tl.to(st, { x: (rnd() - .5) * 2 * amt * f, y: (rnd() - .5) * 2 * amt * f, duration: dur / n, ease: 'none' }, t + k * dur / n); }
+  tl.to(st, { x: 0, y: 0, duration: .05 }, t + dur);
+}
+let flashRect = null;
+function flash(t, col, op) {
+  if (!flashRect) { flashRect = el('rect', { width: 1080, height: 1920, fill: '#fff', opacity: 0 }, document.getElementById('dust').parentNode); }
+  tl.set(flashRect, { attr: { fill: col || '#fff' } }, t);
+  tl.to(flashRect, { opacity: op || .4, duration: .05 }, t); tl.to(flashRect, { opacity: 0, duration: .45 }, t + .05);
+}
 // draw a path progressively (stroke-dashoffset)
 function draw(path, t, dur, ease) {
   const L = path.getTotalLength(); gsap.set(path, { strokeDasharray: L, strokeDashoffset: L });
