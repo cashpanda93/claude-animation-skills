@@ -132,7 +132,6 @@ let prev = s0;
   for (let k = 0; k < 26; k++) el('circle', { cx: CX - 40 + (rnd() - .5) * 360, cy: 960 + (rnd() - .5) * 160, r: 40 + rnd() * 50, fill: '#1a0f14', opacity: .75, filter: 'url(#soft)' }, puff);
   gsap.set(puff, { opacity: 0 });
   lensZoom(g, d, S[7] - .05, CX, 820);
-  const ql = label(CX, 520, 'HOW DO WE KNOW?', '#2a2233', '#fff', 48); showAt(ql, S[7] + .1); hideAt(ql, at(7, 'Telescopes') - .1);
   tl.fromTo(puff, { opacity: 0, y: -60 }, { opacity: 1, y: 0, duration: 1.2, ease: 'power2.out', immediateRender: false }, at(7, 'dust') - .2);
   const dl = label(CX, 1180, 'A DUST CLOUD, NOT THE END', '#2a2233', '#ffb08a', 48); showAt(dl, at(7, 'dust') + .2); hideAt(dl, S[8] - .1);
   interrupt('shift', at(7, 'blocking') - .1, .7);

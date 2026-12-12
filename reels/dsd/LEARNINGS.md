@@ -41,6 +41,11 @@ reel starts better than this one.
 | 13 | Europa's ocean | 5/5 (cutaway moon beside Jupiter) | 5/5 (58.9 s) | 5/5 (depth bars; paper-clip flex; magnetic field lines; crater compare; 1 tub vs 2) | 5/5 (lint caught small bar labels before render) | 5/5 | — |
 | 14 | Largest star (Stephenson 2-18) | 5/5 (giant limb engulfing Saturn) | 5/5 (59.0 s) | 5/5 (orbits swallowed; light-crossing time; brightness + colour gauges; bead vs 20 m ball) | 5/5 (lint fixed labels before render) | 4→5/5 (first render crashed on mood 'epic') | V20 |
 | 15 | Sagittarius B2 alcohol cloud | 5/5 (spinning ethanol in nebula) | 5/5 (59.1 s) | 5/5 (radio barcode match; sugar molecules; ice-grain kitchens; coin → 4 km cloud) | 5/5 | 5/5 | V20 |
+| 16 | Neptune found by math | 5/5 (Neptune beside the equations that found it) | 5/5 (59.6 s) | 5/5 (Uranus ahead/behind; Le Verrier's page; within 1°; Galileo's 1612 sketch; one lap 1846→2011) | 5/5 | 5/5 | V19 |
+| 17 | Light-year scale | 5/5 (light ring circling Earth) | 4/5 (61.3 s) | 5/5 (8:20 beam; year-long run; trillion-km bar; Io eclipses; grapefruit Sun → 4,000 km) | 5/5 | 5/5 | — |
+| 18 | More stars than sand | 5/5 (night beach under the Milky Way) | 5/5 (58.9 s) | 5/5 (count clock; grain held to the sky; deep field; 1 + 22 zeros; balance 1 grain : 1,000 stars) | 5/5 | 5/5 | — |
+| 19 | 55 Cancri e diamond | 5/5 (lava world cut open to a crystal core) | 5/5 (59.8 s) | 5/5 (18-hour orbit; carbon crushed to diamond; gauge drop; diamond → rock; model vs measured split) | 5/5 | 5/5 | V21 |
+| 20 | Betelgeuse someday | 5/5 (Orion over a ridge, ringed red shoulder) | 5/5 (57.4 s) | 5/5 (swallows Mars's orbit; onion-shell collapse; hush + black → supernova; daylight half Moon; marble vs house) | 4→5/5 (a scene label repeated the headline; removed) | 5/5 | V21 |
 
 ## Cinematic standard (owner's upgraded brief; engine support in shell.html)
 - V1. Frame one is a movie poster: hero object + `rays()` + `flare()`, hook headline (line 0 `head`) max 6 words, shown at 124 px. No fade-in, no logo.
@@ -62,6 +67,7 @@ reel starts better than this one.
 - V18. (from #11) `check.js` now lints every prep: scene text under 44 px or reaching into the button column (x > 955) for 1.5 s or more is listed under LAYOUT WARNINGS. Fix every warning before rendering (reel 11 had to be re-rendered for this).
 - V19. (from #16) Engine globals a scene must not redeclare include `INK`, `PURPLE`, `GOLD`, `ACCENT`, `NS`, `S`, `E`, `H`. `draw()` works only on a single path/line/ellipse, never a `<g>`; fade groups instead.
 - V20. (from #14) `mood` must be one the music engine knows: dark, awe or tense. 'epic' crashed the render at the music step after prep had passed (prep skips music). Check it when writing reel.json.
+- V21. (from #19-20) Never repeat the headline as a scene label; labels add a number or a name the headline lacks. And keep a freeze/shift from straddling a transition (freeze ≈ word time, ≤ .5 s, ending before the next line's start), or the interrupt is spent on the cut.
 - V10. Prompts in brief.md carry the style lock and the hard bans automatically; write each one like a director: subject, lens, light, motion.
 
 ## Audio standard (from reel 2 A/B, owner feedback: "inconsistent, too loud and jarring")

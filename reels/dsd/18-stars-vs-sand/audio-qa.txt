@@ -1,0 +1,3 @@
+integrated -14.1 LUFS (target -14), true peak -1.8 dBTP (max -1.0)
+loudest effect -6.9 dB vs voice peak (target <= -6)
+effects kept: 0.0s sub, 3.32s whoosh, 10.06s whoosh, 13.16s whoosh, 21.39s swell, 27.57s whoosh, 34.32s ping, 39.37s whoosh, 42.48s swell, 46.4s whoosh, 50.32s whoosh, 54.34s pop, 54.56s pop, 55.04s pop, 55.68s pop, 57.28s shimmer, 57.77s whoosh
