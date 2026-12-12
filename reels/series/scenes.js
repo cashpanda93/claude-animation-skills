@@ -648,6 +648,59 @@ const SCENE = {
     if (p.after) { const k = pk(lt, (p.afterAt != null ? CUE(p.afterAt) - S.start : bt + .3), .3); if (k > 0) { ctx.save(); ctx.translate(CX, p.afterY || 300); ctx.scale(k, k); text(ctx, p.after, 0, 0, p.afterSize || 120, '#ffd23a', '#000', 24, 'Poppins', 700); ctx.restore(); } }
     if (p.lines) { const ys = p.ys || [220, 370]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
   },
+  // NEW v2.16: the scale reveal. bars rise at their cues and the camera ZOOMS OUT to fit each new max, so earlier bars
+  // shrink to specks (a pointer keeps tiny ones readable). gridlines squeeze together as the scale grows. p.bars=[[label,value,cue,year]]
+  scale(ctx, lt, t, p, S) {
+    scr(ctx); bgTheme(ctx, p.theme || 'red', t, 860);
+    const bars = p.bars || [], base = p.base || 1000, HMAX = p.hmax || 600, n = bars.length, bw = p.bw || 170, gap = (W - 160 - n * bw) / Math.max(1, n - 1);
+    const ts = bars.map(b => p.poster ? -1 : CUE(b[2]) - S.start);
+    let mx = bars[0][1]; bars.forEach((b, i) => { if (lt >= ts[i]) { const k = ease(clamp((lt - ts[i]) / .7)); mx = Math.max(mx, mx + (b[1] - mx) * k); } });
+    const nice = v => { const e = Math.pow(10, Math.floor(Math.log10(v))); return [1, 2, 5, 10].map(m => m * e).find(s => v / s <= 4.5); }, st = nice(mx);
+    ctx.save(); ctx.font = '700 30px Poppins';
+    for (let k = 1; k * st <= mx * 1.15; k++) { const y = base - k * st / mx * HMAX; ctx.strokeStyle = 'rgba(255,255,255,.12)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(70, y); ctx.lineTo(W - 40, y); ctx.stroke();
+      text(ctx, p.fmt ? p.fmt.replace('#', +(k * st / (p.div || 1)).toFixed(1).replace(/\.0$/, '')) : String(k * st), 74, y - 22, 30, 'rgba(255,255,255,.55)', '#000', 0, 'Poppins', 700, 'left'); }
+    ctx.restore(); ctx.fillStyle = '#ffd23a'; ctx.fillRect(60, base, W - 100, 8);
+    bars.forEach(([lab, v, , yr], i) => { const k = p.poster ? 1 : backOut(clamp((lt - ts[i]) / .45)); if (k <= 0) return;
+      const x = 80 + i * (bw + gap), h = Math.max(3, v / mx * HMAX * k), top = base - h, last = v === Math.max(...bars.filter((b, j) => p.poster || lt >= ts[j]).map(b => b[1]));
+      const g = ctx.createLinearGradient(0, top, 0, base); g.addColorStop(0, last ? '#ffe680' : '#ff6a5c'); g.addColorStop(1, last ? '#e0a400' : '#b92a22');
+      ctx.save(); if (last) { ctx.shadowColor = '#ffd23a'; ctx.shadowBlur = 40 * (.6 + .4 * Math.sin(t * 4)); } rrect(ctx, x, top, bw, h, Math.min(16, h / 2)); fillStroke(ctx, g, 6, '#0b0607'); ctx.restore();
+      if (yr) text(ctx, yr, x + bw / 2, base + 52, 40, '#fff', '#000', 10, 'Poppins', 700);
+      const tiny = h < 70, ly = tiny ? base - 190 : top - 42;
+      if (tiny) { ctx.save(); ctx.strokeStyle = '#fff'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(x + bw / 2, ly + 34); ctx.lineTo(x + bw / 2, base - 18); ctx.stroke();
+        ctx.beginPath(); ctx.moveTo(x + bw / 2 - 14, base - 34); ctx.lineTo(x + bw / 2, base - 14); ctx.lineTo(x + bw / 2 + 14, base - 34); ctx.stroke(); ctx.restore(); }
+      text(ctx, lab, x + bw / 2, ly, last ? 54 : 46, last ? '#ffd23a' : '#fff', '#000', 12, 'Poppins', 700); });
+    bars.forEach((b, i) => { if (!p.poster && lt > ts[i] && lt < ts[i] + .06 && i) flash(ctx, .3); });
+    if (p.mult) { const mk = p.poster ? 1 : pk(lt, CUE(p.mult) - S.start, .3); if (mk > 0) { ctx.save(); ctx.translate(p.multX || 330, p.multY || 360); ctx.rotate(-.08); ctx.scale(mk, mk);
+      rrect(ctx, -170, -75, 340, 150, 24); fillStroke(ctx, '#e0392f', 10, '#0b0607'); text(ctx, p.multText || 'x6000', 0, 6, 92, '#fff', '#000', 0, 'Poppins', 700); ctx.restore(); } }
+    if (p.title) banner(ctx, p.title, CX, p.titleY || 150, 54, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.lines) { const ys = p.ys || [220, 370]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
+  },
+  // NEW v2.16b: the merger. a gold cage emblem and a red ring emblem bob on either side, slide together on p.join and
+  // fuse with a flash, shake and shockwave rings into one badge carrying p.name. p.labels = [left, right]
+  merge(ctx, lt, t, p, S) {
+    scr(ctx); bgTheme(ctx, p.theme || 'purple', t, 760);
+    const jt = p.join != null ? CUE(p.join) - S.start : (p.poster ? -1 : 1e9), cy = p.y || 700, q = p.poster ? 1 : ease(clamp((lt - jt + .35) / .35)), fused = p.poster || lt >= jt;
+    if (!p.poster && lt > jt && lt < jt + .5) { const sk = shake(t * 3, 24 * Math.exp(-(lt - jt) * 7), 1, 1); ctx.translate(sk[0], sk[1]); }
+    const cage = (x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); for (let i = 0; i < 8; i++) { const a = (i + .5) * Math.PI / 4; ctx[i ? 'lineTo' : 'moveTo'](Math.cos(a) * 120, Math.sin(a) * 120); } ctx.closePath();
+      ctx.fillStyle = '#1b1418'; ctx.fill(); ctx.save(); ctx.clip(); ctx.strokeStyle = 'rgba(255,210,58,.45)'; ctx.lineWidth = 4; for (let d = -260; d < 260; d += 26) { ctx.beginPath(); ctx.moveTo(d, -130); ctx.lineTo(d + 130, 130); ctx.stroke(); ctx.beginPath(); ctx.moveTo(d + 130, -130); ctx.lineTo(d, 130); ctx.stroke(); } ctx.restore();
+      ctx.lineWidth = 14; ctx.strokeStyle = '#ffd23a'; ctx.stroke(); ctx.restore(); };
+    const ring = (x, y, s) => { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); rrect(ctx, -110, -110, 220, 220, 10); ctx.fillStyle = '#1b1418'; ctx.fill(); ctx.lineWidth = 10; ctx.strokeStyle = '#0b0607'; ctx.stroke();
+      [-55, 0, 55].forEach(o => { ctx.strokeStyle = '#e0392f'; ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(-110, o); ctx.lineTo(110, o); ctx.stroke(); });
+      [[-110, -110], [110, -110], [-110, 110], [110, 110]].forEach(([a, b]) => { ctx.beginPath(); ctx.arc(a, b, 18, 0, 7); ctx.fillStyle = '#fff'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = '#0b0607'; ctx.stroke(); }); ctx.restore(); };
+    const lb = p.labels || ['UFC', 'WWE'];
+    if (!fused || q < 1) { const bob = Math.sin(t * 3) * 10, lx = 235 + (CX - 70 - 235) * q, rx = 725 + (CX + 70 - 725) * q;
+      cage(lx, cy + bob, 1.3); ring(rx, cy - bob, 1.3); if (q < .3) { text(ctx, lb[0], 235, cy + 230, 70, '#ffd23a', '#000', 14, 'Poppins', 700); text(ctx, lb[1], 725, cy + 230, 70, '#ff4d4d', '#000', 14, 'Poppins', 700); }
+      if (!p.poster && lt < jt) { ctx.save(); ctx.globalAlpha = .6 + .4 * Math.sin(t * 10); text(ctx, '+', CX, cy + 10, 120, '#fff', '#000', 16, 'Poppins', 700); ctx.restore(); } }
+    if (fused) { const fk = p.poster ? 1 : backOut(clamp((lt - jt) / .45)), age = p.poster ? 2 : lt - jt;
+      for (let r = 0; r < 3; r++) { const a = age - r * .12; if (a > 0 && a < .9) { ctx.save(); ctx.globalAlpha = (1 - a / .9) * .8; ctx.strokeStyle = r % 2 ? '#e0392f' : '#ffd23a'; ctx.lineWidth = 14; ctx.beginPath(); ctx.arc(CX, cy, 160 + a * 700, 0, 7); ctx.stroke(); ctx.restore(); } }
+      ctx.save(); ctx.translate(CX, cy); ctx.scale(fk, fk); ctx.save(); ctx.shadowColor = '#ffd23a'; ctx.shadowBlur = 60; ctx.beginPath(); ctx.arc(0, 0, 230, 0, 7); const g = ctx.createRadialGradient(-60, -80, 20, 0, 0, 240); g.addColorStop(0, '#ffe680'); g.addColorStop(1, '#d99a00'); ctx.fillStyle = g; ctx.fill(); ctx.restore();
+      ctx.lineWidth = 14; ctx.strokeStyle = '#0b0607'; ctx.stroke(); ctx.beginPath(); ctx.arc(0, 0, 195, 0, 7); ctx.lineWidth = 8; ctx.strokeStyle = '#e0392f'; ctx.stroke();
+      text(ctx, p.name || 'TKO', 0, 20, 170, '#1a1216', '#1a1216', 0, 'Poppins', 700); text(ctx, p.sub || 'UFC + WWE', 0, 120, 40, '#e0392f', '#e0392f', 0, 'Poppins', 700); ctx.restore();
+      if (!p.poster && age < .07) flash(ctx, .7); }
+    if (p.title) banner(ctx, p.title, CX, p.titleY || 150, 54, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.after) { const k = pk(lt, jt + .4, .3); if (k > 0) { ctx.save(); ctx.translate(CX, p.afterY || 1010); ctx.scale(k, k); text(ctx, p.after, 0, 0, p.afterSize || 64, '#fff', '#000', 16, 'Poppins', 700); ctx.restore(); } }
+    if (p.lines) { const ys = p.ys || [220, 370]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
