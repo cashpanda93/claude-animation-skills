@@ -1,22 +1,30 @@
 {
  "keys": {
-  "one": "y",
   "glove": "y",
+  "1": "y",
+  "1993": "y",
   "rules": "r",
   "jimmerson": "y",
+  "left": "y",
   "gracie": "y",
-  "tapping": "r",
-  "first": "y",
-  "2:18": "y",
+  "down": "r",
+  "taps": "r",
+  "2:18": "r",
+  "jab": "y",
+  "tap": "r",
+  "nobody": "r",
+  "funniest": "y",
   "like": "y",
   "comment": "y",
   "share": "y",
   "follow": "r",
-  "tomorrow": "y"
+  "tomorrow": "y",
+  "18": "r",
+  "2": "r"
  },
  "pulse": [
   "l",
-  3,
+  5,
   -0.1
  ],
  "resolve": [
@@ -24,38 +32,42 @@
   8,
   -0.1
  ],
- "root": 38,
+ "root": 39,
+ "hush": [
+  [
+   "w",
+   "taps",
+   0,
+   0.0
+  ]
+ ],
+ "vhs": "NOV 12 1993",
  "shots": [
   {
-   "at": 0,
    "scene": "hook",
-   "tr": "cut",
    "lines": [
     [
-     "ONE",
+     "1 GLOVE",
      "#ffd23a"
     ],
     [
-     "GLOVE",
-     "#fff"
-    ],
-    [
-     "CAGE FIGHT",
+     "2:18",
      "#ff4d4d"
     ]
    ],
    "sizes": [
-    200,
-    200,
-    120
+    220,
+    230
    ],
    "ys": [
-    320,
-    520,
-    700
+    340,
+    580
    ],
-   "a": "#f6f1e8",
-   "b": "#2f63c9"
+   "a": "#2f63c9",
+   "b": "#f0ede4",
+   "push": 0.12,
+   "at": 0,
+   "tr": "punch"
   },
   {
    "at": [
@@ -64,35 +76,17 @@
     -0.1
    ],
    "scene": "calendar",
+   "theme": "red",
    "year": "1993",
-   "sub": "UFC 1",
-   "theme": "gold",
-   "chars": [
-    {
-     "col": "#2f63c9",
-     "x": 220
-    },
-    {
-     "col": "#f6f1e8",
-     "x": 760
-    }
-   ],
-   "labels": [
-    [
-     "DENVER",
-     480,
-     960,
-     64,
-     "#fff",
-     "#221c22",
-     0.3
-    ]
-   ]
+   "sub": "UFC 1 \u00b7 DENVER",
+   "y": 560,
+   "tr": "cut"
   },
   {
    "at": [
-    "l",
-    2,
+    "w",
+    "Almost",
+    0,
     -0.1
    ],
    "scene": "stat",
@@ -100,30 +94,26 @@
    "lines": [
     [
      "ALMOST",
-     600,
-     140,
+     560,
+     130,
      "#fff",
      0.0
     ],
     [
      "NO RULES",
-     800,
-     170,
-     "#ffd23a",
-     0.2
+     760,
+     190,
+     "#ff4d4d",
+     0.15
     ]
    ],
-   "icon": "glove",
-   "iconAt": [
-    480,
-    1600,
-    1
-   ]
+   "flash": 0.7,
+   "tr": "whip"
   },
   {
    "at": [
     "l",
-    3,
+    2,
     -0.1
    ],
    "scene": "closeup",
@@ -148,7 +138,68 @@
      "#221c22",
      0.05
     ]
-   ]
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "w",
+    "left",
+    0,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "LEFT HAND",
+     400,
+     130,
+     "#fff",
+     0.0
+    ],
+    [
+     "ONLY",
+     560,
+     110,
+     "#ffd23a",
+     0.15
+    ]
+   ],
+   "icon": "glove",
+   "iconAt": [
+    480,
+    1170,
+    1.15
+   ],
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    3,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "purple",
+   "lines": [
+    [
+     "WHY",
+     520,
+     170,
+     "#fff",
+     0.0
+    ],
+    [
+     "ONE GLOVE?",
+     720,
+     150,
+     "#ffd23a",
+     0.2
+    ]
+   ],
+   "push": 0.15,
+   "tr": "whip"
   },
   {
    "at": [
@@ -156,29 +207,26 @@
     4,
     -0.1
    ],
-   "scene": "closeup",
-   "col": "#f6f1e8",
-   "side": -1,
-   "labels": [
+   "scene": "tape",
+   "a": "#2f63c9",
+   "b": "#f0ede4",
+   "names": [
+    "JIMMERSON",
+    "GRACIE"
+   ],
+   "rows": [
     [
-     "ROYCE GRACIE",
-     480,
-     430,
-     60,
-     "#ffd23a",
-     "#221c22",
-     0.15
+     "STYLE",
+     "BOXING",
+     "JIU-JITSU"
     ],
     [
-     "JIU-JITSU",
-     480,
-     310,
-     52,
-     "#fff",
-     "#221c22",
-     0.05
+     "GLOVES",
+     "1",
+     "0"
     ]
-   ]
+   ],
+   "tr": "punch"
   },
   {
    "at": [
@@ -187,12 +235,12 @@
     -0.1
    ],
    "scene": "fight",
-   "kind": "sub",
-   "a": "#f6f1e8",
+   "kind": "punch",
+   "a": "#f0ede4",
    "b": "#2f63c9",
    "hit": [
     "w",
-    "top",
+    "down",
     0,
     0.0
    ],
@@ -205,17 +253,46 @@
      "#ffd23a",
      "#221c22",
      0.1
-    ],
+    ]
+   ],
+   "pop": "TAKEDOWN",
+   "popSize": 130,
+   "popY": 560,
+   "orbit": 80,
+   "tr": "cut"
+  },
+  {
+   "at": [
+    "l",
+    6,
+    -0.1
+   ],
+   "scene": "fight",
+   "kind": "sub",
+   "a": "#f0ede4",
+   "b": "#2f63c9",
+   "hit": [
+    "w",
+    "taps",
+    0,
+    0.0
+   ],
+   "labels": [
     [
-     "JIMMERSON",
-     800,
+     "0 PUNCHES LANDED",
+     480,
      300,
      52,
      "#fff",
      "#221c22",
-     0.2
+     0.1
     ]
-   ]
+   ],
+   "pop": "TAP",
+   "popSize": 160,
+   "popY": 560,
+   "orbit": 40,
+   "tr": "cut"
   },
   {
    "at": [
@@ -223,25 +300,20 @@
     7,
     -0.1
    ],
-   "scene": "stat",
-   "theme": "red",
-   "lines": [
-    [
-     "TAP!",
-     640,
-     300,
-     "#fff",
-     0.0
-    ],
-    [
-     "2:18 · ROUND 1",
-     960,
-     92,
-     "#ffd23a",
-     0.3
-    ]
+   "scene": "clock",
+   "value": 138,
+   "mmss": true,
+   "stop": [
+    "l",
+    7,
+    1.0
    ],
-   "flash": 0.9
+   "title": "ROUND 1",
+   "sub": "OVER",
+   "bg1": "#060304",
+   "bg2": "#3a0b10",
+   "col": "#ff4d4d",
+   "tr": "whip"
   },
   {
    "at": [
@@ -249,41 +321,42 @@
     8,
     -0.1
    ],
-   "scene": "stat",
-   "theme": "gold",
-   "lines": [
+   "scene": "list",
+   "theme": "purple",
+   "title": "WHY ONE GLOVE?",
+   "rows": [
     [
-     "“ONE GLOVE”",
-     600,
-     150,
-     "#fff",
-     0.0
+     "PROTECT HIS JAB?",
+     [
+      "w",
+      "protect",
+      0,
+      0.0
+     ],
+     "#2f63c9"
     ],
     [
-     "ART JIMMERSON",
-     800,
-     80,
-     "#221c22",
-     0.3
+     "FOR THE REF?",
+     [
+      "w",
+      "ref",
+      0,
+      0.0
+     ],
+     "#d8312b"
+    ],
+    [
+     "NOBODY AGREES",
+     [
+      "w",
+      "Nobody",
+      0,
+      0.0
+     ],
+     "#221c22"
     ]
    ],
-   "icon": "glove",
-   "iconAt": [
-    480,
-    1600,
-    1.2
-   ]
-  },
-  {
-   "at": [
-    "l",
-    9,
-    -1.05
-   ],
-   "scene": "loop",
-   "tr": "cut",
-   "a": "#f6f1e8",
-   "b": "#2f63c9"
+   "tr": "whip"
   },
   {
    "at": [
@@ -291,8 +364,75 @@
     9,
     -0.1
    ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "SMART MOVE",
+     560,
+     140,
+     "#fff",
+     0.0
+    ],
+    [
+     "OR FUNNIEST",
+     730,
+     110,
+     "#ffd23a",
+     0.25
+    ],
+    [
+     "FIGHT EVER?",
+     850,
+     110,
+     "#ffd23a",
+     0.35
+    ]
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    10,
+    -0.1
+   ],
    "scene": "cta",
+   "q": [
+    "SMART MOVE OR",
+    "FUNNIEST FIGHT EVER?"
+   ],
    "tr": "cut"
+  },
+  {
+   "scene": "hook",
+   "lines": [
+    [
+     "1 GLOVE",
+     "#ffd23a"
+    ],
+    [
+     "2:18",
+     "#ff4d4d"
+    ]
+   ],
+   "sizes": [
+    220,
+    230
+   ],
+   "ys": [
+    340,
+    580
+   ],
+   "a": "#2f63c9",
+   "b": "#f0ede4",
+   "push": 0.12,
+   "at": [
+    "e",
+    -0.55
+   ],
+   "tr": "cut",
+   "loopEnd": true
   }
  ],
  "sfx": [
@@ -302,21 +442,120 @@
    1.0
   ],
   [
+   "rattle",
+   0.12,
+   0.6
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    1,
+    -0.25
+   ],
+   0.5
+  ],
+  [
+   "stamp",
+   [
+    "l",
+    1,
+    0.1
+   ],
+   0.6
+  ],
+  [
    "impact",
    [
     "w",
-    "top",
+    "Almost",
     0,
-    0.02
+    0.0
+   ],
+   0.7
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    2,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "left",
+    0,
+    0.0
+   ],
+   0.7
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    3,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    4,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "down",
+    0,
+    0.0
    ],
    0.8
+  ],
+  [
+   "swell",
+   [
+    "w",
+    "taps",
+    0,
+    -1.5
+   ],
+   0.5
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "taps",
+    0,
+    0.0
+   ],
+   0.9
+  ],
+  [
+   "ticks",
+   [
+    "l",
+    7,
+    -0.1
+   ],
+   0.5
   ],
   [
    "stamp",
    [
     "l",
     7,
-    -0.05
+    1.0
    ],
    0.85
   ],
@@ -325,16 +564,7 @@
    [
     "l",
     7,
-    0.0
-   ],
-   0.5
-  ],
-  [
-   "roar",
-   [
-    "l",
-    8,
-    -0.1
+    1.05
    ],
    0.5
   ],
@@ -342,45 +572,64 @@
    "whoosh",
    [
     "l",
-    9,
-    -1.15
+    8,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "protect",
+    0,
+    0.0
+   ],
+   0.3
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "ref",
+    0,
+    0.0
+   ],
+   0.3
+  ],
+  [
+   "thud",
+   [
+    "w",
+    "Nobody",
+    0,
+    0.0
    ],
    0.6
   ],
   [
-   "whoosh2",
+   "whoosh",
    [
     "l",
     9,
-    -1.0
+    -0.2
    ],
-   0.4
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    10,
+    -0.2
+   ],
+   0.5
   ],
   [
    "chime",
    [
     "w",
     "like",
-    -1,
-    0.0
-   ],
-   0.35
-  ],
-  [
-   "chime",
-   [
-    "w",
-    "comment",
-    -1,
-    0.0
-   ],
-   0.35
-  ],
-  [
-   "chime",
-   [
-    "w",
-    "share",
     -1,
     0.0
    ],
@@ -400,11 +649,39 @@
    "chime",
    [
     "w",
+    "share",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "comment",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
     "tomorrow",
     -1,
     0.0
    ],
    0.4
+  ],
+  [
+   "door_slam",
+   [
+    "e",
+    -0.45
+   ],
+   0.6
   ]
  ]
 }

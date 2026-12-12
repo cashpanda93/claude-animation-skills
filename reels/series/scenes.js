@@ -317,6 +317,16 @@ const SCENE = {
     cageScene(ctx, cam, t, k, { lit: true, a: p.a, b: p.b }); scr(ctx); confetti(ctx, t, 40, 9, -100, 2200);
   },
 };
+// NEW v2.3: period VHS treatment for 80s/90s stories (scanlines, colour fringe, tracking band, timestamp)
+function vhs(ctx, t, stamp) {
+  ident(ctx); ctx.save();
+  ctx.globalCompositeOperation = 'screen'; ctx.globalAlpha = .1; ctx.drawImage(ctx.canvas, 5, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
+  ctx.fillStyle = 'rgba(0,0,0,.13)'; for (let y = 0; y < H; y += 4) ctx.fillRect(0, y, W, 2);
+  const by = ((t * 260) % (H + 300)) - 150; const g = ctx.createLinearGradient(0, by - 40, 0, by + 40); g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(.5, 'rgba(255,255,255,.08)'); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ctx.fillRect(0, by - 40, W, 80);
+  const v = ctx.createRadialGradient(W / 2, H / 2, H * .35, W / 2, H / 2, H * .75); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.45)'); ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
+  if (stamp) { ctx.font = '700 40px Poppins'; ctx.textAlign = 'left'; ctx.fillStyle = Math.floor(t * 2) % 2 ? '#fff' : 'rgba(255,255,255,.75)'; ctx.fillText('▶ PLAY  ' + stamp, 60, 120); }
+  ctx.restore();
+}
 function buildShot(sh, i) {
   const start = CUE(sh.at == null ? 0 : sh.at), nxt = SPEC.shots[i + 1], end = nxt ? CUE(nxt.at) : END, S = { start, end };
   const dur = Math.max(.3, end - start), ph = i * 1.7;
@@ -324,5 +334,6 @@ function buildShot(sh, i) {
     SHOTZ = { z: 1 + (sh.push == null ? .07 : sh.push) * clamp(lt / dur), x: Math.sin(lt * .8 + ph) * 10, y: 0 }; ORB = Math.sin(lt * .9 + ph) * (sh.orbit == null ? 60 : sh.orbit);
     SCENE[sh.scene](ctx, lt, t, sh, S);
     if (sh.atmo !== false) atmo(ctx, t, sh.scene === 'cta' ? .5 : 1);
+    if (SPEC.vhs && sh.scene !== 'cta') vhs(ctx, t, SPEC.vhs === true ? '' : SPEC.vhs);
   } };
 }
