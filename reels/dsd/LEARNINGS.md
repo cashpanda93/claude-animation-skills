@@ -39,6 +39,7 @@ reel starts better than this one.
 | 11 | Stars are old light | 5/5 (starlight beams over a hill) | 5/5 (60.4 s) | 5/5 (Polaris timeline; Andromeda; flicker-then-hold; parallax orbit; Gaia map; endless highway) | 3→5/5 (labels at 32-40 px and touching the button column; re-rendered) | 5/5 | V18 |
 | 12 | Pale Blue Dot | 4→5/5 (first render's poster beam was thin; doubled beam and flare) | 5/5 (59.7 s) | 5/5 (60-frame mosaic; pixel grid; tape deck; sand grain at 500 m; Polaroid) | 4→5/5 (pixel grid and counter overlapped; re-laid) | 5/5 | — |
 | 13 | Europa's ocean | 5/5 (cutaway moon beside Jupiter) | 5/5 (58.9 s) | 5/5 (depth bars; paper-clip flex; magnetic field lines; crater compare; 1 tub vs 2) | 5/5 (lint caught small bar labels before render) | 5/5 | — |
+| 14 | Largest star (Stephenson 2-18) | 5/5 (giant limb engulfing Saturn) | 5/5 (59.0 s) | 5/5 (orbits swallowed; light-crossing time; brightness + colour gauges; bead vs 20 m ball) | 5/5 (lint fixed labels before render) | 4→5/5 (first render crashed on mood 'epic') | V20 |
 | 15 | Sagittarius B2 alcohol cloud | 5/5 (spinning ethanol in nebula) | 5/5 (59.1 s) | 5/5 (radio barcode match; sugar molecules; ice-grain kitchens; coin → 4 km cloud) | 5/5 | 5/5 | V20 |
 
 ## Cinematic standard (owner's upgraded brief; engine support in shell.html)
