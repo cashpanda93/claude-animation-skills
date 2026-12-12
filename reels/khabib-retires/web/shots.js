@@ -291,6 +291,26 @@ const SCENE = {
     (p.lines || []).forEach(([s2, c], i) => { const k = 1; ctx.save(); ctx.translate(CX, ys[i]); ctx.scale(k * pulse, k * pulse); text(ctx, s2, 0, 0, (p.sizes || [])[i] || 150, c || '#fff', '#000', 26, 'Poppins', 700); ctx.restore(); });
     labelsIn(ctx, lt, p.labels);
   },
+  // NEW v2.2: fight-time timeline. playhead races p.from -> p.to (seconds) landing on cue; marks + coloured segments
+  timeline(ctx, lt, t, p, S) {
+    scr(ctx); bgTheme(ctx, p.theme || 'red', t, 760);
+    const b = CUE(p.land) - S.start, tot = p.total, v = lt >= b ? p.to : kf(lt, [[.1, p.from || 0], [b, p.to, easeIn]]);
+    const x0 = 110, x1 = 850, y = 860, X = s => x0 + (x1 - x0) * s / tot;
+    const mm = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+    if (p.title) banner(ctx, p.title, CX, 300, 60, kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    const sk = lt > b && lt < b + .45 ? shake(t * 3, 20 * Math.exp(-(lt - b) * 8), 1, 2) : [0, 0];
+    ctx.save(); ctx.translate(sk[0], sk[1]);
+    text(ctx, mm(v), CX, 600, 210, lt >= b ? (p.col || '#ffd23a') : '#fff', '#000', 30, 'Poppins', 700);
+    rrect(ctx, x0 - 10, y - 34, x1 - x0 + 20, 68, 34); fillStroke(ctx, 'rgba(10,6,8,.9)', 6, '#ffd23a');
+    (p.segs || [[0, tot, '#ffd23a']]).forEach(([a, c, col]) => { const e = Math.min(c, v); if (e > a) { rrect(ctx, X(a), y - 22, Math.max(4, X(e) - X(a)), 44, 22); ctx.fillStyle = col; ctx.fill(); } });
+    (p.marks || []).forEach(([sec, lab, col], i) => { const on = v >= sec - .5; line(ctx, X(sec), y - 60, X(sec), y + 60, 6, on ? (col || '#fff') : 'rgba(255,255,255,.35)');
+      const k = on ? 1 : .45; ctx.save(); ctx.globalAlpha = k; text(ctx, lab, Math.min(800, Math.max(160, X(sec))), y + (i % 2 ? 150 : 105), 40, col || '#fff', '#000', 8, 'Poppins', 700); ctx.restore(); });
+    const px = X(v); circle(ctx, px, y, 30); fillStroke(ctx, '#fff', 7, '#0b0607');
+    ctx.restore();
+    if (lt > b && lt < b + .5) { ctx.save(); ctx.globalAlpha = 1 - (lt - b) / .5; circle(ctx, X(p.to), y, 30 + (lt - b) * 260); ctx.lineWidth = 8; ctx.strokeStyle = p.col || '#ffd23a'; ctx.stroke(); ctx.restore(); }
+    if (p.after) { const k = pk(lt, b + .1, .3); if (k > 0) { ctx.save(); ctx.translate(CX, 1130); ctx.scale(k, k); ctx.rotate(-.05); text(ctx, p.after, 0, 0, p.afterSize || 110, p.afterCol || '#ff4d4d', '#000', 20, 'Poppins', 700); ctx.restore(); } }
+    flash(ctx, lt > b && lt < b + .07 ? .6 : 0);
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
