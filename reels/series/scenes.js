@@ -351,6 +351,25 @@ const SCENE = {
     if (lt > b) flashes(ctx, t, 10, 4, 1);
     flash(ctx, b > .05 && lt > b && lt < b + .07 ? .55 : 0);
   },
+  // NEW v2.6: slugfest. both fighters trade punches nonstop, impact bursts alternate heads, round tag ticks 1..n
+  brawl(ctx, lt, t, p, S) {
+    const per = p.per || .4, ph = Math.floor(lt / per), who = ph % 2, u = (lt % per) / per, dur = S.end - S.start;
+    const sk = u < .3 ? shake(t * 3, 16 * (1 - u / .3), 1, 1) : [0, 0];
+    const cam = { x: 540 + Math.sin(lt * 1.3) * 40 + sk[0], y: 1060 + sk[1], z: 1.02 + lt * .03, r: 0 };
+    arena(ctx, cam, t, { ex: 1.4, armsP: .6 }); applyCam(ctx, cam, 1); drawOctagon(ctx, 540, 1460, 900, 290, 700, 'back');
+    const FY = 1440, A = { x: 340, col: p.a || '#e0392f' }, B = { x: 700, col: p.b || '#2f63c9' };
+    [A, B].forEach((f, i) => { const atk = i === who, hitme = !atk && u < .45, fl = i ? -1 : 1;
+      drawStick(ctx, mkF(f.col, { x: f.x + (atk ? fl * 30 * Math.sin(u * Math.PI) : hitme ? -fl * 26 * (1 - u / .45) : 0), y: FY, s: 720, flip: fl, armLen: 1.2,
+        lean: hitme ? -.12 * (1 - u / .45) : atk ? .1 : 0, legs: { L: [.3, -.1], R: [.2, -.1] },
+        arms: atk && u < .45 ? { L: guardArms(t).L, R: { ik: [.82, -.6], bend: 1 } } : guardArms(t, i),
+        face: hitme ? { eyes: 'squint', mouth: 'o', browAng: -.3 } : { eyes: 'squint', mouth: 'teeth', browAng: .4 } })); });
+    drawOctagon(ctx, 540, 1460, 900, 290, 700, 'front', { frontA: .3, rail: false });
+    if (u < .35) { const hx = who ? A.x + 20 : B.x - 20; burst(ctx, hx, FY - 560, 70 + 130 * easeOut(u / .35), 10, '#ffd23a', 4); }
+    scr(ctx); if (p.rounds) { const r = Math.min(p.rounds, 1 + Math.floor(p.rounds * lt / Math.max(.5, dur))); banner(ctx, 'ROUND ' + r, CX, 300, 60, 1, r === p.rounds ? '#ff4d4d' : '#fff', '#221c22'); }
+    labelsIn(ctx, lt, p.labels);
+    if (p.pop) { const k = pk(lt, .1, .25); if (k > 0) { ctx.save(); ctx.translate(CX, p.popY || 520); ctx.scale(k, k); ctx.rotate(-.05); text(ctx, p.pop, 0, 0, p.popSize || 130, '#ffd23a', '#000', 24, 'Poppins', 700); ctx.restore(); } }
+    if (p.lines) { const ys = p.ys || [330, 520]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 150, c || '#fff', '#000', 26, 'Poppins', 700)); }
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
