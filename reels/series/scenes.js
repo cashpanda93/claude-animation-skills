@@ -571,6 +571,29 @@ const SCENE = {
     if (p.title) banner(ctx, p.title, CX, 300, 58, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
     if (p.lines) { const ys = p.ys || [200, 340]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 130, c || '#fff', '#000', 26, 'Poppins', 700)); }
   },
+  // NEW v2.14: the unbeaten wall. a grid of result tiles lights up one by one; on p.smash a jagged crack
+  // runs through it and every tile drops with gravity and spin (poster: full wall with the crack already in it)
+  wall(ctx, lt, t, p, S) {
+    scr(ctx); bgTheme(ctx, p.theme || 'red', t, 860);
+    const tiles = p.tiles || [], cols = p.cols || 5, tw = 150, th = 120, gx = 18, gy = 18, rows = Math.ceil(tiles.length / cols);
+    const x0 = CX - (cols * tw + (cols - 1) * gx) / 2, y0 = p.y || 600, fe = p.fill ? CUE(p.fill) - S.start : -1, sm = p.smash ? CUE(p.smash) - S.start : 1e9;
+    const R = rng(21), drops = tiles.map(() => [R() * .35, (R() - .5) * 500, (R() - .5) * 8]);
+    tiles.forEach((lab, i) => { const c = i % cols, r = Math.floor(i / cols), x = x0 + c * (tw + gx), y = y0 + r * (th + gy);
+      const on = p.poster || fe < 0 || lt > .1 + (fe - .1) * i / tiles.length; let dx = 0, dy = 0, rot = 0;
+      const q = lt - sm - drops[i][0]; if (q > 0 && !p.poster) { dx = drops[i][1] * q; dy = 2400 * q * q - 200 * q; rot = drops[i][2] * q; }
+      ctx.save(); ctx.translate(x + tw / 2 + dx, y + th / 2 + dy); ctx.rotate(rot);
+      rrect(ctx, -tw / 2, -th / 2, tw, th, 16); fillStroke(ctx, on ? (lab === 'W' ? '#ffd23a' : '#9a8f9e') : '#2a2024', 8, '#0b0607');
+      if (on) text(ctx, lab, 0, 6, lab.length > 1 ? 52 : 74, '#1a1216', '#1a1216', 0, 'Poppins', 700); ctx.restore(); });
+    if (p.poster || (lt > sm - .05 && lt < sm + .35)) { const k = p.poster ? 1 : clamp((lt - sm + .05) / .12), H2 = rows * (th + gy), Rc = rng(3);
+      ctx.save(); ctx.globalAlpha = p.poster ? 1 : 1 - clamp((lt - sm - .15) / .2); ctx.beginPath(); let cx = CX + 40, cy = y0 - 30; ctx.moveTo(cx, cy);
+      for (let i = 0; i < 9; i++) { cx += (Rc() - .5) * 160; cy += (H2 + 60) / 9; if (i / 9 > k) break; ctx.lineTo(cx, cy); }
+      ctx.lineWidth = 16; ctx.strokeStyle = '#0b0607'; ctx.stroke(); ctx.lineWidth = 6; ctx.strokeStyle = '#ff3b30'; ctx.stroke(); ctx.restore(); }
+    if (!p.poster && lt > sm && lt < sm + .07) flash(ctx, .6);
+    if (!p.poster && lt > sm && lt < sm + .5) { const sk = shake(t * 3, 22 * Math.exp(-(lt - sm) * 8), 1, 1); ctx.translate(sk[0], sk[1]); }
+    if (p.title) banner(ctx, p.title, CX, y0 - 110, 58, p.poster ? 1 : kf(lt, [[.05, 0], [.35, 1]]), '#fff', '#221c22');
+    if (p.after) { const k = pk(lt, sm + .3, .3); if (k > 0) { ctx.save(); ctx.translate(CX, p.afterY || 860); ctx.scale(k, k); ctx.rotate(-.05); text(ctx, p.after, 0, 0, p.afterSize || 150, p.afterCol || '#ffd23a', '#000', 26, 'Poppins', 700); ctx.restore(); } }
+    if (p.lines) { const ys = p.ys || [220, 370]; p.lines.forEach(([s2, c], i) => text(ctx, s2, CX, ys[i], (p.sizes || [])[i] || 140, c || '#fff', '#000', 26, 'Poppins', 700)); }
+  },
   // cage door swings open: loops into the hook
   loop(ctx, lt, t, p) {
     const cam = { x: 540, y: 1000, z: 1.04, r: 0 }, k = lerp(1, .12, easeOut(clamp(lt / .5)));
