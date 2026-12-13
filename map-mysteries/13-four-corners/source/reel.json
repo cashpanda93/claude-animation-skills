@@ -1,0 +1,83 @@
+{
+  "title": "The Only Spot Where Four States Meet",
+  "number": 13,
+  "lines": [
+    {
+      "say": "There's one spot where four states touch.",
+      "head": "*4 states* touch one spot"
+    },
+    {
+      "say": "Arizona, Colorado, New Mexico, and Utah.",
+      "head": "*Arizona, Colorado*, New Mexico, Utah",
+      "sfx_at": [["Utah", "ping"]]
+    },
+    {
+      "say": "You can stand in four states at the same time.",
+      "head": "Stand in *all 4* states"
+    },
+    {
+      "say": "It is called the Four Corners, and it is the only one.",
+      "head": "The only *Four Corners*",
+      "sfx_at": [["only", "pop"]]
+    },
+    {
+      "say": "Here's the twist: the marker might be in the wrong spot.",
+      "head": "The marker may be *wrong*",
+      "sfx_at": [["twist", "swell"]]
+    },
+    {
+      "say": "In 1875, a surveyor named Chandler Robbins set the point.",
+      "head": "*1875*: Robbins sets it",
+      "sfx_at": [["1875", "ping"]]
+    },
+    {
+      "say": "He used a distant landmark and 1800s tools.",
+      "head": "Limited *tools*, distant landmark"
+    },
+    {
+      "say": "Modern GPS found it sits off the true line.",
+      "head": "*GPS* finds it's off",
+      "sfx_at": [["GPS", "whoosh"]]
+    },
+    {
+      "say": "Some reports said it was off by two and a half miles.",
+      "head": "Off by *2.5 miles*?"
+    },
+    {
+      "say": "That number was wrong. The real gap is far smaller.",
+      "head": "That number was *wrong*",
+      "sfx_at": [["wrong", "pop"]]
+    },
+    {
+      "say": "But here is the twist inside the twist.",
+      "head": "A twist *inside* the twist"
+    },
+    {
+      "say": "Once a boundary marker is set and accepted, it becomes official.",
+      "head": "Once set, it's *official*",
+      "sfx_at": [["official", "ping"]]
+    },
+    {
+      "say": "Even if the math says otherwise, the monument wins.",
+      "head": "The *monument* always wins"
+    },
+    {
+      "say": "So the wrong spot is, legally, the exact right spot.",
+      "head": "Wrong spot, *legally* right"
+    },
+    {
+      "say": "Like, follow, share, and comment if you've stood on all four.",
+      "head": "Have *you* stood here?"
+    }
+  ],
+  "next": "The town where no clock agrees with its neighbor",
+  "caption": "Four Corners is the only place in the US where four states meet at one point. A 19th-century survey may have placed it slightly off the true line, but once a boundary marker is accepted, it legally becomes the real border. Have you stood there?",
+  "hashtags": ["#MapMysteries", "#USA", "#Geography", "#MapFacts"],
+  "poster": "A plus-sign-shaped border meeting point glowing gold with four colored quadrants labeled AZ, CO, NM, UT, Atlas the globe mascot standing right at the center.",
+  "facts": [
+    {"claim": "The Four Corners Monument, where Arizona, Colorado, New Mexico and Utah meet, is the only quadripoint (four-state meeting point) in the United States.", "source": "Wikipedia, 'Four Corners'"},
+    {"claim": "Surveyor Chandler Robbins placed the original marker in 1875, basing his survey on the coordinates of a distant landmark, Ship Rock, using the surveying technology available at the time.", "source": "NOAA National Geodetic Survey, 'Why the Four Corners Monument is in Exactly the Right Place'"},
+    {"claim": "Widely repeated 2009 reports claimed the monument was off by 2.5 miles from its intended mathematical point, but NOAA says that figure is incorrect and the actual offset is much smaller.", "source": "NOAA National Geodetic Survey, 'Why the Four Corners Monument is in Exactly the Right Place'"},
+    {"claim": "Under US boundary law, once a monument marking a border has been established and accepted by all parties, its physical location is treated as the legal boundary, regardless of any later-discovered surveying error.", "source": "NOAA National Geodetic Survey; Bend Bulletin, 'Is the Four Corners National Monument in the right spot?'"}
+  ]
+}

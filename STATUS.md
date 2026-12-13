@@ -22,7 +22,10 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 10 | lesotho-enclave | The Country Trapped Inside Another Country (Lesotho) | built |
 | 11 | guess-the-country-2 | Guess the Country by Its Outline (2) | built |
 | 12 | kaliningrad-exclave | The Russian City Cut Off From Russia (Kaliningrad) | built |
-| 13-21 | — | — | queued |
+| 13 | four-corners | The Only Spot Where Four States Meet (Four Corners) | built |
+| 14 | diomede-islands | Two Islands, 21 Hours Apart (Diomede Islands) | built |
+| 15 | null-island | The Map Point With Nothing On It (Null Island) | built |
+| 16-21 | — | — | queued |
 
 ## 2. MMA in 30 Seconds, series 2 (from Jan 1)
 

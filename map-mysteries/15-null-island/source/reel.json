@@ -1,0 +1,82 @@
+{
+  "title": "The Map Point With Nothing On It",
+  "number": 15,
+  "lines": [
+    {
+      "say": "There's a spot on every map. Nothing is actually there.",
+      "head": "*Nothing* is actually there"
+    },
+    {
+      "say": "It sits at zero degrees latitude, zero degrees longitude.",
+      "head": "*0,0* on the map"
+    },
+    {
+      "say": "Where the equator crosses the prime meridian.",
+      "head": "Equator meets the *meridian*"
+    },
+    {
+      "say": "Just open ocean, three miles deep.",
+      "head": "*3 miles* of open ocean"
+    },
+    {
+      "say": "Mapmakers call it Null Island.",
+      "head": "They call it *Null Island*",
+      "sfx_at": [["Null", "pop"]]
+    },
+    {
+      "say": "Here's why: broken software often fills missing coordinates with zero, zero.",
+      "head": "*Missing data* becomes zero",
+      "sfx_at": [["zero", "ping"]]
+    },
+    {
+      "say": "Lost phones and bad data glitch to the same spot.",
+      "head": "Glitches land on *one spot*"
+    },
+    {
+      "say": "So cartographers plotted a fake island as a warning.",
+      "head": "A *fake island*, on purpose",
+      "sfx_at": [["warning", "ping"]]
+    },
+    {
+      "say": "Now Null Island sits inside real map data used worldwide.",
+      "head": "It's in *real map data*"
+    },
+    {
+      "say": "A weather buoy named Soul once floated almost exactly there.",
+      "head": "A buoy named *Soul*"
+    },
+    {
+      "say": "It sat nearly sixteen thousand feet above the seafloor.",
+      "head": "*16,000 feet* of water"
+    },
+    {
+      "say": "Thanks to the glitch, it's one of Earth's most 'visited' places.",
+      "head": "*Most visited* place on Earth",
+      "sfx_at": [["places", "pop"]]
+    },
+    {
+      "say": "Except nobody has ever actually set foot there.",
+      "head": "*Nobody* has ever been there"
+    },
+    {
+      "say": "Next time your GPS glitches, it might send you here.",
+      "head": "Your GPS might *glitch* there",
+      "sfx_at": [["here", "pop"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us one weird place you'd actually want to visit.",
+      "head": "Where would *you* actually go"
+    }
+  ],
+  "next": "The heart-shaped glacier on a dwarf planet",
+  "caption": "At 0 degrees latitude, 0 degrees longitude, where the equator meets the prime meridian, there's nothing but 3 miles of open ocean. Software bugs send lost data there so often that mapmakers nicknamed it Null Island and even plotted a fake island there on purpose. Would you visit the most 'visited' place that isn't real?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapFacts", "#NullIsland"],
+  "poster": "Atlas the globe mascot looking puzzled at an empty square of open ocean marked '0,0', with broken GPS pin icons and a tiny weather buoy floating nearby.",
+  "facts": [
+    {"claim": "Null Island refers to the coordinates 0 degrees N, 0 degrees E, where the equator meets the prime meridian in the Gulf of Guinea in the Atlantic Ocean; no land exists there.", "source": "Wikipedia, 'Null Island'; Library of Congress Maps blog"},
+    {"claim": "The seabed at that point is roughly 4,940 meters (about 16,200 feet) deep.", "source": "Wikipedia, 'Null Island'"},
+    {"claim": "Software and geocoding systems often default missing or erroneous location data to coordinates (0,0), causing lost records to 'land' at this spot; this is why it is informally called Null Island.", "source": "Wikipedia, 'Null Island'; GIS Geography, 'Null Island'"},
+    {"claim": "Cartographers added a fictional 'Null Island' to the Natural Earth public domain map dataset around 2010-2011 to help flag and catch geocoding errors.", "source": "Atlas Obscura, 'Null Island'; amusingplanet.com"},
+    {"claim": "A moored weather buoy nicknamed 'Soul,' part of the PIRATA ocean-monitoring array, was anchored at or very near 0,0 for years before being relocated in 2021.", "source": "Wikipedia, 'Null Island' (Soul buoy)"}
+  ]
+}
