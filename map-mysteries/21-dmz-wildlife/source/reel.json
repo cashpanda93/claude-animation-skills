@@ -1,0 +1,81 @@
+{
+  "title": "The World's Most Dangerous Border Is Also a Wildlife Paradise",
+  "number": 21,
+  "lines": [
+    {
+      "say": "This is one of the most dangerous places on Earth.",
+      "head": "*Most dangerous* place on Earth"
+    },
+    {
+      "say": "It's also become one of its best wildlife refuges.",
+      "head": "Also a *wildlife refuge*"
+    },
+    {
+      "say": "This is the Korean DMZ, the border between North and South.",
+      "head": "The *Korean DMZ*",
+      "sfx_at": [["South.", "ping"]]
+    },
+    {
+      "say": "It's two and a half miles wide, stretching the peninsula.",
+      "head": "*2.5 miles* wide"
+    },
+    {
+      "say": "It's lined with landmines on both sides.",
+      "head": "Lined with *landmines*"
+    },
+    {
+      "say": "Since 1953, almost no human has set foot inside it.",
+      "head": "*No humans* since 1953",
+      "sfx_at": [["it.", "pop"]]
+    },
+    {
+      "say": "For seventy years, nature has had the place to itself.",
+      "head": "*70 years*, untouched"
+    },
+    {
+      "say": "Scientists found over six thousand species living inside the zone.",
+      "head": "*6,000+ species* found inside",
+      "sfx_at": [["zone.", "pop"]]
+    },
+    {
+      "say": "More than a hundred of them are endangered.",
+      "head": "Over *100* are endangered"
+    },
+    {
+      "say": "Rare red-crowned cranes winter there by the thousands.",
+      "head": "*Red-crowned cranes* winter there",
+      "sfx_at": [["thousands.", "pop"]]
+    },
+    {
+      "say": "Cameras caught an Asiatic black bear cub on film.",
+      "head": "A wild *bear cub*, caught"
+    },
+    {
+      "say": "First proof of breeding there in twenty years.",
+      "head": "First in *20 years*"
+    },
+    {
+      "say": "A war zone accidentally became a time capsule of nature.",
+      "head": "An accidental *time capsule*"
+    },
+    {
+      "say": "The most guarded border is also one of its wildest.",
+      "head": "*Guarded* and wild, at once",
+      "sfx_at": [["wildest.", "pop"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us the wildest place you've ever heard of.",
+      "head": "The *wildest place* you know"
+    }
+  ],
+  "next": "More strange maps and borders, coming soon",
+  "caption": "The Korean DMZ is one of the most heavily guarded, mined borders on Earth, but since 1953 almost no human has set foot inside it. Over 6,000 species now live there, including more than 100 endangered ones, like rare red-crowned cranes and a recently spotted Asiatic black bear cub. What's the wildest place you've ever heard of?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapFacts", "#Wildlife"],
+  "poster": "Atlas the globe mascot peeking through tall grass at a barbed-wire fence line, with a crane and a bear silhouette standing peacefully just beyond it.",
+  "facts": [
+    {"claim": "The Korean Demilitarized Zone (DMZ) is roughly 2.5 miles (4 km) wide and runs about 148-155 miles (238-250 km) across the Korean Peninsula near the 38th parallel, established after the 1953 armistice that ended active fighting in the Korean War.", "source": "National Geographic, 'In the Korean War's DMZ, Wildlife Thrives'"},
+    {"claim": "Because human access has been almost entirely restricted since 1953, the DMZ has become a de facto wildlife refuge; wildlife surveys have recorded 6,168 species across DMZ survey areas, including 102 of the Korean peninsula's 267 endangered species.", "source": "Smithsonian Magazine, 'Wildlife Thrives in the DMZ, at Risk of Its Location'; discoverwildlife.com"},
+    {"claim": "The endangered red-crowned crane, one of the rarest crane species in the world (roughly 3,000 remaining), winters in and around the DMZ.", "source": "National Geographic; International Crane Foundation (via NatGeo)"},
+    {"claim": "In recent years, remote camera traps recorded an Asiatic black bear cub in the DMZ, the first evidence of the species breeding there in about 20 years.", "source": "Natural History Museum (UK), 'Rare look at the wildlife thriving in North Korea's DMZ'"}
+  ]
+}

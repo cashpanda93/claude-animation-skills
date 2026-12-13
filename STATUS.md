@@ -28,7 +28,11 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 16 | pluto-heart | The Heart-Shaped Glacier on a Dwarf Planet (Pluto) | built |
 | 17 | guess-the-country-3 | Guess the Country by Its Outline (3) | built |
 | 18 | titan-lakes | The Moon Where Lakes Are Made of Liquid Gas (Titan) | built |
-| 19-21 | — | — | queued |
+| 19 | date-line-zigzag | The Line That Zigzags Across the Pacific (Date Line) | built |
+| 20 | alaska-too-small | The State That's Always Drawn Too Small (Alaska) | built |
+| 21 | dmz-wildlife | The World's Most Dangerous Border Is Also a Wildlife Paradise (DMZ) | built |
+
+**All 21 Map Mysteries reels are built.** Queue 1 is complete.
 
 ## 2. MMA in 30 Seconds, series 2 (from Jan 1)
 
