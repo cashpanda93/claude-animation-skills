@@ -1,0 +1,70 @@
+{
+  "title": "Which Country Actually Has the World's Longest Coastline",
+  "number": 48,
+  "lines": [
+    {
+      "say": "Canada's coastline is so long that nobody agrees exactly how long.",
+      "head": "*Nobody Agrees* How Long"
+    },
+    {
+      "say": "Officially, Canada has the longest coastline of any country on Earth.",
+      "head": "*Longest Coastline* on Earth"
+    },
+    {
+      "say": "One common estimate puts it around two hundred thousand kilometers.",
+      "head": "*200,000 Kilometers*, Roughly",
+      "sfx_at": [["kilometers.", "ping"]]
+    },
+    {
+      "say": "But measure it differently, and you get a totally different number.",
+      "head": "*Different Measure*, Different Number"
+    },
+    {
+      "say": "Zoom in closer, and every tiny bay and inlet adds more length.",
+      "head": "*Zoom In*, Length Grows"
+    },
+    {
+      "say": "This is called the coastline paradox: more detail means more distance.",
+      "head": "The *Coastline Paradox*",
+      "sfx_at": [["distance.", "whoosh"]]
+    },
+    {
+      "say": "Canada's statistics office even lists a number forty thousand kilometers longer.",
+      "head": "*40,000 KM* Longer, Officially"
+    },
+    {
+      "say": "Part of the reason is Canada's thousands of islands.",
+      "head": "Thanks to *Thousands* of Islands"
+    },
+    {
+      "say": "The Arctic alone holds more than thirty six thousand islands.",
+      "head": "*36,000+* Arctic Islands",
+      "sfx_at": [["islands.", "shimmer"]]
+    },
+    {
+      "say": "Every one of them adds its own extra shoreline.",
+      "head": "Each Adds *Extra Shoreline*"
+    },
+    {
+      "say": "So the real length depends on how closely you look.",
+      "head": "Depends How *Closely* You Look"
+    },
+    {
+      "say": "One thing's certain: nobody else even comes close.",
+      "head": "*Nobody Else* Comes Close",
+      "sfx_at": [["close.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us which number you believe.",
+      "head": "Which *Number* Do You Believe?"
+    }
+  ],
+  "next": "The spot where two continents meet underwater and you can swim between them",
+  "caption": "Canada has the world's longest coastline, but how long depends on how closely you measure: estimates range from about 202,000 to over 243,000 kilometers, thanks partly to its 36,000+ Arctic islands. This is the coastline paradox. Which number do you believe?",
+  "hashtags": ["#MapMysteries", "#Canada", "#Geography", "#MapFacts"],
+  "poster": "A jagged, zigzagging coastline map of Canada dotted with countless small islands, a magnifying glass revealing even more tiny inlets up close, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Canada is widely cited as having the world's longest coastline, though the exact figure varies by source and measurement method: the CIA World Factbook gives about 202,080 km, while Statistics Canada's own figure is about 243,042 km, and the World Resources Institute lists about 265,523 km. This variation is an example of the 'coastline paradox,' where measured length increases as the measurement scale becomes more detailed.", "source": "Mental Floss, 'The World's Longest Coastline'; British Sea Fishing, 'Coastline Paradox'"},
+    {"claim": "Part of why Canada's coastline is so long is its huge number of islands; the Canadian Arctic Archipelago alone is commonly cited as containing about 36,563 islands (94 of them classified as 'major,' over 130 km^2), each contributing its own shoreline to the total.", "source": "Wikipedia, 'Arctic Archipelago'; The Canadian Encyclopedia, 'Arctic Archipelago'"}
+  ]
+}

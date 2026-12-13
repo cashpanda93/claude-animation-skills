@@ -57,8 +57,11 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 43 | quiz-city-on-two-continents | Map Quiz: Which City Sits on Two Continents? (Istanbul) | built |
 | 44 | countries-on-the-equator | Every Country the Equator Actually Runs Through | built |
 | 45 | tristan-da-cunha | The Tiny Island So Remote It Has No Airport (Tristan da Cunha) | built |
+| 46 | moon-over-the-usa | The Night the Moon Looked Bigger Than a Skyline (moon illusion) | built |
+| 47 | jezero-crater-delta | The Spot on Mars Where an Ancient River Built a Delta | built |
+| 48 | canada-longest-coastline | Which Country Actually Has the World's Longest Coastline (Canada) | built |
 
-**45 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
+**48 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
 
 ## 2. MMA in 30 Seconds, series 2 — paused by owner (page already has 20 reels)
 
