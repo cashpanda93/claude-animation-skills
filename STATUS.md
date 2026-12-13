@@ -4,6 +4,8 @@ Built by a Claude Code session using this session's weekly usage. Nothing here i
 
 **Owner scope update (Dec 13):** the original three-queue plan (Map Mysteries, then MMA series 2, then Deep Space Daily series 2) was narrowed. `studio/planner/` landed on `claude/reel-studio-engine` with a numbered topic list for every page. Per that planner and the owner's own message: MMA and Deep Space Daily each already have 20 reels live (their series-1 runs), so this session's MMA series-2 build (8 of 10 done, below) is paused for now and Deep Space Daily is not started. This session's build now focuses on Map Mysteries, picking up from `studio/planner/map-mysteries.md` topic #21 onward (skipping any topic that duplicates one already built here) until usage runs low.
 
+**Paused Dec 13 (coordinator/usage):** the reel_creator-channel coordinator session asked this session to stop at Map Mysteries #52 to conserve weekly usage ahead of a Thursday 11 AM ET deadline. All finished work through #52 is committed to `build/local-engine` (local-only) and pushed here to `deliveries/code-buffer`. No reel is mid-build. This session is holding and will resume only when the coordinator or the owner asks.
+
 Each page folder holds one subfolder per reel, numbered in posting order, each with the finished `.mp4` (re-encoded under 7 MB) and a `package.md` (title, length, caption with hook + question + hashtags, script with timings, facts and sources, automatic QA checks). `engine-changes/` holds the Reel Studio engine files this build added (new mascot, new background style, new page config) so they can be merged into `claude/reel-studio-engine`.
 
 ## 1. Map Mysteries (new page, live after Dec 19, 4:00 PM ET slot)
@@ -63,8 +65,9 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 49 | silfra-between-continents | The Spot Where You Can Swim Between Two Continents (Silfra, Iceland) | built |
 | 50 | quiz-highest-capital | Map Quiz: Can You Guess the World's Highest Capital? (La Paz) | built |
 | 51 | us-canada-longest-border | The World's Longest Border Is Shared by Just Two Countries | built |
+| 52 | gambia-shape-myth | Why This African Country Is a Long, Thin Sliver (The Gambia) | built |
 
-**51 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
+**52 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
 
 ## 2. MMA in 30 Seconds, series 2 — paused by owner (page already has 20 reels)
 
