@@ -1,0 +1,166 @@
+{
+  "title": "Fortune cookies came from Japan",
+  "number": 13,
+  "lines": [
+    {
+      "say": "Fortune cookies probably aren't from China at all.",
+      "head": "Not from *China*?",
+      "sfx_at": [
+        [
+          "china",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Many historians trace them to Japan.",
+      "head": "Try *Japan*"
+    },
+    {
+      "say": "Near Kyoto, bakeries still make folded fortune crackers.",
+      "head": "Fortune *crackers*"
+    },
+    {
+      "say": "Bigger, browner, and flavoured with sesame and miso.",
+      "head": "Sesame + *miso*"
+    },
+    {
+      "say": "And the fortune's tucked into the fold, not inside.",
+      "head": "In the *fold*",
+      "sfx_at": [
+        [
+          "fold",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "A researcher found them in a storybook drawing from eighteen seventy-eight.",
+      "head": "Drawn in *1878*",
+      "sfx_at": [
+        [
+          "storybook",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Japanese immigrants brought them to California.",
+      "head": "Off to *California*"
+    },
+    {
+      "say": "Reportedly, a San Francisco tea garden served them in the early nineteen hundreds.",
+      "head": "Tea garden *treat*"
+    },
+    {
+      "say": "In World War Two, Japanese Americans were forced into camps.",
+      "head": "World War *Two*"
+    },
+    {
+      "say": "Their bakeries closed, and Chinese American bakers took over.",
+      "head": "New *bakers*"
+    },
+    {
+      "say": "Chinese restaurants made them famous nationwide.",
+      "head": "Famous *nationwide*"
+    },
+    {
+      "say": "Today, about three billion are made every year.",
+      "head": "*3 billion* a year",
+      "sfx_at": [
+        [
+          "billion",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "When a maker tried China, they seemed too American.",
+      "head": "*Too* American!"
+    },
+    {
+      "say": "Plot twist: in two thousand five, cookie numbers hit the lottery.",
+      "head": "Lucky *numbers*",
+      "sfx_at": [
+        [
+          "twist",
+          "swell"
+        ]
+      ]
+    },
+    {
+      "say": "One hundred ten players won big at once!",
+      "head": "*110* winners",
+      "sfx_at": [
+        [
+          "players",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Do you read your fortune before or after the cookie?",
+      "head": "Before or *after*?"
+    }
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "The egg float test",
+  "caption": "That fortune cookie after your takeout probably started in Japan, not China, and its numbers once hit the lottery. Do you read your fortune before or after the cookie?",
+  "hashtags": [
+    "#TheFoodFiles",
+    "#FoodHistory",
+    "#FortuneCookie",
+    "#FoodFacts"
+  ],
+  "poster": "Warm kitchen counter: a giant golden fortune cookie cracked open with a paper slip curling out, beside a red-and-white takeout box with a big question mark, a red 'MADE IN JAPAN?' stamp slanting across, a small torii gate behind, Chef Tomato surprised, headline 'Not from China?'.",
+  "facts": [
+    {
+      "claim": "Fortune cookies are most likely of Japanese origin; Chinese and Japanese immigrant communities both claimed them (script hedges: 'probably', 'many historians')",
+      "source": "Smithsonian Magazine, 'Cracking Open the History of Fortune Cookies'; History.com, 'Fortune Cookies Weren't Invented in China'"
+    },
+    {
+      "claim": "Researcher Yasuko Nakamachi found family bakeries near a Shinto shrine outside Kyoto still making 'tsujiura senbei' (fortune crackers)",
+      "source": "Smithsonian Magazine; History.com (citing Jennifer 8. Lee)"
+    },
+    {
+      "claim": "The Japanese crackers are larger and browner, flavoured with sesame and miso rather than vanilla and butter",
+      "source": "Smithsonian Magazine; Wikipedia, 'Fortune cookie'"
+    },
+    {
+      "claim": "In the Japanese version the fortune is wedged into the bend of the cookie, held in its 'arms', not inside the hollow",
+      "source": "Smithsonian Magazine; Wikipedia, 'Fortune cookie'"
+    },
+    {
+      "claim": "Nakamachi found storybooks from 1878 with illustrations of an apprentice making tsujiura senbei",
+      "source": "History.com; Smithsonian Magazine (1878 block print)"
+    },
+    {
+      "claim": "Japanese immigrants came to California and Hawaii from the 1880s to early 1900s; Japanese bakers in Los Angeles and San Francisco made the crackers",
+      "source": "History.com (citing Jennifer 8. Lee)"
+    },
+    {
+      "claim": "Makoto Hagiwara is reported to have first served the modern cookie at the Japanese Tea Garden in Golden Gate Park in the early 1900s (script: 'Reportedly'); Los Angeles makers made competing claims",
+      "source": "Wikipedia, 'Fortune cookie'; History.com"
+    },
+    {
+      "claim": "After Executive Order 9066 (Feb 1942) Japanese Americans were forced into internment camps, their bakeries closed, and Chinese American entrepreneurs took over production",
+      "source": "Smithsonian Magazine; History.com; Wikipedia, 'Fortune cookie'"
+    },
+    {
+      "claim": "Chinese food spiked in popularity during WWII and fortune cookies spread nationwide with it",
+      "source": "Smithsonian Magazine"
+    },
+    {
+      "claim": "An estimated 3 billion fortune cookies are made each year (script: 'about')",
+      "source": "History.com (citing Jennifer 8. Lee); Wikipedia, 'Fortune cookie'"
+    },
+    {
+      "claim": "In 1992 Wonton Food tried to expand into China but gave up because the cookies were considered 'too American'",
+      "source": "Wikipedia, 'Fortune cookie'"
+    },
+    {
+      "claim": "In the March 30, 2005 Powerball drawing, 110 players matched five numbers printed on Wonton Food fortune cookies and won $100,000 to about $500,000 each, about $19 million in all; the five matching cookie numbers were 22, 28, 32, 33 and 39 (shown on screen)",
+      "source": "NBC News / Associated Press, 'Lottery winners find good fortune in cookies' (2005); Wikipedia, 'Fortune cookie'; Snopes, 'Fortune Cookie Lottery'"
+    }
+  ]
+}

@@ -14,4 +14,5 @@ One line per reel number: slug, title, status. Never repeat or closely overlap a
 - #10 how-noise-cancelling-headphones-work: How noise-cancelling headphones erase sound (built)
 - #11 popsicle-left-out-overnight: The Popsicle was a drink left out overnight (built)
 - #12 how-a-smoke-detector-smells-smoke: How a smoke detector smells smoke (built)
-- #13 super-soaker-heat-pump-experiment: The Super Soaker began as a heat pump experiment (planned)
+- #13 super-soaker-heat-pump-experiment: The Super Soaker began as a heat pump experiment (built)
+- #14 play-doh-wallpaper-cleaner: Play-Doh started as a wallpaper cleaner (planned)

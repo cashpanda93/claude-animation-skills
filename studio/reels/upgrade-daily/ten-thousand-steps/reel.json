@@ -1,0 +1,171 @@
+{
+  "title": "Do you really need 10,000 steps a day?",
+  "number": 13,
+  "lines": [
+    {
+      "say": "The ten-thousand-step goal started as a marketing name.",
+      "head": "10,000 steps: *science*?"
+    },
+    {
+      "say": "It likely comes from a Japanese pedometer: the ten-thousand-steps meter.",
+      "head": "Born in *1965*",
+      "sfx_at": [
+        [
+          "pedometer",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "A Harvard team tracked about sixteen thousand older women.",
+      "head": "*16,741* older women",
+      "sfx_at": [
+        [
+          "tracked",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "At about forty-four hundred, death rates were forty-one percent lower.",
+      "head": "~4,400 steps: *41% lower*",
+      "sfx_at": [
+        [
+          "forty-one",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Benefits grew, then levelled off near seventy-five hundred.",
+      "head": "Levels off near *7,500*",
+      "sfx_at": [
+        [
+          "levelled",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "A bigger analysis pooled nearly fifty thousand adults.",
+      "head": "*15* cohorts pooled",
+      "sfx_at": [
+        [
+          "pooled",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Over sixty, risk levelled off around six to eight thousand steps.",
+      "head": "Over 60: *6-8k*",
+      "sfx_at": [
+        [
+          "six",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Under sixty, around eight to ten thousand.",
+      "head": "Under 60: *8-10k*",
+      "sfx_at": [
+        [
+          "eight",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "A review of fifty-seven studies saw most gains by seven thousand.",
+      "head": "Most gains by *7,000*",
+      "sfx_at": [
+        [
+          "gains",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "The drop in death risk almost matched ten thousand.",
+      "head": "7k vs 10k: *almost equal*",
+      "sfx_at": [
+        [
+          "matched",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "And total steps seemed to matter more than pace.",
+      "head": "Total beats *pace*",
+      "sfx_at": [
+        [
+          "matter",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "These studies follow people, so they show links, not proof.",
+      "head": "Links, *not proof*",
+      "sfx_at": [
+        [
+          "links",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Even going from two to four thousand was linked to real gains.",
+      "head": "*2k to 4k* counts",
+      "sfx_at": [
+        [
+          "four",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "So, what's your daily step count right now?",
+      "head": "Your steps *today*?",
+      "sfx_at": [
+        [
+          "daily",
+          "pop"
+        ]
+      ]
+    }
+  ],
+  "next": "Does stretching prevent injury?",
+  "caption": "The famous 10,000-step goal likely began as a pedometer's brand name, and big studies suggest most of the gains come sooner. What's your daily step count right now? Not medical advice.",
+  "hashtags": [
+    "#UpgradeDaily",
+    "#10000Steps",
+    "#Walking",
+    "#Longevity"
+  ],
+  "poster": "Deep teal frame: a big retro step counter shows a glowing gold 10,000 under a gold question mark, a trail of teal footprints climbs toward it and Volt the battery in teal sneakers strides along the trail; a coral MARKETING? tag hangs off the counter; headline '10,000 steps: science?'.",
+  "facts": [
+    {
+      "claim": "Evidence MIXED: the 10,000-step figure is usually traced to a pedometer sold in Japan in 1965 called Manpo-kei, which translates to '10,000 steps meter'; the study's lead author called the name a marketing tool and the paper says the basis for 10,000 is unclear",
+      "source": "Harvard Health Publishing, 10,000 steps a day - or fewer? (2019), quoting I-Min Lee; Lee et al., JAMA Internal Medicine 2019"
+    },
+    {
+      "claim": "Evidence MIXED: the Women's Health Study analysis followed 16,741 women aged 62-101 (average 72); sedentary women averaged about 2,700 steps a day, and those averaging about 4,400 had a 41% lower mortality rate; rates kept improving before levelling off at about 7,500 steps a day; stepping intensity did not matter once total steps were accounted for. Observational: it shows an association and only looked at mortality",
+      "source": "Lee et al., Association of step volume and intensity with all-cause mortality in older women, JAMA Internal Medicine 2019; Harvard Health Publishing blog; Harvard Gazette, June 2019"
+    },
+    {
+      "claim": "Evidence STRONG: a meta-analysis of 15 cohorts (47,471 adults, 3,013 deaths) found risk of death fell as daily steps rose, levelling off at about 6,000-8,000 steps a day in adults 60 and older and about 8,000-10,000 in adults under 60; the link with stepping rate weakened after accounting for total steps",
+      "source": "Paluch et al., Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts, Lancet Public Health 2022"
+    },
+    {
+      "claim": "Evidence STRONG: a systematic review and dose-response meta-analysis of 57 studies (2014-2025) found that, compared with 2,000 steps a day, about 7,000 steps was linked to a 47% lower risk of death, almost identical to 10,000 steps; benefits grew with each 1,000 steps up to about 7,000 and then tapered, with modest extra gains beyond 7,000 for most outcomes; going from 2,000 to 4,000 steps was already linked to significant health gains",
+      "source": "Ding et al., Daily steps and health outcomes in adults, Lancet Public Health 2025; University of Sydney news release, July 2025; EurekAlert release"
+    },
+    {
+      "claim": "Evidence MIXED: these step studies are observational cohorts, so they show associations, not cause and effect; people who walk more may differ in other ways, and the Women's Health Study authors note it does not say how many steps to aim for",
+      "source": "Harvard Health Publishing, 10,000 steps a day - or fewer?; Paluch et al. 2022"
+    }
+  ]
+}

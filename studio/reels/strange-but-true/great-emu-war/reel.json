@@ -1,0 +1,42 @@
+{
+  "title": "The Great Emu War",
+  "number": 13,
+  "lines": [
+    {"say": "Australia's army once went to war with birds. And lost.", "head": "The Great *Emu War*"},
+    {"say": "After World War One, veterans were given farms in Western Australia.", "head": "Farms for *veterans*"},
+    {"say": "In nineteen thirty-two, about twenty thousand emus arrived.", "head": "*20,000* emus", "sfx_at": [["twenty", "reveal"]]},
+    {"say": "Nearly as tall as a person, and hungry for wheat.", "head": "Tall and *hungry*"},
+    {"say": "They trampled the wheat and broke through fences.", "head": "Fences *down*"},
+    {"say": "So the farmers called in the army.", "head": "Call the *army*"},
+    {"say": "A few soldiers came, with two machine guns and ten thousand bullets.", "head": "*Two* machine guns"},
+    {"say": "But the emus split into small groups and sprinted off.", "head": "Split and *sprint*"},
+    {"say": "At a watering hole, about a thousand emus walked into an ambush.", "head": "The *ambush*"},
+    {"say": "Then the gun jammed, and they all ran.", "head": "The gun *jammed*", "sfx_at": [["jammed", "pop"]]},
+    {"say": "A truck chased them, but couldn't keep up.", "head": "Too *fast*"},
+    {"say": "The major said they could face machine guns like tanks.", "head": "Like *tanks*"},
+    {"say": "One politician said any medals should go to the emus.", "head": "Medals for *emus*", "sfx_at": [["medals", "ping"]]},
+    {"say": "After about a month and nearly ten thousand bullets, the army gave up.", "head": "The army *gave up*"},
+    {"say": "Today, hundreds of thousands of emus still roam Australia.", "head": "Emus *still* roam"},
+    {"say": "What other animal do you think could outsmart an army?", "head": "Who's *next*?"}
+  ],
+  "next": "The Radium Girls",
+  "caption": "In 1932 Australia sent soldiers with machine guns to fight 20,000 emus, and the emus won. What other animal do you think could outsmart an army?",
+  "hashtags": ["#StrangeButTrue", "#History", "#Australia", "#Emu"],
+  "poster": "A moonlit Western Australian wheat field at night: a tall emu with a lilac rim light struts in the foreground while a flock of emus sprints across the field, a 1930s army truck with a mounted machine gun and faceless soldiers left behind in a cloud of dust, Hoot the owl perched on a fence post, headline 'The Great Emu War'.",
+  "facts": [
+    {"claim": "After World War One, discharged soldiers were given land to farm in Western Australia (soldier settlers), many growing wheat", "source": "Wikipedia 'Emu War'; National Geographic, 'The bizarre story of when Australia went to war with emus, and lost'; Scientific American, 'The Great Emu War'"},
+    {"claim": "In 1932 about 20,000 emus moved into the farming districts of Western Australia (Australian Geographic: at least 20,000)", "source": "National Geographic; Australian Geographic, 'Looking back: Australia's Emu Wars'; Scientific American"},
+    {"claim": "Emus stand about 1.6 to 1.9 m (Australian Museum), up to 2 m (NSW National Parks): 'nearly as tall as a person'", "source": "Australian Museum, 'Emu'; NSW National Parks and Wildlife Service, 'Emu'"},
+    {"claim": "The emus ate and spoiled the crops and left large gaps in fences", "source": "Wikipedia 'Emu War'; Scientific American"},
+    {"claim": "Farmers petitioned for military help; Defence Minister George Pearce approved it", "source": "Australian Geographic; Scientific American"},
+    {"claim": "Major G.P.W. Meredith of the Seventh Heavy Battery, Royal Australian Artillery, led a small detachment (National Geographic: three soldiers) with two Lewis guns and 10,000 rounds; operations began at Campion on 2 November 1932", "source": "Australian Geographic; Wikipedia 'Emu War'; National Geographic"},
+    {"claim": "The emus split into small groups, which made the guns ineffective; emus can run at up to 50 km/h (not voiced)", "source": "Wikipedia 'Emu War'; NSW National Parks and Wildlife Service"},
+    {"claim": "On 4 November gunners ambushed about 1,000 emus at a dam (watering hole); the gun jammed after only a few birds were hit and the rest fled", "source": "Scientific American; Australian Geographic; National Geographic"},
+    {"claim": "Guns mounted on a truck were tried, but the truck could not keep pace with the birds", "source": "Australian Geographic; Scientific American"},
+    {"claim": "Meredith said the birds 'can face machine guns with the invulnerability of tanks' (voiced as 'could face machine guns like tanks')", "source": "Australian Geographic; National Geographic; Wikipedia 'Emu War'"},
+    {"claim": "In parliament a Labor member (A.E. Green) said any medals should go to the emus, who had 'won every round so far'", "source": "Australian Geographic; Scientific American"},
+    {"claim": "Meredith's report put total ammunition used at 9,860 rounds; the field force withdrew after about a month (Serventy, cited by Wikipedia); the second deployment ran from 13 November to about 10 December 1932", "source": "Wikipedia 'Emu War'; Scientific American"},
+    {"claim": "Australia's wild emu population is estimated at more than 600,000 (Scientific American: 600,000 to over 700,000) and emus are protected", "source": "National Geographic; Scientific American"},
+    {"claim": "No soldiers were injured; kill counts are disputed and are deliberately not voiced or shown", "source": "Australian Geographic; Wikipedia 'Emu War'"}
+  ]
+}

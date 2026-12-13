@@ -1,0 +1,35 @@
+{
+  "title": "The Super Soaker began as a heat pump experiment",
+  "number": 13,
+  "lines": [
+    {"say": "A NASA engineer invented the Super Soaker by accident.", "head": "A *NASA* accident"},
+    {"say": "In 1982, Lonnie Johnson was building a heat pump at home.", "head": "A home *heat pump*"},
+    {"say": "His design used water instead of Freon.", "head": "*Water*, not Freon"},
+    {"say": "The story goes, he hooked a nozzle to the bathroom sink.", "head": "A *nozzle* test"},
+    {"say": "A powerful jet of water shot across the room.", "head": "*Whoosh!*", "sfx_at": [["shot", "reveal"]]},
+    {"say": "He thought: this would make an amazing squirt gun!", "head": "A *squirt gun*!"},
+    {"say": "He built one from pipe, Plexiglas and a soda bottle.", "head": "Pipe and a *soda bottle*", "sfx_at": [["bottle", "tick"]]},
+    {"say": "Pumping squeezes air into a chamber.", "head": "Pump in *air*"},
+    {"say": "That squeezed air pushes on the water like a spring.", "head": "Air acts like a *spring*"},
+    {"say": "Pull the trigger, a valve opens, and water blasts out.", "head": "*Pull* the trigger", "sfx_at": [["blasts", "pop"]]},
+    {"say": "Toy companies said no for years.", "head": "Years of *no*"},
+    {"say": "In 1990, it hit stores as the Power Drencher.", "head": "The *Power Drencher*"},
+    {"say": "Renamed Super Soaker, it became a worldwide bestseller.", "head": "A *super* seller", "sfx_at": [["bestseller", "shimmer"]]},
+    {"say": "In 2015, it joined the Toy Hall of Fame.", "head": "Toy *Hall of Fame*"},
+    {"say": "Super Soaker or water balloons: which wins your summer?", "head": "Which *wins*?"}
+  ],
+  "next": "Play-Doh started as a wallpaper cleaner",
+  "caption": "The Super Soaker began when a NASA engineer's heat pump experiment shot a jet of water across his bathroom. Super Soaker or water balloons: which wins your summer?",
+  "hashtags": ["#InventedDaily", "#Inventions", "#HowItWorks", "#SuperSoaker"],
+  "poster": "Dark circuit-board frame: a chunky orange and cyan water blaster firing a glowing arc of water across the frame, a faint blueprint of a heat pump (copper coils, pipes, a gauge) behind it, a small rocket badge, droplets sparkling, Gizmo the robot amazed and splashed, headline 'A NASA accident'.",
+  "facts": [
+    {"claim": "Lonnie Johnson, an engineer who worked at NASA's Jet Propulsion Laboratory (including on the Galileo Jupiter mission), invented the Super Soaker (sources differ on whether he was at JPL or still in the Air Force when the idea came; Lemelson and the Strong Museum place it during his JPL/Galileo years)", "source": "Lemelson-MIT, Lonnie Johnson; The Strong National Museum of Play, Super Soaker; Wikipedia, Lonnie Johnson (inventor)"},
+    {"claim": "In 1982, working at home on an improved heat pump, Johnson's experiment shot a stream of water across the room; he thought it would make a great squirt gun (said as 'the story goes': Smithsonian says the pump sprang a leak, Lemelson says a homemade nozzle at his bathroom sink, the Strong Museum says the pump's nozzle connected to his bathroom faucet)", "source": "Smithsonian Magazine, The Accidental Invention of the Super Soaker; Lemelson-MIT; The Strong National Museum of Play"},
+    {"claim": "The heat pump he was developing used (pressurized water vapour) water instead of Freon", "source": "The Strong National Museum of Play, Super Soaker; Lemelson-MIT (heat pump that uses water instead of Freon)"},
+    {"claim": "The prototype was built from PVC pipe, Plexiglas, O-rings and a two-liter soda bottle as the reservoir", "source": "Smithsonian Magazine; The Strong National Museum of Play"},
+    {"claim": "A pump pressurizes air inside the gun, which pressurizes the water; a trigger-operated valve lets the pressurized water out through a nozzle at high speed", "source": "Smithsonian Magazine (US Patent 4,591,071 abstract); Lemelson-MIT"},
+    {"claim": "Johnson struggled for years to find a company; the design was licensed to Larami in 1989 and reached stores in 1990 as the Power Drencher, later renamed Super Soaker", "source": "Smithsonian Magazine; Wikipedia, Lonnie Johnson (inventor); The Strong National Museum of Play"},
+    {"claim": "The Super Soaker became a best-seller: Smithsonian calls it the world's top-selling toy in 1992; Wikipedia gives $200 million in sales in 1991 (said only as 'a worldwide bestseller')", "source": "Smithsonian Magazine; Wikipedia, Lonnie Johnson (inventor)"},
+    {"claim": "The Super Soaker was inducted into the National Toy Hall of Fame in 2015", "source": "The Strong National Museum of Play, Super Soaker; Wikipedia, Lonnie Johnson (inventor)"}
+  ]
+}

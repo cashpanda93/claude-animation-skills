@@ -1,0 +1,32 @@
+{
+  "title": "Sea stars have no brain",
+  "number": 13,
+  "lines": [
+    {"say": "Sea stars have no brain at all!", "head": "No *brain*!"},
+    {"say": "Hi, I'm Pip! Let's meet a sea star.", "head": "Meet a *sea star*"},
+    {"say": "Instead, all its parts work together, like a team!", "head": "A *team* of arms"},
+    {"say": "Each arm has a tiny eye spot, right at the tip!", "head": "Eyes on its *arms*!", "sfx_at": [["tip", "shimmer"]]},
+    {"say": "The spots can tell light from dark.", "head": "Light or *dark*?"},
+    {"say": "Underneath, lots of tiny tube feet help it creep along.", "head": "Tiny *tube feet*"},
+    {"say": "Sea stars even use seawater instead of blood!", "head": "Seawater *inside*!"},
+    {"say": "To eat, it can push its stomach outside its body!", "head": "Tummy *out*!", "sfx_at": [["stomach", "pop"]]},
+    {"say": "If it loses an arm, it can slowly grow a new one!", "head": "A *new* arm!"},
+    {"say": "Most have five arms, but some have twenty, or even forty!", "head": "So many *arms*!", "sfx_at": [["forty", "ping"]]},
+    {"say": "If you were a sea star, how many arms would you want?", "head": "How many for *you*?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Bees dance directions",
+  "caption": "Sea stars have no brain, but they have a tiny eye spot on the tip of every arm! If you were a sea star, how many arms would you want?",
+  "hashtags": ["#LittleBigFacts", "#SeaStarFacts", "#KidsLearning", "#OceanFacts"],
+  "poster": "Sunny underwater reef: a big smiling orange sea star on the sand, a pink cartoon brain in a 'no' circle floating above it, tiny red eye spots on each arm tip, Pip the fox snorkelling beside it, headline 'No brain!'.",
+  "facts": [
+    {"claim": "Sea stars don't have brains, but they have eye spots at the end of their arms (rays) that detect light", "source": "Seattle Aquarium, Sea stars (Invertebrates)"},
+    {"claim": "A sea star's tube feet act without a central controller or brain; coordinated movement comes from the feet working together through the body (script: 'all its parts work together, like a team')", "source": "USC Viterbi School of Engineering, 'No Brain, No Problem: What Robots Can Learn from Sea Stars' (Po and Kanso study)"},
+    {"claim": "Most sea stars have eyes on the tips of their arms; they see only light and dark", "source": "National Geographic, 'Starfish spot the way home with eyes on their arms'; National Geographic Kids, Sea star"},
+    {"claim": "Sea stars move using tiny tube feet on the underside of their bodies", "source": "NOAA Ocean Service, 'Are starfish really fish?'; Smithsonian Ocean, Echinoderms"},
+    {"claim": "Sea water, instead of blood, pumps nutrients through their bodies via a water vascular system", "source": "NOAA Ocean Service, 'Are starfish really fish?'"},
+    {"claim": "Sea stars bring their stomachs outside their bodies to eat", "source": "Seattle Aquarium, Sea stars; National Geographic Kids, Sea star"},
+    {"claim": "A sea star can regrow a lost arm (as long as part of the central disk remains); script says 'slowly' and gives no time", "source": "NOAA Ocean Service; Seattle Aquarium"},
+    {"claim": "Most sea stars have five arms, but species with 10, 20 or even 40 arms exist", "source": "NOAA Ocean Service, 'Are starfish really fish?' (NatGeo Kids says some grow as many as 50)"}
+  ]
+}

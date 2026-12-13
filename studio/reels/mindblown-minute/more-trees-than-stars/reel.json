@@ -1,0 +1,129 @@
+{
+  "title": "More trees than stars",
+  "number": 13,
+  "lines": [
+    {
+      "say": "There are more trees on Earth than stars in our galaxy.",
+      "head": "More *trees* than stars"
+    },
+    {
+      "say": "Scientists estimate Earth has about three trillion trees.",
+      "head": "About *3 trillion* trees",
+      "sfx_at": [
+        [
+          "trillion",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "They used counts from over four hundred thousand forest plots,",
+      "head": "400,000 *plots*"
+    },
+    {
+      "say": "then mapped the whole planet with satellite images.",
+      "head": "Mapped from *space*"
+    },
+    {
+      "say": "Our galaxy has about a hundred to four hundred billion stars.",
+      "head": "100 to 400 *billion* stars"
+    },
+    {
+      "say": "Nobody can count them all; it's a rough estimate.",
+      "head": "A rough *estimate*"
+    },
+    {
+      "say": "Even at the high end, trees win more than seven to one.",
+      "head": "Trees win *7 to 1*",
+      "sfx_at": [
+        [
+          "seven",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "In 2015, that was over four hundred per person.",
+      "head": "400+ *per person*"
+    },
+    {
+      "say": "Before this study, experts guessed just four hundred billion.",
+      "head": "Old guess: *400 billion*"
+    },
+    {
+      "say": "But we cut down over fifteen billion trees a year.",
+      "head": "15 billion *a year*",
+      "sfx_at": [
+        [
+          "fifteen",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Since civilization began, tree numbers have dropped by almost half.",
+      "head": "Down almost *half*"
+    },
+    {
+      "say": "Zoom out to the whole universe, and stars win by far.",
+      "head": "Universe: *stars* win",
+      "sfx_at": [
+        [
+          "universe",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Which would you rather count, trees or stars?",
+      "head": "Trees or *stars*?"
+    }
+  ],
+  "next": "Your body glows in the dark",
+  "caption": "Earth has about three trillion trees, more than the stars in our whole galaxy. Which would you rather count, trees or stars?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#Trees",
+    "#ScienceFacts"
+  ],
+  "poster": "Night over a hill packed with cartoon pine and round trees under a sky full of stars and a glowing Milky Way band, a gold TREES WIN! badge, Spark the lightbulb gasping, headline 'More trees than stars'.",
+  "facts": [
+    {
+      "claim": "The global number of trees is approximately 3.04 trillion (trees counted as stems larger than 10 cm diameter at breast height)",
+      "source": "Crowther et al., 'Mapping tree density at a global scale', Nature 525 (2015), abstract via Smithsonian ForestGEO; Yale News, 'Seeing the forest and the trees, all 3 trillion of them' (2015)"
+    },
+    {
+      "claim": "The estimate combined ground tree counts from more than 400,000 forest plots with satellite imagery, mapped at the square-kilometre level",
+      "source": "Yale News (2015); Yale School of the Environment, 'Yale study reveals there are 3 trillion trees on Earth'"
+    },
+    {
+      "claim": "The Milky Way has an estimated 100 to 400 billion stars; the number is uncertain because it depends on assumptions about star masses",
+      "source": "NASA Goddard, Ask an Astrophysicist / Blueshift ('100 billion on the low end, 400 billion on the high end'); Smithsonian NASM 'How many stars are there in our galaxy?'; ESA ('about 100 thousand million')"
+    },
+    {
+      "claim": "3.04 trillion trees vs 400 billion stars is about 7.6 to 1; vs 100 billion it is about 30 to 1 (simple arithmetic on the sources' estimates)",
+      "source": "Derived from Crowther et al. (2015) and NASA Goddard"
+    },
+    {
+      "claim": "Roughly 422 trees per person at the time of the study (2015)",
+      "source": "Yale News (2015)"
+    },
+    {
+      "claim": "The previous estimate was just over 400 billion trees worldwide",
+      "source": "Yale News (2015)"
+    },
+    {
+      "claim": "A gross loss of over 15 billion trees each year",
+      "source": "Crowther et al., Nature (2015); Yale News (2015)"
+    },
+    {
+      "claim": "The number of trees has fallen by roughly 46% since the start of human civilization (script: 'almost half')",
+      "source": "Crowther et al., Nature (2015); Yale News (2015)"
+    },
+    {
+      "claim": "The observable Universe holds something like 10^22 to 10^24 stars, a rough number",
+      "source": "ESA, 'How many stars are there in the Universe?'"
+    }
+  ]
+}
