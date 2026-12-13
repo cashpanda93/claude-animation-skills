@@ -13,4 +13,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #9 door-to-hell: The Door to Hell (built)
 - #10 whittier-town-in-one-building: The town that lives in one building (built)
 - #11 the-bloop: The Bloop, the ocean's mystery sound (built)
-- #12 phineas-gage: Phineas Gage and the iron rod (planned)
+- #12 phineas-gage: Phineas Gage and the iron rod (built)
+- #13 great-emu-war: The Great Emu War, when Australia's army fought birds (planned)

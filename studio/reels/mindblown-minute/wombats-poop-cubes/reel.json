@@ -1,0 +1,34 @@
+{
+  "title": "Wombats poop cubes",
+  "number": 12,
+  "lines": [
+    {"say": "Wombats poop cubes.", "head": "Wombats poop *cubes*"},
+    {"say": "Real cubes, with flat sides, about an inch wide.", "head": "Flat *sides*"},
+    {"say": "One wombat can drop eighty to a hundred of them a day.", "head": "*80 to 100* a day", "sfx_at": [["eighty", "ping"]]},
+    {"say": "The shape isn't made at the exit, but deep inside the gut.", "head": "Made *inside*"},
+    {"say": "Food crawls through for days, so the poop dries out.", "head": "Slow and *dry*"},
+    {"say": "Here's the trick: the gut wall isn't the same all the way around.", "head": "The *trick*"},
+    {"say": "Two strips are stiff, and two are stretchy.", "head": "Stiff and *stretchy*"},
+    {"say": "When the gut squeezes, the stiff parts squeeze faster, carving corners.", "head": "Carving *corners*", "sfx_at": [["corners", "pop"]]},
+    {"say": "Squeeze after squeeze, a soft blob slowly turns into a cube.", "head": "Blob to *cube*"},
+    {"say": "Why cubes? Wombats leave poop on rocks and logs to send messages.", "head": "Poop *messages*", "sfx_at": [["rocks", "tick"]]},
+    {"say": "Flat sides may stop the piles from rolling away.", "head": "No *rolling*"},
+    {"say": "This research even won an Ig Nobel Prize in physics.", "head": "A real *prize*", "sfx_at": [["physics", "reveal"]]},
+    {"say": "What shape would you pick for your poop?", "head": "Pick a *shape*"}
+  ],
+  "next": "More trees on Earth than stars",
+  "caption": "Wombats really do poop cubes, and the corners are carved inside their gut. What shape would you pick for your poop?",
+  "hashtags": ["#MindblownMinute", "#DidYouKnow", "#Wombats", "#ScienceFacts"],
+  "poster": "Dusk in the Australian bush: a chubby cartoon wombat sitting proudly beside a flat rock topped with a neat stack of brown poop cubes, a gold CUBES! badge, Spark the lightbulb gasping, headline 'Wombats poop cubes'.",
+  "facts": [
+    {"claim": "Bare-nosed wombats (Vombatus ursinus) produce cube-shaped feces; wombats are the only known animals that poop in cubes", "source": "Smithsonian Magazine, 'Scientists Have Solved the Mystery of How Wombats Poop Cubes' (2021); PBS NOVA, 'Wombats poop in cubes. Scientists are figuring out how'"},
+    {"claim": "The cubes are roughly 2.3 cm high, 2.5 cm wide and 4 cm long (about an inch across the face)", "source": "Yang et al., 'Intestinal mechanics of wombats' cubic feces', Soft Matter (2021); PBS NOVA"},
+    {"claim": "A wombat typically produces 80 to 100 cubic feces per day", "source": "Yang et al., Soft Matter (2021); Smithsonian Magazine ('up to 100 cubes a day')"},
+    {"claim": "The cube shape forms inside the intestine, in the last 17 percent of it, not at the point of exit as previously thought", "source": "Royal Society of Chemistry news, 'Wombat research that's not to be sniffed at' (2021); Yang et al., Soft Matter (2021)"},
+    {"claim": "Food retention time is about 40 to 80 hours; the feces dry out in the distal colon (water content about 0.53 vs 0.81 earlier in the colon)", "source": "Yang et al., Soft Matter (2021); RSC news ('a third drier than humans')"},
+    {"claim": "The intestine wall has two stiff and two more flexible regions around its circumference", "source": "Royal Society of Chemistry news (2021); Yang et al., Soft Matter (2021)"},
+    {"claim": "Corners arise from faster contraction in the stiff regions; in the model the corners form in the middle of the regions, not at the junctions", "source": "Yang et al., Soft Matter (2021)"},
+    {"claim": "Wombats leave scats at prominent points such as rocks and logs to communicate; the flat sides are thought to help the piles stay put (hedged with 'may')", "source": "Yang et al., Soft Matter (2021) ('latrine stability'); Smithsonian Magazine ('poop that won't easily roll off'); RSC news"},
+    {"claim": "The 2019 Ig Nobel Prize in Physics went to researchers 'for studying how, and why, wombats make cube-shaped poo'", "source": "Improbable Research, 'Announcing the 2019 Ig Nobel Prize winners'"}
+  ]
+}

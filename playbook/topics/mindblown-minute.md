@@ -13,4 +13,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #9 lightning-hotter-than-sun: Lightning is hotter than the Sun's surface (built)
 - #10 venus-day-longer-than-year: A day on Venus is longer than its year (built)
 - #11 sharks-older-than-trees: Sharks are older than trees (built)
-- #12 wombats-poop-cubes: Wombats poop cubes (planned)
+- #12 wombats-poop-cubes: Wombats poop cubes (built)
+- #13 more-trees-than-stars: More trees on Earth than stars in our galaxy (planned)

@@ -1,0 +1,31 @@
+{
+  "title": "Elephants say hello with trunks",
+  "number": 12,
+  "lines": [
+    {"say": "Elephants have a special way to say hello!", "head": "A trunk *hello*!", "sfx_at": [["hello", "ping"]]},
+    {"say": "Hi, I'm Pip! Let's meet the elephants.", "head": "Meet the *elephants*"},
+    {"say": "A trunk is a nose and top lip, joined together!", "head": "Nose + *lip* = trunk"},
+    {"say": "When friends meet, one may hold out its trunk.", "head": "Trunk held *out*"},
+    {"say": "Sometimes they gently twist their trunks together, like a hug!", "head": "A trunk *hug*!", "sfx_at": [["hug", "shimmer"]]},
+    {"say": "Some even pop a trunk tip into a friend's mouth!", "head": "Into a *mouth*?!", "sfx_at": [["mouth", "pop"]]},
+    {"say": "Scientists think it may tell them what a friend ate.", "head": "What did you *eat*?"},
+    {"say": "Often, elephants flap their ears and rumble hello.", "head": "Flap and *rumble*"},
+    {"say": "Some rumbles are so low, people can barely hear them!", "head": "Super *low* rumbles"},
+    {"say": "When a friend is watching, they may swing their trunks, like a wave!", "head": "A trunk *wave*!", "sfx_at": [["wave", "swell"]]},
+    {"say": "How do you say hello to your best friend?", "head": "How do *you* say hi?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Sea stars have no brain",
+  "caption": "Elephants say hello by twisting their trunks together, like a big hug! How do you say hello to your best friend?",
+  "hashtags": ["#LittleBigFacts", "#ElephantFacts", "#KidsLearning", "#AnimalFacts"],
+  "poster": "Sunny grassland: two friendly grey elephants face to face, their trunks curling up to meet in a big pink heart, little hearts floating, a 'HELLO!' bubble, Pip the fox waving, headline 'A trunk hello!'.",
+  "facts": [
+    {"claim": "Elephants greet one another with their trunks; a trunk may be held out to an approaching elephant", "source": "San Diego Zoo Wildlife Alliance Library, African elephant fact sheet (Behavior: tactile communication)"},
+    {"claim": "The trunk is a fusion of the nose and upper lip", "source": "Smithsonian's National Zoo and Conservation Biology Institute, Asian elephant"},
+    {"claim": "In a family greeting, elephants may stand face to face and intertwine their trunks, lifting and flapping their ears and making greeting rumbles", "source": "ElephantVoices, The Elephant Ethogram, 'Greeting Ceremony'"},
+    {"claim": "Elephants sometimes insert the trunk tip into another elephant's mouth, which may be a way to investigate the other's food, health or reproductive state (script keeps only food, hedged 'scientists think it may')", "source": "San Diego Zoo Wildlife Alliance Library, African elephant fact sheet (Behavior)"},
+    {"claim": "In a 2024 study of reunions, the most common greeting was a low rumble together with ear flapping", "source": "Eleuteri et al., Communications Biology (2024), as reported by Smithsonian Magazine, 'How Do Elephants Say Hello?'"},
+    {"claim": "Elephants communicate with low-pitched rumbles that are barely audible to humans", "source": "Smithsonian's National Zoo and Conservation Biology Institute, Asian elephant"},
+    {"claim": "When the greeted elephant was looking at them, elephants were more likely to use visual gestures such as trunk swinging (hedged 'may')", "source": "Eleuteri et al., Communications Biology (2024), as reported by Smithsonian Magazine"}
+  ]
+}

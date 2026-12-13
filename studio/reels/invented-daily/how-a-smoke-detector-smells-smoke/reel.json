@@ -1,0 +1,35 @@
+{
+  "title": "How a smoke detector smells smoke",
+  "number": 12,
+  "lines": [
+    {"say": "Many smoke detectors hide a speck of radioactive metal.", "head": "A *radioactive* speck"},
+    {"say": "It's americium, sealed inside a tiny chamber.", "head": "Meet *americium*"},
+    {"say": "It fires alpha particles that knock electrons off air molecules.", "head": "*Alpha* particles", "sfx_at": [["alpha", "tick"]]},
+    {"say": "Two charged plates pull those ions across the gap.", "head": "Plates *pull*"},
+    {"say": "That makes a tiny, steady current.", "head": "A steady *current*"},
+    {"say": "Smoke drifts in, and its particles grab the ions.", "head": "Smoke *grabs* ions"},
+    {"say": "The current drops, and the alarm sounds.", "head": "Current *drops*!", "sfx_at": [["drops", "reveal"]]},
+    {"say": "Other detectors use light instead.", "head": "Or use *light*"},
+    {"say": "Smoke scatters a light beam onto a sensor.", "head": "Smoke *scatters* light"},
+    {"say": "The idea began in the late 1930s, the story goes.", "head": "Late *1930s*"},
+    {"say": "A Swiss physicist was trying to sense poison gas.", "head": "A *poison gas* sensor"},
+    {"say": "It missed the gas, but reacted to his cigarette smoke.", "head": "*Cigarette* smoke!", "sfx_at": [["cigarette", "shimmer"]]},
+    {"say": "In 1975, fewer than one in ten American homes had one.", "head": "Rare in *1975*"},
+    {"say": "By 1990, about nine in ten did.", "head": "Everywhere by *1990*", "sfx_at": [["nine", "pop"]]},
+    {"say": "Yet most home fire deaths happen where no alarm works.", "head": "*Working* alarms matter"},
+    {"say": "When did you last test yours?", "head": "Test *yours*?"}
+  ],
+  "next": "The Super Soaker began as a heat pump experiment",
+  "caption": "Many smoke detectors use a speck of radioactive metal to sense smoke, and the idea began with a failed poison-gas sensor. When did you last test yours?",
+  "hashtags": ["#InventedDaily", "#HowItWorks", "#Inventions", "#SmokeDetector"],
+  "poster": "Dark circuit-board frame: a big white smoke detector on a ceiling, its red light flashing with sound rings, a magnifier cutaway below showing a glowing radioactive speck firing alpha streaks between two charged plates, grey smoke curling up into the vents, Gizmo the robot amazed, headline 'A radioactive speck'.",
+  "facts": [
+    {"claim": "Ionization smoke detectors contain a small sealed americium-241 source (most units one microcurie or less) that emits alpha particles; they are safe to use without an NRC license", "source": "US NRC, Backgrounder: Smoke Detectors; US EPA RadTown, Americium in ionization smoke detectors"},
+    {"claim": "The radiation knocks electrons off air molecules, making ions; two charged plates attract the ions, creating a small but steady current", "source": "US NRC, Backgrounder: Smoke Detectors; NIST, smoke alarm technologies"},
+    {"claim": "Smoke particles entering the chamber attach to the ions, the current drops and the alarm is triggered", "source": "US NRC, Backgrounder: Smoke Detectors; NIST; Wikipedia, Smoke detector"},
+    {"claim": "Photoelectric alarms use a light beam that normally misses the sensor; smoke scatters the light onto the sensor and sets off the alarm", "source": "NIST, smoke alarm technologies; Wikipedia, Smoke detector"},
+    {"claim": "In the late 1930s Swiss physicist Walter Jaeger tried to build a poison-gas detector; it failed to detect the gas, but a meter registered a current drop when he lit a cigarette (hedged as 'the story goes'; IEEE Spectrum tells a similar 1963 story about a smoking technician at Statitrol)", "source": "Wikipedia, Smoke detector (History); EC&M, A brief history of fire alarm equipment; IEEE Spectrum, Consumer Electronics Hall of Fame: BRK First Alert Smoke Alarm"},
+    {"claim": "A little under 10 percent of US homes had a smoke detector by the end of 1975; roughly 90 percent did by 1990", "source": "IEEE Spectrum, Consumer Electronics Hall of Fame: BRK First Alert Smoke Alarm"},
+    {"claim": "Almost three out of five US home fire deaths happened in homes with no smoke alarms or no working smoke alarms (said as 'most'); fire services advise testing alarms monthly", "source": "NFPA, Smoke Alarms in US Home Fires (press release via Firehouse, 25 Feb 2019); Los Angeles Fire Department, Smoke Alarms"}
+  ]
+}

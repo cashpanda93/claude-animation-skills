@@ -13,4 +13,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #9 who-invented-the-sandwich: Who invented the sandwich? (built)
 - #10 why-soda-fizzes: Why soda fizzes (built)
 - #11 peanuts-arent-nuts: Peanuts aren't nuts (built)
-- #12 caramel-vs-toasting: Caramel vs toasting (planned)
+- #12 caramel-vs-toasting: Caramel vs toasting (built)
+- #13 fortune-cookies-came-from-japan: Fortune cookies came from Japan (planned)
