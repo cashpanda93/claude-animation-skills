@@ -202,3 +202,7 @@ Newest at the bottom. Format: playbook/README.md.
 - Still weak: stick figures overlap at the clasp; relief and stele props are generic slabs.
 - Change for the next reel (one, specific): All 20 topics are done; further planning belongs to the coordinator.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## Redo of topics 14-20 (longer format)
+- Owner's rule: Forgotten History stays in its slightly longer format (about 100-120 s, story sets the length, not much past two minutes). A shorter 60-75 s target applied only to other pages; do not carry it over.
+- Method that worked: keep every spoken line, insert 3-4 new story beats, regenerate the voice, then remap the old shot times onto the new line starts and add one new shot per new line. Check the closing loop shot still starts after the last line (its end time must be larger than the reel length).
