@@ -43,3 +43,10 @@ Shared process: script about 125 to 134 words, 16 to 17 lines, one new illustrat
 
 Promote: a scale-clamped `sat()` wrapper for g.at (any scene that pops props in with out_back); baseline-centred stamp text.
 Audience numbers: not posted yet.
+
+## 2026-12-13 batch 03, #8 sound-faster-underwater (51.3 s, 134 words)
+- Tried: an air-over-sea split poster with slow rings above and fast rings plus a whale below and a gold 4x badge; speedometer cards (1,100 vs 4,900 ft/s); a mile ruler crossed in about a second; a water-vs-air seesaw for "denser"; a DENSITY vs STIFFNESS tug of war; squishy air particles under a piston vs a packed row that passes a push fast; a steel rail with a 15x+ card; two-ear timing and an underwater "same time" head (faceless); question marks all around; a deep sound-channel wave. Sources: NOAA Ocean Service, DOSITS, OpenStax University Physics (Table 17.1), Indiana Public Media.
+- Accuracy: the common "molecules are closer together" explanation is avoided; the script says density slows sound but stiffness speeds it up (OpenStax). Ear timing is hedged as "partly".
+- QA: -14.0 LUFS, -1.7 dBTP, -8.9 dB, longest line 4.0 s, no warnings. The ping on "underwater" (2.5 s) and the reveal on "everywhere" were dropped by the mixer near other cues. "heavier" was missed by ASR, so the script says "denser".
+- Lessons: sound rings scaled wider than the panel spilled into the right button column; clip ring groups to their panel. Draft at about 125 words: the first draft was 136.
+- Next: the tug-of-war and seesaw props are small; build comparison props at 1.3x and test one still first.

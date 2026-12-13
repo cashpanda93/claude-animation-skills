@@ -1,0 +1,36 @@
+{
+  "title": "Your fridge doesn't make cold",
+  "number": 5,
+  "lines": [
+    {"say": "Your fridge doesn't make cold.", "head": "It doesn't make *cold*"},
+    {"say": "It moves heat out of the box and into your kitchen.", "head": "It *moves* heat"},
+    {"say": "Not long ago, people chilled food with blocks of ice,", "head": "Blocks of *ice*"},
+    {"say": "cut from frozen lakes and delivered by an iceman.", "head": "The *iceman*"},
+    {"say": "Today's trick? Evaporating liquids soak up heat.", "head": "Evaporation *cools*", "sfx_at": [["evaporating", "shimmer"]]},
+    {"say": "It's why rubbing alcohol feels cold on your skin.", "head": "Cold *skin*"},
+    {"say": "Your fridge pumps a fluid called refrigerant around a loop.", "head": "The *refrigerant* loop"},
+    {"say": "First, it squeezes through a tiny valve and gets very cold.", "head": "Through the *valve*", "sfx_at": [["cold", "ping"]]},
+    {"say": "Inside, it boils into a gas,", "head": "Boiling *inside*"},
+    {"say": "pulling heat out of your food.", "head": "Heat *out* of food"},
+    {"say": "Then the compressor squeezes the gas, making it hot.", "head": "The *compressor*", "sfx_at": [["hot", "tick"]]},
+    {"say": "Coils on the outside dump that heat into your kitchen,", "head": "Heat goes *out*"},
+    {"say": "and the gas turns back into a liquid. Repeat.", "head": "Loop *repeats*"},
+    {"say": "So leaving the door open actually warms the room.", "head": "Open door = *warmer*", "sfx_at": [["warms", "reveal"]]},
+    {"say": "Did you think your fridge made cold?", "head": "Made *cold*?"}
+  ],
+  "next": "The Post-it Note started as a failed glue",
+  "caption": "Your fridge never makes cold: it pumps heat out of the box and into your kitchen. Did you think your fridge made cold?",
+  "hashtags": ["#InventedDaily", "#HowItWorks", "#Inventions", "#Refrigerator"],
+  "poster": "Dark circuit-board frame: a glowing fridge with icy blue light inside and orange heat waves pouring off its back coils, a crossed-out snowflake, Gizmo the robot amazed, headline 'It doesn't make cold'.",
+  "facts": [
+    {"claim": "A refrigerator is a heat mover: it pulls heat from the cool interior and releases it into the warmer kitchen", "source": "Penn State EGEE 102, 6.4 Refrigerators; HowStuffWorks, How Refrigerators Work"},
+    {"claim": "Before electric fridges became common in the 1930s, many households kept food in iceboxes with a large block of ice; ice was cut from frozen lakes and ponds and an iceman made daily delivery rounds", "source": "Smithsonian National Museum of American History, Keeping your (food) cool"},
+    {"claim": "When a liquid evaporates it absorbs heat, which is why rubbing alcohol feels cold on skin", "source": "HowStuffWorks, How Refrigerators Work"},
+    {"claim": "The refrigerant circulates through a loop: expansion valve, evaporator (inside), compressor, condenser coils (outside)", "source": "Penn State EGEE 102; HowStuffWorks"},
+    {"claim": "Passing through the expansion valve into a low-pressure area makes the refrigerant very cold", "source": "Penn State EGEE 102; HowStuffWorks"},
+    {"claim": "Inside the fridge the liquid boils and evaporates, absorbing heat from the food and air", "source": "HowStuffWorks; Penn State EGEE 102"},
+    {"claim": "The compressor squeezes the refrigerant gas, raising its pressure and temperature", "source": "Penn State EGEE 102; HowStuffWorks"},
+    {"claim": "Coils outside the cabinet release that heat into the room and the gas condenses back into a liquid; the cycle repeats", "source": "HowStuffWorks; Penn State EGEE 102"},
+    {"claim": "A running fridge releases more heat than it removes, so even with the door open it warms the room a little rather than cooling it", "source": "University of Illinois Physics Van, Ask the Van: Open Refrigerator"}
+  ]
+}

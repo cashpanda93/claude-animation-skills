@@ -1,0 +1,121 @@
+{
+  "title": "How a touchscreen feels your finger",
+  "number": 7,
+  "lines": [
+    {
+      "say": "Why can a sausage work your phone, but not a glove?",
+      "head": "Sausage beats *glove*?"
+    },
+    {
+      "say": "Your touchscreen doesn't feel pressure. It feels electricity.",
+      "head": "It feels *electricity*"
+    },
+    {
+      "say": "Under the glass is a grid of see-through wires, rows and columns.",
+      "head": "A hidden *grid*"
+    },
+    {
+      "say": "Every crossing makes a tiny electric field.",
+      "head": "Tiny electric *fields*",
+      "sfx_at": [
+        [
+          "crossing",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Your body conducts electricity, so your fingertip weakens the field.",
+      "head": "Your finger *weakens* it"
+    },
+    {
+      "say": "A chip pulses the rows one at a time, again and again.",
+      "head": "Scanning the *grid*"
+    },
+    {
+      "say": "Wherever the signal drops, that's your finger.",
+      "head": "Signal *drops*",
+      "sfx_at": [
+        [
+          "drops",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Two fingers make two dips, so you can pinch and zoom.",
+      "head": "*Two* fingers"
+    },
+    {
+      "say": "But most gloves are insulators. They block your finger's effect.",
+      "head": "Gloves *block* it"
+    },
+    {
+      "say": "A sausage, though, conducts a bit like a finger.",
+      "head": "Sausage *conducts*",
+      "sfx_at": [
+        [
+          "sausage",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "In a cold 2010 winter, some South Koreans reportedly did just that.",
+      "head": "*2010*: sausage stylus"
+    },
+    {
+      "say": "The first finger touchscreen was described in 1965.",
+      "head": "Since *1965*",
+      "sfx_at": [
+        [
+          "described",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "What's the weirdest thing you've used to tap a screen?",
+      "head": "Your weirdest *stylus*?"
+    }
+  ],
+  "next": "How GPS knows where you are",
+  "caption": "Your phone screen feels the electricity in your finger, which is why a sausage works and a glove doesn't. What's the weirdest thing you've used to tap a screen?",
+  "hashtags": [
+    "#InventedDaily",
+    "#HowItWorks",
+    "#Inventions",
+    "#Touchscreen"
+  ],
+  "poster": "Dark circuit-board frame: a phone with a glowing grid of see-through wires, a fingertip touching it and the crossings under it dimming, a gloved hand crossed out and a sausage tapping the screen, Gizmo the robot amazed, headline 'Sausage beats glove?'.",
+  "facts": [
+    {
+      "claim": "Capacitive touchscreens sense a touch because the human body conducts electricity and distorts the screen's electrostatic field, which is measured as a change in capacitance",
+      "source": "Wikipedia, Touchscreen; Explain that Stuff, Touchscreens"
+    },
+    {
+      "claim": "The glass is coated with a transparent conductor (usually indium tin oxide) patterned into rows and columns; each crossing forms a capacitor",
+      "source": "Wikipedia, Touchscreen; Wikipedia, Capacitive sensing"
+    },
+    {
+      "claim": "Voltage pulses are applied to the conductors one at a time; a finger near the surface reduces the capacitance at the crossings it affects, and the controller locates the touch from those changes",
+      "source": "Wikipedia, Touchscreen"
+    },
+    {
+      "claim": "Measuring every crossing lets the screen track several touch points at once (multitouch)",
+      "source": "Wikipedia, Touchscreen; Explain that Stuff, Touchscreens"
+    },
+    {
+      "claim": "Many capacitive screens cannot detect a finger through insulating material such as gloves; insulators stop the hand affecting the field",
+      "source": "Wikipedia, Touchscreen; Explain that Stuff, Touchscreens"
+    },
+    {
+      "claim": "In a cold 2010 winter some iPhone owners in South Korea reportedly used snack sausages as a stylus, which works on capacitive screens",
+      "source": "Engadget, 11 Feb 2010; TED-Ed, Why a sausage can do what your gloves cannot"
+    },
+    {
+      "claim": "E.A. Johnson of the Royal Radar Establishment in Malvern, England described the first finger-driven capacitive touchscreen in 1965",
+      "source": "Wikipedia, Touchscreen"
+    }
+  ]
+}

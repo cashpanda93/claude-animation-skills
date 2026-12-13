@@ -1,0 +1,98 @@
+{
+  "title": "Why leaves change colour",
+  "number": 8,
+  "lines": [
+    {
+      "say": "Leaves have a secret color hiding inside!",
+      "head": "Leaves have a *secret*!",
+      "sfx_at": [
+        [
+          "inside",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Hi, I'm Pip! Let's go on a leaf hunt.",
+      "head": "A *leaf hunt*!"
+    },
+    {
+      "say": "In summer, leaves are green.",
+      "head": "Green *summer*"
+    },
+    {
+      "say": "That green comes from chlorophyll, a helper that catches sunlight.",
+      "head": "Green *chlorophyll*"
+    },
+    {
+      "say": "Leaves use sunlight to make food for the tree.",
+      "head": "Food from *sunlight*"
+    },
+    {
+      "say": "But hiding under the green are yellow and orange colors.",
+      "head": "Hidden *colors*"
+    },
+    {
+      "say": "In fall, the days get shorter.",
+      "head": "Shorter *days*"
+    },
+    {
+      "say": "The tree stops making green, and the green fades away.",
+      "head": "Green *fades*"
+    },
+    {
+      "say": "Now the yellow and orange can finally shine!",
+      "head": "Yellow and *orange*!",
+      "sfx_at": [
+        [
+          "shine",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Some trees even make brand new reds and purples.",
+      "head": "New *reds*!"
+    },
+    {
+      "say": "Then the leaves fall, and the tree rests for winter.",
+      "head": "Rest for *winter*"
+    },
+    {
+      "say": "What color leaf would you pick up first?",
+      "head": "Your *favorite* leaf?"
+    }
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Giraffe neck bones",
+  "caption": "Leaves have a secret color hiding inside them all summer long! What color leaf would you pick up first?",
+  "hashtags": [
+    "#LittleBigFacts",
+    "#FallLeaves",
+    "#KidsLearning",
+    "#NatureForKids"
+  ],
+  "poster": "Sunny autumn park: a giant green leaf with one corner peeled back to show bright orange underneath, a colourful tree behind, Pip the fox holding a magnifying glass, headline 'Leaves have a secret!'.",
+  "facts": [
+    {
+      "claim": "Leaves are green because of chlorophyll, which absorbs sunlight so the tree can make food (photosynthesis)",
+      "source": "National Park Service, 'Why Do Leaves Change in the Fall?'; NOAA SciJinks, 'Why Do Leaves Change Color?'"
+    },
+    {
+      "claim": "Yellow and orange pigments are in the leaf all along, masked by the green",
+      "source": "Smithsonian Science Education Center, 'Autumn Splendor: Why Do Leaves Change Color in Fall?'"
+    },
+    {
+      "claim": "As days get shorter in fall, leaves stop making chlorophyll and the green breaks down, revealing the yellows and oranges",
+      "source": "NOAA SciJinks; Smithsonian Science Education Center"
+    },
+    {
+      "claim": "Red and purple colours (anthocyanins) are newly made in autumn in some trees, when sugars get trapped in the leaves",
+      "source": "Smithsonian Science Education Center"
+    },
+    {
+      "claim": "Trees drop their leaves to save energy for winter",
+      "source": "National Park Service, 'Why Do Leaves Change in the Fall?'"
+    }
+  ]
+}

@@ -116,8 +116,8 @@ def s3(g, u, I):     # miles above the forest, it blew apart
         for k in range(3):
             g.circle(CX, 720, 120 * q + k * 90 * q); g.stroke('#FFD27A', 8, a=.6 * (1 - q) + .1)
     g.ctx.move_to(170, 1080); g.ctx.line_to(170, 720); g.stroke(GREEN, 6, dash=[14, 10])
-    with g.at(170, 640, S(out_back(I.at('miles', .5)))):
-        g.pill(0, 0, 250, 64, '#2A1352', '~6 MILES UP', GREEN, 30)
+    with g.at(200, 640, S(out_back(I.at('miles', .5)))):
+        g.pill(0, 0, 290, 64, '#2A1352', '6 TO 9 MILES UP', GREEN, 30)
 
 
 def s4(g, u, I):     # 10 to 30 megatons (NASA estimate)
@@ -254,19 +254,25 @@ def s11(g, u, I):    # no crater
 
 
 def s12(g, u, I):    # a space rock burst in the air
+    ground(g, 1080)
+    forest(g, 1090, I.t, n=14, h=80, flat=I.at('burst', 1.2), blast_x=CX)
     p = I.at('burst', 1.0)
     if p < .05:
-        rock(g, lerp(800, CX, prog(u, 0, 2)), lerp(600, 820, prog(u, 0, 2)), 110, I.t * .5)
+        q = prog(u, 0, 2)
+        x, y = lerp(820, CX, q), lerp(580, 780, q)
+        for k in range(10):
+            g.glow(x + k * 30, y - k * 12, 70 - k * 5, FIRE, .3 * (1 - k / 10))
+        rock(g, x, y, 100, I.t * .5)
     else:
-        g.glow(CX, 820, 300 * p, '#FFD27A', .4 * (1 - p) + .1)
+        g.glow(CX, 780, 340 * p, '#FFD27A', .45 * (1 - p) + .1)
         for k in range(9):
             a = k * math.tau / 9
-            rock(g, CX + math.cos(a) * 280 * p, 820 + math.sin(a) * 200 * p, 46 * (1 - .3 * p), a + I.t, a=1 - .35 * p)
-    with g.at(CX, 1110, S(out_back(I.at('space', .5)))):
+            rock(g, CX + math.cos(a) * 280 * p, 780 + math.sin(a) * 180 * p, 40 * (1 - .4 * p), a + I.t, a=max(0, 1 - .8 * p))
+    with g.at(CX, 1150, S(out_back(I.at('space', .5)))):
         g.pill(0, 0, 300, 70, '#2A1352', 'AIRBURST', GREEN, 38)
 
 
-def s13(g, u, I):    # perhaps 150 to 300 feet wide (estimate)
+def s13(g, u, I):    # perhaps 160 to 260 feet wide (estimate)
     ground(g, 1100)
     rock(g, 360, 860, 160, .2)
     g.ctx.move_to(200, 1060); g.ctx.line_to(520, 1060); g.stroke(GREEN, 6)
@@ -274,10 +280,9 @@ def s13(g, u, I):    # perhaps 150 to 300 feet wide (estimate)
         g.ctx.move_to(x, 1040); g.ctx.line_to(x, 1080); g.stroke(GREEN, 6)
     for k in range(4):
         g.rrect(650 + k * 50, 1100 - (120 + k * 30), 40, 120 + k * 30, 4); g.fill('#5A4A7A')
-    p = ease(prog(I.t, I.word('one'), I.word('feet')))
-    with g.at(700, 700, S(out_back(I.at('perhaps', .5)))):
+    with g.at(700, 700, S(out_back(I.at('one', .5)))):
         g.rrect(-190, -70, 380, 140, 30); g.fill('#1E0B3F', .9)
-        g.text(0, -6, f'{lerp(0, 150, p):.0f} to {lerp(0, 300, p):.0f} ft', 50, GREEN)
+        g.text(0, -6, '160 to 260 ft', 50, GREEN)
         g.text(0, 46, 'estimate', 30, '#FFFFFF', which='body')
 
 

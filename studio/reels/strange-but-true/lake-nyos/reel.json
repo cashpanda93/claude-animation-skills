@@ -1,0 +1,133 @@
+{
+  "title": "Lake Nyos, the lake that exploded",
+  "number": 8,
+  "lines": [
+    {
+      "say": "In nineteen eighty-six, a lake in Cameroon exploded.",
+      "head": "The lake that *exploded*"
+    },
+    {
+      "say": "Not with lava, but with an invisible gas.",
+      "head": "Not lava. *Gas.*",
+      "sfx_at": [
+        [
+          "invisible",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "It was the night of August twenty-first.",
+      "head": "August 21, *1986*"
+    },
+    {
+      "say": "Villagers below heard a rumble like a distant blast.",
+      "head": "A distant *rumble*"
+    },
+    {
+      "say": "Deep in the lake, a huge load of carbon dioxide burst free.",
+      "head": "Carbon dioxide *bursts*"
+    },
+    {
+      "say": "Water and foam shot up, perhaps three hundred feet high.",
+      "head": "A *300 ft* fountain?"
+    },
+    {
+      "say": "Carbon dioxide is heavier than air.",
+      "head": "*Heavier* than air"
+    },
+    {
+      "say": "So the cloud hugged the ground and rolled down the valleys.",
+      "head": "Rolling *downhill*"
+    },
+    {
+      "say": "It spread up to sixteen miles away.",
+      "head": "Up to *16 miles*"
+    },
+    {
+      "say": "About seventeen hundred people died, and thousands of farm animals.",
+      "head": "*1,700* lives lost"
+    },
+    {
+      "say": "The lake itself had turned a deep red.",
+      "head": "The lake turned *red*",
+      "sfx_at": [
+        [
+          "red",
+          "swell"
+        ]
+      ]
+    },
+    {
+      "say": "Iron-rich water from the bottom had churned up and rusted.",
+      "head": "Rust from the *depths*"
+    },
+    {
+      "say": "The lake fills a volcanic crater, and gas seeps in from below.",
+      "head": "A volcanic *crater*"
+    },
+    {
+      "say": "Its deep water held the gas like a shaken soda bottle.",
+      "head": "A *shaken* soda"
+    },
+    {
+      "say": "Today, pipes slowly vent the gas to lower the risk.",
+      "head": "Pipes vent the *gas*"
+    },
+    {
+      "say": "One of only two such eruptions ever recorded.",
+      "head": "Only *two* recorded"
+    },
+    {
+      "say": "Did you know a lake could do this?",
+      "head": "A lake did *this*?"
+    }
+  ],
+  "next": "The Door to Hell",
+  "caption": "In 1986, a lake in Cameroon released a cloud of gas that rolled down into the valleys below. Did you know a lake could do this?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#LakeNyos",
+    "#Science",
+    "#History"
+  ],
+  "poster": "Night over a crater lake in the hills: a pale column of water and foam rising from the lake and a ghostly cloud spilling over the rim into the valley, Hoot the owl watching from a branch, headline 'The lake that exploded'.",
+  "facts": [
+    {
+      "claim": "On 21 August 1986 Lake Nyos in northwestern Cameroon released a cloud of carbon dioxide (a limnic eruption)",
+      "source": "USGS, 'Exploding lakes, Cameroon'; Scientific American, 'August 21, 1986: The Lake Nyos Catastrophe'"
+    },
+    {
+      "claim": "At about 9:30 p.m. a strange sound like a distant explosion was heard",
+      "source": "Scientific American (History of Geology blog)"
+    },
+    {
+      "claim": "Scientists concluded a column of water and foam about 100 m (330 ft) high formed (stated as 'perhaps three hundred feet')",
+      "source": "Wikipedia, Lake Nyos disaster"
+    },
+    {
+      "claim": "Carbon dioxide is heavier than air; the cloud hugged the ground and moved down the valleys, reaching up to about 25 km (16 mi) from the lake",
+      "source": "Scientific American; Wikipedia, Lake Nyos disaster"
+    },
+    {
+      "claim": "About 1,700 people and 3,500 livestock died (1,746 people in some counts)",
+      "source": "USGS, 'Exploding lakes, Cameroon'; Wikipedia"
+    },
+    {
+      "claim": "The lake turned deep red because iron-rich deep water reached the surface and oxidised",
+      "source": "Wikipedia, Lake Nyos disaster"
+    },
+    {
+      "claim": "The lake sits in a volcanic crater; gas of volcanic origin seeps in from below; about 1.6 million tonnes of CO2 erupted",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "Engineers now remove gas from the lake through pipes; the first permanent degassing pipe was installed in 2001, two more in 2011",
+      "source": "USGS; Wikipedia, Lake Nyos disaster"
+    },
+    {
+      "claim": "Lake Monoun's smaller CO2 cloud killed 37 people in 1984; Monoun and Nyos are the only two recorded limnic eruptions",
+      "source": "USGS; Wikipedia"
+    }
+  ]
+}

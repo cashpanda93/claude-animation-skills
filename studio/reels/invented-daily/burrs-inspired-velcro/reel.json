@@ -1,0 +1,38 @@
+{
+  "title": "How burrs inspired Velcro",
+  "number": 2,
+  "lines": [
+    {"say": "Velcro was copied from a weed.", "head": "Copied from a *weed*"},
+    {"say": "In 1941, George de Mestral went walking with his dog.", "head": "A walk in *1941*"},
+    {"say": "The story goes, they came home covered in burrs.", "head": "Covered in *burrs*", "sfx_at": [["burrs", "pop"]]},
+    {"say": "Spiky seed heads from the burdock plant.", "head": "The *burdock* plant"},
+    {"say": "Most people just pick them off.", "head": "Just pick them *off*?"},
+    {"say": "He put one under a microscope.", "head": "Under the *microscope*"},
+    {"say": "It was covered in tiny hooks,", "head": "Tiny *hooks*"},
+    {"say": "snagging the loops in fabric and fur.", "head": "Hooks catch *loops*", "sfx_at": [["snagging", "shimmer"]]},
+    {"say": "So he copied it. One strip of hooks, one strip of loops.", "head": "*Hooks* + *loops*"},
+    {"say": "His first try used cotton, but it wore out fast.", "head": "Cotton *wore out*"},
+    {"say": "Nylon lasted. He snipped tiny loops to make hooks.", "head": "Snip loops into *hooks*", "sfx_at": [["snipped", "tick"]]},
+    {"say": "It took years. He got a U.S. patent in 1955.", "head": "Patented in *1955*"},
+    {"say": "The name? Velour and crochet, French for velvet and hook.", "head": "*Vel*our + *cro*chet", "sfx_at": [["crochet", "ping"]]},
+    {"say": "Later, NASA used it on the Apollo missions,", "head": "Off to *space*"},
+    {"say": "but it didn't come from NASA. It came from a burr.", "head": "It came from a *burr*", "sfx_at": [["burr", "shimmer"]]},
+    {"say": "What would you copy from nature?", "head": "Copy *nature*?"}
+  ],
+  "next": "How a zipper really works",
+  "caption": "Velcro started with burrs stuck to a dog and a look under a microscope. What would you copy from nature?",
+  "hashtags": ["#InventedDaily", "#Inventions", "#Velcro", "#Biomimicry"],
+  "poster": "Dark circuit-board frame: a giant glowing burr with hooked spines beside a Velcro strip peeling open, a macro inset of orange hooks catching cyan loops, Gizmo the robot amazed, headline 'Copied from a weed'.",
+  "facts": [
+    {"claim": "Swiss engineer George de Mestral conceived the hook-and-loop fastener in 1941 after an outing with his dog (WIPO: 'one summer morning in 1941', a trip to the Jura mountains; History.com and Wikipedia: a hunting trip in the Alps). The script hedges the burr moment with 'the story goes' and names no location because sources differ", "source": "WIPO, From a Mountain Walk to 2,100 Patents: The Velcro IP Story; History.com, Velcro invention; Lemelson-MIT, George de Mestral"},
+    {"claim": "His trousers and the dog's fur were covered in burdock burrs", "source": "WIPO; History.com"},
+    {"claim": "Under a microscope he saw the burrs were covered in hundreds (WIPO) or thousands (History.com) of tiny hooks that catch on loops in fabric and fur; the script says only 'tiny hooks'", "source": "WIPO; History.com; Lemelson-MIT; Wikipedia, Velcro"},
+    {"claim": "His design used two strips: one with tiny hooks, one with soft loops", "source": "WIPO; Lemelson-MIT"},
+    {"claim": "Early versions used cotton, which wore out too quickly; nylon proved durable", "source": "History.com; WIPO; Wikipedia, Velcro"},
+    {"claim": "He made hooks by trimming the tops off nylon loops (heat-treated nylon holds the hook shape)", "source": "Wikipedia, Velcro"},
+    {"claim": "Development took years (WIPO: nearly eight years of R&D; History.com: nearly a decade); the script says only 'years'", "source": "WIPO; History.com"},
+    {"claim": "US patent 2,717,437, 'Velvet type fabric and method of producing same', inventor George de Mestral, granted 13 September 1955 (Swiss priority 22 October 1951)", "source": "Google Patents, US2717437A; Lemelson-MIT; WIPO"},
+    {"claim": "The name joins the French words velours (velvet) and crochet (hook)", "source": "WIPO; History.com; Lemelson-MIT"},
+    {"claim": "NASA used Velcro fasteners on the Apollo missions; NASA did not invent it", "source": "History.com; WIPO; Wikipedia, Velcro"}
+  ]
+}

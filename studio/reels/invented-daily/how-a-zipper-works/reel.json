@@ -1,0 +1,147 @@
+{
+  "title": "How a zipper really works",
+  "number": 3,
+  "lines": [
+    {
+      "say": "Your zipper is a tiny wedge machine.",
+      "head": "A tiny *wedge* machine"
+    },
+    {
+      "say": "Every tooth has a little hook and a little hollow.",
+      "head": "A *hook* and a *hollow*"
+    },
+    {
+      "say": "The two rows are offset, so they can mesh.",
+      "head": "Rows *offset*"
+    },
+    {
+      "say": "The slider is just a set of wedges.",
+      "head": "The slider = *wedges*",
+      "sfx_at": [
+        [
+          "wedges",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Pull it up, and the wedges press the teeth together at an angle,",
+      "head": "Pull *up*"
+    },
+    {
+      "say": "so each hook snaps into the next hollow.",
+      "head": "*Snap*, *snap*, *snap*",
+      "sfx_at": [
+        [
+          "snaps",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Pull down, and a middle wedge pries them apart, tooth by tooth.",
+      "head": "Pull *down*"
+    },
+    {
+      "say": "So who invented it?",
+      "head": "Who *invented* it?",
+      "sfx_at": [
+        [
+          "invented",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "In 1893, Whitcomb Judson patented a clasp locker for boots.",
+      "head": "The *clasp locker*"
+    },
+    {
+      "say": "At the Chicago World's Fair, hardly anyone cared.",
+      "head": "Hardly anyone *cared*"
+    },
+    {
+      "say": "Then engineer Gideon Sundback redesigned it.",
+      "head": "Enter *Sundback*"
+    },
+    {
+      "say": "He packed in about ten teeth per inch, instead of four,",
+      "head": "*10* teeth per inch",
+      "sfx_at": [
+        [
+          "ten",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "and got his patent in 1917.",
+      "head": "Patented in *1917*"
+    },
+    {
+      "say": "In 1923, a rubber boot company named it the zipper, after the sound.",
+      "head": "Named for the *zip*",
+      "sfx_at": [
+        [
+          "zipper",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "How many zippers are you wearing right now?",
+      "head": "How many *zippers*?"
+    }
+  ],
+  "next": "The barcode was first drawn in sand",
+  "caption": "Every zipper is a row of tiny hooks and a slider full of wedges. How many zippers are you wearing right now?",
+  "hashtags": [
+    "#InventedDaily",
+    "#HowItWorks",
+    "#Inventions",
+    "#Zipper"
+  ],
+  "poster": "Dark circuit-board frame: a giant metal zipper half open with glowing teeth, a cutaway slider showing its wedges, Gizmo the robot pulling the zipper tab, headline 'A tiny wedge machine'.",
+  "facts": [
+    {
+      "claim": "Each zipper tooth combines a hook and a hollow; closing the zipper latches each hook into a hollow on the opposite side",
+      "source": "HowStuffWorks, How Zippers Work; Wikipedia, Zipper (projection and recess, 'lock and key')"
+    },
+    {
+      "claim": "The two strips are offset so the teeth mesh alternately",
+      "source": "HowStuffWorks, How Zippers Work"
+    },
+    {
+      "claim": "The slide is 'just a collection of wedges'; its inclined edges push the teeth together at an angle so each hook enters the next hollow",
+      "source": "HowStuffWorks, How Zippers Work; Wikipedia, Zipper (Y-shaped channel)"
+    },
+    {
+      "claim": "Pulling the slide down, a plow-shaped wedge presses on the slanted hooks and pivots each tooth off its neighbour, separating the tracks",
+      "source": "HowStuffWorks, How Zippers Work"
+    },
+    {
+      "claim": "Whitcomb Judson patented the 'clasp locker' on 29 August 1893 as a replacement for long boot laces",
+      "source": "Lemelson-MIT, Whitcomb Judson; Scientific American, Google Pays Homage to Zipper Engineer Gideon Sundback"
+    },
+    {
+      "claim": "He displayed it at the 1893 Chicago World's Fair, where the public mostly ignored it (Wikipedia: 'little commercial success')",
+      "source": "Lemelson-MIT, Whitcomb Judson; Wikipedia, Zipper"
+    },
+    {
+      "claim": "Gideon Sundback, an engineer who joined the company in 1906, redesigned the fastener",
+      "source": "Scientific American; Lemelson-MIT"
+    },
+    {
+      "claim": "He raised the fastening elements from four per inch to ten or eleven; the script says 'about ten'",
+      "source": "Wikipedia, Zipper"
+    },
+    {
+      "claim": "Sundback's 'Separable Fastener' patent was issued in 1917",
+      "source": "Scientific American; Wikipedia, Zipper"
+    },
+    {
+      "claim": "In 1923 B.F. Goodrich used the fastener on rubber galoshes and coined the name 'zipper', an onomatopoeia for its sound",
+      "source": "Scientific American; Lemelson-MIT, Whitcomb Judson"
+    }
+  ]
+}

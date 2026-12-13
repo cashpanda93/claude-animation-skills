@@ -1,0 +1,13 @@
+# Mindblown Minute topics
+
+One line per reel: number, slug, title, status. Longer backlog with sources: studio/topics/mindblown-minute.md.
+
+- #1 taller-in-the-morning: You're taller in the morning (built)
+- #2 why-your-stomach-growls: Why your stomach growls (built)
+- #3 hearts-daily-workout: Your heart's daily workout (built)
+- #4 bananas-are-berries: Bananas are berries, strawberries aren't (built)
+- #5 why-we-get-goosebumps: Why we get goosebumps (built)
+- #6 why-you-cant-tickle-yourself: Why you can't tickle yourself (built)
+- #7 old-windows-not-melting: Old windows are not melting (built)
+- #8 sound-faster-underwater: Sound is faster underwater (built)
+- #9 lightning-hotter-than-sun: Lightning is hotter than the Sun's surface (planned)

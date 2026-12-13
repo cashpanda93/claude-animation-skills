@@ -38,3 +38,8 @@ Newest at the bottom. Kids/family page (parents of 4 to 10 year olds), Pip the f
 - Delete the stills folder before re-running `--stills`, or old images get doubled into the tile.
 - Scripts kept running to 112 to 118 words on the first draft. Draft to about 100 words to leave room.
 - Audience numbers: not posted yet.
+
+## 2026-12-13 #8 why-leaves-change-colour (37.8 s, 101 words)
+- Tried: a sunny park set that warms toward autumn per shot; a poster leaf with its green layer "peeled" back to show orange; a crown of 46 small leaves that each turn colour at their own pace; tiny chlorophyll helpers catching sunbeams; a magnifier revealing hidden yellow and orange; a day/night bar for shorter days; a red/purple maple-leaf tree; leaves falling with a sleepy "zzz" winter. Sources: NPS, NOAA SciJinks, Smithsonian Science Education Center. No species named for red trees (sources differ).
+- QA: -14.0 LUFS, -1.7 dBTP, -8.9 dB, longest line 3.5 s, no warnings. Pronunciation clean ("chlorophyll" fine). The ping on "inside" (about 2 s) was dropped by the mixer, next to the opening cue.
+- Next: the first peel flap drawn as a separate curl looked like a stray blade of grass; a straight rolled edge inside the leaf clip read better. Keep end-card "next" text to about 3 words ("Giraffe neck bones"); a 7-word tease ran off both sides.

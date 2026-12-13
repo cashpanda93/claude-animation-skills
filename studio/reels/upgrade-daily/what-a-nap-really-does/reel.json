@@ -1,0 +1,36 @@
+{
+  "title": "What a nap really does",
+  "number": 2,
+  "lines": [
+    {"say": "A short nap can recharge you. A long one can backfire.", "head": "The *short* nap wins", "sfx_at": [["backfire", "ping"]]},
+    {"say": "Naps can lift alertness, mood and reaction time.", "head": "Naps lift *alertness*"},
+    {"say": "In one lab study, a ten-minute nap helped almost right away.", "head": "*10 minutes* is enough"},
+    {"say": "And the boost lasted up to about two and a half hours.", "head": "Boost lasts *hours*", "sfx_at": [["half", "shimmer"]]},
+    {"say": "Nap much longer, and you can sink into deep sleep.", "head": "Long nap: *deep sleep*"},
+    {"say": "Wake from that, and you're groggy. That's called sleep inertia.", "head": "Sleep *inertia*", "sfx_at": [["inertia", "tick"]]},
+    {"say": "The fog often lifts within about half an hour.", "head": "The fog *lifts*"},
+    {"say": "NASA tested naps on long-haul airline pilots.", "head": "The *NASA* nap", "sfx_at": [["pilots", "shimmer"]]},
+    {"say": "Given a forty-minute rest, they slept about twenty-six minutes.", "head": "*26 minutes* of sleep"},
+    {"say": "Late in the flight, non-nappers showed twice the sleepiness signals.", "head": "*Twice* as sleepy"},
+    {"say": "But nap late in the day, and night sleep can get harder.", "head": "Late naps *cost you*"},
+    {"say": "And no nap replaces a good night's sleep.", "head": "Night sleep *wins*"},
+    {"say": "So keep it short, and keep it early.", "head": "*Short* and *early*", "sfx_at": [["early", "reveal"]]},
+    {"say": "Are you a power napper, or a proud nap skipper?", "head": "Napper or *skipper*?", "sfx_at": [["skipper", "pop"]]}
+  ],
+  "next": "Why a walk after meals helps",
+  "caption": "A short nap can recharge you, but a long one can leave you groggy. Are you a power napper or a proud nap skipper? Not medical advice.",
+  "hashtags": ["#UpgradeDaily", "#SleepScience", "#PowerNap", "#Biohacking"],
+  "poster": "Deep teal frame: Volt the battery asleep on a pillow inside a glowing nap-timer ring, the ring's short teal arc lit and a gold 'too long' zone beyond it, Zz floating up, headline 'The short nap wins'.",
+  "facts": [
+    {"claim": "Evidence STRONG: naps can improve alertness, mood and performance such as reaction time and memory", "source": "Mayo Clinic, Napping: Do's and don'ts for healthy adults"},
+    {"claim": "Evidence STRONG that brief naps raise alertness quickly; the specific result is from one lab study: after restricted night sleep, a 10-minute afternoon nap improved alertness and performance immediately (5-minute naps did little; 20- and 30-minute naps helped only after a delay)", "source": "Brooks & Lack, Sleep 2006 (Flinders University), as summarised by Wikipedia, Power nap"},
+    {"claim": "Evidence EARLY: in that same small study, some benefits of the 10-minute nap lasted up to about 155 minutes (about two and a half hours)", "source": "Brooks & Lack, Sleep 2006, as summarised by Wikipedia, Power nap"},
+    {"claim": "Evidence STRONG: naps longer than about 30 minutes can reach deep sleep, and waking from deep sleep causes grogginess", "source": "Sleep Foundation, Napping; AMA, What doctors want patients to know about taking naps"},
+    {"claim": "Evidence STRONG: post-nap grogginess is called sleep inertia; it often goes away within about 35 minutes (NASA notes estimates range from a few minutes to 35 minutes, with most effects gone in 10-15)", "source": "Mayo Clinic, Napping; NASA Ames technical report on fatigue countermeasures (NTRS 20020012539)"},
+    {"claim": "Evidence STRONG (one field study of 21 long-haul crew, in line with lab research): pilots given a planned 40-minute in-flight nap opportunity fell asleep in about 6 minutes and slept about 26 minutes", "source": "NASA Ames / FAA, Crew factors in flight operations: planned cockpit rest (Rosekind, Graeber, Dinges et al., NTRS 19950006379); NASA NTRS 20020012539"},
+    {"claim": "Evidence STRONG (same study): physiological sleepiness signals occurred in the no-nap group at about twice the rate of the nap group, with benefits seen through descent and landing", "source": "NASA NTRS 20020012539 and NTRS 19950006379"},
+    {"claim": "Evidence MIXED: napping late in the day (after about 3 p.m.) can make night sleep harder for some people; brief naps don't seem to hurt night sleep for most", "source": "Mayo Clinic, Napping; Sleep Foundation, Napping"},
+    {"claim": "Evidence STRONG (expert consensus): naps don't replace a good night's sleep; frequent napping can be a sign of too little or poor night sleep", "source": "AMA, What doctors want patients to know about taking naps; Sleep Foundation, Napping"},
+    {"claim": "Note: the popular '34% performance / 54% alertness' NASA figures were not found in NASA's own reports, so the reel does not use them", "source": "NASA NTRS 19950006379 and 20020012539"}
+  ]
+}

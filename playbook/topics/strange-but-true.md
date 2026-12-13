@@ -1,0 +1,13 @@
+# Strange But True topics
+
+One line per reel: number, slug, title, status. Longer backlog with sources: studio/topics/strange-but-true.md.
+
+- #1 centralia-town-on-fire: The town that has been on fire since 1962 (built)
+- #2 lake-natron-stone-animals: The lake that turns animals to stone (built)
+- #3 dancing-plague-1518: The dancing plague of 1518 (built)
+- #4 boston-molasses-flood: Boston's great molasses flood (built)
+- #5 mary-celeste: The Mary Celeste (built)
+- #6 dyatlov-pass: Dyatlov Pass (built)
+- #7 tunguska-1908: Tunguska, 1908 (built)
+- #8 lake-nyos: Lake Nyos, the lake that exploded (built)
+- #9 door-to-hell: The Door to Hell (planned)

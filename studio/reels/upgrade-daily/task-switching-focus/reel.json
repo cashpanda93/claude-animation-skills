@@ -1,0 +1,163 @@
+{
+  "title": "The hidden cost of switching tasks",
+  "number": 6,
+  "lines": [
+    {
+      "say": "You're not multitasking. You're switching, and it costs you.",
+      "head": "Multitasking? *Switching*"
+    },
+    {
+      "say": "Juggle two thinking tasks, and your brain mostly flips between them.",
+      "head": "Your brain *flips*",
+      "sfx_at": [
+        [
+          "flips",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Every flip has a price, called a switch cost.",
+      "head": "The *switch cost*",
+      "sfx_at": [
+        [
+          "cost",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Often tenths of a second, but they add up all day.",
+      "head": "Tiny costs *add up*"
+    },
+    {
+      "say": "In lab tests, complex or unfamiliar tasks cost even more.",
+      "head": "Harder tasks, *bigger cost*",
+      "sfx_at": [
+        [
+          "more",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "And that famous forty percent loss? Just one researcher's estimate.",
+      "head": "40%? *An estimate*",
+      "sfx_at": [
+        [
+          "estimate",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Then there's attention residue: your mind lingers on the last task.",
+      "head": "Attention *residue*",
+      "sfx_at": [
+        [
+          "residue",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "In two small experiments, that leftover focus hurt the next task.",
+      "head": "Leftover focus *hurts*"
+    },
+    {
+      "say": "In an email study, interrupted people actually finished faster.",
+      "head": "Interrupted: *faster*",
+      "sfx_at": [
+        [
+          "faster",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "But they reported more stress, frustration, and time pressure.",
+      "head": "But more *stress*"
+    },
+    {
+      "say": "In one office study, people switched projects about every eleven minutes.",
+      "head": "Every *11 minutes*",
+      "sfx_at": [
+        [
+          "eleven",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Even a phone on your desk may slightly dent memory.",
+      "head": "Your phone *nearby*"
+    },
+    {
+      "say": "Fewer switches means less hidden cost.",
+      "head": "Fewer *switches*",
+      "sfx_at": [
+        [
+          "cost",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "How many tabs are open on your screen right now?",
+      "head": "How many *tabs*?",
+      "sfx_at": [
+        [
+          "now",
+          "pop"
+        ]
+      ]
+    }
+  ],
+  "next": "How long a habit really takes",
+  "caption": "Every switch between tasks has a small hidden cost, and it adds up over a day. How many tabs are open on your screen right now? Not medical advice.",
+  "hashtags": [
+    "#UpgradeDaily",
+    "#Focus",
+    "#Productivity",
+    "#Biohacking"
+  ],
+  "poster": "Deep teal frame: Volt the battery between two glowing task windows (EMAIL and REPORT) with a big gold double arrow flipping between them and a SWITCH COST price tag; headline 'Multitasking? Switching'.",
+  "facts": [
+    {
+      "claim": "Evidence STRONG: when people juggle demanding tasks they mostly switch between them rather than doing them at once, and each switch costs time (a 'switch cost'), shown across many task-switching experiments",
+      "source": "American Psychological Association, Multitasking: Switching costs (apa.org/topics/research/multitasking)"
+    },
+    {
+      "claim": "Evidence STRONG: switch costs may be small, sometimes just a few tenths of a second per switch, but can add up when people switch back and forth repeatedly",
+      "source": "American Psychological Association, Multitasking: Switching costs"
+    },
+    {
+      "claim": "Evidence STRONG: in four experiments, people lost time on every switch, and lost more when tasks were more complex or unfamiliar",
+      "source": "Rubinstein, Meyer & Evans, Journal of Experimental Psychology: Human Perception and Performance 2001, as summarised by the APA"
+    },
+    {
+      "claim": "Evidence EARLY (hedged): the popular figure that switching can cost 'as much as 40 percent' of productive time is a statement by researcher David Meyer quoted by the APA, not a measured result of a published study; the reel calls it an estimate",
+      "source": "American Psychological Association, Multitasking: Switching costs"
+    },
+    {
+      "claim": "Evidence EARLY: 'attention residue' - in two experiments, people who had not fully disengaged from a previous task performed worse on the next one",
+      "source": "Leroy, Organizational Behavior and Human Decision Processes 2009, 109(2):168-181"
+    },
+    {
+      "claim": "Evidence EARLY: in a lab email task with 48 participants, people interrupted about every two minutes finished faster than without interruptions (about 20.5 vs 22.8 minutes) with no more errors, but reported higher stress, frustration, time pressure, effort and workload",
+      "source": "Mark, Gudith & Klocke, The cost of interrupted work: more speed and stress, CHI 2008"
+    },
+    {
+      "claim": "Evidence EARLY: in a field study of 24 information workers at one company, people spent about 11 minutes on average in one project ('working sphere') before switching to another",
+      "source": "Mark, Gonzalez & Harris, No task left behind?, CHI 2005"
+    },
+    {
+      "claim": "Evidence MIXED: a meta-analysis of 22 studies found a small negative effect of a nearby smartphone on cognition (g = -0.14), clearest for memory (g = -0.23), with high heterogeneity; several direct replications of the original 'brain drain' study did not find the effect",
+      "source": "Does the Brain Drain Effect Really Exist? A Meta-Analysis, 2023 (PMC10525686); Reexamining the brain drain effect: a pre-registered replication of Ward et al. (2017), Acta Psychologica 2022"
+    },
+    {
+      "claim": "Evidence STRONG (inference): since each switch costs time, switching less avoids those costs",
+      "source": "American Psychological Association, Multitasking: Switching costs"
+    }
+  ]
+}

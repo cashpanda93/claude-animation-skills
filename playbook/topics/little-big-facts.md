@@ -1,0 +1,13 @@
+# Little Big Facts topics
+
+One line per reel: number, slug, title, status. Longer backlog with sources: studio/topics/little-big-facts.md.
+
+- #1 sea-otter-pockets: Sea otters have secret pockets (built)
+- #2 why-cats-purr: Why do cats purr? (built)
+- #3 biggest-animal-ever: The biggest animal ever (built)
+- #4 octopus-three-hearts: Octopuses have three hearts (built)
+- #5 moon-changes-shape: Why the Moon changes shape (built)
+- #6 penguins-give-pebbles: Penguins give pebbles (built)
+- #7 cows-best-friends: Cows can have best friends (built)
+- #8 why-leaves-change-colour: Why leaves change colour (built)
+- #9 giraffe-neck-bones: Giraffes have seven neck bones, just like you (planned)

@@ -57,7 +57,7 @@
       ]
     },
     {
-      "say": "It was so remote that few people were hurt, though reindeer herds died.",
+      "say": "So remote that few people were hurt, though reindeer herds died.",
       "head": "So *remote*"
     },
     {
@@ -79,8 +79,8 @@
       "head": "A *space rock*"
     },
     {
-      "say": "Perhaps one hundred fifty to three hundred feet wide.",
-      "head": "*150 to 300* feet?"
+      "say": "Perhaps one hundred sixty to two hundred sixty feet wide.",
+      "head": "*160 to 260* feet?"
     },
     {
       "say": "Some still argue it was a comet.",
@@ -106,7 +106,7 @@
       "source": "NASA, '115 Years Ago: The Tunguska Asteroid Impact Event'; Smithsonian Magazine"
     },
     {
-      "claim": "Witnesses reported a trail across the sky; it likely exploded about 6 to 9 miles up",
+      "claim": "Witnesses reported a fireball crossing the sky; the energy was deposited about 6 to 9 miles up",
       "source": "NASA (115 Years Ago; 'Tunguska Revisited', 2019)"
     },
     {
@@ -122,20 +122,20 @@
       "source": "Wikipedia, Tunguska event (citing Krinov 1966)"
     },
     {
-      "claim": "The shock wave registered on barometers as far away as England",
-      "source": "Smithsonian Magazine, 'The Last Massive Exploding Meteor Hit Earth in 1908'"
+      "claim": "Barographs across the world recorded the air wave, including in London, England",
+      "source": "Wikipedia, Tunguska event; Smithsonian Magazine, 'The Last Massive Exploding Meteor Hit Earth in 1908'"
     },
     {
-      "claim": "Very few human casualties; reindeer herds perished",
-      "source": "NASA (115 Years Ago); Smithsonian Magazine"
+      "claim": "Very few human casualties (at least three deaths are reported in some accounts); herds of reindeer perished",
+      "source": "NASA History, '115 Years Ago: The Tunguska Asteroid Impact Event'; Wikipedia, Tunguska event"
     },
     {
       "claim": "Leonid Kulik's expedition reached the site in 1927; no crater and no fragments were found",
       "source": "NASA (115 Years Ago; Tunguska Revisited)"
     },
     {
-      "claim": "Estimated size about 50 to 100 m (150 to 300 ft) across (estimate)",
-      "source": "NASA Earth Observatory, 'A Cosmic Explosion Over Siberia'"
+      "claim": "A NASA Ames model favours a stony body about 164 to 262 ft (50 to 80 m) across (estimate; other estimates differ)",
+      "source": "NASA, 'Tunguska Revisited' (2019)"
     },
     {
       "claim": "An airburst of a stony asteroid is the most accepted explanation; some research argues for a comet",

@@ -40,3 +40,14 @@ Newest at the bottom. Format: playbook/README.md.
 - Tried: a fireball over a flattening taiga as the poster. Other shots: a radial butterfly of fallen trees, a seismograph trace for England, and a dashed empty ellipse with a red X for "no crater". The energy (10 to 30 Mt) and the size (150 to 300 ft) are labelled as estimates. The reel ends on the comet-or-asteroid question.
 - QA: 160 words, video 66.0 s, longest line 4.8 s (line 0 shortened from 5.1 s), no warnings. -14.0 LUFS, -1.9 dBTP. Re-rendered once: a zero-scale crash, the porch figure read as lying still, and the airburst debris faded out.
 - Next: this reel's question ("comet or asteroid?") is a vote; compare its comment count with the open-ended ones.
+
+## 2026-12-13 #7 tunguska-1908, re-check and final render (batch 03)
+- Fixed after a second fact-check: the size line now says 160 to 260 ft (NASA 2019 model, 164 to 262 ft) instead of 150 to 300; the altitude pill reads "6 TO 9 MILES UP" (NASA), not "~6". The casualties fact now notes some accounts report at least three deaths; the voice keeps "few people were hurt".
+- The size card no longer counts up (mid-count frames read "39 to 64 ft"); it pops in on "one". The airburst shot got ground, a falling forest and a trail.
+- QA: 159 words (trimmed "It was" from line 9), video 66.2 s, longest line 4.8 s. -14.0 LUFS, -1.9 dBTP, loudest effect -8.9 dB under voice. The "blew" reveal and "crater" hush cues are dropped by the engine (within 3 s of transition cues).
+- Next: give story cues 3+ s of clear air from shot transitions, or they vanish.
+
+## 2026-12-13 #8 lake-nyos (61 s)
+- Tried: a night crater lake with a foam column and a pale gas cloud spilling over the rim as the poster. Other shots: an AIR vs CO2 seesaw, a cloud hugging a slope down to huts, a 16-mile radius map, rows of quiet lights for the lives lost (no bodies, no gore), the lake turning red from iron, a shaken-soda bottle, the degassing pipes, and Monoun 1984 vs Nyos 1986 as the only two recorded cases. The column height is hedged ("perhaps three hundred feet"), and the deaths are given as "about seventeen hundred".
+- QA: 155 words, video 61.3 s, longest line 4.1 s (line 9 shortened from 5.0 s, with "thousands of animals" moved to a mid-line pill), no warnings. -14.0 LUFS, -1.8 dBTP, loudest effect -8.9 dB under voice.
+- Next: the gas cloud read as heavy smoke at first; a pale, glowing, see-through cloud reads better as "invisible gas". The engine poster grabs the first caption chip ("In nineteen").
