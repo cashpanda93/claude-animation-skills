@@ -162,3 +162,11 @@ Newest at the bottom. Format: playbook/README.md.
 - Still weak: very dark palette; silhouettes are small.
 - Change for the next reel (one, specific): topic 16 (Coffee): use a warm bright palette and bigger props to contrast with the dark spy reel.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-13 16-coffee (explainer, 81.36 s)
+- Measured: 9 cuts, average shot 8.14 s, longest 25.1 s, -14.1 LUFS, peak -1.7 dBTP. Flags: first visual change, average shot length.
+- Scorecard (1-5, see playbook/SCORECARD.md): hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35
+- Better than last time: warm bright palette and large props (cup, goats, berries) gave contrast after the dark spy reel.
+- Still weak: first scene text overlaps the caption area slightly; narration is long for 70 s.
+- Change for the next reel (one, specific): topic 17 (California island, painterly): old-map look with a big focal object per shot.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
