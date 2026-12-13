@@ -48,8 +48,11 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 34 | haskell-library-border | The Library With a Border Line on the Floor | built |
 | 35 | curiosity-rover-route | Where Curiosity Has Driven on Mars | built |
 | 36 | sahara-vs-usa | The Sahara vs the United States | built |
+| 37 | quiz-dead-sea-salt | Map Quiz: How Salty Is the Dead Sea? | built |
+| 38 | greenland-ice-thickness | Greenland's Ice Is Up to 3 Kilometers Thick | built |
+| 39 | gibraltar-14-km | Europe and Africa Are Just 14 Kilometers Apart | built |
 
-**36 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
+**39 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
 
 ## 2. MMA in 30 Seconds, series 2 — paused by owner (page already has 20 reels)
 

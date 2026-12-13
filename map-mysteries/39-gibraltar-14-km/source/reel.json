@@ -1,0 +1,69 @@
+{
+  "title": "Europe and Africa Are Just 14 Kilometers Apart",
+  "number": 39,
+  "lines": [
+    {
+      "say": "Here's how close Europe and Africa actually get.",
+      "head": "*14 KM* Apart"
+    },
+    {
+      "say": "At its narrowest point, two continents almost reach out and touch.",
+      "head": "*Continents* Almost Touch"
+    },
+    {
+      "say": "The Strait of Gibraltar separates mainland Spain from Morocco in Africa.",
+      "head": "*Spain* and *Morocco*",
+      "sfx_at": [["Africa.", "ping"]]
+    },
+    {
+      "say": "At the tightest point, it's only about fourteen kilometers across.",
+      "head": "*14 Kilometers* Across"
+    },
+    {
+      "say": "On a clear day, you can genuinely see the outline of the other continent.",
+      "head": "*See* the Other Continent"
+    },
+    {
+      "say": "Underneath, two layers of water flow in opposite directions.",
+      "head": "*Two Layers*, Opposite Directions",
+      "sfx_at": [["directions.", "whoosh"]]
+    },
+    {
+      "say": "Atlantic water rushes in along the surface toward the Mediterranean.",
+      "head": "*Atlantic* Rushes In"
+    },
+    {
+      "say": "Saltier Mediterranean water sinks and flows back out underneath.",
+      "head": "*Mediterranean* Sinks and Exits"
+    },
+    {
+      "say": "That two-way current system has puzzled sailors for centuries.",
+      "head": "*Puzzled Sailors* for Centuries",
+      "sfx_at": [["centuries.", "shimmer"]]
+    },
+    {
+      "say": "People have actually swum across this gap.",
+      "head": "People Have *Swum Across*"
+    },
+    {
+      "say": "Engineers have seriously proposed building a tunnel connecting the two continents someday.",
+      "head": "A *Proposed Tunnel* Between Them"
+    },
+    {
+      "say": "Fourteen kilometers, and an entirely different continent.",
+      "head": "*14 KM*, a New Continent"
+    },
+    {
+      "say": "Like, follow, share, and tell us if you'd swim it.",
+      "head": "Would *You* Swim It?"
+    }
+  ],
+  "next": "Why every school map is secretly \"wrong\"",
+  "caption": "At its narrowest, the Strait of Gibraltar separates Europe from Africa by only about 14 km, with two opposite ocean currents flowing beneath the surface. Would you swim it?",
+  "hashtags": ["#MapMysteries", "#Gibraltar", "#Geography", "#MapFacts"],
+  "poster": "Two continent shapes almost touching across a narrow strait of water with opposing current arrows beneath the surface, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "The Strait of Gibraltar, separating Spain (Europe) from Morocco (Africa), narrows to roughly 13-14 km at its tightest crossing, between Punta de Tarifa/Point Marroquí in Spain and Point Cires in Morocco; on clear days the opposite coastline is visible from either side.", "source": "Wikipedia, 'Strait of Gibraltar'; WorldAtlas, 'Strait of Gibraltar'"},
+    {"claim": "The strait has a two-layer current system: less salty, less dense Atlantic water flows in near the surface toward the Mediterranean, while saltier, denser Mediterranean water sinks and flows back out into the Atlantic at depth (down to about 900 m); several long-distance swimmers have crossed it, and engineers have long studied (but never built) a fixed tunnel or bridge link between Europe and Africa there.", "source": "Wikipedia, 'Strait of Gibraltar'; Marine Insight, '10 Interesting Facts About the Straits of Gibraltar'"}
+  ]
+}
