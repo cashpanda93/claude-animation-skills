@@ -1,0 +1,708 @@
+{
+ "keys": {
+  "boss": "y",
+  "women": "y",
+  "2013": "y",
+  "olympic": "y",
+  "judo": "y",
+  "rousey": "y",
+  "belt": "y",
+  "carmouche": "y",
+  "first": "y",
+  "history": "y",
+  "main": "y",
+  "event": "y",
+  "armbar": "y",
+  "headlined": "y",
+  "build": "y",
+  "like": "y",
+  "share": "y",
+  "comment": "y",
+  "tomorrow": "y",
+  "never": "r",
+  "wrong": "r",
+  "back": "r",
+  "cranks": "r",
+  "neck": "r",
+  "11": "r",
+  "seconds": "r",
+  "taps": "r",
+  "coming": "r",
+  "follow": "r"
+ },
+ "pulse": [
+  "l",
+  1,
+  -0.1
+ ],
+ "resolve": [
+  "l",
+  6,
+  -0.1
+ ],
+ "root": 37,
+ "hush": [
+  [
+   "w",
+   "taps",
+   0,
+   0.0
+  ]
+ ],
+ "sfx": [
+  [
+   "door_slam",
+   0.0,
+   0.8
+  ],
+  [
+   "stamp",
+   0.05,
+   0.5
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    1,
+    -0.25
+   ],
+   0.5
+  ],
+  [
+   "swell",
+   [
+    "l",
+    1,
+    0.1
+   ],
+   0.4
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    2,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "medalist",
+    0,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "whoosh",
+   [
+    "w",
+    "Ronda",
+    0,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "bell",
+   [
+    "w",
+    "Carmouche",
+    0,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "roar",
+   [
+    "l",
+    3,
+    0.0
+   ],
+   0.7
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "main",
+    0,
+    0.0
+   ],
+   0.55
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    4,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "back",
+    0,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "crash",
+   [
+    "w",
+    "cranks",
+    0,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    5,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "off",
+    0,
+    0.0
+   ],
+   0.55
+  ],
+  [
+   "ticks",
+   [
+    "l",
+    6,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "bell",
+   [
+    "w",
+    "armbar",
+    0,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "taps",
+    0,
+    0.0
+   ],
+   1.0
+  ],
+  [
+   "roar",
+   [
+    "w",
+    "taps",
+    0,
+    0.15
+   ],
+   0.8
+  ],
+  [
+   "door_slam",
+   [
+    "l",
+    8,
+    0.25
+   ],
+   0.7
+  ],
+  [
+   "swell",
+   [
+    "l",
+    8,
+    -0.2
+   ],
+   0.5
+  ],
+  [
+   "roar",
+   [
+    "l",
+    8,
+    0.6
+   ],
+   0.6
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    9,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    10,
+    -0.2
+   ],
+   0.5
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "like",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "follow",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "share",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "comment",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "tomorrow",
+    -1,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "door_slam",
+   [
+    "e",
+    -0.55
+   ],
+   0.6
+  ]
+ ],
+ "shots": [
+  {
+   "scene": "door",
+   "poster": true,
+   "sign": "NEVER",
+   "lines": [
+    [
+     "WOMEN IN THE UFC?",
+     "#fff"
+    ],
+    [
+     "NEVER.",
+     "#ff4d4d"
+    ]
+   ],
+   "sizes": [
+    78,
+    190
+   ],
+   "ys": [
+    200,
+    370
+   ],
+   "orbit": 20,
+   "at": 0,
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    1,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "red",
+   "lines": [
+    [
+     "2 YEARS LATER",
+     520,
+     102,
+     "#fff",
+     0.0
+    ],
+    [
+     "IT NEARLY",
+     690,
+     110,
+     "#ffd23a",
+     0.4
+    ],
+    [
+     "WENT WRONG",
+     810,
+     110,
+     "#ff4d4d",
+     0.55
+    ]
+   ],
+   "flash": 0.6,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    2,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "FEB 2013",
+     520,
+     166,
+     "#fff",
+     0.0
+    ],
+    [
+     "OLYMPIC JUDO",
+     700,
+     100,
+     "#ffd23a",
+     0.6
+    ],
+    [
+     "MEDALIST",
+     810,
+     100,
+     "#ffd23a",
+     0.7
+    ]
+   ],
+   "icon": "trophy",
+   "iconAt": [
+    480,
+    1150,
+    0.7
+   ],
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "w",
+    "Ronda",
+    0,
+    -0.1
+   ],
+   "scene": "versus",
+   "a": "#e0392f",
+   "b": "#2f63c9",
+   "labels": [
+    [
+     "UFC 157 \u00b7 TITLE FIGHT",
+     480,
+     300,
+     58,
+     "#fff",
+     "#221c22",
+     0.2
+    ],
+    [
+     "ROUSEY vs CARMOUCHE",
+     480,
+     410,
+     54,
+     "#ffd23a",
+     "#221c22",
+     0.4
+    ]
+   ],
+   "orbit": 80,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    3,
+    -0.1
+   ],
+   "scene": "crowd",
+   "col": "#e0392f",
+   "labels": [
+    [
+     "FIRST WOMEN'S FIGHT",
+     480,
+     320,
+     62,
+     "#fff",
+     "#221c22",
+     0.1
+    ],
+    [
+     "THE MAIN EVENT",
+     480,
+     430,
+     64,
+     "#ffd23a",
+     "#221c22",
+     0.5
+    ]
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    4,
+    -0.1
+   ],
+   "scene": "closeup",
+   "col": "#e0392f",
+   "side": 1,
+   "labels": [
+    [
+     "ON HER BACK",
+     480,
+     300,
+     60,
+     "#fff",
+     "#221c22",
+     0.1
+    ],
+    [
+     "NECK CRANK!",
+     480,
+     410,
+     70,
+     "#ff4d4d",
+     "#221c22",
+     1.73
+    ]
+   ],
+   "push": 0.22,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    5,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "red",
+   "lines": [
+    [
+     "SHE",
+     540,
+     130,
+     "#fff",
+     0.0
+    ],
+    [
+     "ESCAPES",
+     700,
+     170,
+     "#ffd23a",
+     0.2
+    ]
+   ],
+   "flash": 0.7,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    6,
+    -0.1
+   ],
+   "scene": "clock",
+   "value": 289,
+   "mmss": true,
+   "stop": [
+    "w",
+    "armbar",
+    0,
+    0.0
+   ],
+   "title": "ROUND 1",
+   "sub": "11 SECONDS LEFT",
+   "bg1": "#1a0608",
+   "bg2": "#4a0f14",
+   "tr": "cut"
+  },
+  {
+   "at": [
+    "w",
+    "armbar",
+    0,
+    -0.35
+   ],
+   "scene": "fight",
+   "kind": "sub",
+   "hit": [
+    "w",
+    "taps",
+    0,
+    0.0
+   ],
+   "a": "#e0392f",
+   "b": "#2f63c9",
+   "labels": [
+    [
+     "ARMBAR",
+     480,
+     300,
+     70,
+     "#ffd23a",
+     "#221c22",
+     0.1
+    ]
+   ],
+   "pop": "4:49",
+   "popY": 520,
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    8,
+    -0.1
+   ],
+   "scene": "door",
+   "sign": "NEVER",
+   "open": [
+    "l",
+    8,
+    0.25
+   ],
+   "walk": "#e0392f",
+   "after": "WOMEN HEADLINE NOW",
+   "afterY": 330,
+   "afterSize": 68,
+   "tr": "whip",
+   "orbit": 0
+  },
+  {
+   "at": [
+    "l",
+    9,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "BUILT IT?",
+     540,
+     148,
+     "#fff",
+     0.0
+    ],
+    [
+     "OR ALWAYS",
+     700,
+     120,
+     "#ffd23a",
+     0.35
+    ],
+    [
+     "COMING?",
+     830,
+     120,
+     "#ffd23a",
+     0.45
+    ]
+   ],
+   "icon": "belt",
+   "iconAt": [
+    480,
+    1100,
+    0.9
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    10,
+    -0.1
+   ],
+   "scene": "cta",
+   "q": [
+    "DID ROUSEY BUILD IT",
+    "OR WAS IT COMING?"
+   ],
+   "tr": "cut"
+  },
+  {
+   "scene": "door",
+   "poster": true,
+   "sign": "NEVER",
+   "lines": [
+    [
+     "WOMEN IN THE UFC?",
+     "#fff"
+    ],
+    [
+     "NEVER.",
+     "#ff4d4d"
+    ]
+   ],
+   "sizes": [
+    78,
+    190
+   ],
+   "ys": [
+    200,
+    370
+   ],
+   "orbit": 20,
+   "at": [
+    "e",
+    -0.55
+   ],
+   "tr": "cut",
+   "loopEnd": true
+  }
+ ]
+}

@@ -1,0 +1,718 @@
+{
+ "keys": {
+  "43": "y",
+  "giant": "y",
+  "retirement": "y",
+  "2007": "y",
+  "couture": "y",
+  "sylvia": "y",
+  "champ": "y",
+  "heavyweight": "y",
+  "taller": "y",
+  "13": "y",
+  "years": "y",
+  "right": "y",
+  "champion": "y",
+  "record": "y",
+  "third": "y",
+  "19": "y",
+  "thousand": "y",
+  "ohio": "y",
+  "greatest": "y",
+  "comeback": "y",
+  "like": "y",
+  "share": "y",
+  "comment": "y",
+  "tomorrow": "y",
+  "down": "r",
+  "seconds": "r",
+  "10": "r",
+  "younger": "r",
+  "6": "r",
+  "inches": "r",
+  "controls": "r",
+  "5": "r",
+  "rounds": "r",
+  "50": "r",
+  "45": "r",
+  "night": "r",
+  "follow": "r"
+ },
+ "pulse": [
+  "l",
+  1,
+  -0.1
+ ],
+ "resolve": [
+  "l",
+  4,
+  -0.1
+ ],
+ "root": 38,
+ "hush": [
+  [
+   "w",
+   "down",
+   0,
+   -0.05
+  ]
+ ],
+ "sfx": [
+  [
+   "impact",
+   0.0,
+   0.8
+  ],
+  [
+   "roar",
+   0.0,
+   0.5
+  ],
+  [
+   "swell",
+   0.0,
+   0.35
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    1,
+    -0.25
+   ],
+   0.5
+  ],
+  [
+   "ticks",
+   [
+    "l",
+    1,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "seconds",
+    0,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    2,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "bell",
+   [
+    "w",
+    "Couture",
+    0,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    3,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "chime",
+   [
+    "l",
+    3,
+    0.4
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "l",
+    3,
+    0.9
+   ],
+   0.35
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "younger",
+    0,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "down",
+    0,
+    -0.05
+   ],
+   1.0
+  ],
+  [
+   "roar",
+   [
+    "w",
+    "down",
+    0,
+    0.15
+   ],
+   0.7
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    5,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "ticks",
+   [
+    "l",
+    5,
+    0.1
+   ],
+   0.4
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "rounds",
+    0,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "stamp",
+   [
+    "l",
+    6,
+    0.3
+   ],
+   0.55
+  ],
+  [
+   "stamp",
+   [
+    "l",
+    6,
+    0.8
+   ],
+   0.55
+  ],
+  [
+   "stamp",
+   [
+    "l",
+    6,
+    1.3
+   ],
+   0.55
+  ],
+  [
+   "bell",
+   [
+    "l",
+    7,
+    -0.1
+   ],
+   0.5
+  ],
+  [
+   "crash",
+   [
+    "w",
+    "third",
+    0,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    8,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "roar",
+   [
+    "w",
+    "Ohio",
+    0,
+    0.1
+   ],
+   0.8
+  ],
+  [
+   "coins",
+   [
+    "w",
+    "Ohio",
+    0,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    9,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    10,
+    -0.2
+   ],
+   0.5
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "like",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "follow",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "share",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "comment",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "tomorrow",
+    -1,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "impact",
+   [
+    "e",
+    -0.55
+   ],
+   0.7
+  ]
+ ],
+ "shots": [
+  {
+   "scene": "lineup",
+   "poster": true,
+   "lines": [
+    [
+     "43 YEARS OLD",
+     "#ffd23a"
+    ],
+    [
+     "VS A GIANT",
+     "#fff"
+    ]
+   ],
+   "sizes": [
+    130,
+    130
+   ],
+   "ys": [
+    210,
+    355
+   ],
+   "orbit": 25,
+   "at": 0,
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    1,
+    -0.1
+   ],
+   "scene": "clock",
+   "value": 10,
+   "stop": [
+    "w",
+    "seconds",
+    0,
+    0.0
+   ],
+   "title": "WATCH THE FIRST",
+   "sub": "WATCH CLOSELY",
+   "bg1": "#1a0608",
+   "bg2": "#4a0f14",
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    2,
+    -0.1
+   ],
+   "scene": "versus",
+   "a": "#e0392f",
+   "b": "#2f63c9",
+   "labels": [
+    [
+     "UFC 68 \u00b7 MARCH 2007",
+     480,
+     300,
+     58,
+     "#fff",
+     "#221c22",
+     0.3
+    ],
+    [
+     "COUTURE vs SYLVIA",
+     480,
+     410,
+     54,
+     "#ffd23a",
+     "#221c22",
+     0.45
+    ]
+   ],
+   "orbit": 80,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    3,
+    -0.1
+   ],
+   "scene": "lineup",
+   "title": "CHALLENGER vs CHAMPION",
+   "ageAt": 1.3,
+   "orbit": 30,
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    4,
+    -0.1
+   ],
+   "scene": "fight",
+   "kind": "punch",
+   "hit": [
+    "w",
+    "down",
+    0,
+    -0.05
+   ],
+   "a": "#e0392f",
+   "b": "#2f63c9",
+   "bs": 780,
+   "labels": [
+    [
+     "SECONDS IN",
+     480,
+     300,
+     60,
+     "#fff",
+     "#221c22",
+     0.15
+    ]
+   ],
+   "pop": "DOWN!",
+   "popY": 520,
+   "tr": "cut",
+   "as": 700
+  },
+  {
+   "at": [
+    "l",
+    5,
+    -0.1
+   ],
+   "scene": "timeline",
+   "total": 1500,
+   "to": 1500,
+   "land": [
+    "w",
+    "rounds",
+    0,
+    0.0
+   ],
+   "title": "5 FULL ROUNDS",
+   "segs": [
+    [
+     0,
+     300,
+     "#e0392f"
+    ],
+    [
+     300,
+     600,
+     "#b92a22"
+    ],
+    [
+     600,
+     900,
+     "#e0392f"
+    ],
+    [
+     900,
+     1200,
+     "#b92a22"
+    ],
+    [
+     1200,
+     1500,
+     "#e0392f"
+    ]
+   ],
+   "marks": [
+    [
+     300,
+     "R2"
+    ],
+    [
+     600,
+     "R3"
+    ],
+    [
+     900,
+     "R4"
+    ],
+    [
+     1200,
+     "R5"
+    ]
+   ],
+   "after": "ALL COUTURE",
+   "afterCol": "#ffd23a",
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    6,
+    -0.1
+   ],
+   "scene": "list",
+   "theme": "red",
+   "title": "JUDGES' SCORECARDS",
+   "rows": [
+    [
+     "50-45 COUTURE",
+     null,
+     "#d8312b"
+    ],
+    [
+     "50-45 COUTURE",
+     null,
+     "#d8312b"
+    ],
+    [
+     "50-45 COUTURE",
+     null,
+     "#d8312b"
+    ]
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    7,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "3RD TIME",
+     520,
+     166,
+     "#fff",
+     0.0
+    ],
+    [
+     "HEAVYWEIGHT CHAMP",
+     700,
+     78,
+     "#ffd23a",
+     0.25
+    ],
+    [
+     "A UFC RECORD",
+     800,
+     64,
+     "#fff",
+     0.45
+    ]
+   ],
+   "icon": "belt",
+   "iconAt": [
+    480,
+    1050,
+    0.9
+   ],
+   "flash": 0.6,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    8,
+    -0.1
+   ],
+   "scene": "counter",
+   "theme": "red",
+   "value": 19049,
+   "land": [
+    "w",
+    "Ohio",
+    0,
+    0.0
+   ],
+   "label": "FANS IN COLUMBUS, OHIO",
+   "dark": "#8a1a16",
+   "col": "#e0392f",
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    9,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "GREATEST",
+     540,
+     140,
+     "#fff",
+     0.0
+    ],
+    [
+     "COMEBACK",
+     690,
+     140,
+     "#fff",
+     0.2
+    ],
+    [
+     "OR OFF NIGHT?",
+     850,
+     102,
+     "#ffd23a",
+     0.45
+    ]
+   ],
+   "icon": "trophy",
+   "iconAt": [
+    480,
+    1150,
+    0.8
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    10,
+    -0.1
+   ],
+   "scene": "cta",
+   "q": [
+    "GREATEST COMEBACK",
+    "OR OFF NIGHT?"
+   ],
+   "tr": "cut"
+  },
+  {
+   "scene": "lineup",
+   "poster": true,
+   "lines": [
+    [
+     "43 YEARS OLD",
+     "#ffd23a"
+    ],
+    [
+     "VS A GIANT",
+     "#fff"
+    ]
+   ],
+   "sizes": [
+    130,
+    130
+   ],
+   "ys": [
+    210,
+    355
+   ],
+   "orbit": 25,
+   "at": [
+    "e",
+    -0.55
+   ],
+   "tr": "cut",
+   "loopEnd": true
+  }
+ ]
+}

@@ -1,0 +1,691 @@
+{
+ "keys": {
+  "biggest": "y",
+  "night": "y",
+  "champion": "y",
+  "2009": "y",
+  "100": "y",
+  "vegas": "y",
+  "henderson": "y",
+  "lesnar": "y",
+  "mir": "y",
+  "revenge": "y",
+  "1": "y",
+  "6": "y",
+  "million": "y",
+  "record": "y",
+  "greatest": "y",
+  "like": "y",
+  "share": "y",
+  "comment": "y",
+  "tomorrow": "y",
+  "insulting": "r",
+  "sponsor": "r",
+  "knockout": "r",
+  "flattens": "r",
+  "bisping": "r",
+  "right": "r",
+  "hand": "r",
+  "pounds": "r",
+  "flips": "r",
+  "trashes": "r",
+  "overrated": "r",
+  "follow": "r"
+ },
+ "pulse": [
+  "l",
+  1,
+  -0.1
+ ],
+ "resolve": [
+  "l",
+  6,
+  -0.1
+ ],
+ "root": 39,
+ "hush": [
+  [
+   "w",
+   "hand",
+   0,
+   -0.1
+  ]
+ ],
+ "sfx": [
+  [
+   "impact",
+   0.0,
+   0.7
+  ],
+  [
+   "stamp",
+   0.05,
+   0.6
+  ],
+  [
+   "roar",
+   0.0,
+   0.5
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    1,
+    -0.25
+   ],
+   0.5
+  ],
+  [
+   "swell",
+   [
+    "l",
+    1,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    2,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "ticks",
+   [
+    "l",
+    2,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "bell",
+   [
+    "w",
+    "Vegas",
+    0,
+    0.0
+   ],
+   0.45
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "hand",
+    0,
+    -0.1
+   ],
+   1.0
+  ],
+  [
+   "roar",
+   [
+    "w",
+    "hand",
+    0,
+    0.1
+   ],
+   0.8
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    4,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "chime",
+   [
+    "l",
+    4,
+    0.6
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "l",
+    4,
+    1.0
+   ],
+   0.35
+  ],
+  [
+   "bell",
+   [
+    "l",
+    5,
+    -0.1
+   ],
+   0.5
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "out",
+    0,
+    -0.1
+   ],
+   0.9
+  ],
+  [
+   "roar",
+   [
+    "w",
+    "out",
+    0,
+    0.1
+   ],
+   0.7
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    6,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "trashes",
+    0,
+    0.0
+   ],
+   0.8
+  ],
+  [
+   "roar",
+   [
+    "w",
+    "crowd",
+    0,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "cash",
+   [
+    "w",
+    "buys",
+    0,
+    0.0
+   ],
+   0.7
+  ],
+  [
+   "coins",
+   [
+    "w",
+    "buys",
+    0,
+    0.2
+   ],
+   0.5
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    8,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "years",
+    -1,
+    0.0
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    9,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    10,
+    -0.2
+   ],
+   0.5
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "like",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "follow",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "share",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "comment",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "tomorrow",
+    -1,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "impact",
+   [
+    "e",
+    -0.55
+   ],
+   0.7
+  ]
+ ],
+ "shots": [
+  {
+   "scene": "mic",
+   "poster": true,
+   "bleep": 0,
+   "lines": [
+    [
+     "BIGGEST NIGHT.",
+     "#ffd23a"
+    ],
+    [
+     "WORST SPEECH.",
+     "#fff"
+    ]
+   ],
+   "sizes": [
+    100,
+    100
+   ],
+   "ys": [
+    200,
+    330
+   ],
+   "orbit": 15,
+   "at": 0,
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "w",
+    "ended",
+    0,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "red",
+   "lines": [
+    [
+     "THE CHAMPION",
+     520,
+     110,
+     "#fff",
+     0.0
+    ],
+    [
+     "INSULTS",
+     680,
+     160,
+     "#ff4d4d",
+     0.4
+    ],
+    [
+     "THE SPONSOR",
+     840,
+     110,
+     "#ffd23a",
+     0.9
+    ]
+   ],
+   "icon": "belt",
+   "iconAt": [
+    480,
+    1120,
+    0.8
+   ],
+   "flash": 0.5,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    1,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "red",
+   "lines": [
+    [
+     "BUT FIRST,",
+     520,
+     110,
+     "#fff",
+     0.0
+    ],
+    [
+     "THE KNOCKOUT",
+     690,
+     111,
+     "#ffd23a",
+     0.35
+    ],
+    [
+     "EVERYONE REPLAYS",
+     820,
+     80,
+     "#fff",
+     0.8
+    ]
+   ],
+   "flash": 0.5,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    2,
+    -0.1
+   ],
+   "scene": "board",
+   "rows": [
+    [
+     "UFC 100",
+     "#ffd23a"
+    ],
+    [
+     "VEGAS",
+     "#fff"
+    ]
+   ],
+   "cw": 110,
+   "y": 660,
+   "title": "JULY 2009",
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    3,
+    -0.1
+   ],
+   "scene": "fight",
+   "kind": "punch",
+   "hit": [
+    "w",
+    "hand",
+    0,
+    -0.1
+   ],
+   "a": "#2f63c9",
+   "b": "#e0392f",
+   "labels": [
+    [
+     "HENDERSON vs BISPING",
+     480,
+     300,
+     54,
+     "#fff",
+     "#221c22",
+     0.1
+    ]
+   ],
+   "pop": "ONE RIGHT HAND",
+   "popSize": 95,
+   "popY": 520,
+   "tr": "cut"
+  },
+  {
+   "at": [
+    "l",
+    4,
+    -0.1
+   ],
+   "scene": "tape",
+   "a": "#e0392f",
+   "b": "#2f63c9",
+   "names": [
+    "LESNAR",
+    "MIR"
+   ],
+   "rows": [
+    [
+     "FIGHT 1",
+     "LOST",
+     "WON"
+    ],
+    [
+     "TONIGHT",
+     "TITLE",
+     "TITLE"
+    ]
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    5,
+    -0.1
+   ],
+   "scene": "fight",
+   "kind": "punch",
+   "hit": [
+    "w",
+    "out",
+    0,
+    -0.1
+   ],
+   "a": "#e0392f",
+   "b": "#2f63c9",
+   "labels": [
+    [
+     "ROUND 2",
+     480,
+     300,
+     60,
+     "#fff",
+     "#221c22",
+     0.1
+    ]
+   ],
+   "pop": "REVENGE",
+   "popY": 520,
+   "tr": "cut",
+   "as": 800
+  },
+  {
+   "at": [
+    "l",
+    6,
+    -0.1
+   ],
+   "scene": "mic",
+   "bleep": [
+    "w",
+    "trashes",
+    0,
+    0.0
+   ],
+   "title": "ON THE MIC",
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    7,
+    -0.1
+   ],
+   "scene": "counter",
+   "theme": "gold",
+   "value": 1600000,
+   "land": [
+    "w",
+    "buys",
+    0,
+    0.0
+   ],
+   "label": "PAY-PER-VIEW BUYS",
+   "dark": "#8a5a00",
+   "col": "#e0392f",
+   "icon": "cash",
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    8,
+    -0.1
+   ],
+   "scene": "streak",
+   "value": 7,
+   "land": [
+    "w",
+    "7",
+    0,
+    0.0
+   ],
+   "title": "A UFC RECORD FOR",
+   "label": "YEARS",
+   "size": 320,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    9,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "GREATEST",
+     540,
+     140,
+     "#fff",
+     0.0
+    ],
+    [
+     "UFC CARD EVER?",
+     690,
+     95,
+     "#ffd23a",
+     0.3
+    ],
+    [
+     "OR OVERRATED?",
+     820,
+     100,
+     "#ff4d4d",
+     0.6
+    ]
+   ],
+   "icon": "trophy",
+   "iconAt": [
+    480,
+    1150,
+    0.7
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    10,
+    -0.1
+   ],
+   "scene": "cta",
+   "q": [
+    "GREATEST CARD EVER",
+    "OR OVERRATED?"
+   ],
+   "tr": "cut"
+  },
+  {
+   "scene": "mic",
+   "poster": true,
+   "bleep": 0,
+   "lines": [
+    [
+     "BIGGEST NIGHT.",
+     "#ffd23a"
+    ],
+    [
+     "WORST SPEECH.",
+     "#fff"
+    ]
+   ],
+   "sizes": [
+    100,
+    100
+   ],
+   "ys": [
+    200,
+    330
+   ],
+   "orbit": 15,
+   "at": [
+    "e",
+    -0.55
+   ],
+   "tr": "cut",
+   "loopEnd": true
+  }
+ ]
+}
