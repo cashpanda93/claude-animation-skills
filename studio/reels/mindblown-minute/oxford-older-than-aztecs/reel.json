@@ -1,0 +1,129 @@
+{
+  "title": "Oxford is older than the Aztec Empire",
+  "number": 20,
+  "lines": [
+    {
+      "say": "Oxford University is older than the Aztec Empire!",
+      "head": "Older than an *empire*!"
+    },
+    {
+      "say": "Sounds impossible? Let's check.",
+      "head": "Let's *check*"
+    },
+    {
+      "say": "Oxford has no clear founding date.",
+      "head": "No *birthday*"
+    },
+    {
+      "say": "But teaching existed there in some form by 1096.",
+      "head": "Teaching by *1096*",
+      "sfx_at": [
+        [
+          "teaching",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Then it grew fast after 1167,",
+      "head": "Boom after *1167*"
+    },
+    {
+      "say": "when King Henry the Second stopped English students from studying in Paris.",
+      "head": "No more *Paris*",
+      "sfx_at": [
+        [
+          "Paris",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Now jump to Mexico.",
+      "head": "Meanwhile in *Mexico*"
+    },
+    {
+      "say": "The Mexica founded Tenochtitlan around 1325.",
+      "head": "A city on a *lake*",
+      "sfx_at": [
+        [
+          "founded",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "So Oxford had a head start of over two centuries!",
+      "head": "*200+* year head start"
+    },
+    {
+      "say": "The empire only began in 1428,",
+      "head": "Empire: *1428*",
+      "sfx_at": [
+        [
+          "began",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "when three cities teamed up, and Tenochtitlan soon took the lead.",
+      "head": "Three *cities*"
+    },
+    {
+      "say": "By then, Oxford had been teaching for over three hundred years!",
+      "head": "*300+* years in",
+      "sfx_at": [
+        [
+          "hundred",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "The empire fell in 1521.",
+      "head": "Fell in *1521*"
+    },
+    {
+      "say": "But Oxford is still teaching today!",
+      "head": "Still *teaching*",
+      "sfx_at": [
+        [
+          "still",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "What other \"older than\" fact blows your mind?",
+      "head": "Your *older than*?"
+    }
+  ],
+  "next": "A cloud can weigh 100 elephants",
+  "caption": "Oxford was already teaching over 300 years before the Aztec Empire began. What other \"older than\" fact blows your mind?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#History",
+    "#Oxford"
+  ],
+  "poster": "A split scene: on the left grey-gold Oxford spires and a Gothic tower under a soft dawn sky with a gold '~1096' pin; on the right the island city of Tenochtitlan on a turquoise lake, a stepped twin-temple pyramid, reed houses and canoes, with a '1428' pin; along the bottom a to-scale timeline where Oxford's gold bar starts far to the left of the short Aztec Empire bar; a gold OXFORD IS OLDER! badge, Spark the lightbulb gasping, headline 'Older than an empire!'.",
+  "facts": [
+    {
+      "claim": "Oxford has no clear foundation date, but teaching existed there in some form in 1096; it developed rapidly from 1167, when Henry II banned English students from attending the University of Paris. It is the oldest university in the English-speaking world and has been teaching continuously since. The reel says 'in some form by 1096' and 'grew fast after 1167'",
+      "source": "University of Oxford, 'Introduction and history' (ox.ac.uk/about/organisation/history)"
+    },
+    {
+      "claim": "Tenochtitlan, the Mexica capital on an island in Lake Texcoco, was founded around 1325 (National Geographic Education: 'Archaeologists date the founding of Tenochtitlan to 1325'); World History Encyclopedia gives 1345 as the traditional date. The reel says 'around 1325'. Either date is more than two centuries after 1096 (229 or 249 years)",
+      "source": "National Geographic Education, 'Aztec Civilization'; World History Encyclopedia, 'Aztec Civilization' (timeline)"
+    },
+    {
+      "claim": "The Aztec Empire is usually dated from the Triple Alliance of Tenochtitlan, Texcoco and Tlacopan, formed in 1428; Tenochtitlan became the dominant partner. 1428 - 1096 = 332 years ('over three hundred years'). The reel says 'Aztec Empire', not 'Aztecs', because the Mexica people are older than both dates",
+      "source": "National Geographic Education, 'Aztec Civilization' ('In 1428, the Mexica allied with two other cities, Texcoco and Tlacopan'); World History Encyclopedia, 'Aztec Civilization' (1428 Triple Alliance)"
+    },
+    {
+      "claim": "Tenochtitlan fell to Spanish forces and their Indigenous allies on 13 August 1521, ending the Aztec Empire; Oxford still teaches today",
+      "source": "National Geographic Education, 'Aztec Civilization'; World History Encyclopedia, 'Aztec Civilization'; University of Oxford, 'Introduction and history' (nine centuries of continuous existence)"
+    }
+  ]
+}

@@ -21,4 +21,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #17 natural-nuclear-reactor: Earth's natural nuclear reactor, Oklo in Gabon, about 2 billion years ago (built)
 - #18 sailing-stones: Death Valley's sailing stones, rocks that slid across Racetrack Playa on their own, explained in 2014 (built)
 - #19 kentucky-meat-shower: The Kentucky meat shower of 1876, meat that fell from a clear sky, and the vulture theory (built)
-- #20 voynich-manuscript: The Book No One Can Read, the Voynich manuscript, carbon-dated to the early 1400s (planned)
+- #20 voynich-manuscript: The Book No One Can Read, the Voynich manuscript, carbon-dated to the early 1400s (built)
+- #21 max-headroom-hijack: The Unsolved TV Hijack, the 1987 Chicago broadcast intrusion by a masked figure, never caught (planned)

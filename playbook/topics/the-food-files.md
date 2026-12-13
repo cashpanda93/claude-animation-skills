@@ -21,4 +21,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #17 salt-boiling-myth: Salt doesn't make water boil faster (built)
 - #18 cheese-holes: How Swiss cheese gets its holes (built)
 - #19 vanilla-hand-pollinated: Vanilla is pollinated by hand (built)
-- #20 rinse-raw-chicken: Why you shouldn't rinse raw chicken (planned)
+- #20 rinse-raw-chicken: Why you shouldn't rinse raw chicken (built)
+- #21 tomato-poison-legend: When people thought tomatoes were poison (planned)

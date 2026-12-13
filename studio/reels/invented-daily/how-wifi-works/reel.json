@@ -1,0 +1,38 @@
+{
+  "title": "How Wi-Fi sends data through the air",
+  "number": 20,
+  "lines": [
+    {"say": "Your Wi-Fi router is a tiny radio station.", "head": "A tiny *radio station*"},
+    {"say": "It sends data as radio waves, invisible cousins of light.", "head": "Invisible *light*", "sfx_at": [["light", "shimmer"]]},
+    {"say": "Your phone has a radio too, so they chat.", "head": "They *chat*"},
+    {"say": "Messages become ones and zeros.", "head": "Ones and *zeros*"},
+    {"say": "The router codes them by tweaking each wave's timing and strength.", "head": "Shape the *wave*", "sfx_at": [["strength", "tick"]]},
+    {"say": "It broadcasts around two point four, five or six gigahertz.", "head": "Three *bands*"},
+    {"say": "That's billions of wiggles every second!", "head": "*Billions* a second"},
+    {"say": "Each band is split into channels, like lanes on a highway.", "head": "Lanes = *channels*", "sfx_at": [["lanes", "pop"]]},
+    {"say": "Devices sharing a channel listen first, then take turns.", "head": "Listen, then *talk*"},
+    {"say": "So why do walls slow it down?", "head": "Why so *slow*?"},
+    {"say": "Concrete, metal and even water soak up or bounce the waves.", "head": "Soak up or *bounce*", "sfx_at": [["bounce", "swell"]]},
+    {"say": "Distance hurts too, because the signal spreads out and fades.", "head": "Spread *thin*"},
+    {"say": "Weak signal? Wi-Fi switches to a slower, sturdier code.", "head": "Slow but *sturdy*", "sfx_at": [["sturdier", "ping"]]},
+    {"say": "Higher bands carry more data, but fade sooner through walls.", "head": "Fast vs *far*"},
+    {"say": "Where's the Wi-Fi dead spot in your home?", "head": "Your *dead spot*?"}
+  ],
+  "next": "How an LED makes light",
+  "caption": "Your router is really a tiny radio station, beaming ones and zeros billions of wiggles a second, and walls, metal and even water soak the waves up. Where's the Wi-Fi dead spot in your home?",
+  "hashtags": ["#InventedDaily", "#HowItWorks", "#WiFi", "#Tech"],
+  "poster": "Dark circuit-board frame: a cutaway room with a sleek black Wi-Fi router glowing on a shelf, three antennas up, bright cyan radio rings pouring out with orange 1 and 0 bits riding the waves to a phone with full signal bars; on the right a brick wall slice where the rings come out dimmer and thinner, a small red weak-signal meter beyond it; pills 2.4 / 5 / 6 GHz and RADIO WAVES, Gizmo the robot amazed, headline 'A tiny radio station'.",
+  "facts": [
+    {"claim": "Wi-Fi is two-way radio: devices and a router (access point) exchange data by radio waves", "source": "The Conversation, How does Wi-Fi work? An electrical engineer explains; Google blog, Ask a Techspert: How does Wi-Fi actually work? ('like listening to the radio, but two-way')"},
+    {"claim": "Radio waves and visible light are both electromagnetic radiation, differing in wavelength; radio is invisible to us", "source": "NASA Imagine the Universe, The Electromagnetic Spectrum; The Conversation (visible light alternates at a much higher frequency than radio)"},
+    {"claim": "Wi-Fi carries digital data, the 0s and 1s of binary, sent as many small packets", "source": "The Conversation; Cosmos Magazine, How do Wi-Fi and hotspots work?"},
+    {"claim": "Wi-Fi encodes bits by changing the radio wave; schemes such as 64-QAM use both phase and amplitude modulation (said as 'timing and strength')", "source": "Cisco Meraki documentation, 802.11 Fundamentals: Modulation"},
+    {"claim": "Wi-Fi uses the 2.4 GHz and 5 GHz bands, and newer generations (Wi-Fi 6E and later) also use the 6 GHz band; the 5 GHz band spans several sub-bands, so the voice says 'around'", "source": "Wikipedia, Wi-Fi; Wi-Fi Alliance, Wi-Fi 6E: Wi-Fi in the 6 GHz band"},
+    {"claim": "A hertz is one cycle per second, so a 2.4 GHz wave oscillates about 2.4 billion times a second", "source": "Definition of the hertz (SI); Wikipedia, Wi-Fi (2.4 gigahertz band)"},
+    {"claim": "Each band is subdivided into multiple channels; within range only one transmitter can use a channel at a time, and CSMA/CA has devices sense that the channel is idle before transmitting, at random times, to avoid collisions", "source": "Wikipedia, Wi-Fi; The Conversation (devices listen before transmitting and take turns)"},
+    {"claim": "Thick walls, metal and even an aquarium weaken or block Wi-Fi; metal and dense construction reflect, absorb or block the waves, concrete walls with rebar block signals, and water-dense vegetation absorbs 2.4 GHz signals", "source": "The Conversation; Dell Support, How to Check for WiFi Interference; Wikipedia, Wi-Fi (very strongly affected by metallic structures)"},
+    {"claim": "Radio signals weaken with distance, and speed is typically reduced at longer distances", "source": "The Conversation; Wikipedia, Wi-Fi"},
+    {"claim": "Complex high-rate modulation is used only when the received signal is strong enough and is more error-prone; simpler modulation such as BPSK gives lower bit rates (said as 'a slower, sturdier code')", "source": "Cisco Meraki documentation, 802.11 Fundamentals: Modulation"},
+    {"claim": "Higher frequencies fit more data but reach less far: lower frequencies have longer range but less capacity, and 5 GHz is absorbed more by common building materials", "source": "Wikipedia, Wi-Fi; Cosmos Magazine"}
+  ]
+}

@@ -21,4 +21,5 @@ One line per reel: number, slug, title, status.
 - #17 phone-nearby-attention: Does your phone drain your focus? (built)
 - #18 caffeine-timing: When your coffee keeps you up (built)
 - #19 strength-and-aging: Why strength matters as you age (built)
-- #20 short-breaks-focus: Do short breaks boost focus? (planned; planner #20; Pomodoro-style breaks and attention, not task switching (#6), the phone (#17) or sitting breaks (#3))
+- #20 short-breaks-focus: Do short breaks boost focus? (built)
+- #21 steady-sleep-schedule: Why a steady sleep schedule helps (planned; planner #14 angle; sleep regularity and the body clock vs sleeping in; keep apart from morning light (#1), naps (#2) and caffeine timing (#18); no bedtimes framed as advice)

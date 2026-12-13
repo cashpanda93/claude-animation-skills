@@ -21,4 +21,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #17 body-bacteria-ratio: Are you mostly bacteria? (built)
 - #18 triple-point: Water can boil and freeze at the same time (built)
 - #19 cleopatra-closer-to-us: Cleopatra lived closer to the Moon landing than to the Great Pyramid (built)
-- #20 oxford-older-than-aztecs: Oxford is older than the Aztec Empire (planned; teaching at Oxford by 1096, Tenochtitlan founded about 1325, Triple Alliance 1428; say 'Aztec Empire', not 'Aztecs', since the Mexica people are older; re-check the dates before building)
+- #20 oxford-older-than-aztecs: Oxford is older than the Aztec Empire (built)
+- #21 cloud-weight: A cloud can weigh as much as 100 elephants (planned; USGS: a 1 km³ cumulus at about 0.5 g of water per m³ holds about 500,000 kg; check the elephant mass the source uses before saying '100 elephants', and explain why it still floats)

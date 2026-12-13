@@ -21,4 +21,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #17 space-is-silent: Space is silent (built)
 - #18 snowflakes-six-sides: Snowflakes have six sides (built)
 - #19 polar-bear-black-skin: Polar bears have black skin (built)
-- #20 frogs-drink-through-skin: Frogs drink through their skin (planned; from studio/planner/little-big-facts.md #29; check AMNH, Smithsonian's National Zoo, San Diego Zoo Wildlife Alliance on frogs absorbing water through the skin, the 'drinking patch' on the belly)
+- #20 frogs-drink-through-skin: Frogs drink through their skin (built)
+- #21 caterpillar-to-butterfly: How a caterpillar becomes a butterfly (planned; from studio/planner/little-big-facts.md #26; egg, caterpillar, chrysalis, butterfly; check Smithsonian, NHM London, university extension pages; keep the chrysalis 'soup' gentle)

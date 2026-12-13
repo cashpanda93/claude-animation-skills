@@ -1,0 +1,147 @@
+{
+  "title": "The Book No One Can Read",
+  "number": 20,
+  "lines": [
+    {
+      "say": "Nobody on Earth can read this book.",
+      "head": "No one can *read* it"
+    },
+    {
+      "say": "It's the Voynich manuscript, kept at Yale University.",
+      "head": "Yale's *mystery* book"
+    },
+    {
+      "say": "Its parchment was carbon dated to the early fourteen hundreds.",
+      "head": "The early *1400s*",
+      "sfx_at": [
+        [
+          "carbon",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "About two hundred forty pages survive, in an unknown script.",
+      "head": "*240* pages"
+    },
+    {
+      "say": "No one knows what language it is, or if it's one at all.",
+      "head": "What *language*?"
+    },
+    {
+      "say": "And the pictures are even stranger.",
+      "head": "Strange *pictures*",
+      "sfx_at": [
+        [
+          "pictures",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Plants that no botanist can name for certain.",
+      "head": "Unknown *plants*"
+    },
+    {
+      "say": "Star charts, and wheels of the zodiac.",
+      "head": "*Star* charts"
+    },
+    {
+      "say": "And tiny figures bathing in green pools, linked by odd pipes.",
+      "head": "Green *pools*"
+    },
+    {
+      "say": "It's named for Wilfrid Voynich, a dealer who bought it in nineteen twelve.",
+      "head": "Bought in *1912*"
+    },
+    {
+      "say": "Brilliant minds have tried to crack it.",
+      "head": "Crack the *code*"
+    },
+    {
+      "say": "Even codebreakers from both World Wars failed.",
+      "head": "Wartime *codebreakers*"
+    },
+    {
+      "say": "Every few years, someone announces they've solved it.",
+      "head": "*Solved*?",
+      "sfx_at": [
+        [
+          "solved",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "So far, experts have accepted none.",
+      "head": "None *accepted*"
+    },
+    {
+      "say": "Some think it's a clever hoax: pure gibberish.",
+      "head": "A *hoax*?"
+    },
+    {
+      "say": "Others say its words follow patterns found in real languages.",
+      "head": "Real *patterns*"
+    },
+    {
+      "say": "Today, anyone can flip through it online, free.",
+      "head": "Free *online*"
+    },
+    {
+      "say": "So what is it: lost language, secret code, or an old prank?",
+      "head": "Your *guess*?"
+    }
+  ],
+  "next": "The Unsolved TV Hijack",
+  "caption": "Its pages were carbon dated to the early 1400s, and still no one can read a single word of the Voynich manuscript. What do you think it is: a lost language, a secret code, or an old prank?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#VoynichManuscript",
+    "#History",
+    "#Mystery"
+  ],
+  "poster": "A candlelit reading desk in a dark library: the Voynich manuscript lies open and glowing, its parchment pages covered in flowing green unreadable script, a strange plant drawing with huge roots on one page and a zodiac wheel on the other, loose glyphs drifting up off the page like smoke, a brass magnifier on the desk, tall bookshelves fading into purple fog, and Hoot the owl peeking over the book wide-eyed, headline 'No one can read it'.",
+  "facts": [
+    {
+      "claim": "The Voynich manuscript is held at Yale's Beinecke Rare Book and Manuscript Library (MS 408), written in an unidentified script by an unknown author",
+      "source": "Beinecke Library, 'Voynich Manuscript' collection highlight page"
+    },
+    {
+      "claim": "Radiocarbon tests by the University of Arizona (2009, announced 2011) dated the parchment to the early 15th century, about 1404 to 1438. Only the parchment was dated, not the writing, so the voice says 'its parchment was carbon dated'",
+      "source": "ScienceDaily / University of Arizona release (Feb 10, 2011); Wikipedia, 'Voynich manuscript'; Smithsonian Magazine, '6 Things to Know About the Mysterious Voynich Manuscript'"
+    },
+    {
+      "claim": "About 240 pages survive; some leaves are missing (Wikipedia: about 240 of an estimated 272 pages). Voiced as 'about two hundred forty pages survive'",
+      "source": "Wikipedia, 'Voynich manuscript'; Beinecke catalog record notes missing leaves"
+    },
+    {
+      "claim": "The script and language are unidentified; some researchers argue the text may be meaningless, so the voice says 'or if it's one at all'",
+      "source": "Beinecke Library ('Cryptographic approaches have failed to decipher the text, if it is indeed encoded'); Smithsonian; Wikipedia"
+    },
+    {
+      "claim": "Illustrations include plants that are not reliably identifiable (herbal section), astronomical and zodiac drawings, and small figures bathing in green pools connected by pipes or tubes (balneological section)",
+      "source": "Beinecke Library (plant specimens, astronomical and astrological drawings, baths and bathing); Smithsonian ('nobody is quite sure what sort of plants they are'; bathing in green liquid); Wikipedia (none of the plants unambiguously identifiable)"
+    },
+    {
+      "claim": "Wilfrid M. Voynich, a book dealer, bought the manuscript in 1912 from the Jesuit College at Frascati near Rome, and it is named after him; H. P. Kraus later gave it to the Beinecke (1969)",
+      "source": "Beinecke Library; Wikipedia, 'Voynich manuscript'"
+    },
+    {
+      "claim": "Codebreakers of both World Wars, including William and Elizebeth Friedman, Prescott Currier and John Tiltman, tried and failed (names not voiced)",
+      "source": "Wikipedia, 'Voynich manuscript'; Smithsonian (William Friedman spent years on it)"
+    },
+    {
+      "claim": "Many decipherments have been announced (e.g. Newbold 1921, Bax 2014, Gibbs 2017, Cheshire 2019), and none is accepted: Gibbs's was rejected (Lisa Fagin Davis: it 'doesn't result in Latin that makes sense') and Cheshire's method was disputed. Voiced as 'experts have accepted none'",
+      "source": "Wikipedia, 'Voynich manuscript'; Smithsonian Magazine; Beinecke Library ('Cryptographic approaches have failed')"
+    },
+    {
+      "claim": "Some researchers argue it is a hoax of meaningless text (Rugg 2003; Schinner 2007; Gaskell and Bowern 2022); others find language-like structure, e.g. word frequencies following Zipf's law (Montemurro 2013). Both are voiced as views ('some think', 'others say')",
+      "source": "Wikipedia, 'Voynich manuscript' (hoax and statistical sections)"
+    },
+    {
+      "claim": "The Beinecke has put high-resolution images of the entire manuscript online, free to view and download",
+      "source": "Ask Yale Library FAQ ('high-resolution images of the entire manuscript available' in the Beinecke digital library); Yale Digital Collections"
+    }
+  ]
+}
