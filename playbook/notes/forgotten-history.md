@@ -112,3 +112,12 @@ Newest at the bottom. Format: playbook/README.md.
 - Change for the next reel (one, specific): topic 10 (stick-figure): Puyi's life in four clear stages (child emperor, expelled, puppet ruler, gardener) with a different figure size and background in each. Avoid repeating the numbered-badge opener.
 - Technical lesson: a 90 s reel is about 190 words at the Kokoro pace.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-13 10-puyi (long, 131.53 s)
+- Measured: 29 cuts, average shot 4.38 s, longest 9.8 s, -14.0 LUFS, peak -1.1 dBTP. Flags: first visual change.
+- Scorecard: hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35 (QA flags are detection artefacts on slow camera moves)
+- Better than last time: Forbidden City hall, gate and wall props; life stages each get their own colour and background (palace red, prison grey, garden green, office brown); crown, helmet and cap hats on the bean head; flags, train, bars, watering can, ticket and signed document props.
+- Still weak: the bean body is still the same in every shot; several shots show a single small figure with empty space around it; no crowd variety beyond colour changes.
+- Change for the next reel (one, specific): topic 11 (painterly): Marie Tharp's ocean-floor map is the focal object: draw the sea floor in cross-section with a rift valley, not people.
+- Technical lesson: drawStick treats hat:false as the default bandana; pass hat:'none'.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
