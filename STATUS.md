@@ -60,8 +60,11 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 46 | moon-over-the-usa | The Night the Moon Looked Bigger Than a Skyline (moon illusion) | built |
 | 47 | jezero-crater-delta | The Spot on Mars Where an Ancient River Built a Delta | built |
 | 48 | canada-longest-coastline | Which Country Actually Has the World's Longest Coastline (Canada) | built |
+| 49 | silfra-between-continents | The Spot Where You Can Swim Between Two Continents (Silfra, Iceland) | built |
+| 50 | quiz-highest-capital | Map Quiz: Can You Guess the World's Highest Capital? (La Paz) | built |
+| 51 | us-canada-longest-border | The World's Longest Border Is Shared by Just Two Countries | built |
 
-**48 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
+**51 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
 
 ## 2. MMA in 30 Seconds, series 2 — paused by owner (page already has 20 reels)
 
