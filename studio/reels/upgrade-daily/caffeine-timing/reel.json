@@ -1,0 +1,175 @@
+{
+  "title": "When your coffee keeps you up",
+  "number": 18,
+  "lines": [
+    {
+      "say": "That afternoon coffee may still be working at bedtime.",
+      "head": "Coffee at *bedtime*?"
+    },
+    {
+      "say": "All day, adenosine builds up in your brain and makes you sleepy.",
+      "head": "*Adenosine* builds up",
+      "sfx_at": [
+        [
+          "builds",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Caffeine blocks its receptors, so that sleepy signal can't land.",
+      "head": "Caffeine *blocks*",
+      "sfx_at": [
+        [
+          "receptors",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "But your body clears it slowly.",
+      "head": "Cleared *slowly*",
+      "sfx_at": [
+        [
+          "slowly",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Half is usually still there four to six hours later.",
+      "head": "*Half* still there",
+      "sfx_at": [
+        [
+          "four",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "For some people, it lingers far longer.",
+      "head": "Some people: *longer*",
+      "sfx_at": [
+        [
+          "lingers",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "In one small study, people took caffeine six hours before bed.",
+      "head": "*6 hours* before bed",
+      "sfx_at": [
+        [
+          "six",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "It still cut their measured sleep by over an hour.",
+      "head": "Over *an hour* lost",
+      "sfx_at": [
+        [
+          "measured",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Yet their own sleep diaries didn't clearly show it.",
+      "head": "Diaries: *not clear*",
+      "sfx_at": [
+        [
+          "diaries",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "A review of twenty-four studies found caffeine shortens sleep overall.",
+      "head": "*24 studies*: less sleep",
+      "sfx_at": [
+        [
+          "caffeine",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "It also trims your deepest stage of sleep.",
+      "head": "Less *deep sleep*",
+      "sfx_at": [
+        [
+          "deepest",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "In one tiny study, even morning caffeine trimmed that night's sleep.",
+      "head": "Even *morning* caffeine",
+      "sfx_at": [
+        [
+          "morning",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Your sleep may notice before you do.",
+      "head": "Sleep notices *first*",
+      "sfx_at": [
+        [
+          "notice",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "When's your last coffee of the day, and how do you sleep?",
+      "head": "Your *last coffee*?",
+      "sfx_at": [
+        [
+          "last",
+          "pop"
+        ]
+      ]
+    }
+  ],
+  "next": "Why strength matters as you age",
+  "caption": "That afternoon coffee may still be in your system at bedtime, and your sleep can feel it before you do. When's your last coffee of the day? Not medical advice.",
+  "hashtags": [
+    "#UpgradeDaily",
+    "#SleepScience",
+    "#Caffeine",
+    "#Coffee"
+  ],
+  "poster": "Deep teal frame: a steaming coffee mug on the left under a gold '3 PM' tag, a dashed gold arc of glowing caffeine specks flowing from its steam across into a dark night panel with a crescent moon, where Volt the battery sits up in bed wide-eyed under a '11 PM' tag; headline 'Coffee at bedtime?'.",
+  "facts": [
+    {
+      "claim": "Evidence STRONG: adenosine builds up in the space between brain cells during waking hours and is thought to drive sleepiness; caffeine works mainly by occupying adenosine receptors, so the brain keeps releasing wake-promoting chemicals",
+      "source": "Sleep Foundation, Adenosine and Sleep (medically reviewed explainer)"
+    },
+    {
+      "claim": "Evidence STRONG: in most cases half of the caffeine is cleared in about 4 to 6 hours, but the half-life can range from about 2 to 12 hours and varies substantially between people (genetics, age, pregnancy, smoking, some medications and other factors)",
+      "source": "Sleep Foundation, How Long Does It Take for Caffeine to Wear Off?"
+    },
+    {
+      "claim": "Evidence EARLY: in a randomized, double-blind, placebo-controlled crossover study of 12 healthy sleepers measured at home with a sleep-monitoring headband, caffeine taken 6 hours before habitual bedtime cut objectively measured total sleep time by more than an hour versus placebo; the sleep diaries showed a smaller drop (about 41 minutes) that did not reach significance, so only the objective measure detected the 6-hour effect. A high dose was used (amount deliberately left out of the reel)",
+      "source": "Drake, Roehrs, Shambroom & Roth, Caffeine Effects on Sleep Taken 0, 3, or 6 Hours before Going to Bed, Journal of Clinical Sleep Medicine 2013 (PMC3805807); AASM press release, Nov 14 2013"
+    },
+    {
+      "claim": "Evidence STRONG: a systematic review and meta-analysis of 24 studies found caffeine reduced total sleep time (about 45 minutes) and sleep efficiency, lengthened the time to fall asleep and time awake after sleep onset, and reduced the duration and proportion of deep (N3, slow-wave) sleep; the review's bedtime cut-off suggestions are tied to specific amounts and are deliberately not given in the reel",
+      "source": "Gardiner et al., The effect of caffeine on subsequent sleep: A systematic review and meta-analysis, Sleep Medicine Reviews 2023 (PubMed 36870101)"
+    },
+    {
+      "claim": "Evidence EARLY: in a placebo-controlled study of nine healthy young men, caffeine taken at about 7 a.m. still reduced sleep efficiency and total sleep time that night (sleep started at 11 p.m.), with changes in the sleep EEG",
+      "source": "Landolt et al., Caffeine intake in the morning affects human sleep and EEG power spectra at night, Brain Research 1995;675:67-74 (abstract via SONAR, Swiss national repository)"
+    },
+    {
+      "claim": "Evidence MIXED: 'your sleep may notice before you do' is an inference from the Drake 2013 result (objective sleep loss larger and clearer than what people reported) and the Landolt 1995 morning-dose result; both are small studies",
+      "source": "Drake et al. 2013; Landolt et al. 1995"
+    }
+  ]
+}

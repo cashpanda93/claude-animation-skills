@@ -19,4 +19,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #15 bees-understand-zero: Bees understand zero (built)
 - #16 mpemba-effect: Can hot water freeze faster than cold? (built)
 - #17 body-bacteria-ratio: Are you mostly bacteria? (built)
-- #18 triple-point: Water can boil and freeze at the same time (planned; at its triple point, about 0.01 °C and a tiny fraction of normal air pressure, water is solid, liquid and gas at once)
+- #18 triple-point: Water can boil and freeze at the same time (built)
+- #19 cleopatra-closer-to-us: Cleopatra lived closer to the Moon landing than to the Great Pyramid (planned; Great Pyramid about 2560 BC, Cleopatra died 30 BC, Moon landing 1969; re-check the dates before building)

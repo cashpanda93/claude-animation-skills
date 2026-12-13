@@ -19,4 +19,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #15 real-caesar-salad: The Caesar salad was invented in Mexico (built)
 - #16 pineapple-stings: Why pineapple stings your tongue (built)
 - #17 salt-boiling-myth: Salt doesn't make water boil faster (built)
-- #18 cheese-holes: How Swiss cheese gets its holes (planned)
+- #18 cheese-holes: How Swiss cheese gets its holes (built)
+- #19 vanilla-hand-pollinated: Vanilla is pollinated by hand (planned)

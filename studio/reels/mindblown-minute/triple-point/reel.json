@@ -1,0 +1,51 @@
+{
+  "title": "Water can boil and freeze at the same time",
+  "number": 18,
+  "lines": [
+    {"say": "Water can boil and freeze at the very same time.", "head": "Boil *and* freeze?"},
+    {"say": "It happens at the triple point.", "head": "The *triple point*", "sfx_at": [["triple", "shimmer"]]},
+    {"say": "Boiling isn't just about heat; it's about air pressure.", "head": "Air *pressure*"},
+    {"say": "On Mount Everest, water boils at about seventy degrees Celsius.", "head": "Everest: *~70 °C*", "sfx_at": [["seventy", "ping"]]},
+    {"say": "Pump away almost all the air, and even icy water boils.", "head": "*Icy* water boils"},
+    {"say": "Scientists do it with a jar and a vacuum pump.", "head": "The *vacuum jar*", "sfx_at": [["pump", "tick"]]},
+    {"say": "The escaping vapor carries heat away.", "head": "Bubbles *take heat*"},
+    {"say": "So the water gets colder and colder.", "head": "Colder and *colder*"},
+    {"say": "Then ice forms, while it's still boiling!", "head": "Ice *while boiling*", "sfx_at": [["boiling", "reveal"]]},
+    {"say": "The magic spot: about zero point zero one degrees Celsius.", "head": "*0.01 °C*"},
+    {"say": "And under one percent of normal air pressure.", "head": "Under *1%* pressure", "sfx_at": [["percent", "pop"]]},
+    {"say": "There, ice, water and vapor all exist together.", "head": "All *three* at once", "sfx_at": [["together", "shimmer"]]},
+    {"say": "Labs use sealed triple point cells to check thermometers.", "head": "Thermometer *check*"},
+    {"say": "Until 2019, it even defined the kelvin.", "head": "It defined *the kelvin*", "sfx_at": [["kelvin", "pop"]]},
+    {"say": "Would you believe it if you saw water boil into ice?", "head": "Would you *believe* it?"}
+  ],
+  "next": "Cleopatra and the Moon landing",
+  "caption": "Pump the air away and water boils so hard it freezes, right at the triple point where ice, water and vapor all exist at once. Would you believe it if you saw water boil into ice?",
+  "hashtags": ["#MindblownMinute", "#DidYouKnow", "#Physics", "#ScienceFacts"],
+  "poster": "A glass bell jar on a steel base with a hose to a vacuum pump; inside, a dish of water boiling with big bubbles and steam wisps while a sheet of white ice crystals spreads across it; a frosty blue thermometer tagged 0.01 °C beside it; a gold BOILS + FREEZES! badge, Spark the lightbulb gasping, headline 'Boil and freeze?'.",
+  "facts": [
+    {
+      "claim": "At the triple point, water exists simultaneously as a solid, liquid and gas, in equilibrium. Triple point of water: 273.16 K (0.01 °C) and 611.657 pascals, roughly 0.6 percent of sea-level air pressure. Said as 'about zero point zero one degrees Celsius' and 'under one percent of normal air pressure'",
+      "source": "NIST, 'Kelvin: Present Realization' (SI redefinition pages); NIST thermometry calibration page (water triple-point cell, 273.16 K, liquid, solid and vapor at equilibrium); Wikipedia 'Triple point' (0.01 °C, 611.657 Pa)"
+    },
+    {
+      "claim": "The boiling point is the temperature at which a liquid's vapor pressure equals the external pressure, so lower air pressure means a lower boiling point; on top of Mount Everest water boils at only about 70 °C, versus about 100 °C at sea level",
+      "source": "LibreTexts Introductory Chemistry (CK-12), 13.9 Boiling"
+    },
+    {
+      "claim": "Classroom demo: ice water at 0 °C in a sealed flask boils once a vacuum pump lowers the pressure to about 612 Pa, showing solid, liquid and gas together",
+      "source": "University of Wisconsin-Madison Physics, Lecture Demonstration 'Triple Point of Water'"
+    },
+    {
+      "claim": "In a vacuum chamber, a small pool of water boils, cools and eventually freezes; a bubble can be seen trapped in the ice, so all three phases exist at once. The escaping molecules take their energy from the liquid that remains, cooling it until ice forms while it is still boiling ('making ice by boiling water')",
+      "source": "University of Oregon Physics Demonstrations 'Triple Point'; Montana State University Physics 'Freezing by Boiling'; Rowan University physics demo 'Boiling and Freezing'; AVS Science Educators Workshop 'Triple Point' handout (mechanism only; its 0.16 °C figure is not used)"
+    },
+    {
+      "claim": "Triple-point-of-water cells (a sealed glass cylinder nearly filled with water) are used to calibrate thermometers",
+      "source": "NIST, 'Kelvin: Present Realization'; NIST thermometry calibration page"
+    },
+    {
+      "claim": "Until 2019, the kelvin was defined as 1/273.16 of the thermodynamic temperature of the triple point of water; the 2019 SI redefinition ties it to a fixed value of the Boltzmann constant instead",
+      "source": "NIST, 'Kelvin: Present Realization'"
+    }
+  ]
+}

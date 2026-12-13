@@ -19,4 +19,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #15 island-of-the-dolls: The Island of the Dolls, Xochimilco's island hung with old dolls (built)
 - #16 winchester-mystery-house: The Winchester Mystery House, stairs to nowhere and doors into walls (built)
 - #17 natural-nuclear-reactor: Earth's natural nuclear reactor, Oklo in Gabon, about 2 billion years ago (built)
-- #18 sailing-stones: Death Valley's sailing stones, rocks that slid across Racetrack Playa on their own, explained in 2014 (planned)
+- #18 sailing-stones: Death Valley's sailing stones, rocks that slid across Racetrack Playa on their own, explained in 2014 (built)
+- #19 kentucky-meat-shower: The Kentucky meat shower of 1876, meat that fell from a clear sky, and the vulture theory (planned)
