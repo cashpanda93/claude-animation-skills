@@ -1,0 +1,2 @@
+script: kilometres  |  heard: kilometers
+script: kilometre  |  heard: kilometer

@@ -1,0 +1,206 @@
+{
+ "title": "11 · Stars are old light (and almost none are dead)",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "mood": "awe",
+ "seed": 163,
+ "accent": "#7dffc4",
+ "climax": 9,
+ "hooks": [
+  "Look up tonight, and you'll see light older than you.",
+  "Every star you see is a message from the past.",
+  "Some of the light you see tonight left before humans existed."
+ ],
+ "cta": "Like, follow, share with a stargazer, and comment below. New reel tomorrow!",
+ "lines": [
+  {
+   "say": "Look up tonight, and you'll see light older than you.",
+   "head": "THE SKY IS *OLD LIGHT*",
+   "shot": "A starry sky over a hill; beams of starlight streaming down",
+   "cam": "Slow tilt up",
+   "prompt": "A lone hill under a vast starry sky, faint beams of ancient starlight streaming down toward the viewer, no people",
+   "sfx": "boom"
+  },
+  {
+   "say": "Starlight takes years to reach us.",
+   "head": "LIGHT TAKES *YEARS*",
+   "shot": "Light pulses crossing from a star to Earth",
+   "cam": "Track the pulse",
+   "prompt": "A pulse of starlight crossing an immense dark gulf toward a tiny Earth"
+  },
+  {
+   "say": "So we see every star as it was, not as it is.",
+   "head": "WE SEE THE *PAST*",
+   "shot": "A star 'then' vs 'now' side by side",
+   "cam": "Split screen",
+   "prompt": "A star shown twice, side by side: as it looked long ago and as it is now"
+  },
+  {
+   "say": "Sirius, the brightest star, shows you light from about eight years ago.",
+   "head": "SIRIUS: *8 YEARS* AGO",
+   "shot": "Sirius blazing; counter of years",
+   "cam": "Push-in",
+   "prompt": "The brilliant blue-white star Sirius blazing in a starfield with diffraction spikes",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Polaris? Light that left over four hundred years ago.",
+   "head": "POLARIS: *400+ YEARS*",
+   "shot": "Polaris above a timeline back to the 1600s",
+   "cam": "Timeline slides",
+   "prompt": "The North Star shining above a glowing timeline reaching back four centuries"
+  },
+  {
+   "say": "And the Andromeda galaxy: two and a half million years.",
+   "head": "ANDROMEDA: *2.5 MILLION* YRS",
+   "shot": "The Andromeda galaxy fills the frame",
+   "cam": "Slow rotation",
+   "prompt": "The Andromeda galaxy, a vast tilted spiral of golden core and blue arms"
+  },
+  {
+   "say": "That light left before modern humans even existed.",
+   "head": "BEFORE *HUMANS*",
+   "shot": "A timeline: Andromeda's light leaves, humans appear far later",
+   "cam": "Timeline",
+   "prompt": "A long glowing timeline with a beam of light departing at one end and a tiny human era at the other, no faces",
+   "sfx_at": [
+    [
+     "humans",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "So, are some of those stars already dead? Almost certainly not.",
+   "head": "DEAD STARS? *ALMOST NEVER*",
+   "shot": "Stars flicker as if dying, then hold steady",
+   "cam": "Glitch then hold",
+   "prompt": "A starfield where stars flicker as if fading, then steady and shine",
+   "sfx_at": [
+    [
+     "almost",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Most stars live for millions or billions of years.",
+   "head": "STARS LIVE *BILLIONS*",
+   "shot": "Star lifetimes vs light age bars",
+   "cam": "Bars grow",
+   "prompt": "Glowing bars comparing a star's billion-year life with its light's short journey"
+  },
+  {
+   "say": "And most naked-eye starlight is under a few thousand years old.",
+   "head": "LIGHT: *A FEW THOUSAND* YRS",
+   "shot": "A short sliver on the lifetime bar",
+   "cam": "Zoom in",
+   "prompt": "A thin sliver of light on a long glowing bar"
+  },
+  {
+   "say": "How do we know their distances?",
+   "head": "HOW DO WE *KNOW*?",
+   "shot": "Lens dive to Earth's orbit around the Sun",
+   "cam": "Lens zoom",
+   "prompt": "Earth's orbit around the Sun seen from above, a nearby star and distant background stars",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "As Earth circles the Sun, nearby stars shift slightly against far ones.",
+   "head": "*PARALLAX*",
+   "shot": "A near star shifts against background stars as Earth moves",
+   "cam": "Orbit",
+   "prompt": "A nearby star appearing to shift position against distant background stars as Earth moves around the Sun"
+  },
+  {
+   "say": "Measure that shift, and geometry gives the distance.",
+   "head": "SHIFT → *DISTANCE*",
+   "shot": "A triangle from Earth's orbit to the star",
+   "cam": "Lines draw",
+   "prompt": "A glowing triangle drawn from two points of Earth's orbit to a nearby star"
+  },
+  {
+   "say": "The Gaia spacecraft has done this for over a billion stars.",
+   "head": "*1 BILLION+* STARS",
+   "shot": "A star map filling with points; counter",
+   "cam": "Pull back",
+   "prompt": "A spacecraft surveying the Milky Way, a star map filling with a billion points of light",
+   "sfx_at": [
+    [
+     "billion",
+     "ping"
+    ]
+   ]
+  },
+  {
+   "say": "One light-year? At highway speed, about eleven million years of driving.",
+   "head": "1 LIGHT-YEAR: *11 MILLION* YRS",
+   "shot": "A car on an endless highway into the stars; counter",
+   "cam": "Endless road",
+   "prompt": "A car's headlights on an endless road stretching up into the stars",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "What's the oldest light you've ever seen with your own eyes?",
+   "head": "YOUR *OLDEST* LIGHT?",
+   "shot": "The night sky with Sirius, Polaris and Andromeda labelled",
+   "cam": "Slow tilt",
+   "prompt": "The night sky with three glowing objects picked out: a bright star, the North Star and a faint galaxy"
+  }
+ ],
+ "facts": [
+  [
+   "Sirius is the brightest star in the night sky, 8.6 light-years away",
+   "Hipparcos/Gaia parallax",
+   "Measured"
+  ],
+  [
+   "Polaris is ~430 light-years away",
+   "Hipparcos (~433 ly); estimates range ~320-450",
+   "Measured; voice says 'over four hundred'"
+  ],
+  [
+   "The Andromeda galaxy is ~2.5 million light-years away, visible to the naked eye",
+   "NASA; Cepheid/TRGB distances",
+   "Measured"
+  ],
+  [
+   "Modern humans (Homo sapiens) appeared ~300,000 years ago",
+   "Hublin et al. 2017, Nature 546",
+   "Measured"
+  ],
+  [
+   "Most stars live millions to billions of years; the chance a given naked-eye star has died is tiny",
+   "Stellar evolution; naked-eye stars are mostly within a few thousand ly",
+   "Established ('almost certainly not')"
+  ],
+  [
+   "Most naked-eye stars are within a few thousand light-years (e.g. Deneb ~2,600 ly, uncertain)",
+   "Hipparcos/Gaia",
+   "Measured; a few distances uncertain"
+  ],
+  [
+   "Parallax: nearby stars shift against distant ones as Earth orbits",
+   "Bessel 1838 (61 Cygni)",
+   "Established"
+  ],
+  [
+   "Gaia measured parallaxes for ~1.46 billion stars (DR3)",
+   "ESA Gaia DR3 (2022)",
+   "Measured"
+  ],
+  [
+   "1 light-year = 9.46 trillion km; at 100 km/h → ~10.8 million years",
+   "Arithmetic",
+   "Calculated"
+  ]
+ ],
+ "caption": "The light from Sirius is about eight years old, Polaris over four hundred, and Andromeda's left before modern humans existed, but almost every star you can see is still alive. What's the oldest light you've ever seen with your own eyes?",
+ "hashtags": [
+  "#Stars",
+  "#Astronomy",
+  "#NightSky",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}

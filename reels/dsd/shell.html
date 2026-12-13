@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<!-- Deep Space Daily series shell. make.py inserts the reel's scene.js at SCENE_JS and the spec at __SPEC__. -->
+<style>
+@font-face{font-family:'Inter Tight';font-weight:800;src:url(fonts/inter-tight-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter Tight';font-weight:700;src:url(fonts/inter-tight-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:500;src:url(fonts/poppins-latin-500-normal.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#07051c}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#07051c;font-family:'Inter Tight',sans-serif}
+svg.full{position:absolute;left:0;top:0}
+.ov{position:absolute;left:0;top:0;visibility:hidden;white-space:nowrap;transform-origin:50% 50%}
+/* outline + glow for text over imagery */
+.ink{text-shadow:0 0 3px #05031a,3px 3px 0 #05031a,-3px 3px 0 #05031a,3px -3px 0 #05031a,-3px -3px 0 #05031a,0 4px 0 #05031a,0 -4px 0 #05031a,4px 0 0 #05031a,-4px 0 0 #05031a,0 10px 28px rgba(0,0,0,.65)}
+.head{left:90px;width:840px;top:250px;height:250px;display:flex;align-items:center;justify-content:center;text-align:center;white-space:normal;
+  font:800 92px/1.0 'Inter Tight';color:#fff;letter-spacing:-.02em;text-transform:uppercase}
+.head b{color:#ffc93b;font-weight:800}
+/* frame-one hook: movie-poster size, max 6 words */
+.head.hook{top:170px;height:350px;font-size:124px;line-height:.94;letter-spacing:-.03em}
+.fx{position:absolute;left:0;top:0;width:1080px;height:1920px;visibility:hidden;pointer-events:none}
+.cap{left:80px;width:860px;top:1210px;height:200px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center;white-space:normal;
+  font:800 70px/1.12 'Inter Tight';color:#fff;letter-spacing:-.01em}
+.cap span{display:inline-block;transform-origin:50% 60%;margin:0 .15em}
+.pill{padding:16px 30px 18px;border-radius:999px;font:700 44px/1 'Inter Tight';color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.45);display:flex;align-items:center;gap:16px}
+.num{font:800 120px/1 'Inter Tight';color:#ffc93b;letter-spacing:-.03em;text-align:center}
+.num small{display:block;font:700 40px/1.1 'Inter Tight';color:#fff;letter-spacing:0;margin-top:6px;text-transform:uppercase}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+<svg class="full" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0730"/><stop offset=".5" stop-color="#090622"/><stop offset="1" stop-color="#1a0b38"/>
+    </linearGradient>
+    <radialGradient id="neb1" cx=".3" cy=".35" r=".55"><stop offset="0" stop-color="#5a2bd6" stop-opacity=".42"/><stop offset="1" stop-color="#5a2bd6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="neb2" cx=".75" cy=".7" r=".5"><stop offset="0" stop-color="#1f5bd8" stop-opacity=".34"/><stop offset="1" stop-color="#1f5bd8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="neb3" cx=".55" cy=".15" r=".35"><stop offset="0" stop-color="#c13fd1" stop-opacity=".2"/><stop offset="1" stop-color="#c13fd1" stop-opacity="0"/></radialGradient>
+    <radialGradient id="starGlow"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#ffe7a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffc93b" stop-opacity="0"/></radialGradient>
+    <radialGradient id="blueGlow"><stop offset="0" stop-color="#fff"/><stop offset=".3" stop-color="#9cc4ff" stop-opacity=".85"/><stop offset="1" stop-color="#3d6bff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="vignette" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></radialGradient>
+    <filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="glowBig" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="glowSm" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="7"/></filter>
+    <!-- every scene is clipped to the visual zone y 470-1190 (a mask looked softer but rendered 5x slower) -->
+    <linearGradient id="zoneFade" x1="0" y1="0" x2="0" y2="1920" gradientUnits="userSpaceOnUse">
+      <stop offset="0.235" stop-color="#fff" stop-opacity="0"/><stop offset="0.272" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="0.580" stop-color="#fff" stop-opacity="1"/><stop offset="0.620" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="zoneClip"><rect x="0" y="470" width="1080" height="720"/></clipPath>
+    <filter id="soft" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <g id="nebula"><rect width="1080" height="1920" fill="url(#neb1)"/><rect width="1080" height="1920" fill="url(#neb2)"/><rect width="1080" height="1920" fill="url(#neb3)"/></g>
+  <g id="wisps"></g>
+  <g id="accentNeb"></g>
+  <g id="stars0"></g><g id="stars1"></g><g id="stars2"></g>
+  <g id="stage"></g>
+  <g id="dust"></g>
+  <rect width="1080" height="1920" fill="url(#vignette)" pointer-events="none"/>
+</svg>
+<script src="vendor/gsap.min.js"></script>
+<script>
+(function () {
+const SPEC = __SPEC__;
+const gsap = window.gsap;
+const tl = gsap.timeline({ paused: true });
+const root = document.getElementById('root');
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+let seed = SPEC.seed || 11;
+const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const GOLD = '#ffc93b', PURPLE = '#7d4fff', BLUE = '#3d8bff', CYAN = '#5fe3ff', PINK = '#ff4fa3', INK = '#05031a', WHITE = '#ffffff';
+const ACCENT = (SPEC.data && SPEC.data.accent) || '#ff7a3d';
+window.__qa = { interrupts: [], transitions: [], accent: ACCENT };
+window.__ctaStart = SPEC.cta.start;
+const S = SPEC.starts, D = SPEC.durs, N = S.length, CTA = SPEC.cta, LOOP = CTA.loopAt, DURATION = SPEC.duration;
+const E = i => S[i] + D[i];
+const WORDS = SPEC.words;          // [{w, s, e, l}]
+const norm = w => w.toLowerCase().replace(/[^a-z0-9.%]/g, '');
+// the time word `word` is spoken in line i (k-th match); visuals sync to these
+function at(i, word, k) {
+  let n = k || 0; const q = norm(word);
+  for (const w of WORDS) if (w.l === i && norm(w.w).startsWith(q)) { if (n-- === 0) return w.s; }
+  console.warn('word not found', i, word); return S[i];
+}
+
+// ---------------------------------------------------------------- parallax starfield (3 depths), drifts until the loop point
+const layers = [0, 1, 2].map(k => document.getElementById('stars' + k));
+layers.forEach((g, k) => {
+  const n = [220, 90, 28][k];
+  for (let i = 0; i < n; i++) {
+    const x = rnd() * 1080, y = -120 + rnd() * 2160, r = [.8, 1.6, 2.6][k] + rnd() * [.9, 1.2, 1.6][k];
+    const c = el('circle', { cx: x.toFixed(1), cy: y.toFixed(1), r: r.toFixed(2), fill: rnd() < .7 ? '#e6e0ff' : (rnd() < .5 ? '#ffe2a6' : '#a9c6ff'), opacity: (.35 + rnd() * .55).toFixed(2) }, g);
+    if (i % 5 === 0) { const dd = .6 + rnd() * .9; tl.to(c, { opacity: .1, duration: dd, yoyo: true, repeat: Math.max(1, Math.floor((LOOP - 1) / dd) - 1), ease: 'sine.inOut' }, rnd()); }
+  }
+  if (k === 2) for (let i = 0; i < 6; i++) {        // a few bright flare stars
+    const x = 60 + rnd() * 960, y = 120 + rnd() * 1680;
+    el('circle', { cx: x, cy: y, r: 16, fill: 'url(#starGlow)', opacity: .7 }, g);
+  }
+  tl.fromTo(g, { x: 0, y: 0 }, { x: [-8, -22, -44][k], y: [10, 26, 52][k], duration: LOOP, ease: 'none' }, 0);
+  tl.set(g, { x: 0, y: 0 }, LOOP);
+});
+tl.fromTo('#nebula', { opacity: 1 }, { opacity: .75, duration: 6, yoyo: true, repeat: Math.max(1, Math.floor(LOOP / 6) - 1), ease: 'sine.inOut' }, 0);
+
+// layered nebula: long soft wisps in purple/blue/gold drifting at their own depth (no flat black anywhere)
+(function () {
+  const g = document.getElementById('wisps'), defs = document.querySelector('defs');
+  const cols = ['#6a3df0', '#2d6cf0', '#b04be0', '#3a8bff', '#ffb54a'];
+  cols.forEach((c, k) => { const rg = el('radialGradient', { id: 'wisp' + k }, defs);
+    el('stop', { offset: 0, 'stop-color': c, 'stop-opacity': k === 4 ? .22 : .34 }, rg); el('stop', { offset: .55, 'stop-color': c, 'stop-opacity': k === 4 ? .06 : .12 }, rg); el('stop', { offset: 1, 'stop-color': c, 'stop-opacity': 0 }, rg); });
+  for (let i = 0; i < 14; i++) {
+    const cx = rnd() * 1080, cy = rnd() * 1920, rx = 260 + rnd() * 420, ry = 60 + rnd() * 140;
+    el('ellipse', { cx: cx.toFixed(0), cy: cy.toFixed(0), rx: rx.toFixed(0), ry: ry.toFixed(0), fill: `url(#wisp${i % 5})`,
+      transform: `rotate(${(-40 + rnd() * 80).toFixed(0)} ${cx.toFixed(0)} ${cy.toFixed(0)})` }, g);
+  }
+  tl.fromTo(g, { x: 0, y: 0 }, { x: -30, y: 40, duration: LOOP, ease: 'none' }, 0);
+  tl.set(g, { x: 0, y: 0 }, LOOP);
+  // the story's accent colour: present from the start, intensifying to the climax, then easing for the CTA
+  const a = document.getElementById('accentNeb'), ag = el('radialGradient', { id: 'accG', cx: .5, cy: .5, r: .5 }, defs);
+  el('stop', { offset: 0, 'stop-color': ACCENT, 'stop-opacity': .55 }, ag); el('stop', { offset: 1, 'stop-color': ACCENT, 'stop-opacity': 0 }, ag);
+  el('ellipse', { cx: 540, cy: 860, rx: 620, ry: 760, fill: 'url(#accG)' }, a);
+  el('ellipse', { cx: 180, cy: 1500, rx: 420, ry: 300, fill: 'url(#accG)' }, a);
+  el('ellipse', { cx: 940, cy: 300, rx: 360, ry: 260, fill: 'url(#accG)' }, a);
+  const climax = (SPEC.data && SPEC.data.climax !== undefined) ? S[SPEC.data.climax] : S[Math.max(1, N - 4)];
+  gsap.set(a, { opacity: .18 });
+  tl.fromTo(a, { opacity: .18 }, { opacity: .62, duration: climax, ease: 'power1.in', immediateRender: false }, 0);
+  tl.to(a, { opacity: .3, duration: 1.2 }, CTA.start);
+  tl.set(a, { opacity: .18 }, LOOP);
+})();
+
+// the camera never stops: a slow push on the whole stage across the story (reset for the loop frame)
+tl.fromTo('#stage', { scale: 1, svgOrigin: '540 845' }, { scale: 1.07, svgOrigin: '540 845', duration: CTA.start, ease: 'none', immediateRender: false }, 0);
+tl.set('#stage', { scale: 1, svgOrigin: '540 845' }, LOOP);
+
+// foreground dust: big soft out-of-focus motes drifting faster than the stars (parallax depth)
+(function () {
+  const g = document.getElementById('dust');
+  for (let i = 0; i < 22; i++) {
+    el('circle', { cx: (rnd() * 1080).toFixed(0), cy: (-100 + rnd() * 2100).toFixed(0), r: (5 + rnd() * 16).toFixed(1),
+      fill: rnd() < .5 ? '#b9a8ff' : '#ffd98a', opacity: (.06 + rnd() * .12).toFixed(2), filter: 'url(#soft)' }, g);
+  }
+  tl.fromTo(g, { x: 0, y: 0 }, { x: -90, y: 140, duration: LOOP, ease: 'none' }, 0);
+  tl.set(g, { x: 0, y: 0 }, LOOP);
+})();
+
+// ---------------------------------------------------------------- scenes: SVG groups on the stage
+const stage = document.getElementById('stage');
+const SCENES = [];
+function scene(visibleAtStart) { const w = el('g', { 'clip-path': 'url(#zoneClip)' }, stage), g = el('g', {}, w); gsap.set(g, { opacity: visibleAtStart ? 1 : 0 }); SCENES.push(g); return g; }
+const cut = (g, t, d) => tl.to(g, { opacity: 1, duration: d === undefined ? .2 : d, ease: 'power1.out' }, t);
+const out = (g, t, d) => tl.to(g, { opacity: 0, duration: d === undefined ? .2 : d, ease: 'power1.in' }, t);
+// camera moves on a group: zoom about (cx,cy) from s0 to s1; drift by (dx,dy)
+const zoom = (g, cx, cy, t, dur, s0, s1, ease) => tl.fromTo(g, { scale: s0, svgOrigin: `${cx} ${cy}` }, { scale: s1, svgOrigin: `${cx} ${cy}`, duration: dur, ease: ease || 'none', immediateRender: t === 0 }, t);
+const drift = (g, t, dur, dx, dy, ease) => tl.to(g, { x: '+=' + dx, y: '+=' + (dy || 0), duration: dur, ease: ease || 'none' }, t);
+// pop: scale up from `from` about (cx,cy) with overshoot (SVG)
+const pop = (g, cx, cy, t, from, dur) => tl.fromTo(g, { scale: from === undefined ? 0 : from, svgOrigin: `${cx} ${cy}` }, { scale: 1, svgOrigin: `${cx} ${cy}`, duration: dur || .45, ease: 'back.out(2)', immediateRender: t === 0 }, t);
+const pulse = (g, cx, cy, t, amt) => {
+  tl.to(g, { scale: 1 + (amt || .08), svgOrigin: `${cx} ${cy}`, duration: .12, ease: 'power2.out' }, t);
+  tl.to(g, { scale: 1, svgOrigin: `${cx} ${cy}`, duration: .45, ease: 'back.out(2)' }, t + .12);
+};
+// impact helpers: camera shake of the whole stage, and a screen flash
+function shake(t, amt, dur) {
+  amt = amt || 14; dur = dur || .35; const n = 7, st = document.getElementById('stage');
+  for (let k = 0; k < n; k++) { const f = 1 - k / n; tl.to(st, { x: (rnd() - .5) * 2 * amt * f, y: (rnd() - .5) * 2 * amt * f, duration: dur / n, ease: 'none' }, t + k * dur / n); }
+  tl.to(st, { x: 0, y: 0, duration: .05 }, t + dur);
+}
+let flashRect = null;
+function flash(t, col, op) {
+  if (!flashRect) { flashRect = el('rect', { width: 1080, height: 1920, fill: '#fff', opacity: 0 }, document.getElementById('dust').parentNode); }
+  tl.set(flashRect, { attr: { fill: col || '#fff' } }, t);
+  tl.to(flashRect, { opacity: op || .4, duration: .05 }, t); tl.to(flashRect, { opacity: 0, duration: .45 }, t + .05);
+}
+// draw a path progressively (stroke-dashoffset)
+function draw(path, t, dur, ease) {
+  const L = path.getTotalLength(); gsap.set(path, { strokeDasharray: L, strokeDashoffset: L });
+  tl.to(path, { strokeDashoffset: 0, duration: dur, ease: ease || 'power1.inOut' }, t); return path;
+}
+// a flat-shaded sphere: halo, body, bands/blotches, night side, highlight. opts: bands, spots, halo, night, ring
+function sphere(parent, cx, cy, r, cols, opts) {
+  opts = opts || {};
+  const g = el('g', {}, parent), id = 'cp' + Math.floor(rnd() * 1e9);
+  const cp = el('clipPath', { id }, g); el('circle', { cx, cy, r }, cp);
+  if (opts.halo !== false) el('circle', { cx, cy, r: r * 1.18, fill: opts.haloCol || cols[0], opacity: opts.haloOp || .45, filter: 'url(#glow)' }, g);
+  const ringBack = opts.ring ? el('ellipse', { cx, cy, rx: r * 2.05, ry: r * .42, fill: 'none', stroke: opts.ring, 'stroke-width': r * .2, opacity: .55 }, g) : null;
+  if (ringBack) { const rc = 'rc' + Math.floor(rnd() * 1e9); const rcp = el('clipPath', { id: rc }, g); el('rect', { x: cx - r * 3, y: cy - r * 2, width: r * 6, height: r * 2 }, rcp); ringBack.setAttribute('clip-path', `url(#${rc})`); }
+  const body = el('g', { 'clip-path': `url(#${id})` }, g);
+  el('circle', { cx, cy, r, fill: cols[0] }, body);
+  if (opts.bands) for (let k = -4; k <= 4; k++) el('rect', { x: cx - r, y: cy + k * r * .22 - r * .05, width: r * 2, height: r * (.06 + rnd() * .08), fill: cols[1 + (Math.abs(k) % (cols.length - 1))], opacity: .55 }, body);
+  else for (let k = 0; k < (opts.spots === undefined ? 5 : opts.spots); k++) el('ellipse', { cx: cx + (rnd() - .4) * r * 1.3, cy: cy + (rnd() - .5) * r * 1.5, rx: r * (.15 + rnd() * .2), ry: r * (.08 + rnd() * .1), fill: cols[1], opacity: .7 }, body);
+  if (opts.night !== false) el('ellipse', { cx: cx - r * .6, cy: cy + r * .1, rx: r * 1.02, ry: r * 1.3, fill: '#0c0830', opacity: opts.night || .72 }, body);
+  el('circle', { cx: cx + r * .38, cy: cy - r * .4, r: r * .25, fill: '#fff', opacity: .18, filter: 'url(#soft)' }, body);
+  if (opts.ring) { const rf = el('path', { d: `M${cx - r * 2.05},${cy} A${r * 2.05},${r * .42} 0 0 0 ${cx + r * 2.05},${cy}`, fill: 'none', stroke: opts.ring, 'stroke-width': r * .2, opacity: .85 }, g); }
+  return g;
+}
+// a glowing star point
+function starPt(parent, cx, cy, r, grad) { const g = el('g', {}, parent); el('circle', { cx, cy, r: r * 3.2, fill: `url(#${grad || 'starGlow'})` }, g); el('circle', { cx, cy, r: r * .55, fill: '#fff' }, g); return g; }
+
+// god rays: soft light wedges fanning from (cx,cy), slowly turning. opts {n, len, col, op, spread, spin}
+function rays(parent, cx, cy, o) {
+  o = o || {}; const n = o.n || 9, len = o.len || 900, col = o.col || GOLD, id = 'ray' + Math.floor(rnd() * 1e9);
+  const rg = el('radialGradient', { id, gradientUnits: 'userSpaceOnUse', cx, cy, r: len }, parent);
+  el('stop', { offset: 0, 'stop-color': col, 'stop-opacity': o.op || .32 }, rg); el('stop', { offset: 1, 'stop-color': col, 'stop-opacity': 0 }, rg);
+  const g = el('g', {}, parent);
+  for (let k = 0; k < n; k++) {
+    const a = (o.from || 0) + k * (o.spread || 360) / n + rnd() * 10, w = 3 + rnd() * 6, r = a * Math.PI / 180, r1 = (a - w) * Math.PI / 180, r2 = (a + w) * Math.PI / 180;
+    const L = len * (.6 + rnd() * .4);
+    el('path', { d: `M${cx},${cy} L${(cx + Math.cos(r1) * L).toFixed(1)},${(cy + Math.sin(r1) * L).toFixed(1)} L${(cx + Math.cos(r2) * L).toFixed(1)},${(cy + Math.sin(r2) * L).toFixed(1)}Z`, fill: `url(#${id})` }, g);
+  }
+  tl.fromTo(g, { rotation: 0, svgOrigin: `${cx} ${cy}` }, { rotation: o.spin === undefined ? 14 : o.spin, svgOrigin: `${cx} ${cy}`, duration: LOOP, ease: 'none', immediateRender: true }, 0);
+  return g;
+}
+// lens flare: anamorphic streak through a bright source, plus ghosts toward the frame centre
+function flare(parent, cx, cy, o) {
+  o = o || {}; const col = o.col || '#bcd4ff', g = el('g', {}, parent);
+  el('ellipse', { cx, cy, rx: o.w || 420, ry: 5, fill: col, opacity: .55, filter: 'url(#glowSm)' }, g);
+  el('ellipse', { cx, cy, rx: (o.w || 420) * .5, ry: 2, fill: '#fff', opacity: .8 }, g);
+  el('circle', { cx, cy, r: 40, fill: 'url(#starGlow)', opacity: .9 }, g);
+  [[.35, 26, GOLD], [.6, 14, CYAN], [.85, 44, PURPLE], [1.25, 20, GOLD]].forEach(([f, r, c]) =>
+    el('circle', { cx: cx + (540 - cx) * f, cy: cy + (845 - cy) * f, r, fill: c, opacity: .16 }, g));
+  tl.fromTo(g, { opacity: .75 }, { opacity: 1, duration: 1.3, yoyo: true, repeat: Math.max(1, Math.floor(LOOP / 1.3) - 1), ease: 'sine.inOut', immediateRender: true }, 0);
+  return g;
+}
+// story transitions (scene groups should be holders: nothing else may scale them)
+// lens zoom: dive into (cx,cy) of the old shot while the new one settles in from a wide lens
+function lensZoom(gOut, gIn, t, cx, cy) {
+  cx = cx || 540; cy = cy || 845;
+  tl.to(gOut, { scale: 4, svgOrigin: `${cx} ${cy}`, opacity: 0, duration: .45, ease: 'power3.in' }, t - .3);
+  tl.fromTo(gIn, { scale: 1.6, opacity: 0, svgOrigin: '540 845' }, { scale: 1, opacity: 1, svgOrigin: '540 845', duration: .6, ease: 'power3.out', immediateRender: false }, t);
+  flash(t, '#cfe0ff', .35); window.__qa.transitions.push(['lens', +t.toFixed(2)]);
+}
+// collapse: the old shot crushes to a point, the new one bursts from it
+function collapse(gOut, gIn, t, cx, cy) {
+  cx = cx || 540; cy = cy || 845;
+  tl.to(gOut, { scale: 0, svgOrigin: `${cx} ${cy}`, duration: .35, ease: 'power3.in' }, t - .35);
+  tl.set(gOut, { opacity: 0 }, t);
+  tl.fromTo(gIn, { scale: 0, opacity: 1, svgOrigin: `${cx} ${cy}` }, { scale: 1, opacity: 1, svgOrigin: `${cx} ${cy}`, duration: .55, ease: 'back.out(1.6)', immediateRender: false }, t);
+  flash(t, '#fff', .45); window.__qa.transitions.push(['collapse', +t.toFixed(2)]);
+}
+// whip pan: old shot streaks off sideways, new one streaks in
+function whip(gOut, gIn, t, dir) {
+  dir = dir || 1;
+  tl.to(gOut, { x: -1300 * dir, opacity: 0, duration: .28, ease: 'power3.in' }, t - .28);
+  tl.fromTo(gIn, { x: 1300 * dir, opacity: 1 }, { x: 0, opacity: 1, duration: .38, ease: 'power3.out', immediateRender: false }, t);
+  window.__qa.transitions.push(['whip', +t.toFixed(2)]);
+}
+// pattern interrupts (one every 10-15 s; the QA checks the gaps):
+//  black: a beat of pure black (pair with a ["word","reveal"] sound dip so it is silent too), cut back in on the word
+//  freeze: the frame punches in and drains to monochrome with a white frame line, as if paused
+//  shift: the whole picture swings to the accent colour for a moment
+const fxDiv = (css) => { const d = document.createElement('div'); d.className = 'fx'; d.style.cssText += css; root.appendChild(d); return d; };
+function interrupt(kind, t, dur) {
+  window.__qa.interrupts.push([kind, +t.toFixed(2)]);
+  if (kind === 'black') {
+    dur = dur || .4; const d = fxDiv('background:#000;z-index:50');
+    tl.set(d, { visibility: 'visible', opacity: 1 }, t); tl.set(d, { visibility: 'hidden' }, t + dur);
+  } else if (kind === 'freeze') {
+    dur = dur || .7; const d = fxDiv('border:14px solid rgba(255,255,255,.9);box-shadow:inset 0 0 120px rgba(255,255,255,.25);z-index:40');
+    tl.set(d, { visibility: 'visible' }, t); tl.set(d, { visibility: 'hidden' }, t + dur);
+    tl.set(root, { filter: 'grayscale(1) contrast(1.15)' }, t); tl.set(root, { filter: 'none' }, t + dur);
+    tl.fromTo(root, { scale: 1 }, { scale: 1.045, duration: .12, ease: 'power3.out', immediateRender: false }, t); tl.set(root, { scale: 1 }, t + dur);
+    flash(t, '#fff', .5);
+  } else if (kind === 'shift') {
+    dur = dur || 1.1; const d = fxDiv(`background:${ACCENT};mix-blend-mode:color;z-index:40`);
+    tl.set(d, { visibility: 'visible', opacity: 0 }, t); tl.to(d, { opacity: .85, duration: .12 }, t); tl.to(d, { opacity: 0, duration: .5 }, t + dur - .5);
+    tl.set(d, { visibility: 'hidden' }, t + dur);
+  } else throw new Error('interrupt kind ' + kind);
+}
+
+// ---------------------------------------------------------------- HTML overlays: pills, counters, big numbers
+function ov(cls, html, css) {
+  const d = document.createElement('div'); d.className = 'ov ' + cls; d.innerHTML = html; if (css) d.style.cssText += css;
+  root.appendChild(d); gsap.set(d, { visibility: 'hidden' }); return d;
+}
+function place(d, cx, cy) { gsap.set(d, { x: cx - d.offsetWidth / 2, y: cy - d.offsetHeight / 2 }); return d; }
+function showAt(d, t, from) {
+  if (t === 0) { gsap.set(d, { visibility: 'visible', scale: 1 }); tl.set(d, { visibility: 'visible', scale: 1 }, 0); return d; }
+  tl.set(d, { visibility: 'visible' }, t); tl.fromTo(d, { scale: from === undefined ? .2 : from }, { scale: 1, duration: .32, ease: 'back.out(2.4)', immediateRender: false }, t); return d;
+}
+function hideAt(d, t) { tl.to(d, { scale: .2, duration: .16, ease: 'power2.in' }, t); tl.set(d, { visibility: 'hidden' }, t + .16); return d; }
+function label(cx, cy, text, bg, fg, size) {
+  return place(ov('pill ink-none', text, `background:${bg || PURPLE};color:${fg || '#fff'};${size ? `font-size:${size}px` : ''}`), cx, cy);
+}
+const fmt = (v, dec) => Number(v).toLocaleString('en-US', { minimumFractionDigits: dec || 0, maximumFractionDigits: dec || 0 });
+// a counting number: counter(cx, cy, t, dur, from, to, {pre, suf, sub, dec, size, color})
+function counter(cx, cy, t, dur, from, to, o) {
+  o = o || {}; dur = Math.min(dur, o.max || 1.1);   // land the number fast so it can be read
+  const d = ov('num ink', '', `${o.size ? `font-size:${o.size}px;` : ''}${o.color ? `color:${o.color};` : ''}`);
+  const st = { v: from }, render = () => { d.innerHTML = `${o.pre || ''}${fmt(st.v, o.dec)}${o.suf || ''}${o.sub ? `<small>${o.sub}</small>` : ''}`; };
+  st.v = to; render(); place(d, cx, cy); st.v = from; render();
+  showAt(d, t);
+  tl.to(st, { v: to, duration: dur, ease: o.ease || 'power2.out', onUpdate: render }, t);
+  return d;
+}
+
+// ================================================================= THE REEL'S SCENE (scene.js)
+const __ovBefore = new Set(root.querySelectorAll('.ov'));
+/*SCENE_JS*/
+// every overlay the scene made clears when the CTA starts (labels must never leak into the end card or the loop frame)
+root.querySelectorAll('.ov').forEach(d => { if (!__ovBefore.has(d)) tl.set(d, { visibility: 'hidden' }, CTA.start - .05); });
+// ================================================================= series furniture: headline, kinetic captions, CTA, loop
+
+// headline: one block per run of identical heads; *word* = gold
+const H = SPEC.heads;
+const headDivs = [];
+for (let i = 0; i < N;) {
+  let j = i + 1; while (j < N && H[j] === H[i]) j++;
+  if (H[i]) {
+    const d = ov((i === 0 ? 'head hook' : 'head') + ' ink', '<div>' + H[i].replace(/\*(.+?)\*/g, '<b>$1</b>') + '</div>');
+    const tOut = j < N ? S[j] - .12 : CTA.start - .1;
+    showAt(d, i === 0 ? 0 : S[i] - .05, .55);
+    hideAt(d, Math.max(tOut, S[i] + .4));
+    headDivs.push([i, d]);
+  }
+  i = j;
+}
+// kinetic captions: chunks of <=3 words, the spoken word in gold
+const chunks = [];
+for (let l = 0; l < N; l++) {
+  const ws = WORDS.filter(w => w.l === l); let cur = [];
+  ws.forEach((w, k) => { cur.push(w); if (cur.length >= 3 || /[.,?!;:]$/.test(w.w) || k === ws.length - 1) { chunks.push(cur); cur = []; } });
+}
+chunks.forEach((c, k) => {
+  const d = ov('cap ink', c.map(w => `<span>${w.w.replace(/[*]/g, '')}</span>`).join(''));
+  const spans = [...d.querySelectorAll('span')];
+  const next = chunks[k + 1];
+  const tIn = k === 0 ? 0 : c[0].s - .04;
+  const sameLine = next && next[0].l === c[0].l;
+  const tOut = next ? (sameLine ? next[0].s - .04 : Math.min(next[0].s - .04, E(c[0].l) + .25)) : LOOP;
+  gsap.set(d, { x: 0, y: 0 });
+  if (k === 0) { gsap.set(d, { visibility: 'visible' }); tl.set(d, { visibility: 'visible' }, 0); }
+  else { tl.set(d, { visibility: 'visible' }, tIn); tl.fromTo(d, { scale: .82 }, { scale: 1, duration: .14, ease: 'back.out(2)', immediateRender: false }, tIn); }
+  tl.set(d, { visibility: 'hidden' }, tOut);
+  c.forEach((w, i) => {
+    const t1 = i + 1 < c.length ? c[i + 1].s : tOut;
+    if (k === 0 && i === 0) gsap.set(spans[i], { color: GOLD, scale: 1.05 });
+    tl.set(spans[i], { color: GOLD, scale: 1.05 }, w.s);
+    tl.set(spans[i], { color: WHITE, scale: 1 }, Math.max(w.s + .05, t1));
+  });
+  if (k === 0) {                    // the loop frame shows the opening caption again
+    tl.set(d, { visibility: 'visible', scale: 1 }, LOOP);
+    tl.set(spans[0], { color: GOLD, scale: 1.05 }, LOOP);
+  }
+});
+
+// CTA: clear the stage, four action pills popping on their spoken words, then "tomorrow"
+(function () {
+  const ICON = {
+    like: 'M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l1-4.6v-.3c0-.4-.2-.8-.4-1.1L13.2 1 6.6 7.6C6.2 7.9 6 8.4 6 9v10c0 1.1.9 2 2 2h9c.8 0 1.5-.5 1.8-1.2l3-7.1c.1-.2.2-.5.2-.7v-2z',
+    follow: 'M15 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm-9-2V7H4v3H1v2h3v3h2v-3h3v-2H6zm9 4c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z',
+    share: 'M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z',
+    comment: 'M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z',
+  };
+  const ROWS = [['like', 'LIKE', '#2f8cff', '#fff'], ['follow', 'FOLLOW', GOLD, INK], ['share', 'SHARE', PURPLE, '#fff'], ['comment', 'COMMENT', '#ff3d6e', '#fff']];
+  SCENES.forEach(g => out(g, CTA.start - .05, .25));
+  const ring = el('g', {}, stage); gsap.set(ring, { opacity: 0 });
+  for (let k = 0; k < 3; k++) el('ellipse', { cx: 540, cy: 860, rx: 300 + k * 70, ry: 300 + k * 70, fill: 'none', stroke: [GOLD, PURPLE, BLUE][k], 'stroke-width': 3, opacity: .35 - k * .08, 'stroke-dasharray': '6 14' }, ring);
+  tl.to(ring, { opacity: 1, duration: .3 }, CTA.start);
+  tl.fromTo(ring, { rotation: 0, svgOrigin: '540 860' }, { rotation: 40, svgOrigin: '540 860', duration: LOOP - CTA.start, ease: 'none', immediateRender: false }, CTA.start);
+  tl.set(ring, { opacity: 0 }, LOOP);
+  const ys = [590, 770, 950, 1130];
+  let last;
+  ROWS.forEach(([k, txt, bg, fg], i) => {
+    const d = ov('pill', `<svg width="68" height="68" viewBox="0 0 24 24"><path d="${ICON[k]}" fill="${fg}"/></svg><span>${txt}</span>`,
+      `background:${bg};color:${fg};font-size:66px;padding:22px 50px 24px 34px`);
+    place(d, 540, ys[i]);
+    showAt(d, CTA[k] - .04, 0);
+    tl.set(d, { visibility: 'hidden' }, LOOP);
+    last = d;
+  });
+  tl.to(last, { scale: 1.14, duration: .14, ease: 'power2.out' }, CTA.comment + .6);
+  tl.to(last, { scale: 1, duration: .45, ease: 'back.out(2.5)' }, CTA.comment + .74);
+  const tom = ov('head ink', '<div>NEW REEL <b>TOMORROW</b></div>');
+  showAt(tom, CTA.tomorrow - .1, .5);
+  tl.set(tom, { visibility: 'hidden' }, LOOP);
+})();
+
+// loop: cut back to the opening image (OPENING drawn again, static) with the opening headline
+(function () {
+  const g = el('g', {}, stage); gsap.set(g, { opacity: 0 });
+  OPENING(g);
+  tl.set(g, { opacity: 1 }, LOOP);
+  if (headDivs.length && headDivs[0][0] === 0) tl.set(headDivs[0][1], { visibility: 'visible', scale: 1 }, LOOP);
+})();
+
+tl.set({}, {}, DURATION);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+})();
+</script>
+</div>
+</body></html>

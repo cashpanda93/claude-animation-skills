@@ -1,0 +1,3 @@
+script: nakedeye  |  heard: naked eye
+script: lightyear  |  heard: light year
+script: reel  |  heard: real

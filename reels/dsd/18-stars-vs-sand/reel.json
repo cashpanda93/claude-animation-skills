@@ -1,0 +1,198 @@
+{
+ "title": "18 · More stars than grains of sand?",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "mood": "awe",
+ "seed": 238,
+ "accent": "#c9a0ff",
+ "climax": 11,
+ "hooks": [
+  "There may be more stars than grains of sand on Earth's beaches.",
+  "Hubble found ten thousand galaxies in a patch of sky this small.",
+  "Count the Milky Way's stars, one per second. See you in a few thousand years."
+ ],
+ "cta": "Like, follow, share this, and comment your pick. See you tomorrow!",
+ "lines": [
+  {
+   "say": "There may be more stars than grains of sand on Earth's beaches.",
+   "head": "STARS > *SAND*?",
+   "shot": "A beach at night, sand grains glittering into a sky of stars",
+   "cam": "Low tilt from the sand up to the Milky Way",
+   "prompt": "A dark beach at night, individual sand grains glittering in the foreground, rising into a dense sky of countless stars and the Milky Way",
+   "sfx": "boom"
+  },
+  {
+   "say": "Sounds impossible. So let's count.",
+   "head": "LET'S *COUNT*",
+   "shot": "A tally counter clicking",
+   "cam": "Snap zoom",
+   "prompt": "A glowing tally counter floating in a starfield"
+  },
+  {
+   "say": "Our Milky Way holds roughly a hundred to four hundred billion stars.",
+   "head": "MILKY WAY: *100–400 BILLION*",
+   "shot": "The Milky Way's spiral from above, a range counter",
+   "cam": "Overhead pull back",
+   "prompt": "A barred spiral galaxy seen from above, billions of stars"
+  },
+  {
+   "say": "Count one a second, and you'd need thousands of years.",
+   "head": "1/SEC: *THOUSANDS OF YEARS*",
+   "shot": "A clock spinning while stars tick off",
+   "cam": "Hold",
+   "prompt": "A spinning glowing clock face with stars ticking away one by one",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Now, how many galaxies are there?",
+   "head": "HOW MANY *GALAXIES*?",
+   "shot": "Pull back from the Milky Way into a field of galaxies",
+   "cam": "Huge pull back",
+   "prompt": "A camera pulling back from one spiral galaxy to reveal many galaxies scattered across space"
+  },
+  {
+   "say": "Hubble stared at a patch of sky as small as a sand grain at arm's length.",
+   "head": "A *SAND GRAIN* OF SKY",
+   "shot": "An outstretched hand holding a single sand grain up against the night sky",
+   "cam": "Over the shoulder",
+   "prompt": "A silhouetted outstretched hand holding a single grain of sand up against a dark patch of night sky, no face"
+  },
+  {
+   "say": "It found about ten thousand galaxies.",
+   "head": "*10,000* GALAXIES",
+   "shot": "The grain's patch opens into a deep field packed with galaxies",
+   "cam": "Lens zoom into the grain",
+   "prompt": "A deep field image packed with thousands of colourful galaxies of every shape",
+   "sfx_at": [
+    [
+     "ten",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Repeat that across the whole sky: hundreds of billions of galaxies, maybe more.",
+   "head": "*HUNDREDS OF BILLIONS*",
+   "shot": "Tiles of deep fields covering the sky sphere",
+   "cam": "Pull back",
+   "prompt": "A sphere of the sky tiled with countless deep-field patches full of galaxies"
+  },
+  {
+   "say": "How do we know? We multiply: galaxies times stars per galaxy.",
+   "head": "HOW DO WE *KNOW*?",
+   "shot": "Multiplication of galaxy and star icons",
+   "cam": "Graphic",
+   "prompt": "Rows of galaxies multiplying into rivers of stars",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "That gives a one followed by twenty-two zeros, or more.",
+   "head": "1 + *22 ZEROS*",
+   "shot": "Zeros cascading across the frame",
+   "cam": "Zeros pour in",
+   "prompt": "A cascade of glowing numerals filling space",
+   "sfx_at": [
+    [
+     "zeros",
+     "ping"
+    ]
+   ]
+  },
+  {
+   "say": "Beach sand? One estimate says seven and a half quintillion grains.",
+   "head": "SAND: *7.5 QUINTILLION*",
+   "shot": "Every beach on Earth highlighted on a globe",
+   "cam": "Orbit the globe",
+   "prompt": "A night globe of Earth with every coastline glowing golden like sand"
+  },
+  {
+   "say": "So the stars likely win, by more than a thousand to one.",
+   "head": "STARS WIN *1,000 : 1*",
+   "shot": "A balance: one grain against a thousand stars",
+   "cam": "Hold, scale tips",
+   "prompt": "A glowing balance scale with a single grain of sand on one side and a thousand stars on the other",
+   "sfx_at": [
+    [
+     "thousand",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Both numbers are rough, possibly off by ten times.",
+   "head": "ROUGH *ESTIMATES*",
+   "shot": "The numbers blur and wobble",
+   "cam": "Glitch",
+   "prompt": "Numbers blurring and wavering in a starfield"
+  },
+  {
+   "say": "Next time you hold a handful of sand, the sky still has more.",
+   "head": "THE SKY HAS *MORE*",
+   "shot": "Sand pouring from a hand into a starfield",
+   "cam": "Slow motion",
+   "prompt": "Sand pouring from a silhouetted hand, each grain turning into a star as it falls, no face"
+  },
+  {
+   "say": "Which feels bigger to you: a beach, or the night sky?",
+   "head": "BEACH OR *SKY*?",
+   "shot": "The beach under the stars again",
+   "cam": "Slow push",
+   "prompt": "A dark beach under a dense starry sky and the Milky Way"
+  }
+ ],
+ "facts": [
+  [
+   "Milky Way: roughly 100-400 billion stars",
+   "NASA/ESA estimates",
+   "Estimate"
+  ],
+  [
+   "One star per second for 100-400 billion stars → ~3,200-12,700 years",
+   "Arithmetic",
+   "Calculated"
+  ],
+  [
+   "Hubble Ultra Deep Field: ~10,000 galaxies in a patch about 1/13,000,000 of the sky",
+   "NASA/ESA (2004)",
+   "Measured"
+  ],
+  [
+   "That patch is roughly a sand grain (~1 mm) at arm's length",
+   "Angular-size comparison (~2-5 arcmin)",
+   "Approximate"
+  ],
+  [
+   "Galaxies in the observable universe: hundreds of billions to ~2 trillion",
+   "Conselice et al. 2016; New Horizons 2021 background light",
+   "Estimate; debated"
+  ],
+  [
+   "Total stars ~10^22 to 10^24",
+   "ESA; multiplication of averages",
+   "Estimate"
+  ],
+  [
+   "Beach sand grains ~7.5 × 10^18",
+   "University of Hawaii estimate",
+   "Rough estimate"
+  ],
+  [
+   "Ratio ≥ ~1,000 : 1 on the low star estimate",
+   "Arithmetic",
+   "Calculated"
+  ],
+  [
+   "Both estimates are uncertain by an order of magnitude or more",
+   "As above",
+   "Flagged honestly"
+  ]
+ ],
+ "caption": "Hubble found about ten thousand galaxies in a patch of sky the size of a sand grain held at arm's length, so the stars probably outnumber every grain on Earth's beaches. Which feels bigger to you: a beach, or the night sky?",
+ "hashtags": [
+  "#Stars",
+  "#Hubble",
+  "#Universe",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}
