@@ -11,3 +11,8 @@ Every reel built from this repo (any skill, any topic, any channel) ends with a 
 - **Reference:** `reels/olympus-mons/scene.html`, beat 15, is a working end card to copy.
 
 When writing a Facebook or Instagram caption for a reel, keep the caption itself free of "like if / share if" bait; the CTA lives in the video.
+
+# Session rules
+
+- **"status update":** when the owner types "status update" in a session, reply in a few short lines with (1) what you are working on right now and (2) what is queued next.
+- Never put the owner's name, email or location in anything (commits, files, captions, messages).
