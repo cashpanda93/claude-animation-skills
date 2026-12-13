@@ -186,3 +186,11 @@ Newest at the bottom. Format: playbook/README.md.
 - Still weak: hammer-jam visual is basic; crowd shot is generic.
 - Change for the next reel (one, specific): topic 19 (Nobel, painterly): build around Nobel's obituary newspaper and the dynamite crate as focal objects.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-13 19-nobel (explainer, 81.67 s)
+- Measured: 8 cuts, average shot 9.07 s, longest 27.07 s, -14.1 LUFS, peak -1.8 dBTP. Flags: first visual change, average shot length.
+- Scorecard (1-5, see playbook/SCORECARD.md): hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35
+- Better than last time: newspaper and dynamite as focal props; dark title band keeps text readable over varied scenes.
+- Still weak: cannon prop looks lopsided; several shots share the same study backdrop.
+- Change for the next reel (one, specific): topic 20 (Handshake, stick-figure): use clear evidence vs legend visuals, one claim per shot.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
