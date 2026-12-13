@@ -170,3 +170,11 @@ Newest at the bottom. Format: playbook/README.md.
 - Still weak: first scene text overlaps the caption area slightly; narration is long for 70 s.
 - Change for the next reel (one, specific): topic 17 (California island, painterly): old-map look with a big focal object per shot.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-13 17-island (explainer, 79.59 s)
+- Measured: 5 cuts, average shot 13.27 s, longest 51.27 s, -14.1 LUFS, peak -1.8 dBTP. Flags: first visual change, average shot length.
+- Scorecard (1-5, see playbook/SCORECARD.md): hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35
+- Better than last time: parchment-map look with one large focal object per shot; dark title band fixed unreadable dark-on-parchment text.
+- Still weak: figure silhouettes are minimal; many shots are map-only.
+- Change for the next reel (one, specific): topic 18 (QWERTY, stick-figure): show the typewriter jam problem with big keys and a before/after layout.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
