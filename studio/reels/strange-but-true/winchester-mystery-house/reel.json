@@ -1,0 +1,39 @@
+{
+  "title": "The Winchester Mystery House",
+  "number": 16,
+  "lines": [
+    {"say": "This mansion has stairs that lead to nowhere.", "head": "Stairs to *nowhere*"},
+    {"say": "It's the Winchester Mystery House, in San Jose, California.", "head": "The *Winchester* House"},
+    {"say": "Its owner, Sarah Winchester, was heir to a rifle fortune.", "head": "A *rifle* fortune"},
+    {"say": "In eighteen eighty six, she bought a farmhouse here.", "head": "Just a *farmhouse*"},
+    {"say": "Then she kept building, and building, and building.", "head": "She kept *building*", "sfx_at": [["building", "ping"]]},
+    {"say": "One report says a tower was torn down and rebuilt sixteen times.", "head": "Rebuilt *sixteen* times?"},
+    {"say": "By the end: about a hundred sixty rooms and ten thousand windows.", "head": "About *160* rooms"},
+    {"say": "There are doors that open onto walls,", "head": "Doors into *walls*"},
+    {"say": "and a second floor door that opens onto thin air.", "head": "A door to *nothing*"},
+    {"say": "Why? The legend says a medium told her to build for spirits,", "head": "The *legend*", "sfx_at": [["legend", "swell"]]},
+    {"say": "the spirits of people lost to Winchester rifles.", "head": "Restless *spirits*?"},
+    {"say": "Stop building, the story goes, and she would die.", "head": "Never *stop*?"},
+    {"say": "But historians doubt it. No record of that medium has been found.", "head": "Historians *doubt* it"},
+    {"say": "Many dead end stairs likely came from the nineteen oh six earthquake.", "head": "The *1906* quake", "sfx_at": [["earthquake", "pop"]]},
+    {"say": "It wrecked the top floors, and she never rebuilt them.", "head": "Never *rebuilt*"},
+    {"say": "So what built it: ghosts, or one woman's endless experiment?", "head": "Ghosts or *experiment*?"}
+  ],
+  "next": "Earth's Natural Nuclear Reactor",
+  "caption": "One widow kept adding rooms to her San Jose mansion until it had stairs to nowhere and doors that open onto walls. So what built it: ghosts, or one woman's endless experiment?",
+  "hashtags": ["#StrangeButTrue", "#WinchesterMysteryHouse", "#History", "#TrueStory"],
+  "poster": "A dim Victorian hallway at night in the Winchester Mystery House: rich purple wallpaper, a glowing staircase that climbs straight into the ceiling and stops, a small door set high up on the wall with nothing below it, gas-lamp sconces, a small faceless silhouette of a woman in a long mourning dress and veil holding a candle at the foot of the stairs, Hoot the owl on the newel post, headline 'Stairs to nowhere'.",
+  "facts": [
+    {"claim": "The Winchester Mystery House is a sprawling Victorian mansion in San Jose, California", "source": "Wikipedia, 'Winchester Mystery House' (525 South Winchester Blvd, San Jose); National Park Service, 'Winchester House' place page"},
+    {"claim": "Its owner, Sarah Winchester, was the widow of William Wirt Winchester and heir to the Winchester rifle fortune", "source": "Wikipedia, 'Winchester Mystery House' and 'Sarah Winchester'; Mary Jo Ignoffo, 'Captive of the Labyrinth: Sarah L. Winchester, Heiress to the Rifle Fortune' (University of Missouri Press)"},
+    {"claim": "In 1886 she bought a ranch with an eight-room farmhouse (county records say 1886; some older accounts say 1884)", "source": "Wikipedia, 'Winchester Mystery House' (1886 purchase from county records; HABS repeated the 1884 date)"},
+    {"claim": "She kept adding to and remodeling the house for years; reports say it grew from 8 to 26 rooms in six months early on. The '24 hours a day for 38 years' claim is a legend and is not voiced", "source": "99% Invisible, 'Mystery House' (transcript); Wikipedia, 'Winchester Mystery House' (breaks for months; around-the-clock claim false)"},
+    {"claim": "One report says a seven-story tower was torn down and rebuilt 16 times (voiced as 'one report says')", "source": "Wikipedia, 'Winchester Mystery House', citing an 1897 San Jose News report"},
+    {"claim": "At her death in 1922 the house had about 160 rooms and about 10,000 windows (door and staircase counts differ by source, so they are not voiced)", "source": "National Park Service ('a 160-room house'); Wikipedia (160 rooms, 10,000 windows); Mental Floss, '14 Haunting Facts About the Winchester Mystery House' (about 160 rooms, 10,000 windows)"},
+    {"claim": "Some doors open onto blank walls, and a second-floor door opens onto nothing", "source": "Mental Floss, '14 Haunting Facts About the Winchester Mystery House'; Wikipedia ('doors now opened onto nothing' after 1906)"},
+    {"claim": "Legend (told as legend): a medium told her to build a house for the spirits of people killed by Winchester rifles and that if she stopped building she would die", "source": "National Park Service ('reportedly' consulted a spiritualist; keep building to appease the spirits); Mental Floss (medium quotes); Wikipedia (legend of medium 'Adam Coons')"},
+    {"claim": "Historians doubt the legend: researchers found no record of the medium in spiritualist periodicals or Boston directories, and historian Mary Jo Ignoffo found no evidence she believed she had to keep building", "source": "Wikipedia, 'Winchester Mystery House'; 99% Invisible, 'Mystery House' (medium not on a list of New England mediums; Ignoffo calls the myth insulting)"},
+    {"claim": "Historians say many of the stairs and doors that lead nowhere came mostly from the 1906 earthquake, which toppled the tower and destroyed the third- and fourth-story additions; she had the rubble cleared and did not rebuild them (voiced with 'likely')", "source": "Wikipedia, 'Winchester Mystery House'; 99% Invisible, 'Mystery House' (stairs to nowhere 'probably did lead somewhere once'; front boarded up)"},
+    {"claim": "Ignoffo describes Sarah Winchester as a keen amateur ('architect wannabe') who experimented with the house", "source": "99% Invisible, 'Mystery House', interview with Mary Jo Ignoffo"}
+  ]
+}

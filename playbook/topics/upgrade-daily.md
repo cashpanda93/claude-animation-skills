@@ -17,4 +17,5 @@ One line per reel: number, slug, title, status.
 - #13 ten-thousand-steps: Do you really need 10,000 steps a day? (built)
 - #14 stretching-before-exercise: Does stretching prevent injury? (built)
 - #15 power-pose-check: Do power poses really work? (built)
-- #16 gratitude-journal: Does a gratitude journal work? (planned)
+- #16 gratitude-journal: Does a gratitude journal work? (built)
+- #17 phone-nearby-attention: Does your phone drain your focus? (planned)

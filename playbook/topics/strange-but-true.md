@@ -17,4 +17,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #13 great-emu-war: The Great Emu War, when Australia's army fought birds (built)
 - #14 radium-girls: The Radium Girls, the glowing paint and the fight for worker safety (built)
 - #15 island-of-the-dolls: The Island of the Dolls, Xochimilco's island hung with old dolls (built)
-- #16 winchester-mystery-house: The Winchester Mystery House, stairs to nowhere and doors into walls (planned)
+- #16 winchester-mystery-house: The Winchester Mystery House, stairs to nowhere and doors into walls (built)
+- #17 natural-nuclear-reactor: Earth's natural nuclear reactor, Oklo in Gabon, about 2 billion years ago (planned)

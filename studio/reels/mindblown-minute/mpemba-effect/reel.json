@@ -1,0 +1,139 @@
+{
+  "title": "Can hot water freeze faster than cold?",
+  "number": 16,
+  "lines": [
+    {
+      "say": "Can hot water freeze faster than cold water?",
+      "head": "Hot *freezes first*?"
+    },
+    {
+      "say": "In 1963, student Erasto Mpemba made ice cream.",
+      "head": "Mpemba's *ice cream*",
+      "sfx_at": [
+        [
+          "cream",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "He froze his mix while it was still hot.",
+      "head": "Still *hot*"
+    },
+    {
+      "say": "It froze before a classmate's cooler mix.",
+      "head": "Hot *won*",
+      "sfx_at": [
+        [
+          "before",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "His teacher called it Mpemba's physics, not universal physics.",
+      "head": "Teacher: *no way*"
+    },
+    {
+      "say": "He published it in 1969 with a physicist.",
+      "head": "Published *1969*"
+    },
+    {
+      "say": "Aristotle noticed something similar over two thousand years ago.",
+      "head": "Aristotle *too*",
+      "sfx_at": [
+        [
+          "Aristotle",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "One idea: hot water evaporates, leaving less to freeze.",
+      "head": "Less *water*"
+    },
+    {
+      "say": "Escaping gases and swirling currents may help too.",
+      "head": "Gas and *currents*"
+    },
+    {
+      "say": "The twist: careful tests often find no effect.",
+      "head": "The *twist*",
+      "sfx_at": [
+        [
+          "twist",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "A 2016 study: a misplaced thermometer can fake it.",
+      "head": "Thermometer *trick*"
+    },
+    {
+      "say": "Yet in 2020, a laser-held bead cooled faster from hot.",
+      "head": "A tiny *bead*",
+      "sfx_at": [
+        [
+          "bead",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "So it can happen, but for water, scientists still argue.",
+      "head": "Still *debated*"
+    },
+    {
+      "say": "Would you bet on the hot cup, or the cold one?",
+      "head": "Your *bet*?"
+    }
+  ],
+  "next": "Are you mostly bacteria?",
+  "caption": "A Tanzanian student's hot ice cream mix froze first, and scientists still argue about whether hot water really can. Would you bet on the hot cup or the cold one?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#Physics",
+    "#ScienceFacts"
+  ],
+  "poster": "Inside an icy freezer, a glass tagged HOT is frozen solid and sparkling while a glass tagged COLD is still liquid, red and blue thermometers beside them, a gold HOT FREEZES FIRST? badge, Spark the lightbulb gasping, headline 'Hot freezes first?'.",
+  "facts": [
+    {
+      "claim": "In 1963, as a student at Magamba Secondary School in Tanzania, Erasto Mpemba put his hot ice cream mix (boiled milk and sugar) in the freezer without letting it cool; after about an hour and a half it had frozen while a classmate's unboiled (cooler) mix was still a thick liquid",
+      "source": "PBS NOVA, 'The ice cream that changed physics' (quoting Mpemba's own account)"
+    },
+    {
+      "claim": "His teacher told him: 'that is Mpemba's physics and not the universal physics'",
+      "source": "PBS NOVA, 'The ice cream that changed physics'"
+    },
+    {
+      "claim": "Mpemba and physicist Denis Osborne published the observation in Physics Education in 1969, and the effect is named after Mpemba",
+      "source": "Burridge & Linden, 'Questioning the Mpemba effect: hot water does not cool more quickly than cold', Scientific Reports 6:37665 (2016), PMC5121640; PBS NOVA"
+    },
+    {
+      "claim": "Aristotle (Meteorology, Book I, Part 12) wrote that warm water freezes quickly; Francis Bacon and Descartes made similar observations. Said as 'noticed something similar'",
+      "source": "Burridge & Linden, Scientific Reports (2016); PBS NOVA"
+    },
+    {
+      "claim": "Proposed explanations include evaporation (less water left to freeze), dissolved gases, convection and supercooling; none is agreed. Hedged in the script with 'one idea' and 'may'",
+      "source": "Burridge & Linden, Scientific Reports (2016) (summarising the winning 2012 Royal Society of Chemistry entry); Kumar & Bechhoefer, Nature 584:64-68 (2020), abstract: 'no general consensus on its underlying cause'"
+    },
+    {
+      "claim": "Across published studies, cooling time generally rose with starting temperature; in the authors' own tests, 400 g of water starting at about 22, 57 and 85 C took about 6,400, 9,500 and 10,800 s to reach 0 C (the chart shows these as about 1.8, 2.6 and 3.0 hours); they found no evidence for meaningful observations of the effect",
+      "source": "Burridge & Linden, Scientific Reports (2016), PMC5121640"
+    },
+    {
+      "claim": "A thermometer placed just 1 cm higher or lower could create an apparent Mpemba effect",
+      "source": "Burridge & Linden, Scientific Reports (2016), PMC5121640"
+    },
+    {
+      "claim": "In 2020, researchers observed the Mpemba effect reproducibly in a colloidal system (a microscopic glass bead in water, moved by laser light); with tuned settings, cooling from hot was exponentially faster",
+      "source": "Kumar & Bechhoefer, 'Exponentially faster cooling in a colloidal system', Nature 584:64-68 (2020), PubMed 32760048; PBS NOVA"
+    },
+    {
+      "claim": "The effect in water remains controversial; scientists have not agreed on whether, or why, it happens",
+      "source": "Kumar & Bechhoefer, Nature (2020) abstract ('some controversy', 'no general consensus'); PBS NOVA ('plenty left to figure out')"
+    }
+  ]
+}

@@ -17,4 +17,5 @@ One line per reel number: slug, title, status. Never repeat or closely overlap a
 - #13 super-soaker-heat-pump-experiment: The Super Soaker began as a heat pump experiment (built)
 - #14 play-doh-wallpaper-cleaner: Play-Doh started as a wallpaper cleaner (built)
 - #15 how-a-qr-code-works: How a QR code stores data (built)
-- #16 how-a-lock-works: How a pin tumbler lock works (planned)
+- #16 how-a-lock-works: How a pin tumbler lock works (built)
+- #17 bubble-wrap-wallpaper: Bubble Wrap was meant to be wallpaper (planned)

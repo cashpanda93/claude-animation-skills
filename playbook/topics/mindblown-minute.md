@@ -17,4 +17,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #13 more-trees-than-stars: More trees on Earth than stars in our galaxy (built)
 - #14 your-body-glows: Your body glows in the dark, just too faintly to see (built)
 - #15 bees-understand-zero: Bees understand zero (built)
-- #16 mpemba-effect: Can hot water freeze faster than cold? (planned)
+- #16 mpemba-effect: Can hot water freeze faster than cold? (built)
+- #17 body-bacteria-ratio: Are you mostly bacteria? (planned; a 2016 recount puts bacteria and human cells at about one to one)
