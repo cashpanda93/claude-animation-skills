@@ -16,7 +16,10 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 4 | moon-far-side | The Far Side of the Moon | built |
 | 5 | true-size-africa | Africa Swallows the Map | built |
 | 6 | point-roberts-exclave | The US Town You Reach Through Canada | built |
-| 7-21 | — | — | queued |
+| 7 | farther-north-quiz | Farther North Than You Think (quiz) | built |
+| 8 | valles-marineris | The Scar That Could Swallow a Continent (Mars) | built |
+| 9 | russia-time-zones | One Country, 11 Different Times | built |
+| 10-21 | — | — | queued |
 
 ## 2. MMA in 30 Seconds, series 2 (from Jan 1)
 

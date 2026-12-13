@@ -1,0 +1,84 @@
+{
+  "title": "One Country, 11 Different Times",
+  "number": 9,
+  "lines": [
+    {
+      "say": "One country has eleven different times right now.",
+      "head": "*11 different* times right now"
+    },
+    {
+      "say": "This is Russia, the widest country on Earth.",
+      "head": "The *widest* country on Earth"
+    },
+    {
+      "say": "It stretches across eleven time zones.",
+      "head": "*11 time zones* total",
+      "sfx_at": [["eleven", "ping"]]
+    },
+    {
+      "say": "From Kaliningrad in the west to Kamchatka in the east.",
+      "head": "*Kaliningrad* to *Kamchatka*",
+      "sfx_at": [["Kamchatka", "whoosh"]]
+    },
+    {
+      "say": "Those two zones sit ten hours apart.",
+      "head": "*10 hours* apart",
+      "sfx_at": [["ten", "pop"]]
+    },
+    {
+      "say": "When people in Kaliningrad eat breakfast, Kamchatka is already asleep.",
+      "head": "Breakfast here, *bedtime* there"
+    },
+    {
+      "say": "Russia spans more than 140 degrees of longitude.",
+      "head": "*140+ degrees* of longitude",
+      "sfx_at": [["140", "ping"]]
+    },
+    {
+      "say": "That is more than a third of the entire globe.",
+      "head": "A *third* of the globe"
+    },
+    {
+      "say": "In 2010, Russia tried cutting down to nine zones.",
+      "head": "Tried cutting to *nine* zones",
+      "sfx_at": [["2010", "pop"]]
+    },
+    {
+      "say": "It did not stick. Eleven zones came back by 2014.",
+      "head": "*11* came back by 2014",
+      "sfx_at": [["back", "pop"]]
+    },
+    {
+      "say": "France technically has more zones, thanks to island territories.",
+      "head": "France has *more* zones"
+    },
+    {
+      "say": "But France's zones are scattered across islands.",
+      "head": "France's zones are *scattered*"
+    },
+    {
+      "say": "Russia's eleven zones all share one unbroken mainland.",
+      "head": "One *unbroken* mainland",
+      "sfx_at": [["unbroken", "swell"]]
+    },
+    {
+      "say": "Could you imagine scheduling a meeting across all of them?",
+      "head": "Could *you* schedule this?"
+    },
+    {
+      "say": "Like, follow, share, and comment the time zone you would pick.",
+      "head": "Which *time zone* fits you?"
+    }
+  ],
+  "next": "The country you could fly over in ten minutes",
+  "caption": "Russia spans 11 time zones, from Kaliningrad to Kamchatka, a 10-hour gap on one unbroken mainland. France technically has more zones, but only thanks to scattered islands. Which time zone would you want?",
+  "hashtags": ["#MapMysteries", "#Russia", "#Geography", "#MapFacts"],
+  "poster": "A wide landmass stretched edge to edge across the frame with glowing clock pins at intervals showing different times, Atlas the globe mascot looking amazed at the span.",
+  "facts": [
+    {"claim": "Russia has 11 time zones, from Kaliningrad in the west (UTC+2) to Kamchatka in the east (UTC+12), a 10-hour difference.", "source": "The Globalist, 'Clocking Russia From East to West'"},
+    {"claim": "Russia briefly reduced its number of time zones in a 2010 reform before restoring 11 zones in 2014.", "source": "GeographyWorlds, 'Russia's 11 Time Zones: Spanning a Third of the Globe'"},
+    {"claim": "Russia spans slightly more than 142 degrees of longitude, making it the widest country on Earth.", "source": "Traveller.com.au, 'Which nation has the most time zones?'"},
+    {"claim": "France technically has more time zones than Russia (12) when its overseas territories are counted, but unlike Russia's, they are not on one contiguous mainland.", "source": "The Globalist, 'Clocking Russia From East to West'"},
+    {"claim": "Moscow Mean Time was Russia's first standardized time zone, adopted in 1880.", "source": "WorldAtlas, 'How Many Time Zones Are in Russia?'"}
+  ]
+}
