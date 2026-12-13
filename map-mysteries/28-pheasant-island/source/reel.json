@@ -1,0 +1,70 @@
+{
+  "title": "The Island That Changes Country Every Six Months",
+  "number": 28,
+  "lines": [
+    {
+      "say": "In a river between Spain and France sits a tiny, uninhabited island.",
+      "head": "*Tiny Island*, Two Countries"
+    },
+    {
+      "say": "It's called Pheasant Island, and it belongs to both countries.",
+      "head": "Meet *Pheasant Island*"
+    },
+    {
+      "say": "But not at the same time.",
+      "head": "*Not* at the Same Time"
+    },
+    {
+      "say": "For six months, Spain governs it.",
+      "head": "*Spain* Governs for 6 Months",
+      "sfx_at": [["it.", "ping"]]
+    },
+    {
+      "say": "Then, every six months, control switches to France.",
+      "head": "Then *France* Takes Over",
+      "sfx_at": [["France.", "pop"]]
+    },
+    {
+      "say": "This has happened without interruption since 1659.",
+      "head": "Since *1659*, Without a Break"
+    },
+    {
+      "say": "That's when the Treaty of the Pyrenees was signed right there on the island.",
+      "head": "A *Treaty* Signed Right There"
+    },
+    {
+      "say": "It ended decades of war between the two kingdoms.",
+      "head": "*Ended* Decades of War"
+    },
+    {
+      "say": "Every handover, officials from both countries meet on the island to exchange papers.",
+      "head": "*Handover Day*: Papers Exchanged",
+      "sfx_at": [["papers.", "whoosh"]]
+    },
+    {
+      "say": "The island itself is tiny, barely the size of a soccer field.",
+      "head": "*Smaller* Than a Soccer Field"
+    },
+    {
+      "say": "Nobody actually lives there, and visitors are almost never allowed.",
+      "head": "*Nobody* Lives There"
+    },
+    {
+      "say": "It's the only place on Earth where sovereignty alternates like clockwork.",
+      "head": "Sovereignty *Like Clockwork*",
+      "sfx_at": [["clockwork.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us which country you'd want it to belong to.",
+      "head": "*Your* Vote: Spain or France?"
+    }
+  ],
+  "next": "The ice caps on Mars you can actually see from Earth",
+  "caption": "Pheasant Island switches between Spain and France every six months, a deal dating back to 1659. Which country would you want it to belong to?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapFacts", "#Borders"],
+  "poster": "A tiny river island with a dotted line down the middle, a Spanish flag fading on one half and a French flag growing on the other, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Pheasant Island (Isla de los Faisanes / Ile des Faisans) is a small, uninhabited island in the Bidasoa river on the France-Spain border whose sovereignty alternates between the two countries every six months, an arrangement in place without interruption since the 1659 Treaty of the Pyrenees was signed there.", "source": "Wikipedia, 'Pheasant Island'; idealista, 'The island between Spain and France that swaps countries every six months'"},
+    {"claim": "The 1659 treaty ended decades of war between France and Spain; every six months, officials from both countries meet on the island in a formal handover ceremony to exchange documents, and the island (reported at well under a hectare, roughly the size of a soccer field) remains uninhabited with public access generally forbidden.", "source": "Atlas Obscura, 'Pheasant Island'; The Olive Press"}
+  ]
+}

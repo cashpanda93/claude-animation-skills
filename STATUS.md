@@ -39,8 +39,11 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 25 | everest-in-the-mariana-trench | Everest in the Mariana Trench | built |
 | 26 | chile-over-europe | Chile Laid Over Europe | built |
 | 27 | quiz-caspian-sea-or-lake | Is the Caspian a Sea or a Lake? (quiz) | built |
+| 28 | pheasant-island | The Island That Changes Country Every Six Months | built |
+| 29 | mars-ice-caps | Mars Has Ice Caps You Can See From Earth | built |
+| 30 | france-most-time-zones | The Country With the Most Time Zones (France) | built |
 
-**27 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
+**30 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
 
 ## 2. MMA in 30 Seconds, series 2 — paused by owner (page already has 20 reels)
 
