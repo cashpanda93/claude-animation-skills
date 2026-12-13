@@ -16,4 +16,5 @@ One line per reel: number, slug, title, status.
 - #12 blue-light-glasses: Do blue-light glasses actually work? (built)
 - #13 ten-thousand-steps: Do you really need 10,000 steps a day? (built)
 - #14 stretching-before-exercise: Does stretching prevent injury? (built)
-- #15 power-pose-check: Do power poses really work? (planned)
+- #15 power-pose-check: Do power poses really work? (built)
+- #16 gratitude-journal: Does a gratitude journal work? (planned)

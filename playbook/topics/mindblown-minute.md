@@ -16,4 +16,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #12 wombats-poop-cubes: Wombats poop cubes (built)
 - #13 more-trees-than-stars: More trees on Earth than stars in our galaxy (built)
 - #14 your-body-glows: Your body glows in the dark, just too faintly to see (built)
-- #15 bees-understand-zero: Bees understand zero (planned)
+- #15 bees-understand-zero: Bees understand zero (built)
+- #16 mpemba-effect: Can hot water freeze faster than cold? (planned)

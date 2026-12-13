@@ -16,4 +16,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #12 elephants-trunk-hello: Elephants say hello with trunks (built)
 - #13 sea-stars-no-brain: Sea stars have no brain (built)
 - #14 bees-dance-directions: Bees dance directions (built)
-- #15 why-zebras-have-stripes: Why zebras have stripes (planned)
+- #15 why-zebras-have-stripes: Why zebras have stripes (built)
+- #16 sleepy-koalas: Sleepy koalas (planned)
