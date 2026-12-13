@@ -19,7 +19,10 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 7 | farther-north-quiz | Farther North Than You Think (quiz) | built |
 | 8 | valles-marineris | The Scar That Could Swallow a Continent (Mars) | built |
 | 9 | russia-time-zones | One Country, 11 Different Times | built |
-| 10-21 | — | — | queued |
+| 10 | lesotho-enclave | The Country Trapped Inside Another Country (Lesotho) | built |
+| 11 | guess-the-country-2 | Guess the Country by Its Outline (2) | built |
+| 12 | kaliningrad-exclave | The Russian City Cut Off From Russia (Kaliningrad) | built |
+| 13-21 | — | — | queued |
 
 ## 2. MMA in 30 Seconds, series 2 (from Jan 1)
 

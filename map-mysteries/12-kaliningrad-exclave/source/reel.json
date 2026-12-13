@@ -1,0 +1,84 @@
+{
+  "title": "The Russian City Cut Off From Russia",
+  "number": 12,
+  "lines": [
+    {
+      "say": "Part of Russia is not connected to Russia at all.",
+      "head": "Part of Russia *isn't* connected"
+    },
+    {
+      "say": "This is Kaliningrad, squeezed between Poland and Lithuania.",
+      "head": "*Kaliningrad*, between Poland and Lithuania",
+      "sfx_at": [["Kaliningrad", "whoosh"]]
+    },
+    {
+      "say": "To drive here from Moscow, you would cross two other countries.",
+      "head": "Cross *2 countries* from Moscow",
+      "sfx_at": [["two", "ping"]]
+    },
+    {
+      "say": "It used to be a completely different country's city.",
+      "head": "A *different* country's city"
+    },
+    {
+      "say": "For centuries this was Konigsberg, a German city.",
+      "head": "*Konigsberg*, a German city",
+      "sfx_at": [["Konigsberg", "pop"]]
+    },
+    {
+      "say": "Founded all the way back in 1255.",
+      "head": "Founded in *1255*",
+      "sfx_at": [["1255", "ping"]]
+    },
+    {
+      "say": "World War Two leveled it. The Soviets took what was left.",
+      "head": "*WWII* leveled, Soviets took it"
+    },
+    {
+      "say": "In 1946 they renamed it after a Soviet leader: Kalinin.",
+      "head": "Renamed for *Kalinin* in 1946",
+      "sfx_at": [["renamed", "pop"]]
+    },
+    {
+      "say": "Then in 1991, the Soviet Union broke apart.",
+      "head": "*1991*: the USSR broke apart",
+      "sfx_at": [["1991", "swell"]]
+    },
+    {
+      "say": "Suddenly Kaliningrad was stranded, cut off from the rest of Russia.",
+      "head": "*Stranded* from the rest"
+    },
+    {
+      "say": "Now it sits alone, a piece of Russia on the Baltic Sea.",
+      "head": "Alone on the *Baltic Sea*"
+    },
+    {
+      "say": "Surrounded by two NATO countries on every land border.",
+      "head": "Surrounded by *NATO* countries",
+      "sfx_at": [["NATO", "ping"]]
+    },
+    {
+      "say": "A relic of one empire, stuck inside someone else's map.",
+      "head": "A *relic* on someone's map"
+    },
+    {
+      "say": "Could a city really belong this far from home?",
+      "head": "Could this *really* belong here?"
+    },
+    {
+      "say": "Like, follow, share, and comment if you knew this existed.",
+      "head": "Did *you* know this existed?"
+    }
+  ],
+  "next": "The alphabet-soup border where four countries almost meet",
+  "caption": "Kaliningrad is Russian territory with no land connection to the rest of Russia, wedged between Poland and Lithuania ever since the USSR broke apart. Did you know it existed?",
+  "hashtags": ["#MapMysteries", "#Russia", "#Geography", "#MapFacts"],
+  "poster": "A small highlighted landmass wedged between two neighboring countries, a dotted line stretching far east toward a Moscow pin, Atlas the globe mascot pointing at the gap.",
+  "facts": [
+    {"claim": "Kaliningrad is a Russian exclave on the Baltic Sea with no land connection to the rest of Russia, bordered by Lithuania and Poland.", "source": "Wikipedia, 'Kaliningrad'"},
+    {"claim": "The city was founded in 1255 as Konigsberg and was a German city (part of Prussia, later the German Empire) for most of its history.", "source": "Wikipedia, 'Konigsberg'"},
+    {"claim": "Soviet forces took the heavily damaged city after World War II, and it was renamed Kaliningrad in 1946 after Soviet leader Mikhail Kalinin.", "source": "World History Edu, 'How Russia came to own Kaliningrad'"},
+    {"claim": "When the Soviet Union dissolved in 1991, Kaliningrad became physically separated from the rest of Russia by the newly independent Lithuania and Poland.", "source": "The Collector, 'How (and Why) Is Kaliningrad Part of Russia?'"},
+    {"claim": "Kaliningrad's land borders are entirely with Poland and Lithuania, both NATO and EU member states.", "source": "Wikipedia, 'Kaliningrad Oblast'"}
+  ]
+}

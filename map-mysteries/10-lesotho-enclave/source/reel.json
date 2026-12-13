@@ -1,0 +1,84 @@
+{
+  "title": "The Country Trapped Inside Another Country",
+  "number": 10,
+  "lines": [
+    {
+      "say": "This entire country is trapped inside one other country.",
+      "head": "This country is *trapped* inside"
+    },
+    {
+      "say": "Welcome to Lesotho, completely surrounded by South Africa.",
+      "head": "*Lesotho*, surrounded by South Africa",
+      "sfx_at": [["Lesotho", "whoosh"]]
+    },
+    {
+      "say": "Every road out of Lesotho leads into South Africa.",
+      "head": "Every road crosses *South Africa*"
+    },
+    {
+      "say": "It is one of only three countries enclaved like this on Earth.",
+      "head": "Only *3* enclaved countries exist",
+      "sfx_at": [["three", "ping"]]
+    },
+    {
+      "say": "The others are Vatican City and San Marino, both inside Italy.",
+      "head": "*Vatican* and *San Marino* too"
+    },
+    {
+      "say": "But Lesotho is not just surrounded. It is also incredibly high up.",
+      "head": "Also *incredibly* high up"
+    },
+    {
+      "say": "It is the only country entirely above 1,000 meters.",
+      "head": "*Entirely* above 1,000 meters",
+      "sfx_at": [["1,000", "ping"]]
+    },
+    {
+      "say": "Over 80 percent of the land sits above 1,800 meters.",
+      "head": "*80%* above 1,800 meters",
+      "sfx_at": [["80", "pop"]]
+    },
+    {
+      "say": "Its highest peak, Thabana Ntlenyana, climbs to 3,482 meters.",
+      "head": "Peak: *3,482 meters* high"
+    },
+    {
+      "say": "Even its lowest point is higher than most countries' highest.",
+      "head": "*Lowest point* beats most peaks",
+      "sfx_at": [["lowest", "pop"]]
+    },
+    {
+      "say": "Locals call it the Kingdom in the Sky.",
+      "head": "*Kingdom* in the Sky",
+      "sfx_at": [["Kingdom", "swell"]]
+    },
+    {
+      "say": "All that altitude makes for something valuable: water.",
+      "head": "All that altitude means *water*"
+    },
+    {
+      "say": "Lesotho sends mountain water straight into South Africa's cities.",
+      "head": "Supplies *South Africa's* cities",
+      "sfx_at": [["sends", "whoosh"]]
+    },
+    {
+      "say": "Surrounded on the map, but holding the tap.",
+      "head": "Surrounded, but holding the *tap*"
+    },
+    {
+      "say": "Like, follow, share, and comment if you knew this country existed.",
+      "head": "Did *you* know this existed?"
+    }
+  ],
+  "next": "The alphabet-soup border where four countries almost meet",
+  "caption": "Lesotho is completely enclosed by South Africa, sits entirely above 1,000 meters, and still supplies South Africa's cities with mountain water. Did you know this country existed?",
+  "hashtags": ["#MapMysteries", "#Lesotho", "#Africa", "#MapFacts"],
+  "poster": "A small mountainous country outline glowing gold, fully encircled by a larger landmass labeled South Africa, Atlas the globe mascot pointing at the tiny enclosed shape.",
+  "facts": [
+    {"claim": "Lesotho is completely enclosed by South Africa, one of only three countries in the world fully enclaved within another (alongside Vatican City and San Marino, both inside Italy).", "source": "EBSCO Research Starters, 'Lesotho'; WorldAtlas, 'Top 10 Interesting Facts About Lesotho'"},
+    {"claim": "Lesotho is the only independent country in the world that lies entirely above 1,000 meters in elevation.", "source": "WorldAtlas, 'Top 10 Interesting Facts About Lesotho'"},
+    {"claim": "More than 80 percent of Lesotho's land lies above 1,800 meters elevation.", "source": "Wikipedia, 'Geography of Lesotho'"},
+    {"claim": "Lesotho's highest point, Thabana Ntlenyana, reaches 3,482 meters, and its lowest point (around 1,400 meters) is still the highest national low point of any country.", "source": "Wikipedia, 'Geography of Lesotho'"},
+    {"claim": "Lesotho is nicknamed the 'Kingdom in the Sky' and exports mountain water to South Africa through the Lesotho Highlands Water Project while generating its own hydropower.", "source": "africa.com, 'Here's what you need to know about Lesotho'"}
+  ]
+}

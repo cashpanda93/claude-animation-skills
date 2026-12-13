@@ -1,0 +1,85 @@
+{
+  "title": "Guess the Country by Its Outline (2)",
+  "number": 11,
+  "lines": [
+    {
+      "say": "Four shapes. Four countries. How many can you guess?",
+      "head": "*4 shapes*, 4 countries"
+    },
+    {
+      "say": "Clue one: it looks like a lightning bolt down the coast.",
+      "head": "A *lightning bolt* coastline",
+      "sfx_at": [["bolt", "ping"]]
+    },
+    {
+      "say": "Over a thousand miles long, but only thirty miles wide at its narrowest.",
+      "head": "*30 miles* wide at narrowest"
+    },
+    {
+      "say": "It's Vietnam.",
+      "head": "It's *Vietnam*",
+      "sfx_at": [["Vietnam", "pop"]]
+    },
+    {
+      "say": "Clue two: two islands floating alone in the South Pacific.",
+      "head": "Two islands, *South Pacific*",
+      "sfx_at": [["islands", "ping"]]
+    },
+    {
+      "say": "They sit on a hidden continent that is ninety four percent underwater.",
+      "head": "*94%* underwater continent"
+    },
+    {
+      "say": "It's New Zealand, on top of Zealandia.",
+      "head": "*New Zealand* sits on Zealandia",
+      "sfx_at": [["Zealandia", "pop"]]
+    },
+    {
+      "say": "Clue three: one country, two continents.",
+      "head": "One country, *2 continents*",
+      "sfx_at": [["continents", "ping"]]
+    },
+    {
+      "say": "Its biggest city sits on both sides of a strait at once.",
+      "head": "City on *both* sides"
+    },
+    {
+      "say": "It's Turkey, home to the only city on two continents.",
+      "head": "It's *Turkey*",
+      "sfx_at": [["Turkey", "pop"]]
+    },
+    {
+      "say": "Clue four: a crescent coastline with a tiny gap cut out.",
+      "head": "A *crescent* with a gap",
+      "sfx_at": [["gap", "ping"]]
+    },
+    {
+      "say": "A nine mile strip of another country splits it clean in two.",
+      "head": "*9 miles* of another country"
+    },
+    {
+      "say": "It's Croatia, split by a sliver of Bosnia.",
+      "head": "It's *Croatia*",
+      "sfx_at": [["Croatia", "pop"]]
+    },
+    {
+      "say": "How many did you get right?",
+      "head": "How many did *you* get?"
+    },
+    {
+      "say": "Like, follow, share, and comment your score.",
+      "head": "Comment your *score*"
+    }
+  ],
+  "next": "The country only 25 feet from Russia",
+  "caption": "Four countries, four outlines: Vietnam's lightning-bolt coast, New Zealand sitting on a 94% submerged continent, Turkey spanning two continents, and Croatia split by a 9-mile strip of Bosnia. How many did you guess?",
+  "hashtags": ["#MapMysteries", "#MapQuiz", "#Geography", "#MapFacts"],
+  "poster": "Four glowing country outlines arranged in a grid with large question marks over them, Atlas the globe mascot in the center looking thoughtful.",
+  "facts": [
+    {"claim": "Vietnam is about 1,025 miles (1,650 km) long but narrows to roughly 30 miles (50 km) wide at its narrowest point near Quang Binh province.", "source": "Britannica; National Geographic Kids, 'Vietnam'"},
+    {"claim": "New Zealand sits atop Zealandia, a mostly submerged continent that is about 94 percent underwater, with only New Zealand and New Caledonia rising above the surface.", "source": "GNS Science, 'New hidden continent mostly underwater, scientists say'; CBS News, 'Zealandia: submerged continent'"},
+    {"claim": "Istanbul, Turkey's largest city, is the only city in the world that sits on two continents, split by the Bosphorus strait between Europe and Asia.", "source": "Wikipedia, 'Bosphorus Bridge'"},
+    {"claim": "A roughly 9-kilometer stretch of Bosnia and Herzegovina's coastline at Neum splits Croatia's coast in two; it is the second-shortest coastline in the world after Monaco.", "source": "Wikipedia, 'Neum'; Wikivoyage, 'Neum'"},
+    {"claim": "Croatia's Peljesac Bridge, opened in 2022, lets drivers travel between Split and Dubrovnik without passing through Bosnian territory.", "source": "Wikivoyage, 'Neum'"}
+  ]
+}
