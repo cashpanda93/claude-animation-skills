@@ -42,8 +42,11 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 28 | pheasant-island | The Island That Changes Country Every Six Months | built |
 | 29 | mars-ice-caps | Mars Has Ice Caps You Can See From Earth | built |
 | 30 | france-most-time-zones | The Country With the Most Time Zones (France) | built |
+| 31 | china-one-time-zone | China Spans Five Time Zones but Uses One | built |
+| 32 | quiz-is-australia-an-island | Map Quiz: Is Australia an Island? | built |
+| 33 | lake-baikal-water | One Lake Holds a Fifth of Earth's Fresh Water (Lake Baikal) | built |
 
-**30 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
+**33 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
 
 ## 2. MMA in 30 Seconds, series 2 — paused by owner (page already has 20 reels)
 
