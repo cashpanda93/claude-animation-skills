@@ -1,0 +1,50 @@
+{
+  "title": "The Rival Who Already Had His Number",
+  "number": 7,
+  "lines": [
+    {
+      "say": "Alex Pereira had already knocked out Israel Adesanya, back in kickboxing.",
+      "head": "The *Rival* With His Number"
+    },
+    {
+      "say": "That 2017 KO is the only time Adesanya's ever been finished.",
+      "head": "*Years* Before the UFC",
+      "sfx_at": [["finished.", "ping"]]
+    },
+    {
+      "say": "Years later, they met again for the UFC middleweight title.",
+      "head": "*Different Sport*, Same Fear"
+    },
+    {
+      "say": "Through four rounds, Adesanya controlled the fight and even hurt Pereira twice.",
+      "head": "*Adesanya* Was Winning"
+    },
+    {
+      "say": "In round five, Pereira landed a combination that changed everything.",
+      "head": "Then *History* Repeated",
+      "sfx_at": [["everything.", "whoosh"]]
+    },
+    {
+      "say": "The ref stopped it, and Pereira became middleweight champion.",
+      "head": "*TKO*, Title Gone",
+      "sfx_at": [["champion.", "pop"]]
+    },
+    {
+      "say": "The same kickboxing nightmare had followed Adesanya into the UFC.",
+      "head": "*Same Ghost*, New Belt"
+    },
+    {
+      "say": "Fans immediately started counting down to the rematch.",
+      "head": "A *Rematch* Was Coming",
+      "sfx_at": [["rematch.", "shimmer"]]
+    }
+  ],
+  "next": "The record-breaking night at UFC 300",
+  "caption": "Alex Pereira already had Israel Adesanya's number, long before either fought in the UFC. Did you know about their kickboxing history?",
+  "hashtags": ["#MMAHistory", "#Adesanya", "#Pereira", "#Fighting"],
+  "poster": "Two fighter silhouettes in the octagon, one landing a finishing combination on the other, a faint kickboxing-ring outline ghosted behind them, title text stamped across the top like a fight poster.",
+  "facts": [
+    {"claim": "Alex Pereira holds wins over Israel Adesanya from their kickboxing careers, including a 2017 knockout that remains the only time Adesanya has been finished in his combat sports career.", "source": "ESPN, 'UFC 281 rivalry: Israel Adesanya, Alex Pereira, and the only man to knock him out'"},
+    {"claim": "Pereira defeated Adesanya by fifth-round TKO at UFC 281 on November 12, 2022, at Madison Square Garden to win the UFC middleweight title, after Adesanya had controlled much of the fight.", "source": "Yahoo Sports, 'UFC 281: Israel Adesanya loses middleweight title to Alex Pereira'; CBS Sports"}
+  ]
+}

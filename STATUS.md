@@ -45,9 +45,9 @@ Engine: moves from the series-1 stick-figure kit to `studio/make.py` for series 
 | 3 | gsp-bisping | GSP's comeback sub of Bisping (UFC 217) | built |
 | 4 | demetrious-johnson | Demetrious Johnson's flying armbar on Ray Borg | built |
 | 5 | khabib-mcgregor | Khabib vs McGregor, UFC 229 and the brawl | built |
-| 6 | — | Zhang-Jedrzejczyk | queued |
-| 7 | — | Adesanya-Pereira | queued |
-| 8 | — | Holloway at UFC 300 | queued |
+| 6 | zhang-jedrzejczyk | Zhang vs Jedrzejczyk, one-point split decision | built |
+| 7 | adesanya-pereira | Pereira TKOs Adesanya, UFC 281 | built |
+| 8 | holloway-ufc300 | Holloway's last-second KO of Gaethje, UFC 300 | built |
 | 9 | — | Fedor | queued |
 | 10 | — | First two-division champion | queued |
 
