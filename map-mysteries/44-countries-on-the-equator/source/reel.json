@@ -1,0 +1,70 @@
+{
+  "title": "Every Country the Equator Actually Runs Through",
+  "number": 44,
+  "lines": [
+    {
+      "say": "This single invisible line cuts through thirteen different countries.",
+      "head": "*13 Countries*, One Line"
+    },
+    {
+      "say": "The equator circles the entire planet at its widest point.",
+      "head": "Circles the *Widest Point*"
+    },
+    {
+      "say": "It stretches about forty thousand kilometers all the way around.",
+      "head": "*40,000 Kilometers* Around",
+      "sfx_at": [["around.", "ping"]]
+    },
+    {
+      "say": "Only one country is actually named after this line: Ecuador.",
+      "head": "*Ecuador* Is Named for It"
+    },
+    {
+      "say": "Ecuador literally means equator in Spanish.",
+      "head": "*Literally* Means Equator"
+    },
+    {
+      "say": "Quito, its capital, sits closer to the equator than any other capital.",
+      "head": "*Quito* Is the Closest Capital"
+    },
+    {
+      "say": "The line crosses three continents: South America, Africa, and Asia.",
+      "head": "*Three Continents* Crossed",
+      "sfx_at": [["Asia.", "whoosh"]]
+    },
+    {
+      "say": "It slices straight through rainforest in the Amazon and the Congo.",
+      "head": "Through *Amazon* and *Congo*"
+    },
+    {
+      "say": "Most countries on the list barely notice it, no stripe appears.",
+      "head": "*No Stripe* Appears"
+    },
+    {
+      "say": "A few places built monuments just to mark the exact spot.",
+      "head": "*Monuments* Mark the Spot",
+      "sfx_at": [["spot.", "shimmer"]]
+    },
+    {
+      "say": "You can stand with one foot in each hemisphere there.",
+      "head": "*One Foot* in Each Hemisphere"
+    },
+    {
+      "say": "Thirteen countries, three continents, one invisible line around the world.",
+      "head": "*13 Countries*, One World",
+      "sfx_at": [["world.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us if you've ever crossed it.",
+      "head": "Have *You* Crossed It?"
+    }
+  ],
+  "next": "The tiny island so remote it has no airport at all",
+  "caption": "The equator runs through 13 countries across 3 continents, and Ecuador is literally named after it. Quito is the closest capital to the line, and a few spots even built monuments to mark it exactly. Have you ever crossed the equator?",
+  "hashtags": ["#MapMysteries", "#Equator", "#Geography", "#MapFacts"],
+  "poster": "A world globe with a glowing dashed line wrapping around its middle, small flags or dots marking countries along the equator, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "The equator passes through 13 countries (commonly listed as Ecuador, Colombia, Brazil, Sao Tome and Principe, Gabon, Republic of the Congo, Democratic Republic of the Congo, Uganda, Kenya, Somalia, Maldives, Indonesia, and Kiribati), crossing three continents/regions: South America, Africa, and Asia/Oceania; it only passes through the territorial waters (not land) of the Maldives and Kiribati.", "source": "PBS, 'World: Equator'; LiveScience, 'Equator quiz: Can you name the 13 countries that sit on Earth's central line?'"},
+    {"claim": "Ecuador is named after the equator (Spanish 'ecuador'), making it the only country named for a geographic line; its capital Quito is widely cited as the capital city closest to the equator, and the nearby Mitad del Mundo monument marks the line, though GPS shows the true equator lies about 240 meters from the monument.", "source": "Wikipedia, 'Quito'; Wikipedia, 'Ciudad Mitad del Mundo'"}
+  ]
+}

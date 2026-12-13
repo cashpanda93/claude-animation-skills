@@ -54,8 +54,11 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 40 | why-every-map-is-wrong | Why Every Flat Map Is "Wrong" | built |
 | 41 | saudi-arabia-no-rivers | The Huge Country With No Permanent Rivers (Saudi Arabia) | built |
 | 42 | mars-land-vs-earth-land | Mars Has Almost as Much Land as Earth | built |
+| 43 | quiz-city-on-two-continents | Map Quiz: Which City Sits on Two Continents? (Istanbul) | built |
+| 44 | countries-on-the-equator | Every Country the Equator Actually Runs Through | built |
+| 45 | tristan-da-cunha | The Tiny Island So Remote It Has No Airport (Tristan da Cunha) | built |
 
-**42 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
+**45 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
 
 ## 2. MMA in 30 Seconds, series 2 — paused by owner (page already has 20 reels)
 
