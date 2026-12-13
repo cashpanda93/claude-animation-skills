@@ -1,0 +1,30 @@
+{
+  "name": "Upgrade Daily",
+  "status": "new",
+  "engine": "studio",
+  "facebook": "https://www.facebook.com/profile.php?id=61597567527909",
+  "bio": "Science-backed upgrades for sleep, energy and focus. New reel every day.",
+  "tone": "calm, confident, evidence-first health and performance explainers; every claim carries its evidence strength (strong / mixed / early); no doses, no medical advice",
+  "slot_et": "6:00 AM ET",
+  "length_s": [45, 58],
+  "words": [115, 140],
+  "voice": {"kokoro": "am_michael", "speed": 1.05},
+  "mood": "focus",
+  "palette": {
+    "bg": ["#04363A", "#020B0D"],
+    "accent": "#2EF2D0",
+    "accent2": "#FFC857",
+    "ink": "#FFFFFF",
+    "ink_dark": "#021A1C",
+    "plate": "#021A1C"
+  },
+  "fonts": {"head": "Poppins", "body": "Inter"},
+  "background": "pulse",
+  "seed": 11,
+  "mascot": {"name": "Volt", "kind": "volt", "desc": "cheerful teal battery with a face and a charge meter"},
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another upgrade!",
+  "end_title": "NEW UPGRADE TOMORROW",
+  "disclaimer": "Not medical advice. Talk to your doctor before changing anything.",
+  "caption_style": {"hashtags": ["#UpgradeDaily", "#Biohacking", "#SleepScience"]},
+  "slug": "upgrade-daily"
+}

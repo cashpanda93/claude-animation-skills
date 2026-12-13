@@ -1,0 +1,29 @@
+{
+  "name": "Invented Daily",
+  "status": "new",
+  "engine": "studio",
+  "facebook": "https://www.facebook.com/profile.php?id=61597141216549",
+  "bio": "How everyday tech works and the stories behind inventions. New reel every day.",
+  "tone": "upbeat, playful, curious: how everyday tech works and the surprising stories behind inventions",
+  "slot_et": "10:00 AM ET",
+  "length_s": [40, 55],
+  "words": [105, 135],
+  "voice": {"kokoro": "am_puck", "speed": 1.0},
+  "mood": "tinker",
+  "palette": {
+    "bg": ["#1C2A3A", "#070C14"],
+    "accent": "#FF8A1F",
+    "accent2": "#3DE8FF",
+    "ink": "#FFFFFF",
+    "ink_dark": "#0B1320",
+    "plate": "#0B1320"
+  },
+  "fonts": {"head": "Poppins", "body": "Inter"},
+  "background": "circuit",
+  "seed": 23,
+  "mascot": {"name": "Gizmo", "kind": "gizmo", "desc": "small friendly silver robot with a cyan screen face and an orange antenna"},
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another invention!",
+  "end_title": "NEW INVENTION TOMORROW",
+  "caption_style": {"hashtags": ["#InventedDaily", "#Inventions", "#HowItWorks"]},
+  "slug": "invented-daily"
+}

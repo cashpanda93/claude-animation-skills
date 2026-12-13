@@ -1,0 +1,129 @@
+{
+  "title": "Your heart's daily workout",
+  "lines": [
+    {
+      "say": "Your heart beats about one hundred thousand times a day.",
+      "head": "*100,000* a day",
+      "sfx_at": [
+        [
+          "hundred",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "No days off. No breaks. Not even while you sleep.",
+      "head": "*No* days off"
+    },
+    {
+      "say": "And it's only about the size of your fist.",
+      "head": "Size of your *fist*"
+    },
+    {
+      "say": "Each beat squeezes blood around your body.",
+      "head": "One *squeeze*",
+      "sfx_at": [
+        [
+          "squeeze",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "In one day, it moves about two thousand gallons of blood.",
+      "head": "*2,000* gallons"
+    },
+    {
+      "say": "That's enough to fill dozens of bathtubs.",
+      "head": "*Dozens* of bathtubs"
+    },
+    {
+      "say": "And it travels far.",
+      "head": "A *long* road"
+    },
+    {
+      "say": "Lined up, your blood vessels would stretch about sixty thousand miles.",
+      "head": "*60,000* miles"
+    },
+    {
+      "say": "That's more than twice around the Earth.",
+      "head": "Twice around *Earth*"
+    },
+    {
+      "say": "So who tells your heart when to beat?",
+      "head": "Who says *beat*?"
+    },
+    {
+      "say": "A tiny cluster of pacemaker cells.",
+      "head": "*Pacemaker* cells"
+    },
+    {
+      "say": "Their electrical signal starts every beat.",
+      "head": "A built-in *spark*",
+      "sfx_at": [
+        [
+          "electrical",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Now add it all up over a lifetime.",
+      "head": "Over a *lifetime*",
+      "sfx_at": [
+        [
+          "lifetime",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "An average heart beats more than two and a half billion times.",
+      "head": "Over *2.5 billion*"
+    },
+    {
+      "say": "A hundred thousand beats today, and still going.",
+      "head": "Still *going*"
+    },
+    {
+      "say": "What gets your heart racing the fastest?",
+      "head": "What makes *yours* race?"
+    }
+  ],
+  "next": "Bananas are berries, strawberries aren't",
+  "caption": "Your heart beats about 100,000 times a day, without a single day off. What gets your heart racing the fastest?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#HumanBody",
+    "#HeartFacts"
+  ],
+  "poster": "Bright blue frame: a glowing cartoon heart with a pulse line and a big 100,000 counter, Spark the lightbulb amazed, headline '100,000 beats a day'.",
+  "facts": [
+    {
+      "claim": "In a single day the heart beats about 100,000 times and pumps about 2,000 gallons of blood",
+      "source": "NIH National Heart, Lung, and Blood Institute (Your Heart, Your Life manual); Cleveland Clinic"
+    },
+    {
+      "claim": "'Dozens of bathtubs': our estimate, 2,000 gallons divided by a typical 40 to 80 gallon tub is about 25 to 50 tubs",
+      "source": "Estimate from the NHLBI figure"
+    },
+    {
+      "claim": "The heart is about the size of your fist",
+      "source": "American Heart Association (heart anatomy poster)"
+    },
+    {
+      "claim": "Blood vessels lined up would stretch about 60,000 miles, more than twice around the Earth",
+      "source": "American Heart Association (heart anatomy poster); Cleveland Clinic"
+    },
+    {
+      "claim": "Each heartbeat's electrical signal begins in pacemaker cells in the sinoatrial node",
+      "source": "NIH NHLBI, How the Heart Beats"
+    },
+    {
+      "claim": "Over an average lifetime the heart beats more than 2.6 billion times (we say 'more than two and a half billion')",
+      "source": "Cleveland Clinic"
+    }
+  ],
+  "number": 3
+}

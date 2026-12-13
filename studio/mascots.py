@@ -1,4 +1,4 @@
-"""The four new-page mascots, drawn in cairo. Each: draw(g, x, y, size, t, pose).
+"""The new-page mascots, drawn in cairo. Each: draw(g, x, y, size, t, pose).
 
 (x, y) is the centre of the character, size is roughly its height in px.
 Poses: idle, wave, think, wow, sleep, goggles (Chef Tomato), point.
@@ -238,7 +238,104 @@ def chef(g, x, y, size, t, pose='idle', look=(0, 0)):
             _arm_wave(g, 118 * s, 40 * s, s, t, '#3FA34D', 1)
 
 
-DRAW = {'spark': spark, 'hoot': hoot, 'pip': pip, 'chef': chef}
+
+# ---------------------------------------------------------------- Volt: teal battery with a charge meter (Upgrade Daily)
+def volt(g, x, y, size, t, pose='idle', look=(0, 0)):
+    s = size / 300
+    y += math.sin(t * 2.4) * 7 * s
+    cx = g.ctx
+    g.glow(x, y, 200 * s, '#2EF2D0', .35 + (.3 if pose == 'wow' else 0))
+    # terminal nub
+    g.rrect(x - 30 * s, y - 150 * s, 60 * s, 26 * s, 8 * s)
+    g.paint(g.lgrad(x - 30 * s, 0, x + 30 * s, 0, [(0, '#7C8A90'), (.5, '#E8F1F2'), (1, '#5E6B70')]))
+    # body
+    g.rrect(x - 88 * s, y - 128 * s, 176 * s, 250 * s, 34 * s)
+    g.paint(g.lgrad(x - 88 * s, 0, x + 88 * s, 0, [(0, '#0E1A1C'), (.5, '#1E3236'), (1, '#0A1416')]), keep=True)
+    g.stroke('#2EF2D0', 6 * s)
+    # charge meter on the lower half: level pulses up, full on 'wow'
+    lvl = 1.0 if pose == 'wow' else (.35 if pose == 'sleep' else .7 + .08 * math.sin(t * 2))
+    hgt = 108 * s
+    g.rrect(x - 66 * s, y + 104 * s - hgt * lvl, 132 * s, hgt * lvl, 14 * s)
+    g.paint(g.vgrad(y + 104 * s - hgt, y + 104 * s, [(0, '#7DFFE9'), (1, '#12B89C')]))
+    # bolt on the meter
+    g.poly([(x + 6 * s, y - 8 * s), (x - 18 * s, y + 46 * s), (x + 2 * s, y + 46 * s), (x - 8 * s, y + 92 * s),
+            (x + 22 * s, y + 30 * s), (x + 2 * s, y + 30 * s)])
+    g.fill('#FFC857')
+    # face on the top half
+    _eyes(g, x, y - 72 * s, 15 * s, t, look, 0.6, pupil='#021A1C', closed=pose == 'sleep')
+    if pose == 'wow':
+        g.ellipse(x, y - 34 * s, 13 * s, 16 * s); g.fill('#2EF2D0')
+    elif pose == 'think':
+        cx.move_to(x - 16 * s, y - 34 * s); cx.line_to(x + 18 * s, y - 40 * s); g.stroke('#2EF2D0', 5 * s)
+    else:
+        _smile(g, x, y - 42 * s, 22 * s, '#2EF2D0', open_=False, lw=6 * s)
+    for side in (-1, 1):
+        g.ellipse(x + side * 52 * s, y - 50 * s, 11 * s, 7 * s); g.fill('#2EF2D0', .35)
+    # arms and legs
+    for side in (-1, 1):
+        cx.move_to(x + side * 40 * s, y + 122 * s); cx.line_to(x + side * 46 * s, y + 160 * s); g.stroke('#2EF2D0', 12 * s)
+        g.ellipse(x + side * 52 * s, y + 164 * s, 22 * s, 10 * s); g.fill('#2EF2D0')
+    if pose in ('wave', 'idle', 'wow', 'point'):
+        _arm_wave(g, x + 88 * s, y - 10 * s, s, t, '#2EF2D0', 1, wave=pose == 'wave')
+        _arm_wave(g, x - 88 * s, y - 10 * s, s, t, '#2EF2D0', -1, wave=False)
+    elif pose == 'think':
+        cx.move_to(x - 88 * s, y); cx.curve_to(x - 120 * s, y + 30 * s, x - 70 * s, y - 20 * s, x - 40 * s, y - 20 * s)
+        g.stroke('#2EF2D0', 12 * s); g.circle(x - 38 * s, y - 22 * s, 11 * s); g.fill('#2EF2D0')
+
+
+# ---------------------------------------------------------------- Gizmo: small silver robot, cyan screen face, orange antenna (Invented Daily)
+def gizmo(g, x, y, size, t, pose='idle', look=(0, 0)):
+    s = size / 300
+    y += math.sin(t * 2.8) * 7 * s
+    cx = g.ctx
+    g.glow(x, y - 40 * s, 200 * s, '#3DE8FF', .3 + (.3 if pose == 'wow' else 0))
+    # antenna
+    cx.move_to(x, y - 140 * s); cx.line_to(x + 6 * s * math.sin(t * 3), y - 186 * s); g.stroke('#B9C4CF', 6 * s)
+    g.glow(x, y - 192 * s, 30 * s, '#FF8A1F', .6 + .3 * math.sin(t * 5))
+    g.circle(x + 6 * s * math.sin(t * 3), y - 192 * s, 14 * s); g.fill('#FF8A1F')
+    # head
+    g.rrect(x - 105 * s, y - 145 * s, 210 * s, 150 * s, 40 * s)
+    g.paint(g.lgrad(x - 105 * s, 0, x + 105 * s, 0, [(0, '#8C99A6'), (.45, '#F2F6FA'), (1, '#7A8794')]), keep=True)
+    g.stroke('#5D6A77', 4 * s)
+    for side in (-1, 1):
+        g.rrect(x + side * 113 * s - 10 * s, y - 95 * s, 20 * s, 50 * s, 8 * s); g.fill('#FF8A1F')
+    # screen face
+    g.rrect(x - 82 * s, y - 124 * s, 164 * s, 108 * s, 26 * s); g.fill('#0B1A2A')
+    g.glow(x, y - 70 * s, 90 * s, '#3DE8FF', .25)
+    if pose == 'sleep':
+        for side in (-1, 1):
+            cx.move_to(x + side * 34 * s - 14 * s, y - 78 * s); cx.line_to(x + side * 34 * s + 14 * s, y - 78 * s)
+        g.stroke('#3DE8FF', 6 * s)
+    else:
+        k = 1 if pose == 'wow' else (0.15 if (t % 3.3) < .12 else 1)
+        for side in (-1, 1):
+            g.ellipse(x + side * 34 * s + look[0] * 6 * s, y - 82 * s + look[1] * 6 * s, 14 * s, 18 * s * k); g.fill('#3DE8FF')
+    if pose == 'wow':
+        g.ellipse(x, y - 44 * s, 11 * s, 9 * s); g.fill('#3DE8FF')
+    elif pose == 'think':
+        cx.move_to(x - 14 * s, y - 44 * s); cx.line_to(x + 16 * s, y - 48 * s); g.stroke('#3DE8FF', 5 * s)
+    else:
+        _smile(g, x, y - 50 * s, 18 * s, '#3DE8FF', lw=5 * s)
+    # body
+    g.rrect(x - 70 * s, y + 12 * s, 140 * s, 110 * s, 30 * s)
+    g.paint(g.lgrad(x - 70 * s, 0, x + 70 * s, 0, [(0, '#8C99A6'), (.45, '#EEF3F8'), (1, '#7A8794')]), keep=True)
+    g.stroke('#5D6A77', 4 * s)
+    g.circle(x, y + 66 * s, 22 * s); g.fill('#FF8A1F')
+    g.circle(x, y + 66 * s, 10 * s); g.fill('#FFD2A6')
+    # wheels / feet
+    for side in (-1, 1):
+        g.ellipse(x + side * 40 * s, y + 132 * s, 30 * s, 14 * s); g.fill('#3A4652')
+    # arms
+    col = '#B9C4CF'
+    if pose in ('wave', 'idle', 'wow', 'point'):
+        _arm_wave(g, x + 70 * s, y + 40 * s, s, t, col, 1, wave=pose == 'wave')
+        _arm_wave(g, x - 70 * s, y + 40 * s, s, t, col, -1, wave=False)
+    elif pose == 'think':
+        cx.move_to(x - 70 * s, y + 50 * s); cx.curve_to(x - 110 * s, y + 20 * s, x - 70 * s, y - 20 * s, x - 40 * s, y - 20 * s)
+        g.stroke(col, 14 * s); g.circle(x - 38 * s, y - 22 * s, 12 * s); g.fill('#FF8A1F')
+
+
+DRAW = {'spark': spark, 'hoot': hoot, 'pip': pip, 'chef': chef, 'volt': volt, 'gizmo': gizmo}
 
 
 def draw(g, kind, x, y, size, t, pose='idle', look=(0, 0), alpha=1.0):

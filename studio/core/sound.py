@@ -18,6 +18,8 @@ MOODS = {
     'eerie': [69.3, 103.8, 138.6, 164.8],        # C# minor-ish with a raised top: Strange But True
     'playful': [174.6, 220.0, 261.6, 349.2],     # F major, light: Little Big Facts
     'warm': [110.0, 164.8, 220.0, 277.2],        # A major: The Food Files
+    'focus': [73.4, 110.0, 146.8, 220.0],        # D open fifths, calm: Upgrade Daily
+    'tinker': [146.8, 220.0, 293.7, 370.0],      # D major, light: Invented Daily
 }
 
 

@@ -1,0 +1,35 @@
+{
+  "title": "Why popcorn pops",
+  "number": 4,
+  "lines": [
+    {"say": "Every popcorn kernel is a tiny pressure cooker.", "head": "A tiny *pressure cooker*", "sfx_at": [["pressure", "tick"]]},
+    {"say": "Inside each kernel: a drop of water in soft starch.", "head": "Water plus *starch*"},
+    {"say": "Around it, a tough shell called the hull.", "head": "A tough *hull*"},
+    {"say": "Heat it, and the water turns into steam.", "head": "Water becomes *steam*", "sfx_at": [["steam", "shimmer"]]},
+    {"say": "The hull traps it. Pressure builds.", "head": "Pressure *builds*", "sfx_at": [["builds", "tick"]]},
+    {"say": "At about 180 degrees Celsius, the hull bursts.", "head": "About *180°C*", "sfx_at": [["bursts", "reveal"]]},
+    {"say": "The starch puffs into foam, turning the kernel inside out.", "head": "Inside *out*"},
+    {"say": "It can swell to 40 or 50 times its size.", "head": "Up to *50x* bigger"},
+    {"say": "That pop? Scientists think it's the steam escaping.", "head": "The pop is *steam*", "sfx_at": [["pop", "pop"]]},
+    {"say": "A starch leg even pushes off the pan, launching the kernel.", "head": "It *jumps*!"},
+    {"say": "So why do some kernels never pop?", "head": "The *duds*", "sfx_at": [["never", "ping"]]},
+    {"say": "Some have a cracked hull, so the steam leaks out early.", "head": "A cracked *hull*"},
+    {"say": "Others are too dry. Popcorn needs about 14 percent water.", "head": "About *14%* water"},
+    {"say": "Every kernel really is a tiny pressure cooker.", "head": "Tiny *pressure cooker*"},
+    {"say": "What's on your popcorn: salt, butter, or something weird?", "head": "Your *topping*?"}
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Ketchup was sold as medicine",
+  "caption": "Every popcorn kernel is a tiny pressure cooker, waiting to burst. What's on your popcorn: salt, butter, or something weird?",
+  "hashtags": ["#TheFoodFiles", "#FoodScience", "#Popcorn", "#ScienceFacts"],
+  "poster": "Warm kitchen frame: a striped popcorn bucket overflowing, one giant kernel with a pressure gauge on it, Chef Tomato amazed, headline 'A tiny pressure cooker'.",
+  "facts": [
+    {"claim": "Each kernel holds a small drop of water inside a circle of soft starch", "source": "Popcorn Board, 'What Makes Popcorn Pop'; USDA National Agricultural Library popcorn exhibit"},
+    {"claim": "The hard outer hull (pericarp) lets pressure build; the kernel acts as a pressure cooker as the water vaporises", "source": "Purdue University (Bruce Hamaker, food science), 2020"},
+    {"claim": "Popping temperature about 180 C: 96 percent of kernels popped at 356 F in the French study; the Popcorn Board gives about 347 F", "source": "Smithsonian Magazine, 'At Last, Make Perfect Popcorn With Science'; Popcorn Board"},
+    {"claim": "The starch gelatinises and expands, turning the kernel inside out; a kernel can swell to 40 to 50 times its size", "source": "Purdue University; Popcorn Board"},
+    {"claim": "The pop sound is thought to come from released water vapour, not the cracking hull (hedged: 'scientists think')", "source": "Smithsonian Magazine; Scientific American, 'Popcorn Physics 101'"},
+    {"claim": "A starch 'leg' forms, hits the pan and launches the kernel", "source": "Scientific American; Smithsonian Magazine"},
+    {"claim": "Some kernels don't pop because of cuts or weaknesses in the hull; popcorn needs about 13.5 to 14 percent moisture (13 to 14.5 per Purdue)", "source": "Purdue University; Popcorn Board"}
+  ]
+}

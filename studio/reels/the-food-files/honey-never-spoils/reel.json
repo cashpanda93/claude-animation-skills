@@ -1,0 +1,37 @@
+{
+  "title": "Why honey never spoils",
+  "number": 3,
+  "lines": [
+    {"say": "Sealed honey basically never goes bad.", "head": "Honey *never* spoils", "sfx_at": [["never", "tick"]]},
+    {"say": "In ancient Egyptian tombs, archaeologists found pots of honey,", "head": "Found in *tombs*"},
+    {"say": "thousands of years old, and still unspoiled.", "head": "*Thousands* of years", "sfx_at": [["thousands", "reveal"]]},
+    {"say": "Why is honey so tough? Three reasons.", "head": "Three *secrets*", "sfx_at": [["three", "ping"]]},
+    {"say": "One. It's mostly sugar, with very little water.", "head": "1. Barely any *water*"},
+    {"say": "Most microbes that land in it simply can't survive.", "head": "Microbes *can't* survive"},
+    {"say": "Two. Honey is surprisingly acidic.", "head": "2. It's *acidic*", "sfx_at": [["acidic", "tick"]]},
+    {"say": "That acid kills off most things that try to grow there.", "head": "Germs stay *out*"},
+    {"say": "Three. Bees add a secret ingredient.", "head": "3. A bee *enzyme*", "sfx_at": [["secret", "shimmer"]]},
+    {"say": "Their enzyme makes a little hydrogen peroxide.", "head": "Hydrogen *peroxide*"},
+    {"say": "Bees also fan the nectar with their wings to dry it.", "head": "Bees *fan* it dry"},
+    {"say": "Nectar can start out as up to 80 percent water.", "head": "Up to *80%* water"},
+    {"say": "But there's one catch: water.", "head": "One *catch*", "sfx_at": [["catch", "ping"]]},
+    {"say": "Leave the lid off, or add water, and honey can spoil.", "head": "Keep it *sealed*"},
+    {"say": "Crystallised honey isn't spoiled, by the way.", "head": "Crystals are *fine*"},
+    {"say": "So keep the lid on, and your honey basically never spoils.", "head": "Lid on, *never* spoils"},
+    {"say": "What's the oldest thing in your pantry?", "head": "Your oldest *pantry* item?"}
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Why does popcorn pop?",
+  "caption": "Sealed honey basically never goes bad, and archaeologists have found ancient pots to prove it. What's the oldest thing in your pantry?",
+  "hashtags": ["#TheFoodFiles", "#FoodScience", "#Honey", "#FoodFacts"],
+  "poster": "Warm kitchen frame: a glowing jar of honey with a dipper and a drip, a cartoon bee beside it, Chef Tomato amazed, headline 'Honey never spoils'.",
+  "facts": [
+    {"claim": "As long as the lid stays on and no water is added, honey will not go bad (worded 'basically never')", "source": "Smithsonian Magazine, 'The Science Behind Honey's Eternal Shelf Life' (Amina Harris, UC Davis Honey and Pollination Center)"},
+    {"claim": "Archaeologists excavating ancient Egyptian tombs have found pots of honey thousands of years old, still unspoiled (no exact age or tasting claimed)", "source": "Smithsonian Magazine"},
+    {"claim": "Honey is mostly sugar and very low in moisture; most microorganisms that land in it can't survive", "source": "Smithsonian Magazine"},
+    {"claim": "Honey is acidic, pH roughly 3 to 4.5, which kills off most things that try to grow in it", "source": "Smithsonian Magazine"},
+    {"claim": "Bees add the enzyme glucose oxidase, which produces gluconic acid and hydrogen peroxide", "source": "Smithsonian Magazine"},
+    {"claim": "Nectar starts out 60 to 80 percent water (stated as 'up to 80 percent'); bees flap their wings to dry it out", "source": "Smithsonian Magazine"},
+    {"claim": "Unsealed honey or honey with added water can spoil; crystallised honey is not spoiled", "source": "Smithsonian Magazine"}
+  ]
+}

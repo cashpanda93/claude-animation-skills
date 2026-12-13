@@ -1,0 +1,40 @@
+# little-big-facts: reel retros and lessons
+
+Newest at the bottom. Kids/family page (parents of 4 to 10 year olds), Pip the fox as host, Reel Studio engine (pycairo, Kokoro af_heart voice). Targets: 85 to 110 script words, 35 to 45 s.
+
+## 2026-12-13 #2 why-cats-purr (39.0 s, 109 words)
+- Tried: warm living-room set with a new wall colour per shot; sitting, curled and kitten-basket cats; purr waveform card; vet table; night lullaby shot; happy/calming split cards. Hedged the throat-pad mechanism and the calming effect ("scientists think ... may").
+- QA: -14.0 LUFS, -1.5 dBTP, loudest effect -8.9 dB, longest line under 4 s, no warnings. Pronunciation clean.
+- Next: the lower third of most frames is empty floor; put props or a rug there. The window was pulled in to x 600 to keep it inside the safe box, so plan room layouts from the safe box first.
+
+## 2026-12-13 #3 biggest-animal-ever (38.6 s, 109 words)
+- Tried: blue whale against a sauropod outline, a basketball court, a piano-sized heart, a car-sized calf, krill swarm, and sound rings. Hedged "up to six tons of krill a day" and "may hear each other 1,000 miles away"; the calf-longer-than-a-car line compares about 23 ft to a typical car of about 15 ft.
+- QA: -14.0 LUFS, -1.7 dBTP, -8.9 dB, longest line 3.7 s, no warnings.
+- Next: a whale this long has to be scaled to about 0.7 to fit x 100 to 955, so it reads small. Try showing only part of it (head or tail entering the frame) for scale shots. Several shots reuse the same side-on whale; vary the angle.
+
+## 2026-12-13 #4 octopus-three-hearts (41.0 s, 109 words)
+- Tried: reef set, an x-ray octopus with three beating hearts, crawling vs swimming, a copper vs iron blood card, tasting suckers, and snorkel Pip. Sources: Smithsonian Magazine; Science News on van Giesen and Bellono, Cell 2020.
+- QA: -14.0 LUFS, -1.6 dBTP, -8.9 dB, longest line 3.3 s, no warnings. Pronunciation clean. The mixer dropped the ping planned on "blue" in the hook (it limits the number of effects).
+- Next: the arms first curled inward because of a sign error in the base angle; check tentacle and limb fans on a still before building the rest of a shot.
+
+## 2026-12-13 #5 moon-changes-shape (36.2 s, 108 words)
+- Tried: night-sky set, phase moons drawn with a terminator-ellipse clip (mirrored for waning), an Earth and Sun diagram, a telescope, and a row of phases. Source: NASA Space Place (29.5 days).
+- QA: -14.0 LUFS, -1.6 dBTP, -8.9 dB, no warnings. Pronunciation clean.
+- Next: the night palette is dark and the same in every shot; add a dusk or twilight shot for contrast. The poster's small phase row has to be visible at t=0, so check anything that fades in on a poster frame.
+
+## 2026-12-13 #6 penguins-give-pebbles (40.0 s, 107 words)
+- Tried: Antarctic set with sunset, mint and lilac sky variants; gentoo and Adelie penguins; pebble nests, pebble stealing, two eggs and parents taking turns. The famous "pebble proposal" story is a myth (Snopes, BBC Discover Wildlife), so the script says a penguin "sometimes brings" a stone and experts "think it may" help bonding. Facts also cite the Australian Antarctic Division.
+- QA: -14.0 LUFS, -1.6 dBTP, -8.9 dB, longest line 3.7 s, no warnings. The pronunciation check heard "gento" for gentoo, "adeli" for Adelie and "chili" for chilly. I kept these as close enough.
+- Next: the penguin needed three redraws (flippers hidden behind the body, a headband that read as headphones, flap angle crossing the belly). Draw new animals as a single test still at large scale first. The pale snow backgrounds are low contrast; add darker rocks or sea.
+
+## 2026-12-13 #7 cows-best-friends (38.9 s, 103 words)
+- Tried: farm set with a barn and fence; Holstein and Jersey cows standing, grazing and lying; a study clipboard, a clock for "half an hour", buddy/no-buddy heart-rate traces, a calm vs worried cow, and a sunset buddies shot. Source: K. McLennan, PhD thesis, University of Northampton (2013, reported 2014). "Social support" is hedged as "scientists think".
+- QA: -14.0 LUFS, -1.5 dBTP, -8.9 dB, longest line 3.4 s, no warnings. Pronunciation clean.
+- Next: the cow heads are small at herd scale; use one close-up per reel where an animal's face fills a third of the frame. The two overlapping cows on the poster needed a re-layout, so keep poster animals apart or clearly in front and behind.
+
+## Batch lessons (#2 to #7)
+- Engine note: when the first word starts at about 0 s, the frame-0 poster shows the first caption chunk (for example "Cats purr when"), but the README says the poster has no captions. This needs a fix in make.py; it was not changed here because it is a shared file.
+- The engine zooms each shot by up to about 1.08 around (490, 850), so draw full-bleed backgrounds from -200 to 1480 and from -200 to 2320.
+- Delete the stills folder before re-running `--stills`, or old images get doubled into the tile.
+- Scripts kept running to 112 to 118 words on the first draft. Draft to about 100 words to leave room.
+- Audience numbers: not posted yet.

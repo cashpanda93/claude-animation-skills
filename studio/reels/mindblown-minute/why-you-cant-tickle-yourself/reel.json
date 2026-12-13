@@ -1,0 +1,121 @@
+{
+  "title": "Why you can't tickle yourself",
+  "lines": [
+    {
+      "say": "Try to tickle yourself. It doesn't work.",
+      "head": "You *can't* tickle yourself",
+      "sfx_at": [
+        [
+          "tickle",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Your brain saw it coming.",
+      "head": "Your brain *knew*"
+    },
+    {
+      "say": "Every time you move, your brain predicts what you'll feel.",
+      "head": "Your brain *predicts*"
+    },
+    {
+      "say": "Scientists think the cerebellum, at the back, makes that forecast.",
+      "head": "The *cerebellum*"
+    },
+    {
+      "say": "When the touch matches the forecast, the feeling gets turned down.",
+      "head": "Feeling turned *down*"
+    },
+    {
+      "say": "That's why your own fingers feel boring.",
+      "head": "Boring *fingers*"
+    },
+    {
+      "say": "But when someone else tickles you, there's no forecast.",
+      "head": "*No* forecast"
+    },
+    {
+      "say": "The surprise hits at full strength.",
+      "head": "*Full* strength",
+      "sfx_at": [
+        [
+          "full",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Scientists in London tested this with a robot.",
+      "head": "Enter the *robot*",
+      "sfx_at": [
+        [
+          "robot",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "People moved a handle, and the robot tickled their palm.",
+      "head": "Robot *tickles*"
+    },
+    {
+      "say": "Perfectly in sync, it barely tickled.",
+      "head": "In sync: *meh*"
+    },
+    {
+      "say": "But add a delay of just a fifth of a second,",
+      "head": "Add a *0.2 s* delay",
+      "sfx_at": [
+        [
+          "delay",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "and it felt more ticklish.",
+      "head": "*More* ticklish"
+    },
+    {
+      "say": "Brain scans agree. Your own touch gets a weaker response.",
+      "head": "*Weaker* response"
+    },
+    {
+      "say": "Your brain is one step ahead of your fingers.",
+      "head": "One step *ahead*"
+    },
+    {
+      "say": "Where are you the most ticklish?",
+      "head": "Most *ticklish* spot?"
+    }
+  ],
+  "next": "Old windows are not melting",
+  "caption": "You can't tickle yourself, and your brain is the reason. Where are you the most ticklish?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#BrainFacts",
+    "#ScienceFacts"
+  ],
+  "poster": "Bright blue frame: a hand trying to tickle its own palm while a glowing brain wags a finger, Spark the lightbulb giggling, headline 'You can't tickle yourself'.",
+  "facts": [
+    {
+      "claim": "Your brain predicts the sensations caused by your own movements, and that prediction dampens the response, so self-tickling feels less ticklish",
+      "source": "Scientific American, explained by Sarah-Jayne Blakemore (UCL)"
+    },
+    {
+      "claim": "Hedged ('scientists think'): the cerebellum is suggested to predict the sensory consequences of movement",
+      "source": "Blakemore, Wolpert & Frith, Nature Neuroscience 1998"
+    },
+    {
+      "claim": "In robot experiments, a delay between the person's movement and the touch on their palm made it feel more ticklish, rising from 0 to 200 ms (a fifth of a second)",
+      "source": "Blakemore, Wolpert & Frith 1999/2000 (UCL); Scientific American"
+    },
+    {
+      "claim": "Brain scans showed less activity in the touch (somatosensory) cortex for self-produced touch than for external touch",
+      "source": "Blakemore, Wolpert & Frith, Nature Neuroscience 1998"
+    }
+  ],
+  "number": 6
+}

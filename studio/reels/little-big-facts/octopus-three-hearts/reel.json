@@ -1,0 +1,29 @@
+{
+  "title": "Octopuses have three hearts",
+  "number": 4,
+  "lines": [
+    {"say": "An octopus has three hearts, and blue blood!", "head": "Three hearts, *blue* blood!", "sfx_at": [["blue", "ping"]]},
+    {"say": "Hi, I'm Pip! Let's dive in and count.", "head": "Let's *dive* in"},
+    {"say": "Two small hearts pump blood through the gills to grab oxygen.", "head": "Two gill *hearts*"},
+    {"say": "The third heart sends that blood all around the body.", "head": "Heart number *three*", "sfx_at": [["third", "pop"]]},
+    {"say": "When an octopus swims, that third heart stops beating.", "head": "Heart three *pauses*"},
+    {"say": "Swimming tires them out, so they often crawl instead.", "head": "Crawling is *easier*"},
+    {"say": "And their blood is blue!", "head": "*Blue* blood!", "sfx_at": [["blue", "shimmer"]]},
+    {"say": "It carries oxygen with copper, not iron like ours.", "head": "*Copper*, not iron"},
+    {"say": "Octopuses can even taste things with their arms!", "head": "Tasting *arms*"},
+    {"say": "Their suckers can touch and taste at the same time.", "head": "Touch *and* taste", "sfx_at": [["taste", "tick"]]},
+    {"say": "Three hearts, blue blood, and tasting arms. What an animal!", "head": "What an *animal*!"},
+    {"say": "If you could taste with your hands, what would you touch first?", "head": "Taste with *your* hands?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment your answer. Come back tomorrow for another Little Big Fact!",
+  "next": "Why the Moon changes shape",
+  "caption": "An octopus has three hearts and blue blood! If you could taste with your hands, what would you touch first?",
+  "hashtags": ["#LittleBigFacts", "#Octopus", "#OceanFacts", "#KidsLearning"],
+  "poster": "Colourful coral reef: a friendly coral-pink octopus with three glowing hearts above it and a blue droplet, Pip in a snorkel mask, headline 'Three hearts, blue blood!'.",
+  "facts": [
+    {"claim": "Octopuses have three hearts: two move blood through the gills, the third pumps oxygen-rich blood to the organs and muscles", "source": "Smithsonian Magazine, 'Ten Curious Facts About Octopuses'"},
+    {"claim": "The third heart stops beating when the octopus swims, which tires them, so they often crawl", "source": "Smithsonian Magazine"},
+    {"claim": "Their blood is blue because it uses copper-containing hemocyanin instead of iron-based hemoglobin", "source": "Smithsonian Magazine"},
+    {"claim": "Receptors in the suckers let octopus arms touch and taste ('chemotactile')", "source": "Science News on van Giesen, Bellono et al., Cell (2020), Harvard University"}
+  ]
+}

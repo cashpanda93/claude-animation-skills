@@ -1,0 +1,135 @@
+{
+  "title": "Carrots weren't always orange",
+  "number": 7,
+  "lines": [
+    {
+      "say": "The first carrots people farmed weren't orange at all.",
+      "head": "Carrots weren't *orange*",
+      "sfx_at": [
+        [
+          "orange",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Wild carrots had pale, skinny roots that tasted bitter and woody.",
+      "head": "Pale and *bitter*"
+    },
+    {
+      "say": "Over a thousand years ago, farmers in Central Asia were growing them.",
+      "head": "*1,000+* years ago"
+    },
+    {
+      "say": "Those early farmed carrots were purple and yellow.",
+      "head": "Purple and *yellow*",
+      "sfx_at": [
+        [
+          "purple",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "So where did orange come from?",
+      "head": "Where's the *orange*?",
+      "sfx_at": [
+        [
+          "orange",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Scientists think yellow carrots mutated into more orange ones.",
+      "head": "A lucky *mutation*"
+    },
+    {
+      "say": "Farmers kept them.",
+      "head": "Farmers *kept* them"
+    },
+    {
+      "say": "By the fifteen hundreds, Dutch growers were raising orange carrots.",
+      "head": "*Dutch* growers"
+    },
+    {
+      "say": "They thrived in the Dutch climate.",
+      "head": "They *thrived*"
+    },
+    {
+      "say": "Then Dutch merchants spread them across Europe.",
+      "head": "Across *Europe*"
+    },
+    {
+      "say": "Maybe you've heard they honoured the royal House of Orange.",
+      "head": "A royal *tribute*?"
+    },
+    {
+      "say": "A carrot historian says there's no documentary evidence for that.",
+      "head": "*No* evidence",
+      "sfx_at": [
+        [
+          "no",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "It's probably just a nice story.",
+      "head": "Probably a *myth*"
+    },
+    {
+      "say": "Orange carrots are packed with beta carotene, which your body turns into vitamin A.",
+      "head": "Beta *carotene*"
+    },
+    {
+      "say": "So carrots weren't always orange. Purple and yellow came first.",
+      "head": "Purple came *first*"
+    },
+    {
+      "say": "Have you ever tried a purple carrot?",
+      "head": "Tried *purple*?"
+    }
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Why does chili burn?",
+  "caption": "The first carrots people farmed weren't orange at all. Have you ever tried a purple carrot?",
+  "hashtags": [
+    "#TheFoodFiles",
+    "#FoodHistory",
+    "#Carrots",
+    "#FoodFacts"
+  ],
+  "poster": "Warm kitchen frame: a purple, a yellow and an orange carrot fanned out on a board, the orange one marked with a question mark, Chef Tomato amazed, headline 'Carrots weren't orange'.",
+  "facts": [
+    {
+      "claim": "Wild carrots are believed to have been white or pale, bitter and woody",
+      "source": "Washington State University, Ask Dr. Universe (Tim Waters, WSU Extension); Live Science"
+    },
+    {
+      "claim": "Scientists think carrots were first domesticated in Central Asia about 1,100 years ago (stated as 'over a thousand years ago'); the first domesticated carrots were purple and yellow",
+      "source": "WSU Ask Dr. Universe; U.S. Botanic Garden carrot science page (Afghanistan, purple and yellow a thousand years ago)"
+    },
+    {
+      "claim": "Yellow carrots probably mutated into more orange ones, which farmers selected (hedged: 'scientists think')",
+      "source": "Live Science (John Stolarczyk, World Carrot Museum); WSU ('a genetic flaw, then selected for')"
+    },
+    {
+      "claim": "Dutch growers propagated orange carrots in the 1500s because they thrived in the local climate; Dutch merchants spread them to France, Germany and England",
+      "source": "Live Science; U.S. Botanic Garden"
+    },
+    {
+      "claim": "There is no documentary evidence the Dutch bred orange carrots to honour the House of Orange ('probably' a myth)",
+      "source": "Live Science, quoting John Stolarczyk, World Carrot Museum curator"
+    },
+    {
+      "claim": "Orange carrots contain beta-carotene, which the body converts to vitamin A",
+      "source": "WSU Ask Dr. Universe; U.S. Botanic Garden"
+    },
+    {
+      "note": "Estimate",
+      "claim": "Domestication date varies by source (about 1,100 years per WSU; Live Science cites a report placing it much earlier); the script says only 'over a thousand years ago'",
+      "source": "WSU; Live Science"
+    }
+  ]
+}

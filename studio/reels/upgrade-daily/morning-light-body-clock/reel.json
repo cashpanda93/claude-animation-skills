@@ -1,0 +1,35 @@
+{
+  "title": "Morning light sets your body clock",
+  "number": 1,
+  "lines": [
+    {"say": "The first light you see each morning sets your body clock.", "head": "Morning light sets your *clock*", "sfx_at": [["clock", "ping"]]},
+    {"say": "Deep in your brain sits a master clock, a cluster of nerve cells.", "head": "Your *master clock*"},
+    {"say": "It runs on a roughly twenty-four hour cycle.", "head": "About *24 hours*"},
+    {"say": "In one lab study, it averaged twenty-four hours and eleven minutes.", "head": "*24 h 11 min*"},
+    {"say": "So every day, it needs a nudge.", "head": "Needs a daily *nudge*", "sfx_at": [["nudge", "tick"]]},
+    {"say": "Light and dark are its biggest signal.", "head": "Light is the *signal*"},
+    {"say": "Daylight is far brighter than most indoor light.", "head": "Daylight is *brighter*", "sfx_at": [["brighter", "shimmer"]]},
+    {"say": "Bright light in the morning shifts your clock earlier.", "head": "Morning light: *earlier*"},
+    {"say": "Bright light late in the evening pushes it later.", "head": "Late light: *later*"},
+    {"say": "Screens at night may add to that, but how much is debated.", "head": "Screens at *night*"},
+    {"say": "That clock helps decide when you feel sleepy, and when you're alert.", "head": "Sleepy or *alert*"},
+    {"say": "Experts suggest daylight early, and dimmer lights at night.", "head": "Bright early, *dim late*"},
+    {"say": "Morning light sets your clock.", "head": "Light sets your *clock*", "sfx_at": [["clock", "reveal"]]},
+    {"say": "So what's the first light you see each day: the sun, or your phone?", "head": "Sun or *phone*?", "sfx_at": [["phone", "pop"]]}
+  ],
+  "next": "What a nap really does",
+  "caption": "The first light you see each morning helps set your body clock. What's the first light you see each day: the sun or your phone? Not medical advice.",
+  "hashtags": ["#UpgradeDaily", "#SleepScience", "#CircadianRhythm", "#BodyClock"],
+  "poster": "Deep teal frame: a sunrise beaming light into a head profile with a glowing clock in the brain, Volt the battery smiling, headline 'Morning light sets your clock'.",
+  "facts": [
+    {"claim": "Evidence STRONG: humans have a master clock in the brain, a large group of nerve cells (the suprachiasmatic nucleus)", "source": "NIH NIGMS, Circadian Rhythms fact sheet"},
+    {"claim": "Evidence STRONG: circadian rhythms follow a roughly 24-hour cycle", "source": "NIH NIGMS, Circadian Rhythms fact sheet"},
+    {"claim": "Evidence STRONG: in a controlled lab study, the human internal clock averaged a cycle of about 24 hours 11 minutes, slightly longer than a day, so it is reset daily by light", "source": "Harvard Gazette (1999) on Czeisler et al., Science 1999"},
+    {"claim": "Evidence STRONG: light and dark have the biggest influence on circadian rhythms (food, exercise, temperature and social cues also play a role)", "source": "NIH NIGMS, Circadian Rhythms fact sheet"},
+    {"claim": "Evidence STRONG: daylight is far more intense than typical indoor lighting (office light rarely above about 500 lux)", "source": "Sleep Foundation, Light and Sleep"},
+    {"claim": "Evidence STRONG: bright morning light shifts the body clock earlier (phase advance); bright evening light shifts it later (phase delay)", "source": "CDC NIOSH, Work Hour Training for Nurses, module 2"},
+    {"claim": "Evidence MIXED: light from screens at night can affect melatonin and the clock in lab settings, but how much normal screen use shifts real-world sleep is still debated", "source": "NIH NIGMS fact sheet (devices can confuse clocks); Sleep Foundation, Light and Sleep"},
+    {"claim": "Evidence STRONG: the master clock times melatonin release and helps set when you feel sleepy and alert", "source": "NIH NIGMS, Circadian Rhythms fact sheet"},
+    {"claim": "Evidence STRONG for the clock-shifting effect: experts suggest getting morning sunlight and reducing evening light exposure to support sleep timing (no specific durations given)", "source": "Sleep Foundation, Light and Sleep; CDC NIOSH"}
+  ]
+}

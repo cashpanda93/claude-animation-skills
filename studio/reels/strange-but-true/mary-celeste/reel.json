@@ -1,0 +1,138 @@
+{
+  "title": "The Mary Celeste",
+  "lines": [
+    {
+      "say": "In eighteen seventy-two, a ship was found adrift at sea, with no one aboard.",
+      "head": "A ship with *no crew*",
+      "sfx_at": [
+        [
+          "adrift",
+          "sub",
+          0.7
+        ]
+      ]
+    },
+    {
+      "say": "Her name was the Mary Celeste.",
+      "head": "The *Mary Celeste*"
+    },
+    {
+      "say": "A passing ship found her east of the Azores.",
+      "head": "Spotted near the *Azores*"
+    },
+    {
+      "say": "Her sails were partly set. But the decks were empty.",
+      "head": "*Empty* decks"
+    },
+    {
+      "say": "Ten people had sailed on her.",
+      "head": "*10* people aboard"
+    },
+    {
+      "say": "The captain, his wife, their little daughter, and seven crew.",
+      "head": "A *family* and crew"
+    },
+    {
+      "say": "Their things were still aboard, with six months of food and water.",
+      "head": "*6 months* of food"
+    },
+    {
+      "say": "Seventeen hundred barrels of alcohol sat nearly untouched.",
+      "head": "*1,701* barrels",
+      "sfx_at": [
+        [
+          "barrels",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "But the only lifeboat was gone, along with the ship's papers.",
+      "head": "Lifeboat *gone*",
+      "sfx_at": [
+        [
+          "gone",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "The last log entry was dated November twenty-fifth.",
+      "head": "The last *log*"
+    },
+    {
+      "say": "No one aboard was ever seen again.",
+      "head": "*Never* seen again",
+      "sfx_at": [
+        [
+          "never",
+          "hush"
+        ]
+      ]
+    },
+    {
+      "say": "Theories ranged from pirates to sea monsters.",
+      "head": "Pirates? *Monsters*?"
+    },
+    {
+      "say": "One idea: fumes from the alcohol scared everyone into the lifeboat.",
+      "head": "Alcohol *fumes*?"
+    },
+    {
+      "say": "Another: water in the hold, and a pump taken apart.",
+      "head": "A *broken pump*?"
+    },
+    {
+      "say": "If the captain feared she was sinking, he may have ordered everyone off.",
+      "head": "Abandon *ship*?"
+    },
+    {
+      "say": "A ship that sailed on without its crew. What do you think happened?",
+      "head": "What *happened*?"
+    }
+  ],
+  "next": "Dyatlov Pass",
+  "caption": "In 1872, the Mary Celeste was found drifting in the Atlantic with no one aboard. What do you think happened?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#MaryCeleste",
+    "#History",
+    "#Mystery"
+  ],
+  "poster": "Moonlit Atlantic: an empty two-masted ship drifting with torn sails on dark waves, Hoot the owl watching, headline 'A ship with no crew'.",
+  "facts": [
+    {
+      "claim": "The Mary Celeste was found drifting with no one aboard in December 1872 (4 or 5 December depending on source), by the crew of the Dei Gratia, about 400 miles east of the Azores",
+      "source": "Smithsonian Magazine, 'Abandoned Ship: The Mary Celeste'; Royal Museums Greenwich"
+    },
+    {
+      "claim": "Sails were partly set and damaged; there were no obvious signs of violence",
+      "source": "Royal Museums Greenwich"
+    },
+    {
+      "claim": "Ten people had sailed: Capt. Benjamin Briggs, his wife Sarah, their 2-year-old daughter Sophia and seven crew",
+      "source": "Smithsonian Magazine; Royal Museums Greenwich"
+    },
+    {
+      "claim": "Belongings appeared intact and there was a six-month supply of food and water",
+      "source": "Smithsonian Magazine; Royal Museums Greenwich"
+    },
+    {
+      "claim": "Cargo: 1,701 barrels of industrial alcohol, largely intact (nine were empty)",
+      "source": "Smithsonian Magazine"
+    },
+    {
+      "claim": "The only lifeboat, the ship's papers and navigational instruments were missing; the last log slate entry was 25 November",
+      "source": "Royal Museums Greenwich; Smithsonian Magazine"
+    },
+    {
+      "claim": "Theories include pirates, sea monsters, mutiny and alcohol vapours; the mystery has never been solved",
+      "source": "Royal Museums Greenwich; Smithsonian Magazine"
+    },
+    {
+      "claim": "About 3.5 feet of water was in the hold and one of two pumps was disassembled; researcher Anne MacGregor suggests the captain may have ordered the crew off fearing she would sink (hedged as a scenario)",
+      "source": "Smithsonian Magazine"
+    }
+  ],
+  "number": 5
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Why your stomach growls",
+  "lines": [
+    {
+      "say": "Your stomach can growl even when you're full.",
+      "head": "It growls when *full* too",
+      "sfx_at": [
+        [
+          "growl",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "That rumble isn't asking for food.",
+      "head": "Not asking for *food*"
+    },
+    {
+      "say": "Your gut is one long, muscular tube.",
+      "head": "One long *tube*"
+    },
+    {
+      "say": "Its walls squeeze in waves, again and again.",
+      "head": "Squeezing *waves*"
+    },
+    {
+      "say": "Those waves push food, liquid and gas along.",
+      "head": "Food, liquid, *gas*"
+    },
+    {
+      "say": "Squeeze a bubble of gas, and it gurgles.",
+      "head": "Gas *gurgles*",
+      "sfx_at": [
+        [
+          "gurgles",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "So why is it loudest when you're hungry?",
+      "head": "Why louder when *hungry*?"
+    },
+    {
+      "say": "After about two hours with an empty stomach,",
+      "head": "*Two hours* empty"
+    },
+    {
+      "say": "a cleanup wave starts sweeping through your gut.",
+      "head": "The *cleanup* wave",
+      "sfx_at": [
+        [
+          "cleanup",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "It pushes leftover bits along.",
+      "head": "Clearing *leftovers*"
+    },
+    {
+      "say": "With no food inside to muffle the sound,",
+      "head": "Nothing to *muffle*"
+    },
+    {
+      "say": "the rumble rings out like a drum.",
+      "head": "Loud as a *drum*",
+      "sfx_at": [
+        [
+          "drum",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "It can return every one to two hours until you eat.",
+      "head": "Every *1 to 2* hours"
+    },
+    {
+      "say": "And plenty of rumbles aren't from your stomach at all.",
+      "head": "Not just the *stomach*",
+      "sfx_at": [
+        [
+          "stomach",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "They come from your small intestine.",
+      "head": "Your *small intestine*"
+    },
+    {
+      "say": "So that growl isn't hunger. It's housekeeping.",
+      "head": "It's *housekeeping*"
+    },
+    {
+      "say": "When does your stomach rumble the loudest?",
+      "head": "When is yours *loudest*?"
+    }
+  ],
+  "next": "Your heart's daily workout",
+  "caption": "Your stomach can growl even when you're full. When does yours rumble the loudest?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#HumanBody",
+    "#ScienceFacts"
+  ],
+  "poster": "Bright blue frame: a friendly cartoon belly with a glowing stomach and sound waves rippling out, Spark the lightbulb startled, headline 'It growls when full too'.",
+  "facts": [
+    {
+      "claim": "Stomach growling can happen at any time, on an empty or full stomach; a noisy abdomen does not necessarily mean you are hungry",
+      "source": "Scientific American (Why does your stomach growl?); Harvard Health Publishing"
+    },
+    {
+      "claim": "The gut's muscular walls contract in waves (peristalsis) that move food, liquid and gas through the stomach and small intestine, making the rumbling sound",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "About two hours after the stomach and small intestine empty, waves of activity (the migrating motor complex) begin and repeat every one to two hours until the next meal",
+      "source": "Scientific American; NCBI StatPearls (Physiology, Motilin)"
+    },
+    {
+      "claim": "The migrating motor complex moves undigested material through the gut during fasting ('cleanup wave' is our plain-language name for it)",
+      "source": "NCBI StatPearls (Physiology, Motilin)"
+    },
+    {
+      "claim": "Growling is louder when the organs are empty because there is no food to muffle it; growling can also come from the small intestine",
+      "source": "Scientific American"
+    }
+  ],
+  "number": 2
+}

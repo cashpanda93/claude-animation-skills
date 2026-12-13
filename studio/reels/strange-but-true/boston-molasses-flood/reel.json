@@ -1,0 +1,148 @@
+{
+  "title": "Boston's great molasses flood",
+  "lines": [
+    {
+      "say": "In nineteen nineteen, a wave of molasses swept through the streets of Boston.",
+      "head": "A wave of *molasses*",
+      "sfx_at": [
+        [
+          "molasses",
+          "sub",
+          0.7
+        ]
+      ]
+    },
+    {
+      "say": "In the North End stood a giant tank, fifty feet tall.",
+      "head": "A *50-foot* tank"
+    },
+    {
+      "say": "It held about two point three million gallons.",
+      "head": "*2.3 million* gallons",
+      "sfx_at": [
+        [
+          "million",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "It was used to make industrial alcohol, partly for weapons.",
+      "head": "Fuel for *munitions*"
+    },
+    {
+      "say": "It often leaked, and a worker warned it wasn't safe.",
+      "head": "Leaks and *warnings*"
+    },
+    {
+      "say": "On January fifteenth, just after noon, the tank burst.",
+      "head": "The tank *burst*",
+      "sfx_at": [
+        [
+          "burst",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "A brown wave, by some reports up to forty feet high, rolled out.",
+      "head": "Up to *40 feet*?"
+    },
+    {
+      "say": "It moved at around thirty-five miles an hour.",
+      "head": "*35 mph*"
+    },
+    {
+      "say": "Twenty-one people lost their lives, and about a hundred and fifty were hurt.",
+      "head": "*21* lives lost",
+      "sfx_at": [
+        [
+          "lives",
+          "hush"
+        ]
+      ]
+    },
+    {
+      "say": "Why so deadly? In twenty sixteen, a Harvard team pointed to the cold.",
+      "head": "Why so *deadly*?"
+    },
+    {
+      "say": "The warm molasses cooled in the winter air, and grew much thicker.",
+      "head": "Cold made it *thicker*"
+    },
+    {
+      "say": "That made escape, and rescue, far harder.",
+      "head": "Hard to *escape*"
+    },
+    {
+      "say": "The company blamed a bomb.",
+      "head": "Blamed a *bomb*"
+    },
+    {
+      "say": "But in nineteen twenty-five, an inquiry blamed the weak tank.",
+      "head": "The tank was *to blame*",
+      "sfx_at": [
+        [
+          "tank",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Boston Harbor stayed stained brown until summer.",
+      "head": "A *brown* harbor"
+    },
+    {
+      "say": "Had you heard of the day Boston flooded with molasses?",
+      "head": "Had you *heard* of it?"
+    }
+  ],
+  "next": "The Mary Celeste",
+  "caption": "In 1919, a 50-foot tank burst and a wave of molasses swept through Boston. Had you heard of it?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#Boston",
+    "#History",
+    "#TrueStory"
+  ],
+  "poster": "Night in Boston's North End: a huge cracked storage tank with a dark brown wave pouring out between brick buildings, Hoot the owl watching, headline 'A wave of molasses'.",
+  "facts": [
+    {
+      "claim": "The 50-foot tank, built in 1915, held about 2.3 million gallons of molasses",
+      "source": "City of Boston, '100 Years Ago Today, Molasses Crashes Through Boston's North End'"
+    },
+    {
+      "claim": "The molasses was used to make industrial alcohol for liquor and munitions",
+      "source": "History.com, 'The Great Molasses Flood of 1919'"
+    },
+    {
+      "claim": "The tank often leaked and at least one employee warned it was unsound",
+      "source": "History.com"
+    },
+    {
+      "claim": "It burst on 15 January 1919 around 12:30 to 1 p.m. (City of Boston says about 1 p.m.)",
+      "source": "City of Boston"
+    },
+    {
+      "claim": "The wave was reported at between 15 and 40 feet high (contemporary reports vary) and moved at about 35 mph",
+      "source": "Smithsonian Magazine, 'Why the Boston Molasses Disaster Was So Deadly'"
+    },
+    {
+      "claim": "21 people died and about 150 were injured",
+      "source": "Smithsonian Magazine; City of Boston"
+    },
+    {
+      "claim": "A 2016 Harvard team (Nicole Sharp) found the warm molasses cooled in the winter air and became far more viscous, making escape and rescue harder",
+      "source": "Smithsonian Magazine"
+    },
+    {
+      "claim": "Owners blamed an anarchist bomb; a 1925 court-appointed auditor found the company negligent and the tank at fault",
+      "source": "City of Boston; History.com"
+    },
+    {
+      "claim": "Boston Harbor stayed stained brown until summer",
+      "source": "History.com"
+    }
+  ],
+  "number": 4
+}

@@ -1,0 +1,31 @@
+{
+  "title": "The biggest animal ever",
+  "number": 3,
+  "lines": [
+    {"say": "The biggest animal ever is alive today, and it's not a dinosaur!", "head": "Bigger than *dinosaurs*!", "sfx_at": [["dinosaur", "ping"]]},
+    {"say": "Hi, I'm Pip! Meet the blue whale.", "head": "Meet the *blue whale*"},
+    {"say": "Blue whales grow longer than a basketball court!", "head": "Longer than a *court*", "sfx_at": [["court", "pop"]]},
+    {"say": "They're bigger than any known dinosaur.", "head": "Dinosaurs, *move over*"},
+    {"say": "Their heart weighs about as much as a piano!", "head": "A *piano*-sized heart", "sfx_at": [["piano", "tick"]]},
+    {"say": "Even a newborn whale is longer than a car!", "head": "A *giant* baby"},
+    {"say": "And they eat teeny, tiny krill, like little shrimp.", "head": "Tiny *krill*"},
+    {"say": "A big whale can gulp up to six tons in a day.", "head": "*Six tons* a day!"},
+    {"say": "Blue whales are among the loudest animals on Earth.", "head": "Super *loud*"},
+    {"say": "Other whales may hear them a thousand miles away!", "head": "*1,000* miles!", "sfx_at": [["thousand", "shimmer"]]},
+    {"say": "So the biggest animal ever is swimming in our ocean right now.", "head": "Swimming *right now*"},
+    {"say": "What's the biggest animal you've ever seen?", "head": "Your *biggest* animal?"}
+  ],
+  "cta": "Like, follow, share it with a friend, and comment below! Come back tomorrow for another Little Big Fact.",
+  "next": "Octopuses have three hearts",
+  "caption": "The biggest animal that ever lived is swimming in the ocean today! What's the biggest animal you've ever seen?",
+  "hashtags": ["#LittleBigFacts", "#BlueWhale", "#OceanFacts", "#KidsLearning"],
+  "poster": "Bright underwater scene: a huge friendly blue whale gliding past a small dinosaur outline, Pip in a bubble helmet, headline 'Bigger than dinosaurs!'.",
+  "facts": [
+    {"claim": "Blue whales are the largest animals ever known to have lived on Earth, bigger than all known dinosaurs", "source": "NOAA Fisheries, species page and 'Big-Hearted Blue Whale'"},
+    {"claim": "They can grow to about 110 feet, longer than a basketball court", "source": "NOAA Fisheries, 'Big-Hearted Blue Whale'"},
+    {"claim": "The heart weighs about 400 pounds, the weight of a studio piano", "source": "NOAA Fisheries, 'Big-Hearted Blue Whale'"},
+    {"claim": "Calves are about 23 feet long at birth (longer than a typical car, about 15 feet)", "source": "The Marine Mammal Center"},
+    {"claim": "Their main food is krill; the biggest individuals may eat up to 6 tons a day ('up to')", "source": "NOAA Fisheries"},
+    {"claim": "Among the loudest animals on the planet; under the right conditions other whales can hear them up to 1,000 miles away (worded 'may')", "source": "NOAA Fisheries"}
+  ]
+}

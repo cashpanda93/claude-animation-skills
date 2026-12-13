@@ -1,0 +1,35 @@
+{
+  "title": "Why bread goes stale",
+  "number": 2,
+  "lines": [
+    {"say": "Stale bread isn't just dry. It's turning into crystals.", "head": "Stale bread *crystallises*", "sfx_at": [["crystals", "tick"]]},
+    {"say": "In a hot oven, the starch in bread soaks up water.", "head": "Starch soaks it *up*"},
+    {"say": "It swells into a soft, squishy gel.", "head": "A soft *gel*", "sfx_at": [["squishy", "pop"]]},
+    {"say": "But as the loaf cools, that starch starts lining back up.", "head": "Then it *cools*"},
+    {"say": "The starch chains pack together into stiff crystals.", "head": "Stiff *crystals* form", "sfx_at": [["crystals", "reveal"]]},
+    {"say": "To do it, they pull water from the rest of the crumb.", "head": "Water gets *stolen*"},
+    {"say": "That's why bread goes firm, even in a sealed bag.", "head": "Even in a *bag*"},
+    {"say": "Food scientists call this retrogradation.", "head": "Called *retrogradation*"},
+    {"say": "And here's the twist. The fridge makes it faster.", "head": "The fridge is *worse*", "sfx_at": [["fridge", "ping"]]},
+    {"say": "Starch crystallises fastest at fridge temperature.", "head": "Fastest when *chilled*"},
+    {"say": "The freezer slows it down.", "head": "Freeze it *instead*"},
+    {"say": "And the good news? Heat can undo it.", "head": "Heat *undoes* it", "sfx_at": [["heat", "shimmer"]]},
+    {"say": "Toast a stale slice, and the crystals melt back.", "head": "*Toast* it back"},
+    {"say": "Eat it warm, because it stiffens again as it cools.", "head": "Eat it *warm*"},
+    {"say": "So your bread didn't just dry out. It crystallised.", "head": "It *crystallised*"},
+    {"say": "Where do you keep your bread: counter, fridge, or freezer?", "head": "Where's *your* bread?"}
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Why honey never spoils",
+  "caption": "Your stale bread isn't just dry, it's crystallising. Where do you keep your bread: counter, fridge or freezer?",
+  "hashtags": ["#TheFoodFiles", "#FoodScience", "#Baking", "#KitchenHacks"],
+  "poster": "Warm kitchen frame: a golden loaf on a cutting board glittering with little starch crystals, a magnifier showing the crystals, Chef Tomato looking amazed, headline 'Stale bread crystallises'.",
+  "facts": [
+    {"claim": "The most important event in staling is starch molecules crystallising (retrogradation); it starts as soon as the loaf cools", "source": "Scientific American, Ask the Experts: James BeMiller, Purdue University food science"},
+    {"claim": "Baking: starch absorbs water and gelatinises (swells into a gel)", "source": "Scientific American (BeMiller); Purdue University"},
+    {"claim": "Starch crystals take their water from the gluten/crumb, making it rigid", "source": "Scientific American (BeMiller)"},
+    {"claim": "Staling is not only drying: bread firms even when moisture loss is buffered by a bag", "source": "Quadram Institute, 'What is the best way to store bread?'; Scientific American (BeMiller)"},
+    {"claim": "Retrogradation is fastest at fridge temperature (4 C); the freezer slows staling compared with the fridge", "source": "Peer-reviewed study 'Effect of storage temperature on starch retrogradation of bread staling' (FAO AGRIS record); Quadram Institute"},
+    {"claim": "Warming or toasting freshens stale bread; staling restarts as it cools", "source": "Scientific American (BeMiller)"}
+  ]
+}

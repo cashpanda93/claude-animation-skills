@@ -185,6 +185,38 @@ class Look:
                         g.circle(i + 30 * math.sin(t * .2), j, 9); g.fill('#E6392B', .06)
             g.ctx.rectangle(0, 1470, W, H - 1470)
             g.paint(g.vgrad(1470, H, [(0, '#C9783A'), (1, '#8A4B22')]))
+        elif style == 'pulse':
+            g.glow(CX + 120 * math.sin(t * .25), 820, 760, '#2EF2D0', .16)
+            for i in range(0, W + 90, 90):
+                cx.move_to(i, 0); cx.line_to(i, H)
+            for j in range(0, H + 90, 90):
+                cx.move_to(0, j); cx.line_to(W, j)
+            g.stroke('#2EF2D0', 1.5, .07)
+            y0 = 1430
+            for k in range(2):
+                ph = (t * .35 + k * .5) % 1
+                x0 = -200 + ph * (W + 400)
+                pts = []
+                for xx in range(0, W + 20, 20):
+                    d = (xx - x0) / 40.0
+                    bump = 90 * math.exp(-d * d) * math.sin(d * 3)
+                    pts.append((xx, y0 - 260 * k + bump))
+                g.poly(pts, close=False); g.stroke('#2EF2D0', 3, .18)
+            for (px, py, z, ph) in self.parts[:30]:
+                y = (py - t * 25 * z) % H
+                g.circle(px, y, 2 + 3 * z); g.fill('#2EF2D0', .25 * z)
+        elif style == 'circuit':
+            g.glow(CX + 140 * math.sin(t * .2), 780, 780, '#3DE8FF', .14)
+            g.glow(220, 1450, 520, '#FF8A1F', .08)
+            for k, (px, py, z, ph) in enumerate(self.parts[:24]):
+                x = round(px / 60) * 60; y = round(py / 60) * 60
+                L = 120 + 180 * z
+                cx.move_to(x, y); cx.line_to(x + (L if k % 2 else 0), y + (0 if k % 2 else L))
+                cx.line_to(x + (L if k % 2 else 60), y + (60 if k % 2 else L))
+                g.stroke('#8FA6BF', 2.5, .12)
+                g.circle(x, y, 6); g.fill('#8FA6BF', .18)
+                f = (t * .5 + ph) % 1
+                g.circle(x + (L * f if k % 2 else 0), y + (0 if k % 2 else L * f), 4); g.fill('#3DE8FF', .5 * z)
         else:
             g.glow(CX, 800, 800, '#FFFFFF', .1)
 
