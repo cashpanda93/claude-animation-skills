@@ -1,0 +1,69 @@
+{
+  "title": "Chile Laid Over Europe",
+  "number": 26,
+  "lines": [
+    {
+      "say": "Chile is famous for being incredibly long and incredibly thin.",
+      "head": "*Chile*: Long and Thin"
+    },
+    {
+      "say": "It stretches about 4,270 kilometers from north to south.",
+      "head": "*4,270 KM* North to South"
+    },
+    {
+      "say": "But its average width is only about 177 kilometers.",
+      "head": "Only *177 KM* Wide"
+    },
+    {
+      "say": "At its narrowest, it's less than 100 kilometers across.",
+      "head": "*Under 100 KM* at Narrowest",
+      "sfx_at": [["across.", "ping"]]
+    },
+    {
+      "say": "So what happens if you lay Chile over a map of Europe?",
+      "head": "Lay It Over *Europe*?"
+    },
+    {
+      "say": "Overlay maps show it reaching from the far north of Norway.",
+      "head": "From *Norway's* Far North"
+    },
+    {
+      "say": "All the way down past the Mediterranean toward the Sahara Desert.",
+      "head": "Down to the *Sahara*",
+      "sfx_at": [["desert.", "whoosh"]]
+    },
+    {
+      "say": "That's roughly the length of the entire European continent.",
+      "head": "As Long as *Europe Itself*"
+    },
+    {
+      "say": "Chile sits squeezed between the Andes Mountains and the Pacific Ocean.",
+      "head": "Squeezed Between *Andes*, Ocean"
+    },
+    {
+      "say": "That narrow strip of land is why its length got so extreme.",
+      "head": "*Why* It's So Long"
+    },
+    {
+      "say": "Different regions inside Chile can have wildly different climates on the same day.",
+      "head": "*Wild* Climate Differences Inside"
+    },
+    {
+      "say": "Desert in the north, glaciers in the south, all in one country.",
+      "head": "*Desert* to Glaciers, One Country",
+      "sfx_at": [["country.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us which country you'd want to measure next.",
+      "head": "*Your* Pick for Next Map"
+    }
+  ],
+  "next": "Is the world's largest lake actually a sea",
+  "caption": "Chile is so long that laid over Europe, it would stretch from northern Norway down to the Sahara. Which country should we measure next?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapFacts", "#TrueSize"],
+  "poster": "A thin, long strip shaped like Chile stretched diagonally across a faded map of Europe from Norway to North Africa, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Chile runs about 4,270 km from north to south but averages only about 177 km wide, narrowing in places to under 100 km, making it one of the longest, thinnest countries on Earth.", "source": "Brilliant Maps, 'Just How Long Is Chile?'; Big Think, 'How Long is Chile?'"},
+    {"claim": "Overlay maps commonly used to show Chile's 'true size' place it over Europe stretching from the far north of Norway down past the Mediterranean toward the Sahara Desert, a span close to the length of the European continent; its shape comes from being squeezed between the Andes Mountains and the Pacific Ocean.", "source": "Brilliant Maps; mapasmilhaud.com, 'The true size of Chile'"}
+  ]
+}

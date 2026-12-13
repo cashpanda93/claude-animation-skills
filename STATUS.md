@@ -36,8 +36,11 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 22 | point-nemo | The Loneliest Point in the Ocean (Point Nemo) | built |
 | 23 | olympus-mons-vs-everest | The Volcano That Makes Everest Look Small (Mars) | built |
 | 24 | bir-tawil | The Land No Country Wants (Bir Tawil) | built |
+| 25 | everest-in-the-mariana-trench | Everest in the Mariana Trench | built |
+| 26 | chile-over-europe | Chile Laid Over Europe | built |
+| 27 | quiz-caspian-sea-or-lake | Is the Caspian a Sea or a Lake? (quiz) | built |
 
-**24 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
+**27 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
 
 ## 2. MMA in 30 Seconds, series 2 — paused by owner (page already has 20 reels)
 

@@ -1,0 +1,70 @@
+{
+  "title": "Is the Caspian a Sea or a Lake?",
+  "number": 27,
+  "lines": [
+    {
+      "say": "Quick quiz. Is the Caspian Sea actually a sea, or a lake?",
+      "head": "*Sea* or Lake?",
+      "sfx_at": [["lake?", "ping"]]
+    },
+    {
+      "say": "It's called a sea, has salty water, and looks ocean-sized on a map.",
+      "head": "Looks Like a *Sea*"
+    },
+    {
+      "say": "But geographers call it the largest lake on Earth.",
+      "head": "*Largest Lake* on Earth",
+      "sfx_at": [["Earth.", "pop"]]
+    },
+    {
+      "say": "Here's why: a sea connects to the ocean. The Caspian doesn't.",
+      "head": "*No Ocean* Connection"
+    },
+    {
+      "say": "It's landlocked, with no natural outlet to any ocean.",
+      "head": "*Landlocked*, No Natural Outlet"
+    },
+    {
+      "say": "By that rule, it's technically just a massive lake.",
+      "head": "Technically Just a *Lake*"
+    },
+    {
+      "say": "It covers about 371,000 square kilometers, bigger than Japan.",
+      "head": "*371,000* Sq KM, Huge"
+    },
+    {
+      "say": "That's nearly half of all the lake water on the entire planet.",
+      "head": "*Half* the World's Lake Water",
+      "sfx_at": [["planet.", "whoosh"]]
+    },
+    {
+      "say": "Its northern waters are almost fresh, the south stays salty.",
+      "head": "*Fresh* North, Salty South"
+    },
+    {
+      "say": "For a long time, the label actually mattered for international law.",
+      "head": "The Label *Mattered* for Law"
+    },
+    {
+      "say": "Calling it a sea or lake changed which countries could drill for oil.",
+      "head": "*Oil Rights* Depended on This"
+    },
+    {
+      "say": "In 2018, five nations finally agreed on a special legal status for it.",
+      "head": "*2018*: A Special Status",
+      "sfx_at": [["it.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and comment whether you'd call it a sea or a lake.",
+      "head": "Sea or Lake? *You* Decide"
+    }
+  ],
+  "next": "The island that changes country every six months",
+  "caption": "Is the Caspian a sea or the world's largest lake? Geographers say lake. Which would you call it?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapQuiz", "#MapFacts"],
+  "poster": "A huge body of water labeled with a giant question mark between 'SEA' and 'LAKE' signs, a small boat for scale, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "The Caspian Sea has a surface area of about 371,000 km2, making it the largest inland body of water on Earth; despite its name and salinity, it is classified by most geographers as a lake because it is landlocked with no natural outlet to the ocean.", "source": "Wikipedia, 'Caspian Sea'; WorldAtlas, 'Why the Caspian Sea Is Technically a Lake'"},
+    {"claim": "The Caspian holds roughly 40-44% of all the lake water on Earth; its northern waters are nearly fresh due to river inflow while the south is more saline, and in 2018 the five bordering nations signed a convention giving it a special legal status, since calling it a 'sea' versus a 'lake' affects territorial and drilling rights under international law.", "source": "LiveScience, 'Caspian Sea: Largest Inland Body of Water'; IFLScience, 'The Caspian Sea: Is It Really a Sea or a Lake or None of the Above?'"}
+  ]
+}
