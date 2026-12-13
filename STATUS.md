@@ -45,8 +45,11 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 31 | china-one-time-zone | China Spans Five Time Zones but Uses One | built |
 | 32 | quiz-is-australia-an-island | Map Quiz: Is Australia an Island? | built |
 | 33 | lake-baikal-water | One Lake Holds a Fifth of Earth's Fresh Water (Lake Baikal) | built |
+| 34 | haskell-library-border | The Library With a Border Line on the Floor | built |
+| 35 | curiosity-rover-route | Where Curiosity Has Driven on Mars | built |
+| 36 | sahara-vs-usa | The Sahara vs the United States | built |
 
-**33 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
+**36 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
 
 ## 2. MMA in 30 Seconds, series 2 — paused by owner (page already has 20 reels)
 
