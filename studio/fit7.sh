@@ -1,8 +1,6 @@
 #!/bin/bash
 # Re-encode a finished reel to about 6.3 MB so it fits the Drive connector upload cap (about 7 MB).
 # Usage: bash studio/fit7.sh <in.mp4> <out.mp4>
-#!/bin/bash
-# fit7.sh in.mp4 out.mp4 : two-pass x264 so the file lands near 6.3 MB (Drive connector cap ~7 MB)
 in="$1"; out="$2"
 d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$in")
 kb=$(python3 -c "print(int(6.3*8*1024/$d - 128))")
