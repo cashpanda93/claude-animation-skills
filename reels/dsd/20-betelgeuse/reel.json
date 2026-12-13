@@ -1,0 +1,206 @@
+{
+ "title": "20 · Betelgeuse will explode, someday",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "mood": "awe",
+ "seed": 263,
+ "accent": "#ff6a3d",
+ "climax": 9,
+ "hooks": [
+  "One star in Orion will explode. Just not on your schedule.",
+  "This star would swallow Mars, and it's running out of fuel.",
+  "In 2019 this star dimmed, and astronomers held their breath."
+ ],
+ "cta": "Like it, follow, share, and comment your answer. See you tomorrow!",
+ "lines": [
+  {
+   "say": "One star in Orion will explode. Just not on your schedule.",
+   "head": "THIS STAR WILL *EXPLODE*",
+   "shot": "Orion over a dark horizon; its red shoulder star swells and flares",
+   "cam": "Slow push into the star",
+   "prompt": "The constellation Orion rising over a dark ridge, its red shoulder star Betelgeuse swollen and glowing intensely, faint shockwave rings around it",
+   "sfx": "boom"
+  },
+  {
+   "say": "Betelgeuse, Orion's red shoulder, is a dying supergiant.",
+   "head": "*BETELGEUSE*",
+   "shot": "Constellation lines draw; the shoulder star turns red",
+   "cam": "Lens zoom",
+   "prompt": "Orion constellation with a bright red star at its shoulder, glowing outline lines between stars"
+  },
+  {
+   "say": "It's roughly five hundred fifty light-years away.",
+   "head": "~*550* LIGHT-YEARS",
+   "shot": "Light travels from the star to Earth along a long line",
+   "cam": "Pull back",
+   "prompt": "A long glowing line of light stretching from a red star to a tiny blue Earth across deep space"
+  },
+  {
+   "say": "Swap it for our Sun, and it would swallow Earth and Mars.",
+   "head": "PAST *MARS'S ORBIT*",
+   "shot": "Inner planets' orbits; a red sphere grows and swallows them one by one",
+   "cam": "Top-down",
+   "prompt": "Top-down view of the inner solar system's orbits being engulfed by a vast swelling red star surface"
+  },
+  {
+   "say": "It's burning through its fuel; one day its core will collapse.",
+   "head": "THE CORE *COLLAPSES*",
+   "shot": "A cutaway of onion-shell layers; the core shrinks",
+   "cam": "Cutaway zoom",
+   "prompt": "Cutaway of a red supergiant star showing glowing nested shells around a small dense core"
+  },
+  {
+   "say": "That collapse triggers a supernova.",
+   "head": "*SUPERNOVA*",
+   "shot": "Blinding flash and expanding shell",
+   "cam": "Hard flash",
+   "prompt": "A supernova explosion, a blinding core and an expanding glowing shell of gas",
+   "sfx_at": [
+    [
+     "that",
+     "hush"
+    ],
+    [
+     "supernova",
+     "sub"
+    ]
+   ]
+  },
+  {
+   "say": "In 2019, it dimmed so sharply people wondered: is this it?",
+   "head": "2019: THE *GREAT DIMMING*",
+   "shot": "The red star fading; a brightness graph dives",
+   "cam": "Hold",
+   "prompt": "A red giant star visibly dimming, half veiled by darkness"
+  },
+  {
+   "say": "How do we know it wasn't? Telescopes caught a dust cloud it burped out, blocking its light.",
+   "head": "HOW DO WE *KNOW*?",
+   "shot": "The star throws off a puff of gas that cools to dust and covers its lower half",
+   "cam": "Close-up",
+   "prompt": "A red supergiant ejecting a cloud of gas that condenses into dark dust partially blocking its lower half",
+   "sfx_at": [
+    [
+     "dust",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Its pulsing and size point to roughly a hundred thousand years left.",
+   "head": "~*100,000* YEARS LEFT",
+   "shot": "The star pulsing; a long countdown",
+   "cam": "Slow pulse",
+   "prompt": "A red supergiant star gently pulsing in and out, concentric rings of light"
+  },
+  {
+   "say": "When it goes, it could shine like a half Moon, even in daylight.",
+   "head": "BRIGHT AS A *HALF MOON*",
+   "shot": "A daytime sky over a city with a brilliant point beside a half Moon",
+   "cam": "Tilt up",
+   "prompt": "A daytime blue sky over a skyline with a half Moon and an intensely brilliant star point beside it",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "And it's far too distant to harm us.",
+   "head": "EARTH IS *SAFE*",
+   "shot": "A danger radius bubble that ends far short of Earth",
+   "cam": "Pull back",
+   "prompt": "A glowing danger sphere around an exploding star ending far before a tiny blue Earth"
+  },
+  {
+   "say": "If the Sun were a marble, Betelgeuse would be as tall as a two-story house.",
+   "head": "MARBLE VS *HOUSE*",
+   "shot": "A marble on a lawn beside a red ball as tall as a house",
+   "cam": "Low angle",
+   "prompt": "A tiny glowing marble on a lawn beside a gigantic glowing red sphere as tall as a two-story house, dusk",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Its light left five centuries ago. It could be gone already, but probably isn't.",
+   "head": "*OLD* LIGHT",
+   "shot": "A beam of light leaving the star in the 1400s and arriving today",
+   "cam": "Track along the beam",
+   "prompt": "A beam of red light crossing space from a distant star toward Earth"
+  },
+  {
+   "say": "One day, Orion will lose a shoulder.",
+   "head": "ORION *CHANGES*",
+   "shot": "Orion's figure with the shoulder star gone",
+   "cam": "Hold",
+   "prompt": "The constellation Orion with one shoulder star missing and a faint nebula where it was"
+  },
+  {
+   "say": "Would you want it to happen in your lifetime?",
+   "head": "IN YOUR *LIFETIME*?",
+   "shot": "Return to Orion over the ridge, the red star glowing",
+   "cam": "Slow push",
+   "prompt": "The constellation Orion rising over a dark ridge, its red shoulder star glowing"
+  }
+ ],
+ "facts": [
+  [
+   "Betelgeuse is a red supergiant in Orion",
+   "Standard",
+   "Measured"
+  ],
+  [
+   "Distance ~550 light-years (estimates ~500-700)",
+   "Joyce et al. 2020, ApJ (168 pc)",
+   "Measured; uncertain"
+  ],
+  [
+   "Radius ~760 Sun radii (~3.5 AU): past Mars's orbit if placed at the Sun",
+   "Joyce et al. 2020",
+   "Measured; estimates vary"
+  ],
+  [
+   "Core collapse → Type II supernova expected",
+   "Stellar evolution",
+   "Model; well established"
+  ],
+  [
+   "Great Dimming, late 2019-Feb 2020, to roughly a third of normal brightness",
+   "AAVSO; Montargès et al. 2021, Nature",
+   "Measured"
+  ],
+  [
+   "Cause: a dust cloud from an ejected gas outflow",
+   "Montargès et al. 2021; Dupree et al. 2020",
+   "Measured / leading explanation"
+  ],
+  [
+   "~100,000 years until core collapse",
+   "Joyce et al. 2020 (pulsation + evolution models)",
+   "Model estimate"
+  ],
+  [
+   "Supernova could be about as bright as a half Moon, visible by day for weeks to months",
+   "Wheeler et al. estimates",
+   "Model estimate"
+  ],
+  [
+   "Too distant to harm Earth (danger zone ~50 light-years)",
+   "Gehrels et al. 2003",
+   "Model estimate"
+  ],
+  [
+   "Sun as a 1 cm marble → Betelgeuse ~7.6 m across",
+   "Arithmetic (760×1 cm)",
+   "Calculated"
+  ],
+  [
+   "Light seen today left ~550 years ago (~1470s)",
+   "Distance",
+   "Calculated"
+  ]
+ ],
+ "caption": "Betelgeuse, Orion's red shoulder, is a dying supergiant that should explode within roughly the next 100,000 years, bright enough to see in daylight but too far to hurt us. Would you want it to happen in your lifetime?",
+ "hashtags": [
+  "#Betelgeuse",
+  "#Supernova",
+  "#Orion",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}

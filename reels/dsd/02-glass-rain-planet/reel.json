@@ -1,0 +1,246 @@
+{
+ "title": "02 · HD 189733 b: the blue planet where it may rain glass sideways",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "mood": "tense",
+ "seed": 33,
+ "hooks": [
+  "There's a deep blue planet where it may rain glass, sideways.",
+  "This planet is as blue as Earth, and it would shred you.",
+  "Its winds blow ten times faster than a passenger jet."
+ ],
+ "cta": "Like it, follow, share it with a friend, and comment your pick. Another one tomorrow!",
+ "lines": [
+  {
+   "say": "There's a deep blue planet where it may rain glass, sideways.",
+   "head": "IT RAINS *GLASS*",
+   "sfx": "boom",
+   "shot": "A cobalt-blue planet filling the frame, bright glass streaks racing horizontally across it",
+   "cam": "Slow push-in",
+   "prompt": "A deep cobalt-blue gas giant filling the frame, countless glowing glass shards streaking horizontally across its face, hot orange star glare at the edge"
+  },
+  {
+   "say": "From afar, it looks like a calm ocean world.",
+   "head": "LOOKS LIKE *OCEAN*",
+   "sfx": "whoosh",
+   "shot": "The same planet, calm and serene, slowly turning",
+   "cam": "Slow orbit",
+   "prompt": "A serene deep-blue planet resembling an ocean world, soft rim light, calm"
+  },
+  {
+   "say": "It's not.",
+   "head": "IT'S *NOT*",
+   "sfx_at": [
+    [
+     "not",
+     "reveal"
+    ]
+   ],
+   "shot": "Glitch hit: the calm surface erupts into violent streaks",
+   "cam": "Camera shake",
+   "prompt": "The blue planet's calm surface breaking into violent horizontal storm bands"
+  },
+  {
+   "say": "It's a gas giant, sixty-four light-years away.",
+   "head": "*64* LIGHT-YEARS",
+   "shot": "Earth on the left, the planet far right, a light beam crossing between; counter to 64",
+   "cam": "Pan right along the beam",
+   "prompt": "A tiny Earth and a distant blue gas giant connected by a long thread of light across a star field"
+  },
+  {
+   "say": "It hugs its star so tight, a year lasts two days.",
+   "head": "A YEAR = *2 DAYS*",
+   "sfx": "whoosh",
+   "shot": "The planet whipping around a huge orange star on a tight orbit; day counter to 2.2",
+   "cam": "Static wide",
+   "prompt": "A blue planet on a very tight orbit around a large glowing orange star, motion trail"
+  },
+  {
+   "say": "Its sky is roughly a thousand degrees Celsius.",
+   "head": "*1,000°C* SKY",
+   "shot": "A thermometer filling into red beside the planet; counter to 1,000 °C",
+   "cam": "Push-in",
+   "prompt": "Heat shimmer over the day side of a blue gas giant facing a blazing star"
+  },
+  {
+   "say": "So how do we know it's blue?",
+   "head": "HOW IS IT *BLUE*?",
+   "sfx": "whoosh",
+   "shot": "A generic space telescope turning toward a distant star",
+   "cam": "Slow orbit",
+   "prompt": "A generic orbiting space telescope silhouette turning toward a distant bright star, no insignia"
+  },
+  {
+   "say": "In 2013, Hubble watched the planet slip behind its star.",
+   "head": "IT HIDES *BEHIND*",
+   "shot": "Side view: the planet moves behind the bright star and vanishes",
+   "cam": "Static, track the planet",
+   "prompt": "A small blue planet passing behind a large bright orange star, eclipse geometry"
+  },
+  {
+   "say": "As it vanished, a little blue light vanished too.",
+   "head": "BLUE LIGHT *DROPS*",
+   "sfx_at": [
+    [
+     "vanished",
+     "ping",
+     0.6
+    ]
+   ],
+   "shot": "Light bars: the blue bar dips while the red bar stays flat",
+   "cam": "Static",
+   "prompt": "Abstract spectrum of light with the blue band dimming, glowing bars"
+  },
+  {
+   "say": "That missing blue was the planet's own reflected light.",
+   "head": "THE PLANET IS *BLUE*",
+   "shot": "Starlight hits the planet and blue light bounces back toward Earth",
+   "cam": "Push-in",
+   "prompt": "Rays of starlight striking a blue planet and scattering blue light outward"
+  },
+  {
+   "say": "That blue likely comes from silicate clouds, the stuff of glass.",
+   "head": "SILICATE *CLOUDS*",
+   "sfx": "whoosh",
+   "shot": "Zoom into the atmosphere: hazy clouds made of tiny glinting particles",
+   "cam": "Dive into the clouds",
+   "prompt": "Glittering high-altitude haze made of tiny glassy particles over a blue planet"
+  },
+  {
+   "say": "In that heat, it could form tiny drops of molten glass.",
+   "head": "MOLTEN *GLASS*",
+   "shot": "Particles glow and merge into orange-hot glass droplets",
+   "cam": "Macro push-in",
+   "prompt": "Tiny glowing molten glass droplets forming in a hot blue atmosphere, macro"
+  },
+  {
+   "say": "And the winds are brutal.",
+   "head": "BRUTAL *WINDS*",
+   "sfx": "whoosh",
+   "shot": "Wind lines rip across the frame",
+   "cam": "Whip pan",
+   "prompt": "Violent horizontal wind streams racing around a blue gas giant"
+  },
+  {
+   "say": "Around eight thousand seven hundred kilometers an hour.",
+   "head": "*8,700* KM/H",
+   "sfx_at": [
+    [
+     "eight",
+     "ping"
+    ]
+   ],
+   "shot": "A speedometer needle slams to 8,700 km/h",
+   "cam": "Push-in on the dial",
+   "prompt": "A glowing speed dial overlaid on racing blue cloud bands"
+  },
+  {
+   "say": "That's about seven times the speed of sound.",
+   "head": "*7×* SOUND",
+   "shot": "Seven sound-wave rings stack up next to one wind arrow",
+   "cam": "Static",
+   "prompt": "Concentric sound waves left far behind by a streaking gust in a blue atmosphere"
+  },
+  {
+   "say": "Nearly ten times faster than a passenger jet.",
+   "head": "*10×* A JET",
+   "shot": "A passenger jet crawls along while the wind streak races past ten times as far",
+   "cam": "Track left to right",
+   "prompt": "A tiny passenger jet silhouette overtaken by a blazing wind streak across a blue sky"
+  },
+  {
+   "say": "So glass rain wouldn't fall down. It would fly sideways.",
+   "head": "IT FLIES *SIDEWAYS*",
+   "sfx_at": [
+    [
+     "sideways",
+     "whoosh",
+     0.9
+    ]
+   ],
+   "shot": "Droplets start to fall, then whip sideways across the planet",
+   "cam": "Push-in",
+   "prompt": "Molten glass droplets blown horizontally across the face of a blue planet"
+  },
+  {
+   "say": "Blue doesn't always mean water.",
+   "head": "BLUE ≠ *WATER*",
+   "shot": "Split screen: Earth on the left, the glass planet on the right",
+   "cam": "Slow push",
+   "prompt": "Split composition: a calm blue Earth beside a stormy cobalt gas giant",
+   "sfx_at": [
+    [
+     "blue",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Which sounds worse to you: the glass rain, or the wind?",
+   "head": "WHICH IS *WORSE*?",
+   "shot": "Two choice cards: GLASS RAIN vs WIND, pulsing",
+   "cam": "Slow push-in",
+   "prompt": "Two glowing panels over a blue storm planet, one showing glass droplets and one showing wind streaks"
+  }
+ ],
+ "facts": [
+  [
+   "HD 189733 b is a hot-Jupiter gas giant ~64 light-years away (Vulpecula)",
+   "NASA Exoplanet Archive; Bouchy et al. 2005 (discovery)",
+   "Measured (~64.5 ly)"
+  ],
+  [
+   "Orbital period ~2.2 days",
+   "NASA Exoplanet Archive",
+   "Measured; voice says 'two days'"
+  ],
+  [
+   "Temperature roughly 1,000 °C",
+   "NASA Exoplanet Exploration; Hubble 2013 release",
+   "Approximate; day-side estimates ~900-1,200 °C"
+  ],
+  [
+   "Hubble (2013) found the planet's colour is deep blue by measuring the dip in light as it passed behind its star",
+   "Evans et al. 2013, ApJ Letters 772, L16; NASA/ESA Hubble release 11 Jul 2013",
+   "Measured"
+  ],
+  [
+   "Blue colour likely from silicate particles (haze/clouds) scattering blue light",
+   "Evans et al. 2013; NASA Hubble release",
+   "INTERPRETATION: leading explanation, not directly confirmed, so the voice says 'likely'"
+  ],
+  [
+   "It may 'rain glass sideways'",
+   "NASA Exoplanet Exploration (HD 189733 b feature)",
+   "SPECULATIVE / model-based; popular framing. Voice says 'may' and 'could'"
+  ],
+  [
+   "Winds ~8,700 km/h (5,400 mph)",
+   "NASA Exoplanet Exploration; Louden & Wheatley 2015 (ApJL, wind ~2 km/s ≈ 7,200 km/h)",
+   "Measured-ish; published values range ~7,000-8,700 km/h; '8,700' is NASA's outreach figure"
+  ],
+  [
+   "~7× the speed of sound (sound in Earth air ~1,235 km/h)",
+   "Arithmetic",
+   "Approximate"
+  ],
+  [
+   "~10× a passenger jet (~900 km/h cruise)",
+   "Arithmetic",
+   "Approximate"
+  ],
+  [
+   "Not used: 'the blue is an ocean'",
+   "-",
+   "The colour is NOT water; the brief's angle is kept"
+  ]
+ ],
+ "caption": "From light-years away it looks like a calm blue ocean world, but its colour probably comes from glassy clouds whipped around by winds of thousands of kilometres an hour. Which sounds worse to you: the glass rain, or the wind?",
+ "hashtags": [
+  "#Exoplanets",
+  "#Hubble",
+  "#Astronomy",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}

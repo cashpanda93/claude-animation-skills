@@ -1,0 +1,6 @@
+script: kilometres  |  heard: kilometers
+script: lightyear  |  heard: light year
+script: lightyears  |  heard: light years
+script: io  |  heard: eo
+script: metre  |  heard: meter
+script: lights  |  heard: light

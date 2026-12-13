@@ -1,0 +1,237 @@
+{
+ "title": "04 · Voyager 1: a 1977 machine still calling home from interstellar space",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "mood": "awe",
+ "seed": 59,
+ "hooks": [
+  "This machine from 1977 is still phoning home.",
+  "Its messages now take a full day to reach us.",
+  "The farthest thing humans ever built is still talking to us."
+ ],
+ "cta": "Like, follow, and share this, then tell me your sound in the comments. See you tomorrow!",
+ "lines": [
+  {
+   "say": "This machine from 1977 is still phoning home.",
+   "head": "STILL CALLING *HOME*",
+   "sfx": "boom",
+   "shot": "Voyager-style probe with its big dish drifting through deep space, a faint signal ring pulsing from it",
+   "cam": "Slow push-in",
+   "prompt": "A lone 1970s-style space probe with a large white dish antenna drifting through deep interstellar space, faint radio rings pulsing outward, golden rim light"
+  },
+  {
+   "say": "It's Voyager 1, launched to fly past Jupiter and Saturn.",
+   "head": "VOYAGER 1 · *1977*",
+   "sfx": "whoosh",
+   "shot": "Launch-year counter to 1977, the probe swinging past a banded Jupiter then a ringed Saturn",
+   "cam": "Fast flyby",
+   "prompt": "A small probe flying past a giant banded Jupiter, then a ringed Saturn in the distance"
+  },
+  {
+   "say": "It never stopped.",
+   "head": "IT *NEVER* STOPPED",
+   "shot": "The probe shrinks into the dark, trail stretching behind",
+   "cam": "Pull away",
+   "prompt": "A tiny probe receding into darkness with a long faint trail behind it"
+  },
+  {
+   "say": "In 2012, it left the Sun's bubble for interstellar space.",
+   "head": "*2012*: INTERSTELLAR",
+   "sfx_at": [
+    [
+     "interstellar",
+     "ping",
+     0.6
+    ]
+   ],
+   "shot": "The Sun's bubble (heliosphere) as a glowing shell; the probe pierces it",
+   "cam": "Wide",
+   "prompt": "A vast glowing bubble around the Sun with a tiny probe passing through its outer edge into dark space"
+  },
+  {
+   "say": "So how do we still hear it?",
+   "head": "HOW DO WE *HEAR* IT?",
+   "sfx": "whoosh",
+   "shot": "Radio waves leaving the dish",
+   "cam": "Push-in on the dish",
+   "prompt": "Concentric radio waves leaving a white dish antenna into darkness"
+  },
+  {
+   "say": "Its radio transmitter runs on about twenty-three watts.",
+   "head": "*23* WATTS",
+   "shot": "A watt counter to 23 next to a small fridge bulb",
+   "cam": "Static",
+   "prompt": "A small glowing light bulb floating in space next to a probe's antenna"
+  },
+  {
+   "say": "When it reaches us, that signal is incredibly faint.",
+   "head": "INCREDIBLY *FAINT*",
+   "shot": "The waves thin out to almost nothing over the long trip",
+   "cam": "Pan along the signal",
+   "prompt": "A faint thread of radio signal fading across an enormous dark distance"
+  },
+  {
+   "say": "Giant seventy-meter dishes on Earth catch it.",
+   "head": "*70-METER* DISHES",
+   "sfx": "whoosh",
+   "shot": "A huge ground dish turns to the sky; counter to 70 m; tiny human for scale",
+   "cam": "Low angle tilt up",
+   "prompt": "A giant radio telescope dish at night pointing at the stars, tiny human silhouette for scale"
+  },
+  {
+   "say": "Engineers even fixed a broken chip on it in 2024.",
+   "head": "FIXED IN *2024*",
+   "shot": "A command beam goes out; a chip icon swaps from red to green",
+   "cam": "Push-in",
+   "prompt": "A glowing circuit chip being repaired by a beam of light from far away, abstract"
+  },
+  {
+   "say": "Every message travels at the speed of light.",
+   "head": "AT LIGHT *SPEED*",
+   "sfx": "whoosh",
+   "shot": "A pulse of light races from Earth toward the probe",
+   "cam": "Track with the pulse",
+   "prompt": "A bright pulse of light racing across the solar system toward a tiny distant probe"
+  },
+  {
+   "say": "And it still takes about a full day to arrive.",
+   "head": "*1 FULL DAY*",
+   "sfx_at": [
+    [
+     "day",
+     "reveal"
+    ]
+   ],
+   "shot": "A 24-hour clock sweeps all the way round as the pulse crawls",
+   "cam": "Static",
+   "prompt": "A glowing 24-hour clock dial overlaid on a long dark journey"
+  },
+  {
+   "say": "Here's how far that is.",
+   "head": "HOW FAR IS *THAT*?",
+   "shot": "Zoom back to Earth",
+   "cam": "Fast zoom",
+   "prompt": "Earth seen from space, small and blue"
+  },
+  {
+   "say": "Shrink Earth to the size of a marble.",
+   "head": "EARTH = A *MARBLE*",
+   "sfx": "whoosh",
+   "shot": "Earth shrinks into a glass marble on a fingertip-scale ruler (1.5 cm)",
+   "cam": "Push-in",
+   "prompt": "A tiny Earth shrunk to the size of a glass marble, glowing, macro view"
+  },
+  {
+   "say": "Voyager would be about thirty kilometers away.",
+   "head": "VOYAGER: *30 KM* AWAY",
+   "shot": "A long road map line from the marble, counter to 30 km",
+   "cam": "Pull back along the line",
+   "prompt": "A marble-sized Earth at one end of a very long glowing line across a dark landscape",
+   "sfx_at": [
+    [
+     "thirty",
+     "ping"
+    ]
+   ]
+  },
+  {
+   "say": "Still racing outward at sixty-one thousand kilometers an hour.",
+   "head": "*61,000* KM/H",
+   "shot": "Speed counter to 61,000 km/h, the probe streaking with star streaks",
+   "cam": "Track",
+   "prompt": "A probe streaking through space with stars stretched into lines behind it"
+  },
+  {
+   "say": "Its power is fading, and it may fall silent in the 2030s.",
+   "head": "SILENT BY THE *2030s*?",
+   "shot": "A power bar draining; the signal rings weaken",
+   "cam": "Slow push-in",
+   "prompt": "A lonely probe with dimming lights and weakening radio rings"
+  },
+  {
+   "say": "Then it drifts on for billions of years, carrying a golden record.",
+   "head": "A *GOLDEN* RECORD",
+   "sfx_at": [
+    [
+     "golden",
+     "shimmer",
+     0.8
+    ]
+   ],
+   "shot": "Golden disc glinting as the probe drifts away",
+   "cam": "Slow orbit",
+   "prompt": "A shining golden phonograph disc attached to a drifting probe, warm glow, deep space"
+  },
+  {
+   "say": "What one sound would you add to that record?",
+   "head": "WHAT *SOUND* WOULD YOU ADD?",
+   "shot": "The golden record spinning, sound waves rippling from it",
+   "cam": "Slow push-in",
+   "prompt": "A golden disc spinning in space with soft sound waves rippling outward"
+  }
+ ],
+ "facts": [
+  [
+   "Voyager 1 launched 5 Sep 1977; flew past Jupiter (1979) and Saturn (1980)",
+   "NASA JPL Voyager mission page",
+   "Established"
+  ],
+  [
+   "Crossed the heliopause into interstellar space on 25 Aug 2012",
+   "NASA JPL (announced Sep 2013); Gurnett et al. 2013, Science",
+   "Established"
+  ],
+  [
+   "Farthest human-made object",
+   "NASA JPL 'Where are the Voyagers'",
+   "Established"
+  ],
+  [
+   "~26 billion km away (~16 billion miles); light takes ~1 day (NASA: Voyager 1 reaches one light-day ~Nov 2026)",
+   "NASA JPL live distance page",
+   "Measured; RE-CHECK the live page on posting day; distance to Earth varies ±~8 light-minutes over the year"
+  ],
+  [
+   "Transmitter ~23 watts, about a fridge light bulb",
+   "NASA JPL Voyager FAQ",
+   "Approximate comparison"
+  ],
+  [
+   "Received by 70 m Deep Space Network dishes",
+   "NASA Deep Space Network",
+   "Established"
+  ],
+  [
+   "Engineers worked around a failed memory chip (flight data system), restoring data in 2024",
+   "NASA JPL news (Apr 2024)",
+   "Established"
+  ],
+  [
+   "Earth as a 1.5 cm marble → Voyager ~30 km away",
+   "Arithmetic: 1.5 cm/12,742 km × 26e9 km ≈ 30 km",
+   "Calculated"
+  ],
+  [
+   "Speed ~17 km/s ≈ 61,000 km/h relative to the Sun",
+   "NASA JPL",
+   "Measured; rounded"
+  ],
+  [
+   "May fall silent in the 2030s as its plutonium power fades",
+   "NASA JPL mission status",
+   "ESTIMATE: depends on instrument shutdowns; voice says 'may'"
+  ],
+  [
+   "Carries the Golden Record",
+   "NASA JPL Golden Record page",
+   "Established"
+  ]
+ ],
+ "caption": "Voyager 1 launched in 1977, is now so far away that its 23-watt radio signal takes about a full day to reach us, and it's still talking. If you could add one sound to its Golden Record, what would it be?",
+ "hashtags": [
+  "#Voyager1",
+  "#Space",
+  "#Astronomy",
+  "#DeepSpaceDaily"
+ ]
+}

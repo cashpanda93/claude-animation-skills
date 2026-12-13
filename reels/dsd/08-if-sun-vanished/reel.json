@@ -1,0 +1,230 @@
+{
+ "title": "08 · If the Sun vanished: eight minutes of not knowing",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "mood": "dark",
+ "seed": 113,
+ "accent": "#ff6a3d",
+ "climax": 14,
+ "hooks": [
+  "If the Sun vanished now, we'd notice nothing for eight minutes.",
+  "The Sun could be gone already, and you wouldn't know yet.",
+  "Earth would keep orbiting the Sun after it disappeared."
+ ],
+ "cta": "Like, follow, share it with a friend, and comment below. More tomorrow!",
+ "lines": [
+  {
+   "say": "If the Sun vanished now, we'd notice nothing for eight minutes.",
+   "head": "8 MINUTES OF *NOT KNOWING*",
+   "shot": "The Sun blazing, a beam of light racing toward a small Earth",
+   "cam": "Slow push-in",
+   "prompt": "The Sun as a colossal glowing sphere with solar flares, a stream of golden light racing across space toward a small blue Earth in the foreground",
+   "sfx": "boom"
+  },
+  {
+   "say": "It can't actually happen, but the timing is real.",
+   "head": "THE TIMING IS *REAL*",
+   "shot": "The Sun pulses; a stopwatch appears",
+   "cam": "Push-in",
+   "prompt": "A glowing golden stopwatch floating in front of the Sun, its hands about to start"
+  },
+  {
+   "say": "Sunlight takes about eight minutes and twenty seconds to reach us.",
+   "head": "LIGHT: *8 MIN 20 S*",
+   "shot": "The Sun is gone; the last band of light travels to Earth while a clock runs to 8:20",
+   "cam": "Wide, tracking the light",
+   "prompt": "The last band of sunlight crossing empty space toward Earth, the Sun already gone behind it"
+  },
+  {
+   "say": "Then, darkness.",
+   "head": "THEN, *DARKNESS*",
+   "shot": "Black beat; Earth's dayside goes dark",
+   "cam": "Cut to black",
+   "prompt": "Earth's daylight side going dark as the last sunlight passes, only city lights remaining",
+   "sfx_at": [
+    [
+     "darkness",
+     "hush"
+    ]
+   ]
+  },
+  {
+   "say": "The Moon goes dark a moment later. It only reflects sunlight.",
+   "head": "THE MOON GOES *DARK*",
+   "shot": "Night sky: the Moon fades out",
+   "cam": "Locked-off sky",
+   "prompt": "A night sky where the full Moon fades to nothing, stars unchanged",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "But Saturn shines on for two more hours.",
+   "head": "SATURN: *2 MORE HOURS*",
+   "shot": "Saturn still glowing, lit by light already on its way",
+   "cam": "Slow push-in on Saturn",
+   "prompt": "Saturn still lit by the last sunlight in a dark solar system, its rings glowing"
+  },
+  {
+   "say": "And gravity? Same delay.",
+   "head": "GRAVITY: *SAME DELAY*",
+   "shot": "Gravity ripples spreading at light speed",
+   "cam": "Ripple rings expand",
+   "prompt": "Ripples in space spreading outward from where the Sun used to be, moving at the speed of light"
+  },
+  {
+   "say": "Earth keeps circling an empty point for eight minutes too.",
+   "head": "CIRCLING *NOTHING*",
+   "shot": "Earth orbiting an empty centre",
+   "cam": "Orbit",
+   "prompt": "Earth orbiting an empty dark point where the Sun was, its orbit glowing"
+  },
+  {
+   "say": "How do we know gravity isn't instant?",
+   "head": "HOW DO WE *KNOW*?",
+   "shot": "Lens dive toward a distant galaxy",
+   "cam": "Lens zoom",
+   "prompt": "A dive toward a distant galaxy where two neutron stars are spiralling together",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "In 2017, two neutron stars collided a hundred thirty million light-years away.",
+   "head": "*2017*: NEUTRON STARS",
+   "shot": "Two neutron stars spiral and merge; flash and ripples",
+   "cam": "Spiral, then flash",
+   "prompt": "Two tiny ultra-dense stars spiralling into each other and merging in a brilliant flash, ripples of space spreading out"
+  },
+  {
+   "say": "Their gravitational waves and their light arrived two seconds apart.",
+   "head": "*2 SECONDS* APART",
+   "shot": "Two lanes racing to Earth: WAVES and LIGHT, finishing 2 s apart",
+   "cam": "Race lanes",
+   "prompt": "Two streaks, a ripple of gravity and a beam of light, arriving at Earth almost together",
+   "sfx_at": [
+    [
+     "seconds",
+     "ping"
+    ]
+   ]
+  },
+  {
+   "say": "Then Earth flies off in a straight line.",
+   "head": "EARTH *FLIES OFF*",
+   "shot": "Earth leaves its orbit along a tangent",
+   "cam": "Track with Earth",
+   "prompt": "Earth leaving its orbit in a straight line into the dark, a fading orbital trail behind it",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "At about thirty kilometers per second.",
+   "head": "*30 KM* EVERY SECOND",
+   "shot": "Speed counter",
+   "cam": "Speed lines",
+   "prompt": "Earth streaking through space with motion blur and star streaks"
+  },
+  {
+   "say": "Fast enough to cross from New York to London in three minutes.",
+   "head": "NY → LONDON: *3 MIN*",
+   "shot": "Arc from NEW YORK to LONDON over a globe, clock to 3:00",
+   "cam": "Arc draws",
+   "prompt": "A glowing arc crossing the Atlantic between two cities on a night-side Earth"
+  },
+  {
+   "say": "The surface would freeze.",
+   "head": "THE SURFACE *FREEZES*",
+   "shot": "Earth turns white with frost",
+   "cam": "Push-in",
+   "prompt": "Earth frozen white and blue, frost spreading over the oceans, starlight only"
+  },
+  {
+   "say": "But deep oceans, warmed from below by Earth's own heat, could stay liquid for ages.",
+   "head": "DEEP OCEANS *STAY LIQUID*",
+   "shot": "Cutaway: ice crust, dark ocean, warm glow from below",
+   "cam": "Cutaway descent",
+   "prompt": "Cross-section of a frozen ocean: thick ice on top, dark liquid water below, warm orange glow rising from the seafloor",
+   "sfx_at": [
+    [
+     "liquid",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Life might hang on around deep-sea vents.",
+   "head": "LIFE AT THE *VENTS*",
+   "shot": "A hydrothermal vent with shimmering water and glowing creatures",
+   "cam": "Slow push-in",
+   "prompt": "A deep-sea hydrothermal vent pouring shimmering hot water, tube worms and tiny glowing creatures around it, no people"
+  },
+  {
+   "say": "Would you spend those eight minutes looking up, or calling someone?",
+   "head": "LOOK UP OR *CALL*?",
+   "shot": "Two cards: LOOK UP, CALL SOMEONE",
+   "cam": "Cards pop",
+   "prompt": "A quiet rooftop at sunset with a sky full of light, and a glowing phone screen, no faces"
+  }
+ ],
+ "facts": [
+  [
+   "The Sun can't simply vanish (mass-energy is conserved); thought experiment",
+   "-",
+   "Framed in voice"
+  ],
+  [
+   "Sunlight takes ~8 min 20 s (≈499 s) to reach Earth",
+   "1 AU / c = 499.0 s (IAU)",
+   "Measured"
+  ],
+  [
+   "The Moon would go dark ~1.3 s after the Sun's light stops reaching Earth's neighbourhood",
+   "Earth-Moon light time 1.3 s",
+   "Calculated"
+  ],
+  [
+   "Saturn stays lit for ~2.3-2.6 more hours as seen from Earth",
+   "Sun-Saturn light time ~79 min + Saturn-Earth ~67-84 min, minus 8.3 min",
+   "Calculated (depends on positions)"
+  ],
+  [
+   "Changes in gravity propagate at the speed of light",
+   "Abbott et al. 2017, ApJL 848 L13 (GW170817 / GRB 170817A)",
+   "Measured to ~1 part in 10^15"
+  ],
+  [
+   "GW170817: neutron-star merger ~130 million light-years away (NGC 4993, ~40 Mpc)",
+   "LIGO/Virgo; Abbott et al. 2017, PRL 119",
+   "Measured"
+  ],
+  [
+   "Gravitational waves and gamma rays arrived ~1.7 s apart",
+   "Abbott et al. 2017, ApJL 848 L13",
+   "Measured; voice says 'two seconds'"
+  ],
+  [
+   "Earth would leave on a straight line (tangent) at ~29.8 km/s",
+   "Earth's mean orbital speed, NASA fact sheet",
+   "Measured"
+  ],
+  [
+   "New York-London ~5,570 km ÷ 29.8 km/s ≈ 3.1 min",
+   "Great-circle distance",
+   "Calculated"
+  ],
+  [
+   "Surface would freeze; deep ocean could stay liquid under ice for a very long time, heated by Earth's internal heat",
+   "General planetary-science estimates (e.g. Stevenson 1999, Nature, on free-floating planets)",
+   "Estimate; hedged ('could')"
+  ],
+  [
+   "Life near hydrothermal vents uses chemical energy, not sunlight",
+   "NOAA Ocean Exploration",
+   "Established; survival hedged ('might')"
+  ]
+ ],
+ "caption": "Sunlight takes 8 minutes 20 seconds to reach us, and gravity travels just as fast, so Earth wouldn't notice the Sun was gone until then. Would you spend those eight minutes looking up, or calling someone?",
+ "hashtags": [
+  "#Sun",
+  "#Gravity",
+  "#Astronomy",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}
