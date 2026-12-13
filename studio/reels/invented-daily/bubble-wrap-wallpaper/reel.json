@@ -1,0 +1,37 @@
+{
+  "title": "Bubble Wrap was meant to be wallpaper",
+  "number": 17,
+  "lines": [
+    {"say": "Bubble Wrap was supposed to cover your walls.", "head": "Bubble Wrap *wallpaper*?"},
+    {"say": "In 1957, two inventors in New Jersey had an idea.", "head": "A *1957* idea"},
+    {"say": "Alfred Fielding and a Swiss partner wanted textured wallpaper.", "head": "*Textured* walls"},
+    {"say": "They sealed two plastic shower curtains together.", "head": "Two *shower curtains*", "sfx_at": [["sealed", "tick"]]},
+    {"say": "Out came a sheet of trapped air bubbles.", "head": "Trapped *air*", "sfx_at": [["bubbles", "pop"]]},
+    {"say": "But the bubbly wallpaper flopped.", "head": "It *flopped*"},
+    {"say": "Next they tried greenhouse insulation, which flopped too.", "head": "Plan B: *greenhouses*"},
+    {"say": "They dreamed up over four hundred possible uses.", "head": "*400+* ideas"},
+    {"say": "In 1960, they founded Sealed Air and named it Bubble Wrap.", "head": "Hello, *Bubble Wrap*", "sfx_at": [["wrap", "reveal"]]},
+    {"say": "Then IBM needed to ship its new fourteen oh one computer.", "head": "A computer to *ship*"},
+    {"say": "Crumpled newspaper could smudge ink onto the parts.", "head": "Newspaper *smudges*"},
+    {"say": "Bubble Wrap fixed it: each bubble squashes and soaks up the bump.", "head": "Tiny *air cushions*", "sfx_at": [["squashes", "shimmer"]]},
+    {"say": "It worked, and IBM became its first packaging customer.", "head": "Customer *number one*"},
+    {"say": "Fielding's little son may have been its first popper.", "head": "The first *popper*?", "sfx_at": [["popper", "ping"]]},
+    {"say": "Do you pop them one by one, or twist the sheet?", "head": "How do *you* pop?"}
+  ],
+  "next": "Why elevators don't just fall",
+  "caption": "Bubble Wrap began in 1957 as a textured wallpaper that flopped, then failed as greenhouse insulation, until IBM needed to ship a computer. Do you pop the bubbles one by one, or twist the whole sheet?",
+  "hashtags": ["#InventedDaily", "#Inventions", "#HowItWorks", "#BubbleWrap"],
+  "poster": "Dark circuit-board frame: a 1950s living-room wall papered floor to ceiling with glossy, glowing bubble wrap, a gold-framed picture, a retro lamp and an orange sofa in front of it, one big bubble bursting with a POP! star, Gizmo the robot amazed, headline 'Bubble Wrap wallpaper?'.",
+  "facts": [
+    {"claim": "In 1957 Alfred Fielding and Marc Chavannes, a Swiss chemist, were trying to make a textured wallpaper; they ran two pieces of plastic shower curtain through a heat-sealing machine and got a sheet of film with trapped air bubbles (Wikipedia places the work in Hawthorne, New Jersey; Invention & Technology says Fielding's garage)", "source": "Smithsonian Magazine, The Accidental Invention of Bubble Wrap; Wikipedia, Bubble Wrap (brand); Invention & Technology, Bubble Wrap: From Wallpaper To Stress Reliever"},
+    {"claim": "The wallpaper idea failed; Sealed Air itself calls it a 'failed wallpaper idea' and says the design 'didn't quite wow the world'", "source": "Sealed Air, Bubble Wrap Appreciation Day blog; Invention & Technology; Wikipedia, Bubble Wrap (brand)"},
+    {"claim": "They next tried it as greenhouse insulation, which proved ineffective (Smithsonian: about as successful as the wallpaper); Modern Materials Handling also says greenhouse insulation came before packaging", "source": "Smithsonian Magazine; Wikipedia, Bubble Wrap (brand); Modern Materials Handling, Sealed Air celebrates 55th anniversary"},
+    {"claim": "The inventors came up with more than 400 possible uses", "source": "Smithsonian Magazine"},
+    {"claim": "Fielding and Chavannes founded Sealed Air Corp. in 1960 and branded the product Bubble Wrap", "source": "Smithsonian Magazine; Modern Materials Handling; Wikipedia, Bubble Wrap (brand)"},
+    {"claim": "IBM introduced its 1401 computer on 5 October 1959; IBM needed to protect the 1401 in transit and was Bubble Wrap's first packaging client (Sealed Air dates the IBM use from 1960, Wikipedia gives 1961, so no year is spoken for it)", "source": "IBM History, The IBM 1401; Smithsonian Magazine; Wikipedia, Bubble Wrap (brand); Sealed Air blog"},
+    {"claim": "Before Bubble Wrap, shippers used balled-up newsprint, which could rub ink onto products", "source": "Smithsonian Magazine"},
+    {"claim": "Bubble wrap is sheets of plastic film (usually low-density polyethylene) with sealed air pockets; the bubbles provide cushioning, and package cushioning absorbs shock by deforming rather than passing the impact to the item", "source": "MFA Boston CAMEO, Bubble wrap; Wikipedia, Package cushioning"},
+    {"claim": "Fielding's son, then about five, may have been the first person to pop Bubble Wrap for fun, though he says adults at the firm probably popped it first for quality checks (hedged as 'may have been'; his name is left out)", "source": "Smithsonian Magazine"},
+    {"claim": "Hedges: Chavannes left unnamed in speech (pronunciation risk, shown on screen); 'in New Jersey' instead of a town; IBM's 'first packaging customer' kept on Wikipedia's wording; the Frederick Bowers pitch to IBM left out for length (one source only); sales figures left out", "source": "Production note"}
+  ]
+}

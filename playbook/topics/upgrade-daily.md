@@ -18,4 +18,5 @@ One line per reel: number, slug, title, status.
 - #14 stretching-before-exercise: Does stretching prevent injury? (built)
 - #15 power-pose-check: Do power poses really work? (built)
 - #16 gratitude-journal: Does a gratitude journal work? (built)
-- #17 phone-nearby-attention: Does your phone drain your focus? (planned)
+- #17 phone-nearby-attention: Does your phone drain your focus? (built)
+- #18 caffeine-timing: When your coffee keeps you up (planned; swapped in for dim-lights-before-bed, which overlaps the evening-light beats already in #1 and #12)

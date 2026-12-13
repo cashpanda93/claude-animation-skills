@@ -18,4 +18,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #14 bees-dance-directions: Bees dance directions (built)
 - #15 why-zebras-have-stripes: Why zebras have stripes (built)
 - #16 sleepy-koalas: Sleepy koalas (built)
-- #17 space-is-silent: Space is silent (planned)
+- #17 space-is-silent: Space is silent (built)
+- #18 snowflakes-six-sides: Snowflakes have six sides (planned; from studio/planner/little-big-facts.md #30)

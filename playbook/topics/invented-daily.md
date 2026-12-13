@@ -18,4 +18,5 @@ One line per reel number: slug, title, status. Never repeat or closely overlap a
 - #14 play-doh-wallpaper-cleaner: Play-Doh started as a wallpaper cleaner (built)
 - #15 how-a-qr-code-works: How a QR code stores data (built)
 - #16 how-a-lock-works: How a pin tumbler lock works (built)
-- #17 bubble-wrap-wallpaper: Bubble Wrap was meant to be wallpaper (planned)
+- #17 bubble-wrap-wallpaper: Bubble Wrap was meant to be wallpaper (built)
+- #18 how-elevators-stay-safe: Why elevators don't just fall (planned)
