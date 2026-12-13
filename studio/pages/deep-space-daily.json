@@ -1,0 +1,38 @@
+{
+  "name": "Deep Space Daily",
+  "status": "active",
+  "engine": "dsd",
+  "engine_path": "reels/dsd/make.py",
+  "notes": "Cinematic baseline. Keep its style. Read reels/dsd/LEARNINGS.md.",
+  "facebook": "https://www.facebook.com/profile.php?id=61597196142920",
+  "bio": "Deep space facts and cosmic stories in 60 seconds. New reels daily.",
+  "slot_et": "2:00 PM (do not disrupt)",
+  "length_s": [
+    58,
+    62
+  ],
+  "words": [
+    140,
+    160
+  ],
+  "voice": {
+    "kokoro": "am_michael",
+    "speed": 1.08
+  },
+  "mood": "awe",
+  "palette": {
+    "bg": [
+      "#0B0B2A",
+      "#000000"
+    ],
+    "accent": "#FFCD28",
+    "accent2": "#8C5CFF",
+    "ink": "#FFFFFF"
+  },
+  "mascot": {
+    "name": "ringed planet",
+    "kind": "planet"
+  },
+  "cta": "Like, follow, share, and comment, and come back tomorrow (vary the wording)",
+  "slug": "deep-space-daily"
+}

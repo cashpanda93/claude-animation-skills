@@ -1,0 +1,38 @@
+{
+  "name": "Forgotten History Daily",
+  "status": "active",
+  "engine": "stick-figure / painterly (legacy) -> studio from #10",
+  "engine_path": "skills/stick-figure/engine/make.sh",
+  "notes": "Topics #10-20 are made by another session. Higher-standard look, no stick figures, per the owner (Dec 12). See playbook/notes/forgotten-history.md.",
+  "facebook": "https://www.facebook.com/profile.php?id=61597506328674",
+  "bio": "The moments that changed the world, and the stories history forgot. New reels daily.",
+  "slot_et": "4:00 AM (do not disrupt)",
+  "length_s": [
+    60,
+    180
+  ],
+  "words": [
+    150,
+    400
+  ],
+  "voice": {
+    "kokoro": "am_michael",
+    "speed": 1.05
+  },
+  "mood": "dark",
+  "palette": {
+    "bg": [
+      "#E8D5B0",
+      "#5A3A1E"
+    ],
+    "accent": "#B8860B",
+    "accent2": "#3B2412",
+    "ink": "#2B1A0B"
+  },
+  "mascot": {
+    "name": "historical motif",
+    "kind": "none"
+  },
+  "cta": "Like, follow, share, and comment, and come back tomorrow",
+  "slug": "forgotten-history-daily"
+}

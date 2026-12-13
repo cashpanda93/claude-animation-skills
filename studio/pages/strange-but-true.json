@@ -1,0 +1,54 @@
+{
+  "name": "Strange But True",
+  "status": "new",
+  "engine": "studio",
+  "facebook": "https://www.facebook.com/profile.php?id=61597587537009",
+  "bio": "Weird, surprising true stories, always fact-checked. New reel every day.",
+  "tone": "intriguing, slightly spooky, never gory or graphic, always fact-checked",
+  "slot_et": "9:00 PM ET",
+  "length_s": [
+    55,
+    70
+  ],
+  "words": [
+    135,
+    160
+  ],
+  "voice": {
+    "kokoro": "bm_george",
+    "speed": 1.12
+  },
+  "mood": "eerie",
+  "palette": {
+    "bg": [
+      "#3B1470",
+      "#0E0420"
+    ],
+    "accent": "#39FF88",
+    "accent2": "#B48CFF",
+    "ink": "#FFFFFF",
+    "ink_dark": "#14062A",
+    "plate": "#12051F",
+    "accent_ink": "#14062A"
+  },
+  "fonts": {
+    "head": "Poppins",
+    "body": "Lora"
+  },
+  "background": "fog",
+  "mascot": {
+    "name": "Hoot",
+    "kind": "hoot",
+    "desc": "curious purple night owl with big eyes and a green belly"
+  },
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another story that sounds made up, but isn't.",
+  "end_title": "NEW STORY TOMORROW",
+  "caption_style": {
+    "hashtags": [
+      "#StrangeButTrue",
+      "#TrueStory",
+      "#History"
+    ]
+  },
+  "slug": "strange-but-true"
+}

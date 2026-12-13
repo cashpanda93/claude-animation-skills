@@ -1,0 +1,117 @@
+{
+  "title": "You're taller in the morning",
+  "lines": [
+    {
+      "say": "You're taller this morning than you'll be tonight.",
+      "head": "Taller in the *morning*",
+      "sfx_at": [
+        [
+          "taller",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Over a day, you can lose up to an inch.",
+      "head": "Up to *1 inch* lost"
+    },
+    {
+      "say": "Blame your spine.",
+      "head": "Blame your *spine*",
+      "sfx_at": [
+        [
+          "spine",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Between the bones sit soft discs, full of water.",
+      "head": "Water-filled *discs*"
+    },
+    {
+      "say": "All day long, gravity squeezes them.",
+      "head": "Gravity *squeezes*"
+    },
+    {
+      "say": "A little water seeps out, and they flatten.",
+      "head": "Discs *flatten*"
+    },
+    {
+      "say": "Together, those discs add up to roughly a foot of your height.",
+      "head": "About a *foot* of you"
+    },
+    {
+      "say": "Then you sleep.",
+      "head": "Then you *sleep*",
+      "sfx_at": [
+        [
+          "sleep",
+          "hush"
+        ]
+      ]
+    },
+    {
+      "say": "Lying down, the discs soak the water back up.",
+      "head": "Discs *refill*"
+    },
+    {
+      "say": "By morning, you're back to full height.",
+      "head": "Full height *again*"
+    },
+    {
+      "say": "Now take away gravity completely.",
+      "head": "Now remove *gravity*",
+      "sfx_at": [
+        [
+          "gravity",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Astronauts can grow up to three percent taller in space.",
+      "head": "Up to *3%* taller"
+    },
+    {
+      "say": "That's about two inches for someone six feet tall.",
+      "head": "About *2 inches*"
+    },
+    {
+      "say": "Back on Earth, they shrink back again.",
+      "head": "Back to *normal*"
+    },
+    {
+      "say": "So when's the best time to measure your height?",
+      "head": "Measure *when*?"
+    }
+  ],
+  "next": "Why your stomach growls",
+  "caption": "You're a little taller right now than you'll be tonight. When do you think you're tallest?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#HumanBody",
+    "#ScienceFacts"
+  ],
+  "poster": "Bright blue frame: a person beside a glowing height ruler with the morning sun, Spark the lightbulb grinning, headline 'Taller in the morning'.",
+  "facts": [
+    {
+      "claim": "You can lose up to about an inch of height over a day as spinal discs compress",
+      "source": "Indiana Public Media, A Moment of Science"
+    },
+    {
+      "claim": "Discs between the vertebrae lose water under load while upright and regain it lying down",
+      "source": "Indiana Public Media, A Moment of Science"
+    },
+    {
+      "claim": "Discs account for roughly a foot of adult height",
+      "source": "Indiana Public Media, A Moment of Science"
+    },
+    {
+      "claim": "Astronauts can grow up to 3% taller in microgravity, about 2 inches for a 6-foot person, and return to normal height back on Earth",
+      "source": "Scientific American"
+    }
+  ],
+  "number": 1
+}

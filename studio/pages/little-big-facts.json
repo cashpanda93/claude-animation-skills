@@ -1,0 +1,57 @@
+{
+  "name": "Little Big Facts",
+  "status": "new",
+  "engine": "studio",
+  "facebook": "https://www.facebook.com/profile.php?id=61597671563311",
+  "bio": "Fun animal, space and how-it-works facts for families. New reel every day.",
+  "tone": "warm, playful, simple words, always kind; for parents watching with children 4-10",
+  "slot_et": "8:00 AM ET",
+  "length_s": [
+    35,
+    45
+  ],
+  "words": [
+    85,
+    110
+  ],
+  "voice": {
+    "kokoro": "af_heart",
+    "speed": 1.0
+  },
+  "mood": "playful",
+  "palette": {
+    "bg": [
+      "#7EC8F7",
+      "#C9ECFF"
+    ],
+    "accent": "#FFD93D",
+    "accent2": "#7FE0C2",
+    "ink": "#0B2A55",
+    "ink_dark": "#0B2A55",
+    "plate": "#0B2A55",
+    "outline": "#0B2A55",
+    "accent_ink": "#0B2A55",
+    "shadow": false,
+    "head_ink": "#FFFFFF"
+  },
+  "fonts": {
+    "head": "Poppins",
+    "body": "Poppins"
+  },
+  "background": "sky",
+  "mascot": {
+    "name": "Pip",
+    "kind": "pip",
+    "desc": "friendly orange cartoon fox with a cream muzzle and pink cheeks"
+  },
+  "cta": "Like, follow, share it with a friend, comment below, and come back tomorrow for another Little Big Fact!",
+  "end_title": "NEW FACT TOMORROW",
+  "caption_style": {
+    "hashtags": [
+      "#LittleBigFacts",
+      "#KidsLearning",
+      "#AnimalFacts"
+    ]
+  },
+  "slug": "little-big-facts"
+}

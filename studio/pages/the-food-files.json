@@ -1,0 +1,56 @@
+{
+  "name": "The Food Files",
+  "status": "new",
+  "engine": "studio",
+  "facebook": "https://www.facebook.com/profile.php?id=61597731590565",
+  "bio": "Food science, food history and kitchen hacks. New reel every day.",
+  "tone": "warm, fun, a little nerdy; rotate food science, food history, recipes and hacks",
+  "slot_et": "6:00 PM ET",
+  "length_s": [
+    45,
+    58
+  ],
+  "words": [
+    115,
+    140
+  ],
+  "voice": {
+    "kokoro": "bf_emma",
+    "speed": 1.05
+  },
+  "mood": "warm",
+  "palette": {
+    "bg": [
+      "#FFF3E0",
+      "#FFD8A8"
+    ],
+    "accent": "#E6392B",
+    "accent2": "#FF8A1F",
+    "ink": "#3A1608",
+    "ink_dark": "#3A1608",
+    "plate": "#3A1608",
+    "accent_ink": "#FFFFFF",
+    "shadow": false,
+    "cap_active": "#FFC94A"
+  },
+  "fonts": {
+    "head": "Poppins",
+    "body": "Inter"
+  },
+  "background": "kitchen",
+  "mascot": {
+    "name": "Chef Tomato",
+    "kind": "chef",
+    "desc": "red cartoon tomato in a white chef's hat"
+  },
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "end_title": "NEW FILE TOMORROW",
+  "caption_style": {
+    "hashtags": [
+      "#TheFoodFiles",
+      "#FoodScience",
+      "#KitchenHacks"
+    ]
+  },
+  "slug": "the-food-files"
+}

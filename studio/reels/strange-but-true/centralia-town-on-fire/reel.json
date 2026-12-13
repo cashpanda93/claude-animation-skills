@@ -1,0 +1,126 @@
+{
+  "title": "The town that has been on fire since 1962",
+  "lines": [
+    {
+      "say": "This town has been on fire for over sixty years.",
+      "head": "On fire for *60 years*",
+      "sfx_at": [
+        [
+          "fire",
+          "sub",
+          0.7
+        ]
+      ]
+    },
+    {
+      "say": "Not the houses. The ground beneath them.",
+      "head": "The *ground* is burning"
+    },
+    {
+      "say": "Centralia, Pennsylvania, was built on top of coal.",
+      "head": "Built on *coal*"
+    },
+    {
+      "say": "In May 1962, a fire started at the town dump.",
+      "head": "May *1962*",
+      "sfx_at": [
+        [
+          "fire",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Exactly how it started is still debated.",
+      "head": "Cause still *debated*"
+    },
+    {
+      "say": "But the fire crept into old mine tunnels below.",
+      "head": "Into the *mines*"
+    },
+    {
+      "say": "Over the years, roads cracked, and steam rose from backyards.",
+      "head": "Steam from the *ground*"
+    },
+    {
+      "say": "Then, in 1981, the ground opened under a twelve-year-old boy.",
+      "head": "1981: a *sinkhole*",
+      "sfx_at": [
+        [
+          "opened",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "The hole was about a hundred and fifty feet deep. His cousin pulled him out.",
+      "head": "*150 feet* deep"
+    },
+    {
+      "say": "Soon after, Congress set aside forty-two million dollars to move the town.",
+      "head": "*$42 million*"
+    },
+    {
+      "say": "More than five hundred homes and businesses were bought out.",
+      "head": "*500+* buildings bought"
+    },
+    {
+      "say": "In 2002, Centralia even lost its ZIP code.",
+      "head": "ZIP code *gone*"
+    },
+    {
+      "say": "Today, almost no one lives there.",
+      "head": "Almost *no one* left",
+      "sfx_at": [
+        [
+          "no",
+          "hush"
+        ]
+      ]
+    },
+    {
+      "say": "And some estimates say it could keep burning for another two hundred fifty years.",
+      "head": "*250* more years?"
+    },
+    {
+      "say": "Would you visit a town that's been on fire for sixty years?",
+      "head": "Would you *visit*?"
+    }
+  ],
+  "next": "The lake that turns animals to stone",
+  "caption": "A whole town in Pennsylvania has been burning underground since 1962. Would you visit?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#Centralia",
+    "#TrueStory",
+    "#History"
+  ],
+  "poster": "Deep purple night: a small town skyline with glowing cracks and smoke rising from the ground, Hoot the owl watching, headline 'On fire for 60 years'.",
+  "facts": [
+    {
+      "claim": "The mine fire began in May 1962; the exact cause is disputed (a trash burn at the dump is the most cited account)",
+      "source": "Pennsylvania DEP Centralia chronology; Wikipedia, Centralia mine fire"
+    },
+    {
+      "claim": "In 1981 a sinkhole about 150 ft deep opened under a 12-year-old; his cousin pulled him out",
+      "source": "Wikipedia, Centralia mine fire"
+    },
+    {
+      "claim": "Congress appropriated $42 million for relocation in 1984; 545 homes and businesses were acquired 1985-91",
+      "source": "Pennsylvania DEP chronology"
+    },
+    {
+      "claim": "The ZIP code 17927 was revoked in 2002",
+      "source": "Wikipedia, Centralia, Pennsylvania"
+    },
+    {
+      "claim": "Population was about 1,100 in 1962 and in the single digits recently",
+      "source": "Pennsylvania DEP chronology; Wikipedia"
+    },
+    {
+      "claim": "Estimates say the fire could burn for 250 more years (estimate, not certain)",
+      "source": "Wikipedia, citing Christian Science Monitor 2010"
+    }
+  ],
+  "number": 1
+}
