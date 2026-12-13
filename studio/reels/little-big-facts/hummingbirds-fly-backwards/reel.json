@@ -1,0 +1,31 @@
+{
+  "title": "Hummingbirds can fly backwards",
+  "number": 10,
+  "lines": [
+    {"say": "This tiny bird can fly backwards!", "head": "It flies *backwards*!", "sfx_at": [["backwards", "ping"]]},
+    {"say": "Hi, I'm Pip! Meet the hummingbird.", "head": "Meet the *hummingbird*"},
+    {"say": "Hummingbirds are the only birds that can truly fly backwards.", "head": "The *only* bird!"},
+    {"say": "They can fly up, down, sideways, and even stay still in the air.", "head": "Up, down, *still*!"},
+    {"say": "Their wings flap so fast, they make a humming sound.", "head": "A *humming* sound"},
+    {"say": "That's how they got their name!", "head": "That's the *name*!", "sfx_at": [["name", "shimmer"]]},
+    {"say": "Some flap more than fifty times every second!", "head": "*Fifty* flaps a second!"},
+    {"say": "Can you flap your arms that fast? Try it!", "head": "Can *you* flap?"},
+    {"say": "All that flying makes them hungry.", "head": "So *hungry*!"},
+    {"say": "So they sip sweet nectar from flowers all day long.", "head": "Sweet *nectar*"},
+    {"say": "The tiniest kind, the bee hummingbird, can weigh less than a dime!", "head": "Lighter than a *dime*!", "sfx_at": [["dime", "pop"]]},
+    {"say": "If you could fly backwards, where would you zoom first?", "head": "Where would *you* zoom?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "How rainbows happen",
+  "caption": "This tiny bird can fly backwards, and it's the only bird that truly can! If you could fly backwards, where would you zoom first?",
+  "hashtags": ["#LittleBigFacts", "#Hummingbird", "#KidsLearning", "#AnimalFacts"],
+  "poster": "Sunny flower garden: a shiny green hummingbird with a ruby throat and blurred wings hovering in front of a red trumpet flower, a big curved 'backwards' arrow behind it, Pip the fox amazed, headline 'It flies backwards!'.",
+  "facts": [
+    {"claim": "Hummingbirds are the only birds that can fly backward", "source": "UC Davis Hummingbird Health and Conservation Program, 'Interesting Facts on Hummingbirds'; Smithsonian Magazine (NMNH, 2022) on flying sideways, backward and straight up"},
+    {"claim": "They can fly up, down, sideways and backward, and hover longer than any other bird", "source": "San Diego Zoo Wildlife Alliance, ZooNooz 'Flights of Fancy'; Smithsonian Magazine (NMNH, 2022)"},
+    {"claim": "The name 'hummingbird' refers to the humming sound of their beating wings", "source": "San Diego Zoo Wildlife Alliance, ZooNooz 'Flights of Fancy'"},
+    {"claim": "Ruby-throated hummingbirds can beat their wings more than 50 times per second", "source": "Smithsonian's National Zoo, Ruby-throated hummingbird; Smithsonian Magazine (about 53 times per second in migration)"},
+    {"claim": "Hummingbirds feed on flower nectar (and tiny insects) and must eat often to fuel their flight", "source": "Smithsonian's National Zoo; Smithsonian Magazine (feed about every 15 minutes)"},
+    {"claim": "The bee hummingbird of Cuba is the world's smallest bird; the smallest museum specimens weigh less than a dime", "source": "Smithsonian Magazine, 'Four reasons why there is more to hummingbirds than meets the eye' (NMNH, 2022)"}
+  ]
+}

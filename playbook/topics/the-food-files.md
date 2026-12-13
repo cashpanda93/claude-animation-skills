@@ -10,4 +10,7 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #6 why-apples-turn-brown: Why apples turn brown (built)
 - #7 carrots-werent-always-orange: Carrots weren't always orange (built)
 - #8 why-chili-burns: Why does chili burn? (built)
-- #9 who-invented-the-sandwich: Who invented the sandwich? (planned)
+- #9 who-invented-the-sandwich: Who invented the sandwich? (built)
+- #10 why-soda-fizzes: Why soda fizzes (built)
+- #11 peanuts-arent-nuts: Peanuts aren't nuts (built)
+- #12 caramel-vs-toasting: Caramel vs toasting (planned)

@@ -44,3 +44,46 @@ goto values    "" (not tappable), review, schedule, flags, pages, reel:<key>, pa
 ```
 
 Reels to approve are watched through their Drive link, so a new reel needs only a new status file, not a page republish.
+
+## Build and upload the next reel (from Jan 8, Claude Code sessions)
+
+Pages on this engine: Upgrade Daily, Invented Daily, Little Big Facts, Mindblown Minute, The Food Files, Strange But True. Reel #N of these pages posts on Dec 12 + N (reel #11 posts Dec 23). As of Dec 13, all six are built and in Drive through #11. Map Mysteries (Atlas globe, bf_isabella) has no page file yet; it starts after the page exists.
+
+### 1. Pick the reel
+- `playbook/topics/<page>.md` lists every reel: number, slug, title, status (built or planned). Take the lowest planned number. Round-robin across pages, the page with the fewest days covered first.
+- If the list runs out, add new topics there first. Read `playbook/notes/<page>.md` (what worked, what got corrected) and the newest daily digest in hub folder 03 before choosing.
+
+### 2. Write it
+- Copy the newest reel folder for that page: `studio/reels/<page>/<slug>/` holds `reel.json` (lines, headlines, caption, hashtags, tease, facts with sources) and `scene.py` (a SHOTS dict of drawings).
+- Fact-check every claim against a primary or trusted source and list it in `facts`. Upgrade Daily: an evidence badge on each claim, no medicine doses, keep the "Not medical advice" line. Little Big Facts: gentle, for kids 4 to 10.
+- House rules are in `studio/README.md` and `playbook/STANDARDS.md`: poster first frame, captions clear of the bottom 20% and right column, shots under about 5 s, soft sound, CTA like/follow/share/comment/come back tomorrow, never "subscribe", caption = hook + one question + 3-4 hashtags.
+
+### 3. Build and check
+```
+source /home/claude/venv/bin/activate        # first time: bash studio/setup.sh, then bash kit/setup.sh --voice
+python studio/make.py <page> <slug> --no-render --stills   # quick check
+python studio/make.py <page> <slug> --workers=4             # full render
+```
+Look at `studio/out/<page>/<slug>/qa.jpg`, `poster.png`, `checks.txt` and `audio-qa.txt` (target -14 LUFS, -1 dBTP). Known engine issues: the poster can show the first caption chip, and a sound cue within about 3 s of another is dropped. kit/reel_qa.py can warn about shot length when shots are fine.
+
+### 4. Upload to Drive
+- Re-encode to fit the connector cap: `bash studio/fit7.sh studio/out/<page>/<slug>/<file>.mp4 /tmp/<name>.mp4`.
+- Name files `YYYY-MM-DD-<page>-NN-<slug>.mp4` and `YYYY-MM-DD-<page>-NN-package.md` (date = upload day, NN = reel number, two digits).
+- Upload both to the page folder under "04 Reels". Upload by file reference (sha256 plus path), not typed base64. The Claude Duet Drive tool only accepted file references from paths under /home/user.
+
+| Page | 04 Reels folder id |
+|---|---|
+| Upgrade Daily | 1CdfY4qUYtmLpmljYiK_fAI2gvStwOGCN |
+| Invented Daily | 1nDsbwzKwfdGlwsBZQDXozQGNQ4P-9sE3 |
+| Little Big Facts | 1x9pJKMsJiOM9I0EpUlhnew5oa1OVPnBY |
+| Mindblown Minute | 1NVv6RNhZvQ7_KJ5kXy3y621eRC179t5f |
+| The Food Files | 1kLFXjYexrbwIElFuI7dhy2urZ6Z5luf8 |
+| Strange But True | 1kDKZMfg-tAdv0s5ZgsgqPglytBdcfGn8 |
+
+- If the session has no Drive tool, push the re-encoded mp4 and package note to a `deliveries/<page>` branch and tell the coordinator, who copies them to Drive.
+- Upload each reel as soon as it is built, before starting the next build.
+
+### 5. Hand off
+- Mark the topic `(built)` in `playbook/topics/<page>.md`, add a short retro to `playbook/notes/<page>.md`, commit the reel folder and both files.
+- Report the Drive link and length. The owner approves in groups; the coordinator then writes the manifest to "02 Inbox for Muse". Never schedule or post, and never write to 02 yourself.
+- Stop and report at any usage or spending limit. Don't work around it.

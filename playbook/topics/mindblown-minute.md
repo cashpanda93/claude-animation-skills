@@ -10,4 +10,7 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #6 why-you-cant-tickle-yourself: Why you can't tickle yourself (built)
 - #7 old-windows-not-melting: Old windows are not melting (built)
 - #8 sound-faster-underwater: Sound is faster underwater (built)
-- #9 lightning-hotter-than-sun: Lightning is hotter than the Sun's surface (planned)
+- #9 lightning-hotter-than-sun: Lightning is hotter than the Sun's surface (built)
+- #10 venus-day-longer-than-year: A day on Venus is longer than its year (built)
+- #11 sharks-older-than-trees: Sharks are older than trees (built)
+- #12 wombats-poop-cubes: Wombats poop cubes (planned)

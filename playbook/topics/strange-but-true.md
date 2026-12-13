@@ -10,4 +10,7 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #6 dyatlov-pass: Dyatlov Pass (built)
 - #7 tunguska-1908: Tunguska, 1908 (built)
 - #8 lake-nyos: Lake Nyos, the lake that exploded (built)
-- #9 door-to-hell: The Door to Hell (planned)
+- #9 door-to-hell: The Door to Hell (built)
+- #10 whittier-town-in-one-building: The town that lives in one building (built)
+- #11 the-bloop: The Bloop, the ocean's mystery sound (built)
+- #12 phineas-gage: Phineas Gage and the iron rod (planned)

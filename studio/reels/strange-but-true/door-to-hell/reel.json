@@ -1,0 +1,40 @@
+{
+  "title": "The Door to Hell",
+  "number": 9,
+  "lines": [
+    {"say": "This hole in the desert has been burning for decades.", "head": "It *won't stop burning*"},
+    {"say": "People call it the Door to Hell.", "head": "The *Door to Hell*",
+     "sfx_at": [["hell", "reveal"]]},
+    {"say": "It's in the desert of Turkmenistan.", "head": "Karakum Desert, *Turkmenistan*"},
+    {"say": "It's about two hundred twenty-five feet wide, and a hundred feet deep.", "head": "*225 ft* wide"},
+    {"say": "For years, thousands of small flames lit its walls.", "head": "*Thousands* of flames"},
+    {"say": "How did it start? The story goes like this.", "head": "How did it *start*?"},
+    {"say": "In nineteen seventy-one, Soviet gas drillers made the ground cave in.", "head": "*1971*, the legend says"},
+    {"say": "To stop the gas spreading, they set it on fire.", "head": "They *lit it*",
+     "sfx_at": [["fire", "pop"]]},
+    {"say": "They expected it to burn out in weeks.", "head": "Gone in *weeks*?"},
+    {"say": "But local geologists tell it differently.", "head": "A *different* story"},
+    {"say": "They say it collapsed in the sixties, and wasn't lit until the eighties.", "head": "*1960s*, lit in the *1980s*?"},
+    {"say": "No records have been found to prove either version.", "head": "*No records*"},
+    {"say": "In twenty thirteen, an explorer in a heat suit climbed down.", "head": "Down into the *fire*"},
+    {"say": "At the bottom, bacteria were living in the heat.", "head": "Life at the *bottom*",
+     "sfx_at": [["bacteria", "shimmer"]]},
+    {"say": "Now, new gas wells are starving the flames.", "head": "Starving the *flames*"},
+    {"say": "Officials say the fire has shrunk nearly threefold.", "head": "Nearly *3x* smaller"},
+    {"say": "Would you dare to stand at its edge?", "head": "Would you *dare*?"}
+  ],
+  "next": "The town that lives in one building",
+  "caption": "A crater in the desert of Turkmenistan has burned for decades, and nobody agrees on how it started. Would you dare to stand at the edge of the Door to Hell?",
+  "hashtags": ["#StrangeButTrue", "#DoorToHell", "#Turkmenistan", "#History"],
+  "poster": "Night in a sandy desert: a huge round crater glowing orange from inside, rings of small flames along its walls and heat shimmer rising into a purple sky, a faceless traveler silhouette at the rim for scale, Hoot the owl on a dune, headline 'It won't stop burning'.",
+  "facts": [
+    {"claim": "The Darvaza gas crater, nicknamed the Door (or Gates) to Hell, lies in the Karakum Desert of Turkmenistan near the village of Darvaza and has burned for decades", "source": "Live Science, 'Gates of Hell: Turkmenistan's methane-fueled fire pit'; RFE/RL, 'Closing the Gates of Hell' (31 Dec 2025)"},
+    {"claim": "The crater is about 225 feet (69 m) wide and 99 feet (30 m) deep; other sources give 200 to 230 ft wide and about 100 ft deep", "source": "National Geographic, 'Door to Hell' expedition article (2014); Live Science"},
+    {"claim": "Inside were thousands of small fires (the explorer's description, 2013)", "source": "National Geographic (2014), quoted in Wikipedia, 'Darvaza gas crater'"},
+    {"claim": "Popular account (hedged as 'the story goes' and 'the legend says'): in 1971 a Soviet gas drilling rig broke into a gas pocket, the ground collapsed, and the gas was set alight, expected to burn off within a few weeks", "source": "Live Science; National Geographic (2014) calls the 1971 version 'the common urban legend'"},
+    {"claim": "The gas was lit because of the danger of the leaking gas to nearby people", "source": "RFE/RL (2025): authorities chose to ignite it because villagers faced a risk of asphyxiation"},
+    {"claim": "Local geologists say the collapse may have happened in the 1960s and the crater was not lit until the 1980s; no records have been found to confirm either version", "source": "National Geographic (2014), 'Door to Hell' expedition article; Wikipedia notes early records are absent or classified"},
+    {"claim": "In 2013 an explorer in a heat-reflective suit with breathing gear descended to the bottom and found bacteria living there that were not found in the surrounding soil", "source": "National Geographic (2014), 'Door to Hell' expedition article; Guinness World Records, first person to explore the Darvaza crater"},
+    {"claim": "New and reopened gas wells divert gas away from the crater; a Turkmengaz researcher said in June 2025 that the fires had dropped 'nearly threefold'", "source": "RFE/RL, 'Closing the Gates of Hell' (31 Dec 2025)"}
+  ]
+}

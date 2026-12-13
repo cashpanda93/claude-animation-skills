@@ -1,0 +1,35 @@
+{
+  "title": "The Popsicle was a drink left out overnight",
+  "number": 11,
+  "lines": [
+    {"say": "An eleven-year-old invented the Popsicle by accident.", "head": "Invented at *11*"},
+    {"say": "The story goes: it's 1905, near San Francisco.", "head": "*1905*"},
+    {"say": "Young Frank Epperson mixes soda powder into water.", "head": "Soda *powder*"},
+    {"say": "He stirs it with a wooden stick, then forgets it outside.", "head": "*Forgotten* outside"},
+    {"say": "That night turns freezing cold.", "head": "A *freezing* night"},
+    {"say": "By morning, the drink is frozen solid, stick and all.", "head": "Frozen *solid*", "sfx_at": [["frozen", "reveal"]]},
+    {"say": "He pulls it out by the stick and takes a lick.", "head": "First *lick*"},
+    {"say": "Then he waits. For almost twenty years.", "head": "Then he *waits*"},
+    {"say": "In the 1920s, he finally files for a patent.", "head": "*Patent* time", "sfx_at": [["patent", "tick"]]},
+    {"say": "He calls it the Epsicle: icicle plus Epperson.", "head": "The *Epsicle*"},
+    {"say": "But his own kids call it Pop's sicle.", "head": "*Pop's* sicle"},
+    {"say": "That name stuck: Popsicle.", "head": "*Popsicle*!", "sfx_at": [["popsicle", "shimmer"]]},
+    {"say": "Short on money, he soon sold the rights.", "head": "Rights *sold*"},
+    {"say": "Later, a two-stick version let kids share one.", "head": "Made to *share*", "sfx_at": [["share", "pop"]]},
+    {"say": "Today, Americans eat hundreds of millions every year.", "head": "*Millions* a year"},
+    {"say": "What's your favorite Popsicle flavor?", "head": "Your *flavor*?"}
+  ],
+  "next": "How a smoke detector smells smoke",
+  "caption": "The Popsicle started as a kid's soda drink left outside on a freezing night. What's your favorite Popsicle flavor?",
+  "hashtags": ["#InventedDaily", "#Inventions", "#Popsicle", "#HowItWorks"],
+  "poster": "Dark circuit-board frame: a glowing orange ice pop frozen in a frosty glass with its wooden stick poking up, on a moonlit porch rail with snowflakes, a small faceless child silhouette peeking, Gizmo the robot amazed, headline 'Invented at 11'.",
+  "facts": [
+    {"claim": "In 1905 Frank Epperson, aged 11, in the San Francisco Bay Area, mixed powdered soda flavouring with water, left it outside overnight with a stirring stick in it, and found it frozen to the stick (NPR calls the story 'somewhat apocryphal'; hedged as 'the story goes')", "source": "NPR The Salt, How an 11-year-old boy invented the Popsicle (22 Jul 2015); Lemelson-MIT, Frank Epperson; Wikipedia, Popsicle (brand)"},
+    {"claim": "It was a cold night and the mixture froze", "source": "NPR The Salt, 22 Jul 2015; Lemelson-MIT, Frank Epperson"},
+    {"claim": "Epperson applied for a patent on frozen ice on a stick in the 1920s (Lemelson-MIT: 1923; NPR: 1924); he had the patent by 1924", "source": "Lemelson-MIT, Frank Epperson; NPR The Salt; Wikipedia, Popsicle (brand)"},
+    {"claim": "He first called it the Epsicle (icicle plus his name); his children urged 'Pop's 'sicle', which became Popsicle", "source": "NPR The Salt, 22 Jul 2015; Wikipedia, Popsicle (brand) ('supposedly at the insistence of his children')"},
+    {"claim": "He sold the rights to the Joe Lowe Company of New York in 1925, later saying he was broke and had to liquidate his assets", "source": "Lemelson-MIT, Frank Epperson; Wikipedia, Popsicle (brand); NPR The Salt"},
+    {"claim": "The two-stick Twin Popsicle was made so children could share it", "source": "Lemelson-MIT, Frank Epperson"},
+    {"claim": "Hundreds of millions of Popsicles are eaten in the United States each year", "source": "Lemelson-MIT, Frank Epperson"}
+  ]
+}

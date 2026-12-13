@@ -1,0 +1,195 @@
+{
+  "title": "Why spacing beats cramming",
+  "number": 9,
+  "lines": [
+    {
+      "say": "Cramming the night before? You'll keep less than you think.",
+      "head": "Cramming? *Think again*"
+    },
+    {
+      "say": "The spacing effect was first spotted over a century ago.",
+      "head": "Spotted in *1885*",
+      "sfx_at": [
+        [
+          "spacing",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Spread the same study time over several days, and more of it sticks.",
+      "head": "Spread it *out*",
+      "sfx_at": [
+        [
+          "sticks",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "One big review pooled over three hundred experiments.",
+      "head": "*300+* experiments",
+      "sfx_at": [
+        [
+          "three",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "In almost every head-to-head comparison, spacing came out ahead.",
+      "head": "Spacing *wins*",
+      "sfx_at": [
+        [
+          "ahead",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "The longer you need to remember it, the bigger the gaps.",
+      "head": "Longer goal, *bigger gaps*",
+      "sfx_at": [
+        [
+          "gaps",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "So why do we cram? Because cramming feels easier.",
+      "head": "Cramming *feels* easier",
+      "sfx_at": [
+        [
+          "easier",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "In one study, most rated cramming better, despite scoring worse.",
+      "head": "Feels better, *works worse*",
+      "sfx_at": [
+        [
+          "worse",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "A second trick: test yourself instead of rereading.",
+      "head": "*Test* yourself",
+      "sfx_at": [
+        [
+          "test",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "After a week, testers recalled sixty-one percent, rereaders forty.",
+      "head": "*61%* vs *40%*",
+      "sfx_at": [
+        [
+          "sixty",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "A major review rated spacing and self-testing the top methods.",
+      "head": "The *top two*",
+      "sfx_at": [
+        [
+          "top",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Highlighting and rereading? Rated low.",
+      "head": "Highlighting: *low*",
+      "sfx_at": [
+        [
+          "low",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Easy version: quiz yourself tomorrow, then again next week.",
+      "head": "Tomorrow, then *next week*",
+      "sfx_at": [
+        [
+          "week",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "What are you learning right now that you could space out?",
+      "head": "What will *you* space?",
+      "sfx_at": [
+        [
+          "space",
+          "pop"
+        ]
+      ]
+    }
+  ],
+  "next": "How much time in nature actually helps?",
+  "caption": "Cramming feels easier, but spreading out your study and quizzing yourself makes more of it stick. What are you learning right now that you could space out? Not medical advice.",
+  "hashtags": [
+    "#UpgradeDaily",
+    "#StudyTips",
+    "#LearningScience",
+    "#Memory"
+  ],
+  "poster": "Deep teal frame: a CRAM row with one day piled high and a coral memory meter draining, above a SPACE row with small stacks across four days and a full teal memory meter, Volt pointing at the spaced row; headline 'Cramming? Think again'.",
+  "facts": [
+    {
+      "claim": "Evidence STRONG: spreading study over separate sessions (spaced or distributed practice) leads to better long-term retention than massing it into one session (cramming)",
+      "source": "Cepeda et al., Distributed practice in verbal recall tasks: A review and quantitative synthesis, Psychological Bulletin 2006; Dunlosky et al., Psychological Science in the Public Interest 2013"
+    },
+    {
+      "claim": "Evidence STRONG: the spacing effect was first identified by the psychologist Hermann Ebbinghaus, described in his 1885 book on memory",
+      "source": "Wikipedia, Spacing effect (citing Ebbinghaus 1885, \u00dcber das Ged\u00e4chtnis)"
+    },
+    {
+      "claim": "Evidence STRONG: the Cepeda meta-analysis found 839 assessments of distributed practice in 317 experiments from 184 articles",
+      "source": "Cepeda et al. 2006, abstract"
+    },
+    {
+      "claim": "Evidence STRONG: only 12 of 271 comparisons of massed and spaced practice showed no effect or a negative effect of spacing (about 95 percent favoured spacing)",
+      "source": "Cepeda et al. 2006, Psychological Bulletin"
+    },
+    {
+      "claim": "Evidence STRONG: the gap between study sessions that gives the best retention gets longer as the time until the final test gets longer",
+      "source": "Cepeda et al. 2006, abstract"
+    },
+    {
+      "claim": "Evidence MIXED: massed study creates a sense of fluent learning; in experiments learning artists' painting styles, spacing beat massing (e.g. .61 vs .35 correct), yet most participants (78 percent in Experiment 1a; 83 percent across Experiments 1a and 2) rated massing as equal to or better than spacing, even after their own test results showed the opposite",
+      "source": "Kornell & Bjork, Learning concepts and categories: Is spacing the enemy of induction?, Psychological Science 2008"
+    },
+    {
+      "claim": "Evidence STRONG: practice testing (retrieval practice) is rated a high-utility learning technique",
+      "source": "Dunlosky et al. 2013; Association for Psychological Science news release, Which Study Strategies Make the Grade?"
+    },
+    {
+      "claim": "Evidence MIXED: in one experiment, students who took repeated recall tests remembered 61 percent of a prose passage one week later, versus 40 percent for students who only restudied it (restudiers did better at five minutes)",
+      "source": "Roediger & Karpicke, Test-enhanced learning, Psychological Science 2006; Washington University in St. Louis news release, March 2006"
+    },
+    {
+      "claim": "Evidence STRONG: a review of 10 learning techniques gave only distributed practice and practice testing the highest (high) utility rating",
+      "source": "Dunlosky et al. 2013; APS news release"
+    },
+    {
+      "claim": "Evidence STRONG: the same review rated highlighting/underlining and rereading as low utility",
+      "source": "Dunlosky et al. 2013; APS news release"
+    },
+    {
+      "claim": "Evidence STRONG (application): reviewing material in later sessions with self-quizzing combines the two high-utility techniques; the exact best gaps depend on how long you need to remember",
+      "source": "Dunlosky et al. 2013; Cepeda et al. 2006"
+    }
+  ]
+}

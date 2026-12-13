@@ -1,0 +1,111 @@
+{
+  "title": "Sharks are older than trees",
+  "number": 11,
+  "lines": [
+    {
+      "say": "Sharks are older than trees.",
+      "head": "Older than *trees*"
+    },
+    {
+      "say": "Shark-like scales show up in rocks about four hundred fifty million years old.",
+      "head": "Shark scales: *450M*"
+    },
+    {
+      "say": "The first true trees? Only about three hundred eighty-five million years ago.",
+      "head": "First trees: *385M*"
+    },
+    {
+      "say": "That's a gap of roughly sixty million years.",
+      "head": "A *60M*-year gap",
+      "sfx_at": [
+        [
+          "sixty",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "So the first sharks swam past shores with no forests at all.",
+      "head": "No *forests* yet"
+    },
+    {
+      "say": "Here's the catch: it depends on what counts as a shark.",
+      "head": "The *fine print*"
+    },
+    {
+      "say": "Those early fossils are mostly scales, not whole skeletons.",
+      "head": "Mostly *scales*"
+    },
+    {
+      "say": "A shark's skeleton is cartilage, and after death it usually falls apart.",
+      "head": "No *bones*"
+    },
+    {
+      "say": "Modern sharks came later, around a hundred ninety-five million years ago.",
+      "head": "Modern sharks: *195M*"
+    },
+    {
+      "say": "Still, shark-like fish were cruising the seas long before the first forest.",
+      "head": "Sharks *first*",
+      "sfx_at": [
+        [
+          "forest",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "The oldest fossil forest ever found is in New York state.",
+      "head": "Oldest forest: *New York*",
+      "sfx_at": [
+        [
+          "york",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Would you rather swim with ancient sharks, or walk the first forest?",
+      "head": "Sharks or *forest*?"
+    }
+  ],
+  "next": "Wombats poop cubes",
+  "caption": "Shark-like fish were swimming the seas tens of millions of years before the first trees grew. Would you rather swim with ancient sharks, or walk the first forest?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#Sharks",
+    "#ScienceFacts"
+  ],
+  "poster": "Split deep-time frame: a sleek cartoon shark gliding through a teal ancient sea below a bare shoreline with only tiny ground plants and no trees, a timeline strip with a gold SHARKS 450M flag well ahead of TREES 385M, Spark the lightbulb gasping, headline 'Older than trees'.",
+  "facts": [
+    {
+      "claim": "Shark-like scales (dermal denticles) first appear in the fossil record around 450 million years ago",
+      "source": "Live Science, 'Are sharks really older than trees?' (with paleontologist John Maisey, AMNH)"
+    },
+    {
+      "claim": "Archaeopteris, the first true tree in the record, dates to about 385 million years ago (tree-like plants such as Eospermatopteris and Calamophyton about 390 to 393 million years ago)",
+      "source": "Live Science, 'Are sharks really older than trees?'"
+    },
+    {
+      "claim": "450 minus 385 is about 65 million years; the script says 'roughly sixty million' since tree-like plants appear a few million years earlier",
+      "source": "Arithmetic from the Live Science dates"
+    },
+    {
+      "claim": "There is little indication that trees were present before the Middle Devonian",
+      "source": "Live Science (paleobotanist Cindy Looy, UC Berkeley)"
+    },
+    {
+      "claim": "Whether sharks are older than trees depends on how 'shark' is defined; the earliest evidence is scales, and modern shark groups appeared about 195 million years ago, in the Jurassic",
+      "source": "Live Science, 'Are sharks really older than trees?'"
+    },
+    {
+      "claim": "Apart from the teeth, a shark skeleton is cartilage; after death the collagen decays and the skeleton falls apart, so the fossil record is dominated by teeth",
+      "source": "American Museum of Natural History, 'Why Are Fossil Shark Skeletons So Rare?'"
+    },
+    {
+      "claim": "The oldest known fossil forest, at Cairo, New York, is around 386 million years old",
+      "source": "Cardiff University news, 'Scientists uncover world's oldest forest' (2019, Current Biology)"
+    }
+  ]
+}

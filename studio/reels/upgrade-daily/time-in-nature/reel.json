@@ -1,0 +1,177 @@
+{
+  "title": "How much time in nature actually helps?",
+  "number": 10,
+  "lines": [
+    {
+      "say": "Two hours a week in nature: is that the magic number?",
+      "head": "*2 hours* of nature?"
+    },
+    {
+      "say": "One survey asked nearly twenty thousand adults about their nature time.",
+      "head": "*20,000* adults",
+      "sfx_at": [
+        [
+          "twenty",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Two hours or more a week went with better health and wellbeing.",
+      "head": "2+ hours: *better*",
+      "sfx_at": [
+        [
+          "better",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Less than two hours showed no clear link.",
+      "head": "Less: *no clear link*",
+      "sfx_at": [
+        [
+          "link",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "The benefits leveled off at around three to five hours.",
+      "head": "Peaks at *3-5 hours*",
+      "sfx_at": [
+        [
+          "leveled",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "One long visit or a few short ones? It didn't matter.",
+      "head": "Long or short: *same*",
+      "sfx_at": [
+        [
+          "matter",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "City parks counted too, not just woods and beaches.",
+      "head": "City parks *count*",
+      "sfx_at": [
+        [
+          "parks",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "But it's a snapshot: healthier people may simply get outside more.",
+      "head": "Cause or *effect*?",
+      "sfx_at": [
+        [
+          "snapshot",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "In one experiment, a ninety-minute nature walk cut brooding thoughts.",
+      "head": "Less *brooding*",
+      "sfx_at": [
+        [
+          "brooding",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "The same walk beside busy traffic didn't.",
+      "head": "Traffic: *no change*",
+      "sfx_at": [
+        [
+          "traffic",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "In another, twenty to thirty minutes gave the most relief per minute.",
+      "head": "*20-30 min* sweet spot",
+      "sfx_at": [
+        [
+          "relief",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "In one hospital study, tree-view patients went home sooner.",
+      "head": "A view of *trees*",
+      "sfx_at": [
+        [
+          "sooner",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "How many minutes in nature did you get this week?",
+      "head": "Your *nature minutes*?",
+      "sfx_at": [
+        [
+          "week",
+          "pop"
+        ]
+      ]
+    }
+  ],
+  "next": "Why friends are a health upgrade",
+  "caption": "In one big survey, about two hours a week in nature went with better health and wellbeing, and city parks counted too. How many minutes in nature did you get this week? Not medical advice.",
+  "hashtags": [
+    "#UpgradeDaily",
+    "#NatureTime",
+    "#Wellbeing",
+    "#Biohacking"
+  ],
+  "poster": "Deep teal frame: rolling green hills with round trees and a winding path, Volt walking on the path, and a big glowing ring around the sun filled to '2 H / WEEK'; headline '2 hours of nature?'.",
+  "facts": [
+    {
+      "claim": "Evidence MIXED: a nationally representative survey of 19,806 adults in England (Monitor of Engagement with the Natural Environment, 2014-16) asked about time spent in nature in the previous week",
+      "source": "White et al., Spending at least 120 minutes a week in nature is associated with good health and wellbeing, Scientific Reports 2019 (PMC6565732)"
+    },
+    {
+      "claim": "Evidence MIXED: compared with no nature contact, 120 minutes or more a week was associated with higher odds of reporting good health and high wellbeing; 1-119 minutes showed no significant association; the authors call 120 minutes a tentative threshold",
+      "source": "White et al. 2019"
+    },
+    {
+      "claim": "Evidence MIXED: the associations peaked at about 200-300 minutes a week, with no further gain beyond that",
+      "source": "White et al. 2019"
+    },
+    {
+      "claim": "Evidence MIXED: it did not matter how the 120 minutes was reached, for example one long visit or several shorter ones",
+      "source": "White et al. 2019"
+    },
+    {
+      "claim": "Evidence MIXED: the survey counted open spaces in and around towns and cities (parks, canals, nature areas), the coast and beaches, and the countryside (farmland, woodland, hills, rivers); time in one's own garden and routine shopping trips did not count",
+      "source": "White et al. 2019, methods"
+    },
+    {
+      "claim": "Evidence MIXED: the study was cross-sectional and self-reported, so it cannot show cause and effect; healthier, happier people may visit nature more; the authors say intervention studies are needed before setting guidelines",
+      "source": "White et al. 2019, limitations"
+    },
+    {
+      "claim": "Evidence EARLY: in a randomised study of 38 healthy adults, a 90-minute (5.3 km) walk in a natural area lowered self-reported rumination and activity in the subgenual prefrontal cortex, a brain area tied to rumination; a 90-minute walk along a busy urban road did not",
+      "source": "Bratman et al., Nature experience reduces rumination and subgenual prefrontal cortex activation, PNAS 2015 (PMC4507237); Stanford News, June 2015"
+    },
+    {
+      "claim": "Evidence EARLY: in an 8-week study of 36 city residents taking self-chosen urban nature breaks, salivary cortisol fell 21.3% per hour beyond its normal daily decline, and stress reduction per unit of time was most efficient at about 20-30 minutes, continuing at a slower rate after that",
+      "source": "Hunter et al., Urban nature experiences reduce stress in the context of daily life based on salivary biomarkers, Frontiers in Psychology 2019 (PMC6458297); Frontiers news release, April 2019"
+    },
+    {
+      "claim": "Evidence EARLY: in a study of 23 matched pairs of gallbladder-surgery patients (records from 1972-1981), those whose window faced trees had shorter postoperative stays (7.96 vs 8.70 days) and fewer negative nurses' notes than those facing a brick wall",
+      "source": "Ulrich, View through a window may influence recovery from surgery, Science 1984"
+    }
+  ]
+}

@@ -10,4 +10,7 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #6 penguins-give-pebbles: Penguins give pebbles (built)
 - #7 cows-best-friends: Cows can have best friends (built)
 - #8 why-leaves-change-colour: Why leaves change colour (built)
-- #9 giraffe-neck-bones: Giraffes have seven neck bones, just like you (planned)
+- #9 giraffe-neck-bones: Giraffes have seven neck bones, just like you (built)
+- #10 hummingbirds-fly-backwards: Hummingbirds can fly backwards (built)
+- #11 how-rainbows-happen: How rainbows happen (built)
+- #12 elephants-trunk-hello: Elephants say hello with trunks (planned)

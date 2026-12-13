@@ -1,0 +1,121 @@
+{
+  "title": "How a falling spring became the Slinky",
+  "number": 9,
+  "lines": [
+    {
+      "say": "This toy was born when a spring fell off a shelf.",
+      "head": "Born from a *fall*"
+    },
+    {
+      "say": "In 1943, engineer Richard James designed springs for ships.",
+      "head": "*1943*: ship springs"
+    },
+    {
+      "say": "The story goes, one spring got knocked off a shelf.",
+      "head": "*Knocked* off"
+    },
+    {
+      "say": "Instead of just landing, it stepped down in arcs, then stood upright.",
+      "head": "It *walked*!",
+      "sfx_at": [
+        [
+          "stepped",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "His wife Betty found its name in a dictionary.",
+      "head": "Named by *Betty*"
+    },
+    {
+      "say": "Slinky: sleek and graceful.",
+      "head": "*Slinky*",
+      "sfx_at": [
+        [
+          "slinky",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "In 1945, a Philadelphia store tried a live demo.",
+      "head": "*1945* demo"
+    },
+    {
+      "say": "Four hundred Slinkys sold in about ninety minutes.",
+      "head": "*400* in 90 minutes",
+      "sfx_at": [
+        [
+          "hundred",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "So how does it walk? Each step sends a wave through the coils.",
+      "head": "A *wave* walks"
+    },
+    {
+      "say": "Coils pass the energy along, flipping it end over end.",
+      "head": "End over *end*"
+    },
+    {
+      "say": "Now drop one from the top. Something stranger happens.",
+      "head": "Now *drop* it"
+    },
+    {
+      "say": "The bottom hangs in midair for about a third of a second.",
+      "head": "It *hangs* in midair",
+      "sfx_at": [
+        [
+          "hangs",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "It waits for the collapsing coils to reach it.",
+      "head": "Waiting for the *wave*"
+    },
+    {
+      "say": "Did your Slinky ever make it down the stairs?",
+      "head": "Did *yours* walk?"
+    }
+  ],
+  "next": "How noise-cancelling headphones erase sound",
+  "caption": "The Slinky started as a ship spring that fell off a shelf and walked. Did your Slinky ever make it down the stairs?",
+  "hashtags": [
+    "#InventedDaily",
+    "#Inventions",
+    "#HowItWorks",
+    "#Slinky"
+  ],
+  "poster": "Dark circuit-board frame: a shining silver Slinky arcing down glowing orange stairs, a shelf at the top with a ghosted spring tipping off it, motion arcs, Gizmo the robot amazed, headline 'Born from a fall'.",
+  "facts": [
+    {
+      "claim": "In 1943 engineer Richard James was developing springs to keep sensitive instruments steady on ships in rough seas",
+      "source": "Lemelson-MIT, Richard James; PBS American Experience, Slinky"
+    },
+    {
+      "claim": "A spring knocked off a shelf 'stepped' down in a series of arcs, then re-coiled and stood upright (accounts differ on details: PBS says a box of parts was knocked off and a spring walked across the desk; hedged as 'the story goes')",
+      "source": "Lemelson-MIT, Richard James; PBS American Experience, Slinky"
+    },
+    {
+      "claim": "His wife Betty named it after finding 'slinky' in the dictionary, meaning sleek and graceful",
+      "source": "PBS American Experience, Slinky; Lemelson-MIT, Richard James (Betty named it)"
+    },
+    {
+      "claim": "In 1945 at Gimbels department store in Philadelphia, a live demonstration sold 400 Slinkys in about 90 minutes",
+      "source": "Lemelson-MIT, Richard James; PBS American Experience, Slinky; Wikipedia, Slinky (27 Nov 1945)"
+    },
+    {
+      "claim": "On steps, energy travels along the spring as a longitudinal wave and the Slinky moves end over end",
+      "source": "Wikipedia, Slinky"
+    },
+    {
+      "claim": "When a hanging Slinky is dropped, the bottom does not begin to fall until the collapsing top section reaches it; the collapse takes about 0.3 s for real slinkies",
+      "source": "Cross and Wheatland, Modeling a falling slinky, American Journal of Physics 80, 1051 (2012), arXiv:1208.4629"
+    }
+  ]
+}

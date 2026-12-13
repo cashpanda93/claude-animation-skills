@@ -1,0 +1,31 @@
+{
+  "title": "Who invented the sandwich?",
+  "number": 9,
+  "lines": [
+    {"say": "The sandwich is named after an earl. But did he invent it?", "head": "Named after an *earl*?", "sfx_at": [["invent", "tick"]]},
+    {"say": "Meet John Montagu, the fourth Earl of Sandwich, in the seventeen hundreds.", "head": "The Earl of *Sandwich*"},
+    {"say": "The story goes he was gambling and refused to leave the card table.", "head": "Stuck at *cards*"},
+    {"say": "So he called for beef tucked between two slices of toast.", "head": "Beef between *toast*"},
+    {"say": "Soon, the story says, others ordered the same as Sandwich.", "head": "Same as *Sandwich*!"},
+    {"say": "But that tale comes from one French travel book.", "head": "Just *one* source", "sfx_at": [["one", "pop"]]},
+    {"say": "And the word sandwich was already in a diary by seventeen sixty-two.", "head": "In a diary by *1762*"},
+    {"say": "His biographer thinks he more likely ate at his desk.", "head": "Maybe his *desk*"},
+    {"say": "And he certainly didn't invent the idea.", "head": "Not the *first*"},
+    {"say": "Over two thousand years ago, a rabbi named Hillel", "head": "Two *thousand* years ago"},
+    {"say": "is said to have put lamb and bitter herbs between matzo.", "head": "Herbs between *matzo*"},
+    {"say": "So the earl gave the sandwich its name, not its start.", "head": "Its *name*, not its start", "sfx_at": [["name", "shimmer"]]},
+    {"say": "So what's the one sandwich you could happily eat every single day?", "head": "Your *forever* sandwich?"}
+  ],
+  "next": "Why soda fizzes",
+  "caption": "The sandwich is named after an earl, but the famous story of how he invented it may be just a story. What's the one sandwich you could happily eat every single day?",
+  "hashtags": ["#TheFoodFiles", "#FoodHistory", "#Sandwich", "#FoodFacts"],
+  "poster": "Warm kitchen: a tall stacked sandwich (toast, lettuce, beef, cheese, tomato) wearing a tilted gold crown, a big question mark beside it, a '1700s' tag, Chef Tomato looking amazed, headline 'Named after an earl?'.",
+  "facts": [
+    {"claim": "The sandwich is named after John Montagu, 4th Earl of Sandwich (1718-1792)", "source": "Oxford English Dictionary via National Geographic, 'Unpacking the stacked history of the sandwich'; N.A.M. Rodger, 'The Insatiable Earl' (dates), cited by PBS Food"},
+    {"claim": "The gambling story (a long session at the gaming table, eating beef between toasted bread) comes from French travel writer Pierre-Jean Grosley's book about London ('Londres' / 'A Tour to London'); PBS says it is not clear the anecdote is true, History.com says Grosley may have made it up. Hedged in the script as 'the story goes'", "source": "PBS Food, 'Discover the History of the Sandwich'; History.com, 'Sandwich inventor John Montagu'; Wordorigins.org, 'sandwich'"},
+    {"claim": "The idea that others then asked for 'the same as Sandwich' is a historian's suggestion, hedged as 'the story says'", "source": "Bee Wilson, 'Sandwich: A Global History', as reported by National Geographic"},
+    {"claim": "Edward Gibbon's journal used the word 'Sandwich' for the food in 1762 (sources give 24 November or 27 July), before Grosley's 1765 London visit", "source": "PBS Food; History.com; Wordorigins.org"},
+    {"claim": "Montagu's biographer N.A.M. Rodger suggests he more likely ate sandwiches at his desk while working", "source": "Wordorigins.org (citing Rodger, 'The Insatiable Earl'); National Geographic also calls the desk explanation more likely"},
+    {"claim": "Hillel the Elder, over 2,000 years ago, is said to have eaten Passover lamb and bitter herbs between matzo (the 'Hillel sandwich'), hedged as 'is said to'", "source": "History.com; PBS Food"}
+  ]
+}

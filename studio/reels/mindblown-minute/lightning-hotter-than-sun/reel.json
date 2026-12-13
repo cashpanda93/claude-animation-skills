@@ -1,0 +1,37 @@
+{
+  "title": "Lightning is hotter than the Sun's surface",
+  "number": 9,
+  "lines": [
+    {"say": "Lightning can be five times hotter than the Sun's surface.", "head": "*5x* hotter than the Sun",
+     "sfx_at": [["surface", "shimmer"]]},
+    {"say": "The Sun's surface is about ten thousand degrees Fahrenheit.", "head": "Sun: *10,000°F*"},
+    {"say": "Lightning heats the air to as much as fifty thousand degrees.", "head": "Lightning: *50,000°F*"},
+    {"say": "And it does it in a few millionths of a second.", "head": "In *millionths* of a second"},
+    {"say": "A storm cloud builds up a huge electric charge.", "head": "A *charged* cloud"},
+    {"say": "When it jumps to the ground, a giant current rushes through.", "head": "A *giant* current",
+     "sfx_at": [["jumps", "pop"]]},
+    {"say": "The air resists, and that resistance turns energy into heat.", "head": "Resistance makes *heat*"},
+    {"say": "The heated air blasts outward so fast it makes a shock wave.", "head": "A *shock wave*"},
+    {"say": "That's the boom we call thunder.", "head": "That's *thunder*",
+     "sfx_at": [["thunder", "swell"]]},
+    {"say": "Count the seconds from flash to boom, then divide by five.", "head": "Count, then *divide by 5*"},
+    {"say": "That's roughly how many miles away it struck.", "head": "*5 sec* = 1 mile"},
+    {"say": "Lightning can even melt sand into glass tubes called fulgurites.", "head": "Sand into *glass*",
+     "sfx_at": [["fulgurites", "reveal"]]},
+    {"say": "Have you ever counted the seconds between a flash and its thunder?", "head": "Ever *counted* the gap?"}
+  ],
+  "next": "A day on Venus is longer than its year",
+  "caption": "A lightning bolt can heat the air to five times hotter than the surface of the Sun. Have you ever counted the seconds between a flash and its thunder?",
+  "hashtags": ["#MindblownMinute", "#DidYouKnow", "#Lightning", "#ScienceFacts"],
+  "poster": "Split frame: a stormy panel where a white-hot lightning bolt cracks down from a dark cloud tagged 50,000°F, beside a space panel with a smaller glowing Sun tagged 10,000°F, a gold '5x' badge between them, Spark the lightbulb gasping, headline '5x hotter than the Sun'.",
+  "facts": [
+    {"claim": "Lightning can heat the air it passes through to about 50,000 °F, roughly 5 times hotter than the surface of the Sun", "source": "NOAA National Weather Service, 'Lightning temperature' (weather.gov/safety/lightning-temperature); NWS Melbourne, 'What is lightning?'"},
+    {"claim": "The Sun's surface (photosphere) is about 10,000 °F (5,500 °C)", "source": "NASA Science, 'Sun: Facts'"},
+    {"claim": "Lightning energy heats the channel air to above 50,000 °F in only a few millionths of a second; channel temperatures range from about 18,000 °F up to about 60,000 °F, so the script says 'as much as'", "source": "NOAA National Severe Storms Laboratory, Severe Weather 101: Lightning FAQ and Lightning Basics"},
+    {"claim": "The leader of a lightning flash is at about 100 million volts relative to the ground (shown on screen as ~100 million volts)", "source": "NWS Melbourne, 'What is lightning?'; NWS Fort Worth, 'Lightning: did you know?'"},
+    {"claim": "Lightning has no temperature itself; the air heats up because it resists the moving charge", "source": "NOAA National Weather Service, 'Lightning temperature'"},
+    {"claim": "Rapid heating makes the channel expand explosively; the disturbance is a shock wave for the first few yards and then becomes the sound wave we hear as thunder", "source": "NWS, 'Understanding Lightning: Thunder'; NOAA NSSL Lightning FAQ"},
+    {"claim": "Count the seconds from flash to thunder and divide by 5 to get the distance in miles (5 seconds = 1 mile)", "source": "NWS, 'Understanding Lightning: Thunder'"},
+    {"claim": "Lightning striking the ground can fuse sand and soil into glassy tube-shaped rocks called fulgurites", "source": "NOAA NSSL, Severe Weather 101: Lightning FAQ"}
+  ]
+}
