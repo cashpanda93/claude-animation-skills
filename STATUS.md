@@ -43,8 +43,8 @@ Engine: moves from the series-1 stick-figure kit to `studio/make.py` for series 
 | 1 | silva-front-kick | Silva front kick KO of Belfort (UFC 126) | built |
 | 2 | weidman-silva | Weidman KO of Silva (UFC 162) | built |
 | 3 | gsp-bisping | GSP's comeback sub of Bisping (UFC 217) | built |
-| 4 | — | Demetrious Johnson | queued |
-| 5 | — | Khabib-McGregor | queued |
+| 4 | demetrious-johnson | Demetrious Johnson's flying armbar on Ray Borg | built |
+| 5 | khabib-mcgregor | Khabib vs McGregor, UFC 229 and the brawl | built |
 | 6 | — | Zhang-Jedrzejczyk | queued |
 | 7 | — | Adesanya-Pereira | queued |
 | 8 | — | Holloway at UFC 300 | queued |
