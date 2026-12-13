@@ -138,3 +138,11 @@ Newest at the bottom. Format: playbook/README.md.
 - Still weak: calendar card '2 / x2' is redundant; X stamp covers a figure's face.
 - Change for the next reel (one, specific): topic 13 (painterly): build around the satellite screen and red alert as focal object; audio cue words must appear as spoken words (numbers are spelled out).
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-13 13-petrov (long, 119.63 s)
+- Measured: 14 cuts, average shot 7.98 s, longest 16.0 s, -14.1 LUFS, peak -1.8 dBTP. Flags: first visual change, average shot length.
+- Scorecard (1-5, see playbook/SCORECARD.md): hook 4, pacing 4, visuals 4, captions 4, sound 4, story 5, ending 4 = 29/35
+- Better than last time: red alarm glow plus one focal object per shot made the tension readable; checked true peak on the delivered file (-1.8).
+- Still weak: bunker figure is a small silhouette; several scenes are dark and similar.
+- Change for the next reel (one, specific): vary palette between consecutive shots (warm vs cold) to avoid sameness in dark scenes. (Series paused after #13 on request; resume ~Dec 20 at topic 14.)
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
