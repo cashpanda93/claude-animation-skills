@@ -129,3 +129,11 @@ Newest at the bottom. Format: playbook/README.md.
 - Still weak: sea floor profile reads lumpy rather than mountainous; map sheet floats above the desk; scene detection flags slow camera moves.
 - Change for the next reel (one, specific): topic 12 (stick-figure): show the dwarf-wheat yield jump as a bar/field comparison, one big number per shot.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-13 12-borlaug (long, 120.25 s)
+- Measured: 22 cuts, average shot 5.23 s, longest 12.17 s, -14.0 LUFS, peak 1.1 dBTP. Flags: true peak, first visual change, average shot length.
+- Scorecard (1-5, see playbook/SCORECARD.md): hook 4, pacing 4, visuals 4, captions 4, sound 4, story 5, ending 4 = 29/35
+- Better than last time: one big number or chart per shot; props (barn, ship, medal, wheat) gave each shot a distinct focal object.
+- Still weak: calendar card '2 / x2' is redundant; X stamp covers a figure's face.
+- Change for the next reel (one, specific): topic 13 (painterly): build around the satellite screen and red alert as focal object; audio cue words must appear as spoken words (numbers are spelled out).
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
