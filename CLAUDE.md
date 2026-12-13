@@ -15,3 +15,6 @@ A spoken line asking viewers to like, comment, share and subscribe (or follow, i
 - stick-figure: automatic (`cta.json`, see `skills/stick-figure/SKILL.md`).
 - Other engines: build the same end card in the scene; keep it out of the bottom 20% and the right-side button column.
 - Keep "like if / share if" bait out of the post caption; the call to action lives in the video.
+
+## "Status update" rule
+Whenever the owner types "status update" in a session, reply in a few short lines with (1) what you are working on right now and (2) what is queued next for you. Include whether anything is paused or waiting on someone. Keep personal details (names, emails, locations) out of the reply and out of any file.
