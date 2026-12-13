@@ -1,0 +1,30 @@
+{
+  "title": "Guess the Country by Its Outline (1)",
+  "lines": [
+    {"say": "Can you guess these four countries just by their outline?", "head": "Guess the *country*"},
+    {"say": "First one. Three, two, one.", "head": "*3*... *2*... *1*...", "sfx_at": [["three", "ping"]]},
+    {"say": "It's Chile, the longest, skinniest country on Earth.", "head": "It's *Chile*", "sfx_at": [["chile", "reveal"]]},
+    {"say": "About four thousand two hundred seventy kilometers long, but only about one hundred seventy kilometers wide.", "head": "*4,270 km* long, *177* wide"},
+    {"say": "Next one. Three, two, one.", "head": "*3*... *2*... *1*...", "sfx_at": [["three", "ping"]]},
+    {"say": "It's Italy, shaped like a boot about to kick a ball.", "head": "It's *Italy*", "sfx_at": [["italy", "reveal"]]},
+    {"say": "That ball is the island of Sicily.", "head": "The ball is *Sicily*"},
+    {"say": "Next one. Three, two, one.", "head": "*3*... *2*... *1*...", "sfx_at": [["three", "ping"]]},
+    {"say": "It's Norway, with a coastline so jagged it barely makes sense.", "head": "It's *Norway*", "sfx_at": [["norway", "reveal"]]},
+    {"say": "Count every fjord and island, and it stretches over one hundred thousand kilometers.", "head": "*100,000+ km* of coast"},
+    {"say": "Last one. Three, two, one.", "head": "*3*... *2*... *1*...", "sfx_at": [["three", "ping"]]},
+    {"say": "It's Japan, a chain of thousands of islands.", "head": "It's *Japan*", "sfx_at": [["japan", "reveal"]]},
+    {"say": "A 2023 recount found over fourteen thousand of them, more than double the old number.", "head": "*14,000+* islands found"},
+    {"say": "How many did you get right?", "head": "How many did *you* get?"}
+  ],
+  "next": "The far side of the Moon",
+  "caption": "Guess all four countries by outline alone. Chile, Italy, Norway, Japan... how many did you get right?",
+  "hashtags": ["#MapMysteries", "#GeographyQuiz", "#MapFacts"],
+  "poster": "Four mystery country silhouettes in parchment on an ocean-blue quiz board with glowing question marks, Atlas the globe pointing at them, headline 'Guess the country'.",
+  "facts": [
+    {"claim": "Chile is about 4,270 km long north to south but averages only about 177 km wide, making it one of the most elongated countries on Earth", "source": "Wikipedia, 'Geography of Chile'; Guinness World Records, 'Narrowest country'"},
+    {"claim": "Italy's peninsula is commonly described as boot-shaped, with the island of Sicily positioned like a ball at the toe", "source": "Widely described in geography references, e.g. National Geographic country profiles"},
+    {"claim": "Norway's coastline, counting all fjords and islands, was recalculated in 2011 at about 100,915 km, among the longest in the world", "source": "Statistics Norway (SSB) / Norwegian government coastline recalculation, cited via Wikipedia 'Coastline of Norway'"},
+    {"claim": "In 2023, Japan's Geospatial Information Authority recounted the nation's islands and found about 14,125, more than double the 6,852 figure used since 1987", "source": "NPR, 'Japan recounted its islands. Now geographers say there may be 7,000 more of them' (2023)"}
+  ],
+  "number": 3
+}

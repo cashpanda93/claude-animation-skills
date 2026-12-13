@@ -11,7 +11,9 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | # | Slug | Title | Status |
 |---|---|---|---|
 | 1 | greenland-vs-africa | Greenland vs Africa | built |
-| 2-21 | — | — | queued |
+| 2 | baarle-crooked-border | The Town Split by a Crooked Border | built |
+| 3 | guess-the-country-1 | Guess the Country by Its Outline (1) | built |
+| 4-21 | — | — | queued |
 
 ## 2. MMA in 30 Seconds, series 2 (from Jan 1)
 
