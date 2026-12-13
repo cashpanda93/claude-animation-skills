@@ -154,3 +154,11 @@ Newest at the bottom. Format: playbook/README.md.
 - Still weak: flat colour rooms repeat; story is long for the short-reel target.
 - Change for the next reel (one, specific): topic 15: keep to 60-75 s (about 150 words) and vary room colours.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-13 15-spy (explainer, 75.19 s)
+- Measured: 6 cuts, average shot 10.74 s, longest 20.0 s, -14.0 LUFS, peak -1.9 dBTP. Flags: first visual change, average shot length.
+- Scorecard (1-5, see playbook/SCORECARD.md): hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35
+- Better than last time: short 65 s script and one focal prop per shot; removed an X that misread as 'guilty'.
+- Still weak: very dark palette; silhouettes are small.
+- Change for the next reel (one, specific): topic 16 (Coffee): use a warm bright palette and bigger props to contrast with the dark spy reel.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
