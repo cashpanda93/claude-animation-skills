@@ -38,3 +38,12 @@ reels/*/audio.py
 reels/*/*.part.mp4
 !reels/ufc-history/web/shots.js
 !reels/ufc-history/audio.py
+
+# playbook sync scratch
+playbook/.synced/
+*.qa.jpg
+*.qa.json
+
+# reel studio (combined engine) outputs and caches
+studio/out/
+studio/**/.cache/
