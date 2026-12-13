@@ -1,0 +1,69 @@
+{
+  "title": "The Land No Country Wants",
+  "number": 24,
+  "lines": [
+    {
+      "say": "On the border of Egypt and Sudan sits a patch of desert nobody claims.",
+      "head": "*Nobody* Claims This Land"
+    },
+    {
+      "say": "It's called Bir Tawil, about 2,000 square kilometers of empty land.",
+      "head": "Meet *Bir Tawil*"
+    },
+    {
+      "say": "The reason is a strange map mistake from over a century ago.",
+      "head": "A *Map Mistake* From 1899"
+    },
+    {
+      "say": "Britain drew two different borders, in 1899 and 1902.",
+      "head": "*Two Borders*, Drawn by Britain"
+    },
+    {
+      "say": "The 1899 line gives Bir Tawil to Sudan.",
+      "head": "*1899*: Sudan Gets It"
+    },
+    {
+      "say": "The 1902 line gives it to Egypt, but hands Halaib, a bigger prize, to Sudan.",
+      "head": "*1902*: Egypt Gets It",
+      "sfx_at": [["Sudan.", "ping"]]
+    },
+    {
+      "say": "So both countries claim Halaib, but refuse to claim Bir Tawil.",
+      "head": "Both Want *Halaib*, Not This"
+    },
+    {
+      "say": "Claiming the smaller patch would mean giving up the bigger one.",
+      "head": "*Claiming It* Means Losing More"
+    },
+    {
+      "say": "That leaves Bir Tawil in legal limbo.",
+      "head": "Stuck in *Legal Limbo*",
+      "sfx_at": [["limbo.", "whoosh"]]
+    },
+    {
+      "say": "A few adventurers have tried planting flags and declaring themselves king.",
+      "head": "*Self-Proclaimed* Kings Have Tried"
+    },
+    {
+      "say": "None of those claims are recognized by any government.",
+      "head": "*No Government* Recognizes Them"
+    },
+    {
+      "say": "For now, it's one of the only places on Earth that belongs to no one.",
+      "head": "*Truly* Belongs to No One",
+      "sfx_at": [["one.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us what you'd name your new country.",
+      "head": "Name *Your* New Country"
+    }
+  ],
+  "next": "What would happen if you dropped Mount Everest into the deepest trench on Earth",
+  "caption": "Bir Tawil sits between Egypt and Sudan, and both countries refuse to claim it. What would you name your new country?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapFacts", "#BirTawil"],
+  "poster": "A lone, sun-baked desert patch marked with a dotted border on a map, a small blank flag stuck in the sand, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Bir Tawil is a roughly 2,060 km2 stretch of desert on the Egypt-Sudan border that neither country claims, because of two conflicting colonial-era boundary lines: the 1899 'political boundary' along the 22nd parallel (which assigns Bir Tawil to Sudan and the Halaib Triangle to Egypt) and the 1902 'administrative boundary' (which reverses that, giving Bir Tawil to Egypt and the larger Halaib Triangle to Sudan).", "source": "Wikipedia, 'Bir Tawil'"},
+    {"claim": "Because claiming Bir Tawil would mean giving up the claim to the much larger Halaib Triangle, both Egypt and Sudan claim Halaib and decline to claim Bir Tawil, leaving it without a recognized government; several individuals have since tried to claim the territory for themselves, including self-declared 'kings,' but no such claim has been recognized by any state.", "source": "Wikipedia, 'Bir Tawil'; IFLScience, 'Bir Tawil: The Land No Country Wants to Own'"}
+  ]
+}

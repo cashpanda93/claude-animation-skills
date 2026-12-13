@@ -1,0 +1,70 @@
+{
+  "title": "The Loneliest Point in the Ocean",
+  "number": 22,
+  "lines": [
+    {
+      "say": "There's a spot in the ocean that's the loneliest point on Earth.",
+      "head": "*The Loneliest* Point on Earth"
+    },
+    {
+      "say": "It's called Point Nemo, the ocean's pole of inaccessibility.",
+      "head": "Meet *Point Nemo*"
+    },
+    {
+      "say": "The nearest land is about 2,700 kilometers away.",
+      "head": "*2,700 KM* From Land",
+      "sfx_at": [["kilometers", "ping"]]
+    },
+    {
+      "say": "Just three tiny, mostly uninhabited islands, and nothing else.",
+      "head": "*Three Tiny* Islands Nearby"
+    },
+    {
+      "say": "That's farther from land than almost anywhere else on the planet.",
+      "head": "*Farther* Than Almost Anywhere"
+    },
+    {
+      "say": "But astronauts beat that distance easily.",
+      "head": "*Astronauts* Beat That Distance"
+    },
+    {
+      "say": "The space station flies only about 400 kilometers overhead.",
+      "head": "Only *400 KM* Overhead"
+    },
+    {
+      "say": "So its crew is often the closest humans to this spot.",
+      "head": "*Closest Humans* to This Spot",
+      "sfx_at": [["spot.", "whoosh"]]
+    },
+    {
+      "say": "Space agencies even use the empty water below as a spacecraft graveyard.",
+      "head": "A *Spacecraft* Graveyard"
+    },
+    {
+      "say": "Retired satellites are steered there on purpose, to burn up and sink safely.",
+      "head": "Steered There *On Purpose*",
+      "sfx_at": [["purpose,", "tick"]]
+    },
+    {
+      "say": "Even the space station itself is scheduled to end its mission there.",
+      "head": "*The Station* Ends Here Too",
+      "sfx_at": [["there.", "pop"]]
+    },
+    {
+      "say": "It's the most isolated spot in any ocean on Earth.",
+      "head": "*Most Isolated* Spot on Earth"
+    },
+    {
+      "say": "Like, follow, share, and tell us if you'd ever sail out that far.",
+      "head": "Would *You* Sail This Far"
+    }
+  ],
+  "next": "The volcano on Mars that makes Everest look small",
+  "caption": "The loneliest spot in any ocean is closer to astronauts than to anyone on land. Would you sail all the way out to Point Nemo?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapFacts", "#SpaceFacts"],
+  "poster": "A lone, tiny boat adrift in a vast empty ocean under a star-filled sky, the ISS streaking overhead as a bright dot, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Point Nemo, the oceanic pole of inaccessibility at 48°52.6'S 123°23.6'W, is about 2,688 km (1,670 miles) from the nearest land, with Ducie Island, Motu Nui and Maher Island as the closest points.", "source": "NOAA National Ocean Service"},
+    {"claim": "The International Space Station orbits at roughly 400 km altitude, so when it passes directly overhead its crew are the closest humans to Point Nemo; the area is also used as a deorbit zone for retired spacecraft, and the ISS itself is planned to be deorbited there around 2031.", "source": "Sky at Night Magazine, 'If you were at Earth's Point Nemo...'; NASA ISS transition plan"}
+  ]
+}
