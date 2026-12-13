@@ -25,7 +25,10 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 13 | four-corners | The Only Spot Where Four States Meet (Four Corners) | built |
 | 14 | diomede-islands | Two Islands, 21 Hours Apart (Diomede Islands) | built |
 | 15 | null-island | The Map Point With Nothing On It (Null Island) | built |
-| 16-21 | — | — | queued |
+| 16 | pluto-heart | The Heart-Shaped Glacier on a Dwarf Planet (Pluto) | built |
+| 17 | guess-the-country-3 | Guess the Country by Its Outline (3) | built |
+| 18 | titan-lakes | The Moon Where Lakes Are Made of Liquid Gas (Titan) | built |
+| 19-21 | — | — | queued |
 
 ## 2. MMA in 30 Seconds, series 2 (from Jan 1)
 

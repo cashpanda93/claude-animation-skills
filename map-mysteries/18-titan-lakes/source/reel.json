@@ -1,0 +1,81 @@
+{
+  "title": "The Moon Where Lakes Are Made of Liquid Gas",
+  "number": 18,
+  "lines": [
+    {
+      "say": "There's a moon where it rains. But not water.",
+      "head": "*It rains* on this moon"
+    },
+    {
+      "say": "It's Titan, Saturn's largest moon, bigger than the planet Mercury.",
+      "head": "*Titan*: bigger than Mercury",
+      "sfx_at": [["Mercury.", "ping"]]
+    },
+    {
+      "say": "It's the only moon with a thick atmosphere.",
+      "head": "The only moon with *air*"
+    },
+    {
+      "say": "Out there, it's nearly two hundred degrees below zero.",
+      "head": "*-290°F*, bitterly cold"
+    },
+    {
+      "say": "Water ice is as hard as solid rock.",
+      "head": "Water ice is *solid rock*"
+    },
+    {
+      "say": "But methane and ethane stay liquid at that temperature.",
+      "head": "*Methane* stays liquid there"
+    },
+    {
+      "say": "So Titan has entire seas of liquid natural gas.",
+      "head": "Seas of *liquid gas*",
+      "sfx_at": [["gas.", "pop"]]
+    },
+    {
+      "say": "The biggest, Kraken Mare, spans over a thousand kilometers.",
+      "head": "*Kraken Mare*: 1,000+ km"
+    },
+    {
+      "say": "Another sea, Ligeia Mare, is over five hundred feet deep.",
+      "head": "*Ligeia Mare*: 500+ ft deep"
+    },
+    {
+      "say": "Clouds form, rain falls, and rivers carry it to the seas.",
+      "head": "A full *methane rain cycle*"
+    },
+    {
+      "say": "It's basically Earth's water cycle, with gas instead.",
+      "head": "*Earth's water cycle*, with gas"
+    },
+    {
+      "say": "In 2005, a probe named Huygens actually landed on its surface.",
+      "head": "*Huygens* landed there, 2005",
+      "sfx_at": [["Huygens", "pop"]]
+    },
+    {
+      "say": "It's the farthest landing humans have ever pulled off.",
+      "head": "The *farthest landing* ever"
+    },
+    {
+      "say": "Somewhere out there, it might be raining right now.",
+      "head": "It might be *raining* now",
+      "sfx_at": [["now.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us if you'd want to visit Titan.",
+      "head": "Would *you* ever visit"
+    }
+  ],
+  "next": "The imaginary line that zigzags across the Pacific",
+  "caption": "Saturn's moon Titan is bigger than Mercury, has a thick atmosphere, and sits at nearly -290°F, cold enough that water ice is as hard as rock. But liquid methane and ethane fill entire seas there, like Kraken Mare, with full rain, rivers, and clouds, just like Earth's water cycle. Would you want to visit Titan?",
+  "hashtags": ["#MapMysteries", "#Titan", "#SolarSystem", "#SpaceFacts"],
+  "poster": "Atlas the globe mascot looking out at a hazy orange moon with dark glossy liquid seas on its surface and faint rain clouds overhead.",
+  "facts": [
+    {"claim": "Titan, Saturn's largest moon, is larger in diameter than the planet Mercury and is the only moon in the solar system with a substantial, thick atmosphere.", "source": "NASA, Titan fact sheet"},
+    {"claim": "Titan's surface temperature is about -179 degrees C (-290 degrees F), cold enough that water ice behaves like solid rock, while methane and ethane remain liquid and form lakes and seas.", "source": "NASA JPL, 'Cassini Explores a Methane Sea on Titan'"},
+    {"claim": "Kraken Mare, Titan's largest sea, is roughly 1,200 km (about 745 miles) across, and Ligeia Mare, the second largest, spans roughly 500 km (about 310 miles) and was measured at about 170 meters (560 feet) deep in places.", "source": "NASA JPL; ESA, 'Profile of a methane sea on Titan'"},
+    {"claim": "Titan has a methane-based hydrological cycle similar to Earth's water cycle, with evaporation, methane clouds, rainfall, and rivers that feed its lakes and seas.", "source": "NASA JPL, Cassini mission findings"},
+    {"claim": "In January 2005, the European Huygens probe, carried by NASA's Cassini spacecraft, landed on Titan's surface, the first and so far only landing on a body in the outer solar system.", "source": "ESA/NASA, Cassini-Huygens mission"}
+  ]
+}

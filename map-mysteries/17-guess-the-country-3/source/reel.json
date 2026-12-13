@@ -1,0 +1,84 @@
+{
+  "title": "Guess the Country by Its Outline (3)",
+  "number": 17,
+  "lines": [
+    {
+      "say": "Four shapes. Four countries. How many do you know?",
+      "head": "*4 shapes*, 4 countries"
+    },
+    {
+      "say": "Clue one: a ribbon of land, over four thousand kilometers long.",
+      "head": "A *ribbon* of land",
+      "sfx_at": [["long.", "ping"]]
+    },
+    {
+      "say": "But barely a hundred and eighty kilometers wide, on average.",
+      "head": "*180 km* wide, on average"
+    },
+    {
+      "say": "It's Chile, the longest, skinniest country on Earth.",
+      "head": "It's *Chile*",
+      "sfx_at": [["Chile,", "pop"]]
+    },
+    {
+      "say": "Clue two: a nation made of more than seventeen thousand islands.",
+      "head": "*17,000+* islands",
+      "sfx_at": [["islands.", "ping"]]
+    },
+    {
+      "say": "So many that nobody agrees on the exact number.",
+      "head": "*Nobody* agrees on the count"
+    },
+    {
+      "say": "It's Indonesia, the world's biggest archipelago.",
+      "head": "It's *Indonesia*",
+      "sfx_at": [["Indonesia,", "pop"]]
+    },
+    {
+      "say": "Clue three: an island that's actually still growing.",
+      "head": "An island still *growing*",
+      "sfx_at": [["growing.", "ping"]]
+    },
+    {
+      "say": "It sits on a crack in the Earth's crust, widening every year.",
+      "head": "A *crack* in the crust"
+    },
+    {
+      "say": "It's Iceland, pulling apart about two inches a year.",
+      "head": "It's *Iceland*",
+      "sfx_at": [["Iceland,", "pop"]]
+    },
+    {
+      "say": "Clue four: a country shaped like a backwards S.",
+      "head": "Shaped like a *backwards S*",
+      "sfx_at": [["S.", "ping"]]
+    },
+    {
+      "say": "Its famous canal actually runs northwest to southeast, not east to west.",
+      "head": "*Not* east to west"
+    },
+    {
+      "say": "It's Panama, where the Pacific side sits east of the Atlantic side.",
+      "head": "It's *Panama*",
+      "sfx_at": [["Panama,", "pop"]]
+    },
+    {
+      "say": "How many did you get right?",
+      "head": "How many did *you* get"
+    },
+    {
+      "say": "Like, follow, share, and comment your score.",
+      "head": "Comment your *score*"
+    }
+  ],
+  "next": "The moon where lakes are made of liquid gas",
+  "caption": "Four country outlines, four surprises: Chile stretches over 4,000 km but is barely 180 km wide, Indonesia has 17,000+ islands, Iceland is literally growing wider every year, and Panama's S-curve means its canal runs northwest to southeast. How many did you get right?",
+  "hashtags": ["#MapMysteries", "#MapQuiz", "#Geography", "#MapFacts"],
+  "poster": "Four glowing country outlines arranged in a grid with large question marks over them, Atlas the globe mascot in the center looking thoughtful.",
+  "facts": [
+    {"claim": "Chile stretches roughly 4,270 km (2,653 mi) north to south but averages only about 180 km (110 mi) wide, making it the longest, narrowest country on Earth.", "source": "Big Think, 'How Long Is Chile?'; Guinness World Records, 'Narrowest country'"},
+    {"claim": "Indonesia is the world's largest archipelagic nation; official counts of its islands vary by source and year, ranging from roughly 13,000 to over 18,000, with a 2024 national gazetteer figure of about 17,380.", "source": "seasia.co, 'Known as an archipelagic nation, Indonesia still cannot agree on how many islands it has'"},
+    {"claim": "Iceland sits directly on the Mid-Atlantic Ridge, where the Eurasian and North American tectonic plates are pulling apart at roughly 5 cm (about 2 inches) per year.", "source": "American Museum of Natural History, 'How Did Iceland Form?'"},
+    {"claim": "Because of the S-shaped curve of the Panama isthmus, the Panama Canal runs northwest to southeast rather than east to west, and the Pacific entrance sits roughly 25 miles (40 km) east of the Atlantic entrance near Colon.", "source": "Richmond University geography notes; CruisersWiki, 'Panama Canal'"}
+  ]
+}
