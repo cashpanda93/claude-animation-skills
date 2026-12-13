@@ -1,0 +1,69 @@
+{
+  "title": "Map Quiz: How Salty Is the Dead Sea?",
+  "number": 37,
+  "lines": [
+    {
+      "say": "Here's a quiz about one of the world's saltiest places.",
+      "head": "*How Salty*?"
+    },
+    {
+      "say": "Quick quiz. How much saltier is the Dead Sea than the ocean?",
+      "head": "Quick Quiz: *How Salty*?"
+    },
+    {
+      "say": "Most oceans sit at around three and a half percent salt.",
+      "head": "*Ocean Salt*: About 3.5%"
+    },
+    {
+      "say": "The Dead Sea runs about ten times saltier than that.",
+      "head": "*10 Times* Saltier",
+      "sfx_at": [["that.", "ping"]]
+    },
+    {
+      "say": "That's roughly a third of the water being pure salt.",
+      "head": "*A Third* Is Pure Salt"
+    },
+    {
+      "say": "All that salt makes the water incredibly dense.",
+      "head": "*Incredibly Dense* Water"
+    },
+    {
+      "say": "Dense enough that you basically can't sink, even if you try.",
+      "head": "*Can't Sink*, Even Trying",
+      "sfx_at": [["try.", "whoosh"]]
+    },
+    {
+      "say": "It also sits at the lowest point of dry land on Earth.",
+      "head": "*Lowest Point* on Dry Land"
+    },
+    {
+      "say": "Over four hundred meters below sea level.",
+      "head": "*400+ Meters* Below Sea Level"
+    },
+    {
+      "say": "No fish, no plants can survive in water this salty.",
+      "head": "*Nothing* Can Survive In It",
+      "sfx_at": [["salty.", "shimmer"]]
+    },
+    {
+      "say": "That's exactly how it earned the name Dead Sea.",
+      "head": "How It Got *Its Name*"
+    },
+    {
+      "say": "One sea, ridiculously salty, and almost impossible to sink in.",
+      "head": "*Impossible* to Sink In"
+    },
+    {
+      "say": "Like, follow, share, and comment if you'd float in it.",
+      "head": "Would *You* Float In It?"
+    }
+  ],
+  "next": "The moon with lakes, rivers and rain",
+  "caption": "The Dead Sea is roughly ten times saltier than the ocean, dense enough that you can barely sink, and sits at the lowest point of dry land on Earth. Would you float in it?",
+  "hashtags": ["#MapMysteries", "#DeadSea", "#MapQuiz", "#MapFacts"],
+  "poster": "A person effortlessly floating on their back in a dense blue sea with salt crystals on the shore, a giant percent sign overhead, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "The Dead Sea has a salinity of roughly 34% (about 290-342 g/kg depending on depth and source), compared to the ocean's average of about 3.5%, making it roughly 9-10 times saltier than typical seawater; its high density (about 1.24 kg/liter) is why people float so easily in it.", "source": "NOAA, 'Why does the ocean taste salty?'; Wikipedia, 'Dead Sea'"},
+    {"claim": "The Dead Sea's shoreline, at about 430 meters (over 1,400 feet) below sea level, is the lowest point of dry land on Earth; its extreme salinity makes it inhospitable to fish and most aquatic plants, which is the origin of its name.", "source": "LiveScience, 'Why Is the Dead Sea So Salty?'; Wikipedia, 'Dead Sea'"}
+  ]
+}

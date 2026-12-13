@@ -1,0 +1,50 @@
+{
+  "title": "The Flying Armbar That Made History",
+  "number": 4,
+  "lines": [
+    {
+      "say": "Demetrious Johnson was the UFC's flyweight champion, and the hardest to beat.",
+      "head": "*Mighty Mouse's* Reign"
+    },
+    {
+      "say": "At UFC 216, he defended his title for the eleventh straight time.",
+      "head": "*Eleven* Defenses Straight"
+    },
+    {
+      "say": "That broke the record Anderson Silva had held for years.",
+      "head": "A *New* Record",
+      "sfx_at": [["record", "ping"]]
+    },
+    {
+      "say": "But how he won it became the real story.",
+      "head": "Then It Got *Wild*"
+    },
+    {
+      "say": "Johnson grabbed Borg's back, suplexed him through the air.",
+      "head": "A *Suplex*, Mid-Fight",
+      "sfx_at": [["air.", "whoosh"]]
+    },
+    {
+      "say": "While Borg was still airborne, Johnson locked in an armbar.",
+      "head": "*Mid-Air* Submission"
+    },
+    {
+      "say": "Borg tapped in the fifth round, one of the wildest finishes ever.",
+      "head": "*Tapped Out*, Round Five",
+      "sfx_at": [["tapped", "pop"]]
+    },
+    {
+      "say": "Fans still call it the greatest submission in UFC history.",
+      "head": "*Still* The Greatest",
+      "sfx_at": [["greatest", "shimmer"]]
+    }
+  ],
+  "next": "The grudge match that broke pay-per-view records",
+  "caption": "A flying armbar, mid-air, to break a UFC record. Had you ever seen Demetrious Johnson's finish on Ray Borg?",
+  "hashtags": ["#MMAHistory", "#DemetriousJohnson", "#Fighting", "#MMAFacts"],
+  "poster": "A small, lightning-fast fighter silhouette mid-suplex, flipping an opponent through the air with an armbar already locked in, title text stamped across the top like a fight poster.",
+  "facts": [
+    {"claim": "Demetrious Johnson submitted Ray Borg with a flying armbar at 3:15 of round five at UFC 216 on October 7, 2017, setting a UFC record of 11 consecutive title defenses and breaking Anderson Silva's previous record of 10.", "source": "ESPN, 'Demetrious Johnson submits Ray Borg, breaks Anderson Silva UFC record for consecutive title defenses'"},
+    {"claim": "Johnson suplexed Borg through the air and transitioned into the armbar while Borg was still airborne, a finish widely called one of the greatest submissions in UFC history.", "source": "CBS Sports, 'UFC 216 results: Demetrious Johnson sets title defense record with brutal submission'; UFC.com"}
+  ]
+}

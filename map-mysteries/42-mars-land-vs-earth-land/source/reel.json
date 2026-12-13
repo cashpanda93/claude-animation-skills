@@ -1,0 +1,70 @@
+{
+  "title": "Mars Has Almost as Much Land as Earth",
+  "number": 42,
+  "lines": [
+    {
+      "say": "Mars looks tiny next to Earth, but its land tells a surprising story.",
+      "head": "*Tiny* Planet, Big Surprise"
+    },
+    {
+      "say": "Mars is only about half the width of Earth.",
+      "head": "*Half* the Width of Earth"
+    },
+    {
+      "say": "So its surface area should be just a quarter of Earth's, right?",
+      "head": "Just *a Quarter*? Not Quite",
+      "sfx_at": [["right?", "ping"]]
+    },
+    {
+      "say": "Not quite, because Earth is seventy-one percent covered in ocean.",
+      "head": "*71%* Ocean on Earth"
+    },
+    {
+      "say": "Subtract all that water, and Earth's dry land shrinks a lot.",
+      "head": "Earth's *Dry Land* Shrinks"
+    },
+    {
+      "say": "Mars has zero oceans, just rock, dust, and craters everywhere.",
+      "head": "*Zero* Oceans on Mars",
+      "sfx_at": [["everywhere.", "whoosh"]]
+    },
+    {
+      "say": "So Mars's whole surface rivals Earth's entire landmass.",
+      "head": "Mars *Rivals* Earth's Landmass"
+    },
+    {
+      "say": "Scientists estimate Mars has about ninety-seven percent as much land.",
+      "head": "*97%* as Much Land"
+    },
+    {
+      "say": "A smaller, colder world with almost the same amount of ground.",
+      "head": "Same *Ground*, Smaller World",
+      "sfx_at": [["ground.", "shimmer"]]
+    },
+    {
+      "say": "That's about one hundred forty-five million square kilometers of surface.",
+      "head": "*145 Million* Square Kilometers"
+    },
+    {
+      "say": "Enough space for entire new continents we've never explored.",
+      "head": "Room for *New Continents*"
+    },
+    {
+      "say": "Half the size, almost the same amount of land.",
+      "head": "*Half* the Size, Same Land",
+      "sfx_at": [["land.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us what you'd explore first.",
+      "head": "What Would *You* Explore?"
+    }
+  ],
+  "next": "The one city that sits on two different continents",
+  "caption": "Mars is only half of Earth's diameter, but since 71% of Earth is ocean, Mars's total surface area actually rivals Earth's entire landmass, about 97% as much ground. A smaller planet with almost as much land to explore. What would you explore first?",
+  "hashtags": ["#MapMysteries", "#Mars", "#SpaceFacts", "#Geography"],
+  "poster": "A split image comparing a small red Mars globe to a larger blue-and-green Earth globe, with Earth's oceans fading to reveal a landmass nearly the same size as Mars, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Mars has a diameter about half of Earth's, so its total surface area is roughly 144-145 million km^2, about 28% of Earth's total surface area of ~510 million km^2 (area scales with the square of radius).", "source": "NASA JPL, 'Mars at a Glance'; ESA, 'Facts about Mars'"},
+    {"claim": "Because roughly 71% of Earth's surface is ocean, Earth's total dry land area is only about 148.9-149 million km^2. Mars's total surface area (all land, no oceans) is therefore close to Earth's entire land area, commonly cited as roughly 97% as much.", "source": "Universe Today, 'How Big Is Mars'; comparative planetary surface-area analyses"}
+  ]
+}

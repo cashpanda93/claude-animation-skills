@@ -1,0 +1,69 @@
+{
+  "title": "What Happens If You Drop Everest Into the Ocean's Deepest Point",
+  "number": 25,
+  "lines": [
+    {
+      "say": "Mount Everest is the tallest point on Earth, about 8,849 meters high.",
+      "head": "*Everest* Is Earth's Tallest"
+    },
+    {
+      "say": "The Mariana Trench's Challenger Deep is the ocean's deepest point.",
+      "head": "Meet *Challenger Deep*"
+    },
+    {
+      "say": "It drops roughly 10,935 meters below the surface.",
+      "head": "*10,935 Meters* Down",
+      "sfx_at": [["surface.", "ping"]]
+    },
+    {
+      "say": "So what happens if you drop Everest straight into it?",
+      "head": "Drop *Everest* Into It"
+    },
+    {
+      "say": "The peak would still sit more than two kilometers underwater.",
+      "head": "Still *2 KM* Underwater",
+      "sfx_at": [["underwater.", "whoosh"]]
+    },
+    {
+      "say": "That's over a mile of ocean covering the summit.",
+      "head": "*A Mile* of Ocean Above"
+    },
+    {
+      "say": "The trench alone is deeper than Everest is tall.",
+      "head": "*Deeper* Than Everest Is Tall"
+    },
+    {
+      "say": "Thousands of people have climbed to Everest's summit.",
+      "head": "*Thousands* Have Climbed It"
+    },
+    {
+      "say": "Fewer than a handful of people have ever reached the bottom of this trench.",
+      "head": "*Few* Have Ever Reached Bottom"
+    },
+    {
+      "say": "It was first measured in 1875 using a rope and a weight.",
+      "head": "First Measured in *1875*"
+    },
+    {
+      "say": "Modern sonar surveys now map it in incredible detail.",
+      "head": "*Sonar* Maps It Now"
+    },
+    {
+      "say": "It's one of the least explored places on the entire planet.",
+      "head": "*Least Explored* Place on Earth",
+      "sfx_at": [["planet.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us if you'd rather climb up or dive down.",
+      "head": "Climb *Up* or Dive Down?"
+    }
+  ],
+  "next": "What happens when you lay the length of Chile across Europe",
+  "caption": "If you dropped Mount Everest into the ocean's deepest point, its peak would still sit over a mile underwater. Would you rather climb up or dive down?",
+  "hashtags": ["#MapMysteries", "#Ocean", "#MapFacts", "#Everest"],
+  "poster": "A split-screen style image: Mount Everest's snowy peak on one side, the inky black Mariana Trench on the other, a dotted depth line connecting them, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Mount Everest stands 8,848.86 m above sea level (the 2020 China-Nepal survey figure); the Challenger Deep, the deepest known point in the Mariana Trench, reaches about 10,935 m below the surface according to NOAA, with some multibeam sonar surveys measuring close to 10,994 m.", "source": "NOAA Ocean Exploration; LiveScience, 'How deep is the Mariana Trench?'"},
+    {"claim": "If Mount Everest were placed at the bottom of the Challenger Deep, its summit would still sit more than 2 km (over a mile) underwater, since the trench is deeper than Everest is tall; the trench was first sounded in 1875 by the HMS Challenger expedition using a weighted rope, and far fewer people have explored it than have summited Everest.", "source": "WorldAtlas, 'How deep the Mariana Trench is compared to Mount Everest'; IFLScience"}
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "The Knockout With One Second Left",
+  "number": 8,
+  "lines": [
+    {
+      "say": "Max Holloway fought Justin Gaethje for the BMF title at UFC 300.",
+      "head": "*One Second* Left"
+    },
+    {
+      "say": "Gaethje had dropped Holloway in round four, his first career knockdown.",
+      "head": "*Already* Knocked Down",
+      "sfx_at": [["knockdown.", "ping"]]
+    },
+    {
+      "say": "With ten seconds left, both pointed to the center of the cage.",
+      "head": "*Both* Pointed to the Center"
+    },
+    {
+      "say": "They stood toe to toe and just started swinging.",
+      "head": "*No Defense*, Just Trading"
+    },
+    {
+      "say": "With one second left, Holloway landed a clean right hand.",
+      "head": "*One Second* On the Clock",
+      "sfx_at": [["hand.", "whoosh"]]
+    },
+    {
+      "say": "Gaethje collapsed face first in the middle of the octagon.",
+      "head": "*Gaethje* Went Down",
+      "sfx_at": [["octagon.", "pop"]]
+    },
+    {
+      "say": "Commentator Joe Rogan called it the greatest knockout in UFC history.",
+      "head": "*Greatest* Ever, Said Rogan"
+    },
+    {
+      "say": "Holloway took the BMF title and immediately called out the champion.",
+      "head": "*The Belt*, And a Callout",
+      "sfx_at": [["champion.", "shimmer"]]
+    }
+  ],
+  "next": "The heavyweight legend who fought for three different promotions",
+  "caption": "With one second left on the clock, Max Holloway produced one of the wildest knockouts ever. Did you watch this one live?",
+  "hashtags": ["#MMAHistory", "#MaxHolloway", "#Fighting", "#MMAFacts"],
+  "poster": "Two fighter silhouettes trading punches in the center of the octagon under a countdown clock reading one second, title text stamped across the top like a fight poster.",
+  "facts": [
+    {"claim": "Max Holloway knocked out Justin Gaethje with a right hand at 4:59 of round five, with about one second left in the fight, to win the ceremonial BMF title at UFC 300 on April 13, 2024.", "source": "ESPN, 'Max wins BMF with thrilling last-second KO of Justin Gaethje'"},
+    {"claim": "Gaethje had dropped Holloway for the first knockdown of his career earlier in round four; with about ten seconds left in the fight, both fighters pointed to the center of the cage and traded without defense until Holloway landed the finish, which commentator Joe Rogan called the greatest knockout in UFC history.", "source": "CBS Sports, 'UFC 300 results: Max Holloway scores brutal last-second knockout'; Yahoo Sports"}
+  ]
+}

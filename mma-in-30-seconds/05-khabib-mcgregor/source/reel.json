@@ -1,0 +1,50 @@
+{
+  "title": "The Fight That Ended in a Brawl",
+  "number": 5,
+  "lines": [
+    {
+      "say": "Khabib Nurmagomedov and Conor McGregor had the most hyped rivalry in the UFC.",
+      "head": "The Most *Hyped* Fight Ever"
+    },
+    {
+      "say": "Their fight reportedly drew nearly two and a half million pay-per-view buys.",
+      "head": "A *Record* Pay-Per-View"
+    },
+    {
+      "say": "Khabib controlled nearly every minute, taking McGregor down again and again.",
+      "head": "*Dominant*, Round After Round"
+    },
+    {
+      "say": "In round four, he locked in a rear-naked choke until McGregor tapped.",
+      "head": "The *Finish*",
+      "sfx_at": [["tapped.", "pop"]]
+    },
+    {
+      "say": "Seconds later, Khabib jumped the cage and went after McGregor's corner.",
+      "head": "Then It *Exploded*",
+      "sfx_at": [["cage", "whoosh"]]
+    },
+    {
+      "say": "One of Khabib's teammates jumped into the cage and struck McGregor.",
+      "head": "A *Brawl* Erupted",
+      "sfx_at": [["struck", "ping"]]
+    },
+    {
+      "say": "Officials withheld Khabib's pay while they investigated what happened.",
+      "head": "*Consequences* Followed"
+    },
+    {
+      "say": "It's still one of the wildest nights in UFC history.",
+      "head": "*Still* Talked About",
+      "sfx_at": [["history.", "shimmer"]]
+    }
+  ],
+  "next": "The closest decision in women's title history",
+  "caption": "One of the most hyped fights in MMA history ended in chaos outside the cage. Do you remember watching this live?",
+  "hashtags": ["#MMAHistory", "#Khabib", "#Fighting", "#MMAFacts"],
+  "poster": "Two fighter silhouettes in the octagon, one locking in a choke, with a cage-fence line and a crowd glow behind them, title text stamped across the top like a fight poster.",
+  "facts": [
+    {"claim": "Khabib Nurmagomedov defeated Conor McGregor by fourth-round rear-naked choke (3:03) at UFC 229 on October 6, 2018, at T-Mobile Arena in Las Vegas, retaining the UFC lightweight title.", "source": "UFC.com, 'UFC 229: Khabib vs. McGregor Final Results'; ESPN"},
+    {"claim": "Moments after the finish, Nurmagomedov jumped the cage fence and attacked members of McGregor's corner, and one of Nurmagomedov's teammates entered the octagon and struck McGregor, setting off a brawl; the event reportedly drew about 2.4 million pay-per-view buys, a reported MMA record, and the Nevada State Athletic Commission withheld Nurmagomedov's purse pending an investigation.", "source": "CBS Sports, 'UFC 229 results: All hell breaks loose'; Sports Illustrated"}
+  ]
+}

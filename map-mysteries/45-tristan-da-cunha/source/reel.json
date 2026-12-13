@@ -1,0 +1,70 @@
+{
+  "title": "The Tiny Island So Remote It Has No Airport",
+  "number": 45,
+  "lines": [
+    {
+      "say": "This island is so remote that nothing beats it on Earth.",
+      "head": "*Most Remote* Island on Earth"
+    },
+    {
+      "say": "Tristan da Cunha sits alone in the South Atlantic.",
+      "head": "*Tristan da Cunha*, Alone"
+    },
+    {
+      "say": "The nearest inhabited land is Saint Helena, almost fifteen hundred miles away.",
+      "head": "*1,500 Miles* to Neighbors",
+      "sfx_at": [["away.", "ping"]]
+    },
+    {
+      "say": "There's no airport and no runway, nothing flies in at all.",
+      "head": "*No Airport* at All"
+    },
+    {
+      "say": "The only way in or out is by slow boat.",
+      "head": "Only *by Boat*, for Days"
+    },
+    {
+      "say": "A supply ship might visit just a few times a year.",
+      "head": "*A Few Times* a Year",
+      "sfx_at": [["year.", "whoosh"]]
+    },
+    {
+      "say": "Only around two hundred fifty people live there, total.",
+      "head": "*250 People* Total"
+    },
+    {
+      "say": "They all live in one tiny town with a very long name.",
+      "head": "*One Tiny Town*"
+    },
+    {
+      "say": "It's called Edinburgh of the Seven Seas.",
+      "head": "*Edinburgh* of the Seven Seas",
+      "sfx_at": [["Seas.", "shimmer"]]
+    },
+    {
+      "say": "The whole island formed from a single volcano rising from the sea.",
+      "head": "Born From *One Volcano*"
+    },
+    {
+      "say": "Most residents actually share just a handful of family surnames.",
+      "head": "Few *Family Surnames* Shared"
+    },
+    {
+      "say": "One tiny town, one volcano, zero ways to fly in.",
+      "head": "*Zero* Ways to Fly In",
+      "sfx_at": [["in.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us if you'd ever move there.",
+      "head": "Would *You* Move Here?"
+    }
+  ],
+  "next": "The night the moon looked bigger than a US city skyline",
+  "caption": "Tristan da Cunha is the most remote inhabited island on Earth, nearly 1,500 miles from its nearest neighbor, with no airport at all. Only about 250 people live there, all in one town built on a single volcano. Would you ever move there?",
+  "hashtags": ["#MapMysteries", "#TristanDaCunha", "#Geography", "#MapFacts"],
+  "poster": "A tiny volcanic island alone in a vast dark ocean with a single small boat approaching, no runway or airport in sight, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Tristan da Cunha, a British Overseas Territory in the South Atlantic, is widely described as the most remote permanently inhabited island in the world; it lies roughly 2,787 km (1,732 mi) from Cape Town, South Africa, and about 2,437 km (1,514 mi) from Saint Helena, its nearest inhabited neighbor. It has no airport or airstrip; the only access is by boat, a journey of several days.", "source": "National Geographic, 'Tristan da Cunha'; Wikipedia, 'Tristan da Cunha'"},
+    {"claim": "The island's population is roughly 250 people (estimates range from about 242 to 275 depending on the year), all living in the settlement of Edinburgh of the Seven Seas; the island itself is a single volcano (Queen Mary's Peak) rising from the ocean floor, and most residents share only a handful of family surnames.", "source": "Yahoo News/Live Science, 'How the 242 residents of the world's most remote inhabited island live'; Wikipedia, 'Tristan da Cunha'"}
+  ]
+}

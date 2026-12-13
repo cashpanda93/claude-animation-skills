@@ -1,0 +1,69 @@
+{
+  "title": "Where Curiosity Has Driven on Mars",
+  "number": 35,
+  "lines": [
+    {
+      "say": "Here's where NASA's Curiosity rover has actually been driving.",
+      "head": "*Curiosity's* Mars Road Trip"
+    },
+    {
+      "say": "Curiosity landed on Mars back in 2012, in Gale Crater.",
+      "head": "Landed in *Gale Crater*, 2012"
+    },
+    {
+      "say": "Since then, it's covered about 38 kilometers of ground.",
+      "head": "*38 Kilometers* So Far",
+      "sfx_at": [["ground.", "ping"]]
+    },
+    {
+      "say": "That's roughly the length of a marathon, and then some.",
+      "head": "*A Marathon*, and Then Some"
+    },
+    {
+      "say": "All of that driving has stayed inside one single crater.",
+      "head": "*One Crater*, the Whole Time"
+    },
+    {
+      "say": "Most of the route has been one long climb up Mount Sharp.",
+      "head": "Climbing *Mount Sharp*"
+    },
+    {
+      "say": "It's gained over a kilometer in elevation so far.",
+      "head": "*Over 1 Kilometer* Higher",
+      "sfx_at": [["far.", "whoosh"]]
+    },
+    {
+      "say": "Each layer of rock it passes records a different chapter of Mars' past.",
+      "head": "*Each Layer* Tells a Story"
+    },
+    {
+      "say": "Scientists are hunting for signs of ancient lakes and rivers.",
+      "head": "Hunting *Ancient Lakes* and Rivers"
+    },
+    {
+      "say": "The ground itself tells that story, one layer at a time.",
+      "head": "*One Layer* at a Time",
+      "sfx_at": [["time.", "shimmer"]]
+    },
+    {
+      "say": "After more than a decade, Curiosity is still slowly climbing.",
+      "head": "*A Decade* In, Still Climbing"
+    },
+    {
+      "say": "One rover, one crater, one incredibly patient road trip.",
+      "head": "*One Patient* Road Trip"
+    },
+    {
+      "say": "Like, follow, share, and tell us where you'd send it next.",
+      "head": "Where Should *It* Drive Next?"
+    }
+  ],
+  "next": "The Sahara laid over the United States",
+  "caption": "NASA's Curiosity rover has spent over a decade driving about 38 km inside Gale Crater, slowly climbing Mount Sharp one rock layer at a time. Where would you send it next?",
+  "hashtags": ["#MapMysteries", "#Mars", "#SpaceFacts", "#MapFacts"],
+  "poster": "A small rover on a winding dashed trail climbing a layered red mountain inside a crater rim, a starry Martian sky above, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "NASA's Curiosity rover landed in Gale Crater on Mars in August 2012 and, as of NASA's October 2026 reporting, has driven more than 23.65 miles (38.07 km), all within that one crater, while climbing the lower slopes of Mount Sharp (Aeolis Mons) at its center.", "source": "NASA/JPL, 'NASA's Perseverance Sets Off World Record for Total Distance Driven' (Oct. 2026); EarthSky (Sept. 2026)"},
+    {"claim": "Curiosity reached a cumulative elevation gain of 1 kilometer on its climb up Mount Sharp on August 26, 2026; the mission studies the mountain's rock layers, each representing a different era of Mars' history, searching for evidence of ancient lakes, rivers, and conditions that could once have supported microbial life.", "source": "NASA Science, 'Curiosity Reaches 1-Kilometer Elevation Gain'"}
+  ]
+}

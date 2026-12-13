@@ -1,0 +1,69 @@
+{
+  "title": "One Lake Holds a Fifth of Earth's Fresh Water",
+  "number": 33,
+  "lines": [
+    {
+      "say": "There's one lake holding a fifth of Earth's fresh water.",
+      "head": "*A Fifth* of Fresh Water"
+    },
+    {
+      "say": "Meet Lake Baikal, tucked away in Siberia.",
+      "head": "Meet *Lake Baikal*"
+    },
+    {
+      "say": "It's the deepest lake on the entire planet.",
+      "head": "*Deepest Lake* on the Planet",
+      "sfx_at": [["planet.", "ping"]]
+    },
+    {
+      "say": "At its deepest point, it drops over a mile and a half down.",
+      "head": "*Over a Mile* Deep"
+    },
+    {
+      "say": "It's also the oldest lake on Earth, about 25 million years old.",
+      "head": "*25 Million Years* Old"
+    },
+    {
+      "say": "Most lakes get filled in by sediment long before that.",
+      "head": "*Most Lakes* Fill In First"
+    },
+    {
+      "say": "Baikal just keeps getting deeper instead.",
+      "head": "*Baikal* Just Keeps Growing",
+      "sfx_at": [["instead.", "whoosh"]]
+    },
+    {
+      "say": "By volume, it holds more fresh water than all five Great Lakes combined.",
+      "head": "*More* Than *5 Great Lakes*"
+    },
+    {
+      "say": "That's roughly a fifth of all the unfrozen fresh water on Earth.",
+      "head": "Roughly *a Fifth* of Earth's",
+      "sfx_at": [["Earth.", "shimmer"]]
+    },
+    {
+      "say": "Thousands of species here live nowhere else on the planet.",
+      "head": "*Found Nowhere* Else on Earth"
+    },
+    {
+      "say": "Even its seals are found only in this one freshwater lake.",
+      "head": "*Freshwater Seals*, Found Only Here"
+    },
+    {
+      "say": "One lake, holding a surprising slice of the planet's entire water supply.",
+      "head": "*One Lake*, a Huge Slice"
+    },
+    {
+      "say": "Like, follow, share, and tell us if you'd swim in it.",
+      "head": "Would *You* Swim In It?"
+    }
+  ],
+  "next": "The side of the Moon we never see",
+  "caption": "Lake Baikal in Siberia is the deepest and oldest lake on Earth, holding roughly a fifth of the planet's unfrozen fresh water. Would you swim in it?",
+  "hashtags": ["#MapMysteries", "#LakeBaikal", "#Geography", "#MapFacts"],
+  "poster": "A deep blue lake cross-section showing an enormous depth scale beside a tiny surface boat, a bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Lake Baikal in Siberia, Russia, is the world's deepest lake (about 1,642 m/5,387 ft at its deepest point) and is estimated to be around 25 million years old, making it the oldest lake on Earth; most lakes fill with sediment and disappear long before reaching that age.", "source": "LiveScience, 'Lake Baikal: World's Largest, Deepest Lake'; Wikipedia, 'Lake Baikal'"},
+    {"claim": "By volume Lake Baikal holds more fresh water than all five of North America's Great Lakes combined, and it is commonly cited as holding roughly a fifth (about 20-23%) of the world's unfrozen surface fresh water; it hosts thousands of species found nowhere else, including the Baikal seal, the only seal species that lives exclusively in fresh water.", "source": "LiveScience; Wikipedia, 'Lake Baikal'; Geography Worlds, 'Lake Baikal: The Deepest and Oldest Lake on Earth'"}
+  ]
+}

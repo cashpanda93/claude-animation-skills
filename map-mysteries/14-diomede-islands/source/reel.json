@@ -1,0 +1,82 @@
+{
+  "title": "Two Islands, 21 Hours Apart",
+  "number": 14,
+  "lines": [
+    {
+      "say": "Two islands. Just two miles apart. But a full day apart in time.",
+      "head": "*2 miles*, 21 hours"
+    },
+    {
+      "say": "Between Alaska and Russia sit two islands.",
+      "head": "*Alaska* meets Russia"
+    },
+    {
+      "say": "One belongs to the US. The other belongs to Russia.",
+      "head": "One *US*, one Russia"
+    },
+    {
+      "say": "They're only two point four miles apart.",
+      "head": "*2.4 miles* apart",
+      "sfx_at": [["apart", "ping"]]
+    },
+    {
+      "say": "But the International Date Line runs right between them.",
+      "head": "*Date Line* splits them",
+      "sfx_at": [["them", "ping"]]
+    },
+    {
+      "say": "Step onto Big Diomede and you're twenty one hours ahead.",
+      "head": "*21 hours* ahead"
+    },
+    {
+      "say": "Locals call them Tomorrow Island and Yesterday Island.",
+      "head": "*Tomorrow* Island, Yesterday Island",
+      "sfx_at": [["Island", "pop"]]
+    },
+    {
+      "say": "Until 1948, families crossed the ice between both islands freely.",
+      "head": "Families once *crossed freely*"
+    },
+    {
+      "say": "One Inupiat community, split by the Cold War.",
+      "head": "Split by the *Cold War*"
+    },
+    {
+      "say": "Then the Soviet Union sealed the border for good.",
+      "head": "*Soviet Union* sealed it",
+      "sfx_at": [["good", "ping"]]
+    },
+    {
+      "say": "Today Big Diomede has no civilians, just a military post.",
+      "head": "Just a *military post*"
+    },
+    {
+      "say": "Little Diomede still has about eighty people, frozen from December to June.",
+      "head": "*80 people*, frozen solid"
+    },
+    {
+      "say": "So close you could almost swim between two different days.",
+      "head": "Swim between *two days*"
+    },
+    {
+      "say": "On Little Diomede, tomorrow is already happening next door.",
+      "head": "Tomorrow already *next door*",
+      "sfx_at": [["door", "pop"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us which island you'd rather live on.",
+      "head": "Which island would *you* pick"
+    }
+  ],
+  "next": "The map point that isn't on land at all",
+  "caption": "Little Diomede (USA) and Big Diomede (Russia) sit just 2.4 miles apart in the Bering Strait, but the International Date Line between them puts them 21 hours apart in time. Step from one to the other and you've leapt a whole day. Which island would you want to visit?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapFacts", "#DateLine"],
+  "poster": "Atlas the globe mascot floating between two small glowing islands split by a dashed date line, one side bright daylight and the other deep night.",
+  "facts": [
+    {"claim": "Little Diomede Island (Alaska, USA) and Big Diomede Island (Russia) sit in the Bering Strait roughly 2.4 miles (3.8 km) apart.", "source": "Wikipedia, 'Diomede Islands'; USGS"},
+    {"claim": "The International Date Line passes between the two islands, so Big Diomede is about 21 hours ahead of Little Diomede (20 hours in summer under daylight saving).", "source": "Wikipedia, 'Big Diomede'; geographyrealm.com"},
+    {"claim": "Big Diomede is nicknamed 'Tomorrow Island' and Little Diomede 'Yesterday Island' because of this time gap.", "source": "Wikipedia, 'Diomede Islands'; Atlas Obscura"},
+    {"claim": "Until 1948, Inupiat families crossed freely between the islands; the Soviet Union then closed the border and relocated Big Diomede's indigenous residents to the Russian mainland, leaving it with only a military presence today.", "source": "Wikipedia, 'Big Diomede'; Wikipedia, 'Diomede, Alaska'"},
+    {"claim": "Little Diomede's village has a small population (roughly 75-85 people in recent counts) and the surrounding strait stays frozen from around December to June.", "source": "USGS; Arctic Portal"}
+  ]
+}

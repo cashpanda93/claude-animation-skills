@@ -1,0 +1,50 @@
+{
+  "title": "The Four-Year Comeback That Won a Second Belt",
+  "number": 3,
+  "lines": [
+    {
+      "say": "Georges St-Pierre had walked away from the UFC in 2013.",
+      "head": "The *Comeback* Nobody Expected"
+    },
+    {
+      "say": "Four years later, he returned to face middleweight champion Michael Bisping.",
+      "head": "*Four Years* Later"
+    },
+    {
+      "say": "He moved up a full weight class for the shot.",
+      "head": "A *New* Weight Class"
+    },
+    {
+      "say": "Bisping hurt him early, and it looked like it might end fast.",
+      "head": "*Rocked* Early",
+      "sfx_at": [["early,", "ping"]]
+    },
+    {
+      "say": "St-Pierre settled in and started landing the better shots.",
+      "head": "*GSP* Fired Back"
+    },
+    {
+      "say": "A left hook dropped Bisping, and GSP sank in a choke.",
+      "head": "The *Finish*",
+      "sfx_at": [["choke.", "whoosh"]]
+    },
+    {
+      "say": "The ref called it, and St-Pierre was a champion once more.",
+      "head": "*Champion* Again",
+      "sfx_at": [["champion", "pop"]]
+    },
+    {
+      "say": "He became the fourth fighter in UFC history to win titles in two divisions.",
+      "head": "A *Rare* Feat",
+      "sfx_at": [["fourth", "shimmer"]]
+    }
+  ],
+  "next": "The smallest champion who dominated everyone",
+  "caption": "Four years away, a new weight class, and one more title. Did you think GSP still had it in him?",
+  "hashtags": ["#MMAHistory", "#GSP", "#Fighting", "#MMAFacts"],
+  "poster": "Two fighter silhouettes in the octagon, one locking in a choke hold on the other, title text stamped across the top like a fight poster.",
+  "facts": [
+    {"claim": "Georges St-Pierre submitted Michael Bisping via rear-naked choke in round three of UFC 217 on November 4, 2017, at Madison Square Garden, in his first fight since retiring in 2013.", "source": "ESPN, 'UFC 217: Bisping vs. St-Pierre'; CBS Sports"},
+    {"claim": "The win made St-Pierre the fourth fighter in UFC history to win championships in two different weight classes.", "source": "Sky Sports, 'Georges St-Pierre beats Michael Bisping to become fourth two-weight world champion in UFC history'"}
+  ]
+}

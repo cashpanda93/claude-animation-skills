@@ -1,0 +1,70 @@
+{
+  "title": "The Spot on Mars Where an Ancient River Built a Delta",
+  "number": 47,
+  "lines": [
+    {
+      "say": "Scientists found something on Mars that looks exactly like a river delta.",
+      "head": "*River Delta* on Mars?"
+    },
+    {
+      "say": "It's called Jezero Crater, and it used to be a lake.",
+      "head": "*Jezero Crater* Was a Lake"
+    },
+    {
+      "say": "Billions of years ago, a steady river fed into this crater.",
+      "head": "*A River* Fed This Crater",
+      "sfx_at": [["crater.", "ping"]]
+    },
+    {
+      "say": "Over time, sediment piled up into a huge fan shape.",
+      "head": "*Sediment* Built a Fan"
+    },
+    {
+      "say": "From orbit, it looks just like deltas we see on Earth.",
+      "head": "Looks *Just Like Earth's*"
+    },
+    {
+      "say": "NASA sent the Perseverance rover here specifically to check.",
+      "head": "*Perseverance* Rover Came to Check",
+      "sfx_at": [["check.", "whoosh"]]
+    },
+    {
+      "say": "Ground radar found the lake's water level rose and fell for ages.",
+      "head": "*Water Level* Rose and Fell"
+    },
+    {
+      "say": "Eventually the whole lake dried up and disappeared completely.",
+      "head": "Then It *Dried Up* Completely"
+    },
+    {
+      "say": "Later, flash floods dumped giant boulders onto the delta.",
+      "head": "*Flash Floods* Dumped Boulders",
+      "sfx_at": [["boulders.", "shimmer"]]
+    },
+    {
+      "say": "Scientists think this delta could preserve signs of ancient life.",
+      "head": "Could Hold *Signs of Life*"
+    },
+    {
+      "say": "Perseverance is drilling and storing rock samples right now.",
+      "head": "*Drilling* Rock Samples Now"
+    },
+    {
+      "say": "Those samples might come back to Earth one day.",
+      "head": "*Samples* Could Return to Earth",
+      "sfx_at": [["day.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us if you think life was here.",
+      "head": "Was There *Life* Here?"
+    }
+  ],
+  "next": "Which country actually has the world's longest coastline",
+  "caption": "Jezero Crater on Mars was once a lake fed by a steady river, which built a fan-shaped delta almost identical to ones on Earth. NASA's Perseverance rover is now drilling samples there, hoping to find signs of ancient life. Do you think life was ever here?",
+  "hashtags": ["#MapMysteries", "#Mars", "#SpaceFacts", "#Perseverance"],
+  "poster": "A dusty red Martian crater with a fan-shaped delta formation and a small rover exploring it, a faint ghostly overlay of ancient blue water and a river feeding in, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Jezero Crater on Mars, formed by an asteroid impact nearly 4 billion years ago, once held a quiet lake fed by a steady river around 3.7 billion years ago; orbital imagery showed a fan-shaped delta deposit there, clear evidence of a former lake, which is why NASA chose it as the landing site for the Perseverance rover in 2021.", "source": "NASA/JPL, 'NASA's Perseverance Rover Deciphers Ancient History of Martian Lake'; MIT News, 'Rover images confirm Jezero crater is an ancient Martian lake'"},
+    {"claim": "Ground-penetrating radar data from Perseverance showed the ancient lake's water level rose and fell by tens of yards before eventually disappearing; later flash floods deposited large boulders onto the delta. Because delta sediments are good at preserving signs of ancient life, Perseverance has been drilling and caching rock samples there as part of the NASA-ESA Mars Sample Return campaign.", "source": "UCLA Newsroom, 'Ancient lake on Mars could have supported life, Perseverance rover data show'; NASA/JPL, Mars 2020 Perseverance mission pages"}
+  ]
+}

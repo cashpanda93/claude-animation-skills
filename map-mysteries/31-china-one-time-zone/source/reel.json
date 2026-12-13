@@ -1,0 +1,69 @@
+{
+  "title": "China Spans Five Time Zones but Uses One",
+  "number": 31,
+  "lines": [
+    {
+      "say": "China runs on just one time zone for the whole country.",
+      "head": "*One Time Zone* for China"
+    },
+    {
+      "say": "China is almost as wide as the entire United States.",
+      "head": "*As Wide* as the US"
+    },
+    {
+      "say": "That width should span about five separate time zones.",
+      "head": "Should Span *Five Time Zones*",
+      "sfx_at": [["zones.", "ping"]]
+    },
+    {
+      "say": "Instead, the whole country runs on one single clock.",
+      "head": "*One Clock*, Whole Country"
+    },
+    {
+      "say": "That decision became official policy back in 1949.",
+      "head": "Official Since *1949*"
+    },
+    {
+      "say": "The goal was to keep the entire nation in sync.",
+      "head": "Keep the *Nation in Sync*"
+    },
+    {
+      "say": "But geography doesn't actually care about politics.",
+      "head": "*Geography* Doesn't Care"
+    },
+    {
+      "say": "Out west, sunrise can come as late as ten by the clock.",
+      "head": "*10 AM* Sunrise Out West",
+      "sfx_at": [["clock.", "whoosh"]]
+    },
+    {
+      "say": "So daily schedules there often shift hours later to match.",
+      "head": "*Schedules Shift* Hours Later"
+    },
+    {
+      "say": "Shops and offices commonly open around ten and close near evening.",
+      "head": "*Shops Open* Around Ten"
+    },
+    {
+      "say": "Compare that to Russia, which splits its width into eleven zones.",
+      "head": "*Russia* Uses Eleven Zones",
+      "sfx_at": [["zones.", "shimmer"]]
+    },
+    {
+      "say": "One country, one clock, and a very stretched-out morning.",
+      "head": "*One Clock*, One Stretched Morning"
+    },
+    {
+      "say": "Like, follow, share, and tell us what time it is there.",
+      "head": "What *Time* Is It There?"
+    }
+  ],
+  "next": "Map quiz: is Australia actually an island?",
+  "caption": "China is almost as wide as the US and could span five time zones, but the whole country runs on one official clock. What time is it where you are?",
+  "hashtags": ["#MapMysteries", "#China", "#TimeZones", "#MapFacts"],
+  "poster": "A wide country silhouette with faint ghost lines showing five time-zone stripes, but a single glowing clock stamped over the whole shape, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "China spans roughly the same east-west width as the contiguous United States, a distance that would naturally cover about five geographic time zones, but the whole country has used a single official time zone, China Standard Time (Beijing Time, UTC+8), since the decision was made official in 1949.", "source": "Wikipedia, 'Time in China'; timeanddate.com, 'China Uses Just One Time Zone'"},
+    {"claim": "Because of the single time zone, clock time and solar time diverge sharply in China's far west, where sunrise can occur as late as around 10:00 AM Beijing time, so many local schedules (shops, offices) shift several hours later than in eastern China to match actual daylight; by contrast, Russia, which spans a similar or greater longitude, uses 11 time zones.", "source": "timeanddate.com; Wikipedia, 'Time in China'; Guinness World Records (Russia time zones)"}
+  ]
+}

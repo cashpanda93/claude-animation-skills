@@ -1,0 +1,81 @@
+{
+  "title": "The Heart-Shaped Glacier on a Dwarf Planet",
+  "number": 16,
+  "lines": [
+    {
+      "say": "Pluto has a giant heart. It isn't frozen solid.",
+      "head": "*A giant heart* on Pluto"
+    },
+    {
+      "say": "It's called Tombaugh Regio, named for its discoverer.",
+      "head": "Named for *Pluto's discoverer*"
+    },
+    {
+      "say": "Clyde Tombaugh spotted Pluto in 1930.",
+      "head": "Found by *Clyde Tombaugh*, 1930"
+    },
+    {
+      "say": "Its western half, Sputnik Planitia, is a sea of nitrogen ice.",
+      "head": "*Sputnik Planitia*: nitrogen ice"
+    },
+    {
+      "say": "That ice sheet is two and a half miles thick.",
+      "head": "*2.5 miles* of ice"
+    },
+    {
+      "say": "It churns and flows like a slow motion lava lamp.",
+      "head": "Flows like a *lava lamp*"
+    },
+    {
+      "say": "Giant ice cells rise and sink, thirty miles across.",
+      "head": "*30-mile* ice cells churn"
+    },
+    {
+      "say": "In 2015, the New Horizons spacecraft flew right over this heart.",
+      "head": "*New Horizons* flew over it",
+      "sfx_at": [["heart", "pop"]]
+    },
+    {
+      "say": "He died in 1997, decades before any spacecraft got close.",
+      "head": "He died *decades* earlier"
+    },
+    {
+      "say": "NASA carried an ounce of his ashes aboard it.",
+      "head": "*His ashes* were aboard",
+      "sfx_at": [["ashes", "ping"]]
+    },
+    {
+      "say": "So Clyde Tombaugh himself flew past the world he discovered.",
+      "head": "Flew past *his own world*",
+      "sfx_at": [["discovered", "pop"]]
+    },
+    {
+      "say": "Straight over the glowing heart named after him.",
+      "head": "Straight over *his own heart*"
+    },
+    {
+      "say": "Scientists think the heart's weight tipped Pluto onto its side.",
+      "head": "*Tipped* Pluto onto its side"
+    },
+    {
+      "say": "A heart so heavy, it rolled an entire planet.",
+      "head": "*Heavy enough* to roll it",
+      "sfx_at": [["planet", "pop"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us what you'd name a heart on another world.",
+      "head": "Name a *heart* in space"
+    }
+  ],
+  "next": "Four more country outlines to guess",
+  "caption": "Pluto's heart-shaped Tombaugh Regio is named for Clyde Tombaugh, who discovered Pluto in 1930. Its western lobe, Sputnik Planitia, is a churning nitrogen-ice glacier over 2.5 miles thick. When New Horizons flew past in 2015, it carried an ounce of Tombaugh's own ashes, right over the heart that bears his name. What would you name a heart on another world?",
+  "hashtags": ["#MapMysteries", "#Pluto", "#SolarSystem", "#SpaceFacts"],
+  "poster": "Atlas the globe mascot gazing up at a glowing icy heart-shaped feature on a dark dwarf planet, a tiny spacecraft silhouette passing overhead.",
+  "facts": [
+    {"claim": "Pluto's heart-shaped feature is called Tombaugh Regio, named after Clyde Tombaugh, who discovered Pluto in 1930.", "source": "NASA; Wikipedia, 'Tombaugh Regio'"},
+    {"claim": "The western lobe of the heart, Sputnik Planitia, is a basin of nitrogen ice at least 2.5 miles (about 4 km) thick that undergoes slow convection, forming churning cells roughly 10-30 miles (16-48 km) across.", "source": "NASA Scientific Visualization Studio, 'Pluto's Heart: A Cosmic Lava Lamp'"},
+    {"claim": "NASA's New Horizons spacecraft made the first flyby of Pluto on July 14, 2015, returning the first close-up images of Tombaugh Regio.", "source": "NASA, New Horizons mission"},
+    {"claim": "Clyde Tombaugh died in 1997. At his family's request, about an ounce of his cremated ashes was placed in a capsule aboard New Horizons, which launched in 2006 and flew past Pluto in 2015.", "source": "Gizmodo, 'New Horizons Is Carrying the Ashes of Pluto's Discoverer'; Maclean's"},
+    {"claim": "Some scientists hypothesize that the mass of ice in Sputnik Planitia was heavy enough to cause Pluto to reorient itself (true polar wander) over time.", "source": "National Geographic, 'Pluto's heart has been broken for billions of years'"}
+  ]
+}

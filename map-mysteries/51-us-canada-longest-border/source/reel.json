@@ -1,0 +1,70 @@
+{
+  "title": "The World's Longest Border Is Shared by Just Two Countries",
+  "number": 51,
+  "lines": [
+    {
+      "say": "This is the longest international border on Earth.",
+      "head": "*Longest Border* on Earth"
+    },
+    {
+      "say": "The United States and Canada share almost nine thousand kilometers of it.",
+      "head": "*8,891 Kilometers* Long",
+      "sfx_at": [["kilometers", "ping"]]
+    },
+    {
+      "say": "That beats the border between Russia and Kazakhstan for first place.",
+      "head": "*Beats* Russia and Kazakhstan"
+    },
+    {
+      "say": "Alaska alone holds the single longest stretch, over two thousand kilometers.",
+      "head": "*Alaska* Holds the Longest Stretch"
+    },
+    {
+      "say": "For almost the entire line, workers actually cut the forest down.",
+      "head": "*Forest* Cut Down on Purpose"
+    },
+    {
+      "say": "It's called the slash, a clearing right along the border.",
+      "head": "Known as *the Slash*"
+    },
+    {
+      "say": "About six meters wide, split evenly on both sides.",
+      "head": "*Six Meters* Wide, Total",
+      "sfx_at": [["wide,", "whoosh"]]
+    },
+    {
+      "say": "Trees grow back, so crews have to re-cut it regularly.",
+      "head": "*Re-Cut* Every Few Years"
+    },
+    {
+      "say": "Crossing that cleared strip without permission is actually illegal.",
+      "head": "*Crossing It* Is Illegal"
+    },
+    {
+      "say": "Yet there's no wall and almost no fence anywhere along it.",
+      "head": "*No Wall* Most of It",
+      "sfx_at": [["way,", "shimmer"]]
+    },
+    {
+      "say": "Just a thin cut line, visible even from an airplane.",
+      "head": "*Visible* From an Airplane"
+    },
+    {
+      "say": "Keeping it maintained costs over a million dollars a year.",
+      "head": "*Over $1M* a Year",
+      "sfx_at": [["year.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us if you'd notice the slash.",
+      "head": "Would *You* Notice the Slash?"
+    }
+  ],
+  "next": "Why one African country is shaped like a long, thin cannon shot",
+  "caption": "The US-Canada border is the longest international border on Earth at about 8,891 km, beating Russia-Kazakhstan for first place. For most of its length there's no wall, just a six-meter-wide cleared strip of forest called \"the slash,\" which crews re-cut every few years to keep it visible. Would you notice it from the ground?",
+  "hashtags": ["#MapMysteries", "#USA", "#Canada", "#Geography"],
+  "poster": "An aerial-style map showing a long straight cut line of cleared forest running through dense green woodland along the US-Canada border, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "The Canada-United States border is the longest international land border in the world, commonly cited at about 8,891 km (including the Great Lakes and coastal boundaries), slightly longer than the Kazakhstan-Russia border, which is usually listed second at roughly 7,644 km. Alaska's border with British Columbia and Yukon alone is about 2,475 km, the longest single stretch of the boundary.", "source": "Wikipedia, 'Canada-United States border'; WorldAtlas, 'Countries With the Longest Land Borders'"},
+    {"claim": "Along most of the border's forested sections, the International Boundary Commission maintains a cleared strip known as 'the slash' or vista, about 20 feet (roughly 6 meters) wide, 10 feet on each side of the boundary line. Crews re-cut it periodically (the treed eastern border roughly every 5-6 years, Alaska about every 15 years) since vegetation regrows. The Commission's annual joint reports note it clears roughly 100-200+ km of vista per year, and the Boundary Commission Act makes crossing or disturbing the vista without authorization illegal.", "source": "Wikipedia, 'Canada-United States international border vista'; International Boundary Commission Joint Annual Reports"}
+  ]
+}

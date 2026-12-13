@@ -1,0 +1,69 @@
+{
+  "title": "The Library With a Border Line on the Floor",
+  "number": 34,
+  "lines": [
+    {
+      "say": "There's a library where you can read in two countries at once.",
+      "head": "*Two Countries*, One Library"
+    },
+    {
+      "say": "This library sits exactly on the US-Canada border.",
+      "head": "On the *US-Canada Border*"
+    },
+    {
+      "say": "A black line taped across the floor marks it.",
+      "head": "*A Line* on the Floor",
+      "sfx_at": [["it.", "ping"]]
+    },
+    {
+      "say": "Step over it, and you've switched countries.",
+      "head": "*Step Over*, Switch Countries"
+    },
+    {
+      "say": "The book collection and the stage sit in Canada.",
+      "head": "*Books and Stage* in Canada"
+    },
+    {
+      "say": "The main entrance and most seats sit in the US.",
+      "head": "*Entrance* Sits in the US"
+    },
+    {
+      "say": "It opened back in 1901, built for both border towns at once.",
+      "head": "*1901*: Built for Both Towns",
+      "sfx_at": [["once.", "whoosh"]]
+    },
+    {
+      "say": "Even the opera house upstairs is split by the same line.",
+      "head": "*Opera House* Split Too"
+    },
+    {
+      "say": "About 400 seats, straddling two nations under one roof.",
+      "head": "*400 Seats*, Two Nations"
+    },
+    {
+      "say": "For years, the understanding was simple. Just don't make a scene.",
+      "head": "*Just Don't* Make a Scene",
+      "sfx_at": [["scene.", "shimmer"]]
+    },
+    {
+      "say": "Picture a quiet Victorian building, casually ignoring an international border.",
+      "head": "*Victorian Building*, Ignoring a Border"
+    },
+    {
+      "say": "One line of tape, splitting two entire countries.",
+      "head": "*One Line*, Two Countries"
+    },
+    {
+      "say": "Like, follow, share, and tell us which side you'd sit on.",
+      "head": "*Which Side* Would You Sit?"
+    }
+  ],
+  "next": "Where the Curiosity rover has driven on Mars",
+  "caption": "The Haskell Free Library and Opera House sits right on the US-Canada border, with a line taped across the floor marking the two countries. Which side would you sit on?",
+  "hashtags": ["#MapMysteries", "#Borders", "#Geography", "#MapFacts"],
+  "poster": "A grand Victorian library building split down the middle by a dashed border line, a maple leaf flag on one half and a stars-and-stripes flag on the other, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "The Haskell Free Library and Opera House, opened in 1901/1904, straddles the US-Canada border between Derby Line, Vermont and Stanstead, Quebec; a black tape line marks the border across the library floor and under the opera house's roughly 400 seats, with the book collection and stage on the Canadian side and the main entrance and most seating on the US side.", "source": "Wikipedia, 'Haskell Free Library and Opera House'; Atlas Obscura, 'The U.S.-Canada Border Runs Through This Tiny Library'"},
+    {"claim": "The building, designed by architect James Ball in Queen Anne Revival style, was built intentionally to serve both border communities at once; the border there follows roughly the 45th parallel.", "source": "Wikipedia, 'Haskell Free Library and Opera House'; Mental Floss, 'The US-Canada Border Runs Directly Through This Library'"}
+  ]
+}

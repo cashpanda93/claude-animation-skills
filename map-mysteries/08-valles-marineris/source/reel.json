@@ -1,0 +1,84 @@
+{
+  "title": "The Scar That Could Swallow a Continent",
+  "number": 8,
+  "lines": [
+    {
+      "say": "Mars has a scar you could see from orbit without trying.",
+      "head": "A *scar* seen from orbit"
+    },
+    {
+      "say": "It is called Valles Marineris, the grand canyon of Mars.",
+      "head": "*Valles Marineris*",
+      "sfx_at": [["Marineris", "whoosh"]]
+    },
+    {
+      "say": "Stretch it across the US, coast to coast.",
+      "head": "Coast to *coast* across US",
+      "sfx_at": [["coast", "swell"]]
+    },
+    {
+      "say": "About 2,500 miles long. Four thousand kilometers.",
+      "head": "*2,500 miles* long",
+      "sfx_at": [["2,500", "ping"]]
+    },
+    {
+      "say": "In places it plunges four miles deep.",
+      "head": "*4 miles* deep",
+      "sfx_at": [["four", "pop"]]
+    },
+    {
+      "say": "The Grand Canyon looks like a sidewalk crack next to this.",
+      "head": "Like a *crack* in sidewalk"
+    },
+    {
+      "say": "Ten times longer. Ten times deeper. Twenty times wider.",
+      "head": "*10x* longer and deeper",
+      "sfx_at": [["Ten", "ping"]]
+    },
+    {
+      "say": "And no river carved this one.",
+      "head": "*No river* carved this"
+    },
+    {
+      "say": "Billions of years ago, the crust nearby started to stretch.",
+      "head": "The *crust* began to stretch",
+      "sfx_at": [["stretch", "whoosh"]]
+    },
+    {
+      "say": "A massive volcanic bulge called Tharsis pulled the ground apart.",
+      "head": "*Tharsis* pulled it apart",
+      "sfx_at": [["pulled", "pop"]]
+    },
+    {
+      "say": "The surface cracked open, and kept cracking, for ages.",
+      "head": "The ground just *kept cracking*"
+    },
+    {
+      "say": "You could drop a continent into that wound and it would fit.",
+      "head": "A *continent* could fit inside"
+    },
+    {
+      "say": "No ship. No astronaut. Just a rover, and a very long drop.",
+      "head": "Just a rover, a *drop*"
+    },
+    {
+      "say": "Would you want to stand at the edge of that?",
+      "head": "Stand at the *edge*?"
+    },
+    {
+      "say": "Like, follow, share, and comment if you would go.",
+      "head": "Would *you* go?"
+    }
+  ],
+  "next": "The real size of Madagascar",
+  "caption": "Valles Marineris on Mars stretches long enough to cross the United States coast to coast, ten times longer and deeper than the Grand Canyon. No river carved it. Would you stand at the edge?",
+  "hashtags": ["#MapMysteries", "#Mars", "#Space", "#MapFacts"],
+  "poster": "A reddish Mars canyon rendered as a dramatic cross-section with jagged cliff walls under a dusty sky, a tiny rover for scale, Atlas the globe mascot peering over the edge.",
+  "facts": [
+    {"claim": "Valles Marineris stretches roughly 2,500 miles (about 4,000 kilometers) long, comparable to the width of the continental United States.", "source": "NASA, 'Valles Marineris: Grand Canyon of Mars'"},
+    {"claim": "The canyon system reaches depths of up to about 4 miles (7 kilometers) in places.", "source": "NASA Science, Mars Valles Marineris resources"},
+    {"claim": "NASA describes Valles Marineris as roughly ten times longer and deeper, and up to twenty times wider, than Arizona's Grand Canyon.", "source": "NASA/JPL, 'Mars Canyon With Los Angeles For Scale'"},
+    {"claim": "Arizona's Grand Canyon is about 277 miles long and reaches depths of roughly 1 mile.", "source": "Space.com, 'Valles Marineris: Facts About the Grand Canyon of Mars'"},
+    {"claim": "Unlike the Grand Canyon, Valles Marineris was not carved by a river; scientists think it formed from the Martian crust stretching and cracking near the Tharsis volcanic bulge.", "source": "ESA/CERN, 'Mars Express peers into Mars' Grand Canyon'"}
+  ]
+}

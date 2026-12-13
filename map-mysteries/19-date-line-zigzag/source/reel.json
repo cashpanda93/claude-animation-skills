@@ -1,0 +1,81 @@
+{
+  "title": "The Line That Zigzags Across the Pacific",
+  "number": 19,
+  "lines": [
+    {
+      "say": "There's a line on the map where today becomes tomorrow.",
+      "head": "*Today* becomes tomorrow here"
+    },
+    {
+      "say": "It's the International Date Line, and it zigzags.",
+      "head": "The *Date Line* zigzags",
+      "sfx_at": [["zigzags.", "ping"]]
+    },
+    {
+      "say": "It roughly follows the one hundred eightieth meridian.",
+      "head": "Follows the *180th meridian*"
+    },
+    {
+      "say": "But it bends around land, so whole countries share one date.",
+      "head": "Bends to keep *one date*"
+    },
+    {
+      "say": "In 1995, Kiribati moved the line far to the east.",
+      "head": "*Kiribati* moved the line",
+      "sfx_at": [["east.", "pop"]]
+    },
+    {
+      "say": "Now its easternmost islands see each new day first.",
+      "head": "*First* to see each day"
+    },
+    {
+      "say": "In 2011, Samoa did the opposite.",
+      "head": "*Samoa* did the opposite",
+      "sfx_at": [["opposite.", "ping"]]
+    },
+    {
+      "say": "It skipped December 30th entirely, hopping to the other side.",
+      "head": "*Skipped a whole day*"
+    },
+    {
+      "say": "Samoa did it to trade better with Australia and New Zealand.",
+      "head": "To trade with *Australia*"
+    },
+    {
+      "say": "That one jump cost the country an entire Friday.",
+      "head": "Lost an entire *Friday*",
+      "sfx_at": [["Friday.", "pop"]]
+    },
+    {
+      "say": "The line even zigzags near Alaska and Russia.",
+      "head": "Zigzags near *Alaska*, Russia"
+    },
+    {
+      "say": "Russia can be a full day ahead of Alaska, just miles away.",
+      "head": "*A day* apart, miles away"
+    },
+    {
+      "say": "And it isn't official law at all.",
+      "head": "*Not* official law at all"
+    },
+    {
+      "say": "Any country can move it whenever it wants.",
+      "head": "*Any country* can move it",
+      "sfx_at": [["wants.", "pop"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us which day you'd rather skip.",
+      "head": "Which day would *you* skip"
+    }
+  ],
+  "next": "Why most people think Alaska is smaller than it really is",
+  "caption": "The International Date Line roughly follows the 180th meridian, but it zigzags around land so whole countries share one date. Kiribati moved it in 1995 to see each new day first, and Samoa skipped December 30, 2011 entirely to jump to the other side. It's not even official law, any country can move it. Which day would you skip?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapFacts", "#DateLine"],
+  "poster": "Atlas the globe mascot standing on a jagged dashed line zigzagging across a dark ocean, with a glowing 'TODAY' on one side and 'TOMORROW' on the other.",
+  "facts": [
+    {"claim": "The International Date Line roughly follows the 180th meridian but zigzags to keep land areas and island nations on a single date.", "source": "Wikipedia, 'International Date Line'; USNO FAQ"},
+    {"claim": "In 1995, Kiribati shifted the date line far to the east so its easternmost islands (Line Islands) would share the same date as the rest of the country, making them among the first places on Earth to reach each new day.", "source": "Wikipedia, 'International Date Line'; webspace.science.uu.nl, 'Recent Adjustments to the International Date Line'"},
+    {"claim": "On December 30, 2011, Samoa (and Tokelau) skipped that date entirely, moving from the east side of the date line to the west side to align its work week with major trading partners Australia and New Zealand; this reversed an 1892 decision that had put Samoa on the east side for trade with the US.", "source": "earthsky.org, 'Friday, December 30, 2011, struck from Samoan calendar'; RNZ, 'Samoa to skip a day tonight'"},
+    {"claim": "The International Date Line is a cartographic and practical convention, not something fixed by international law or treaty, so any country can choose to move it.", "source": "Wikipedia, 'International Date Line'"}
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": "The Fight Decided by a Single Point",
+  "number": 6,
+  "lines": [
+    {
+      "say": "Zhang Weili defended her UFC title against Joanna Jedrzejczyk.",
+      "head": "The *Fight* for the Ages"
+    },
+    {
+      "say": "Both women fought five full rounds of constant, brutal exchanges.",
+      "head": "*Five Rounds* of War"
+    },
+    {
+      "say": "Jedrzejczyk fought through a grotesque hematoma on her forehead and kept swinging.",
+      "head": "*Swelling*, Not Stopping",
+      "sfx_at": [["hematoma", "ping"]]
+    },
+    {
+      "say": "Jedrzejczyk actually landed more total strikes by the final bell.",
+      "head": "*Outlanded*, Not Outscored"
+    },
+    {
+      "say": "Two judges gave it to Zhang by one point, the third disagreed.",
+      "head": "Down to *One Point*",
+      "sfx_at": [["point,", "whoosh"]]
+    },
+    {
+      "say": "Zhang kept her title by the closest possible margin.",
+      "head": "*Split Decision*",
+      "sfx_at": [["margin.", "pop"]]
+    },
+    {
+      "say": "Both fighters were checked at the hospital but had no serious injuries.",
+      "head": "*Both* Went to the Hospital"
+    },
+    {
+      "say": "Many still call it the greatest women's fight in UFC history.",
+      "head": "Called the *Greatest* Ever",
+      "sfx_at": [["history.", "shimmer"]]
+    }
+  ],
+  "next": "The rematch that finally settled an old score",
+  "caption": "Two judges, one point, and a fight fans still call the greatest ever. Did this one live up to the hype for you?",
+  "hashtags": ["#MMAHistory", "#ZhangWeili", "#Fighting", "#MMAFacts"],
+  "poster": "Two fighter silhouettes in the octagon mid-exchange, a scorecard graphic hovering between them showing a one-point margin, title text stamped across the top like a fight poster.",
+  "facts": [
+    {"claim": "Zhang Weili retained her UFC strawweight title over Joanna Jedrzejczyk via split decision at UFC 248 on March 7, 2020, in Las Vegas, with two judges scoring it 48-47 for Zhang and the third 48-47 for Jedrzejczyk, a margin of a single point.", "source": "Bloody Elbow, 'UFC 248 Results: Weili Zhang Wins Split Decision War'; CBS Sports"},
+    {"claim": "Jedrzejczyk suffered a grotesque hematoma on her forehead during the fight and actually out-landed Zhang in total strikes, 191 to 170; both fighters were taken to the hospital afterward but had no serious injuries, and the bout is widely regarded as one of the greatest fights, men's or women's, in UFC history.", "source": "CBS Sports, 'Jedrzejczyk suffers grotesque hematoma'; UFC Stats; Yahoo Sports"}
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "title": "The Spot Where You Can Swim Between Two Continents",
+  "number": 49,
+  "lines": [
+    {
+      "say": "In Iceland, you can snorkel directly between two continents.",
+      "head": "*Snorkel* Between Continents"
+    },
+    {
+      "say": "The spot is called Silfra, a crack filling with glacier water.",
+      "head": "*Silfra*, a Glacier Crack"
+    },
+    {
+      "say": "It sits where the North American and Eurasian plates are pulling apart.",
+      "head": "*Two Plates* Pulling Apart",
+      "sfx_at": [["apart.", "ping"]]
+    },
+    {
+      "say": "Those plates drift apart about two centimeters every single year.",
+      "head": "*2 Centimeters* a Year"
+    },
+    {
+      "say": "The water started as snowmelt from a nearby glacier.",
+      "head": "*Snowmelt* From a Glacier"
+    },
+    {
+      "say": "It spent decades seeping through porous volcanic rock underground.",
+      "head": "*Decades* Filtering Underground",
+      "sfx_at": [["underground.", "whoosh"]]
+    },
+    {
+      "say": "By the time it reaches Silfra, it's some of the clearest water on Earth.",
+      "head": "*Clearest Water* on Earth"
+    },
+    {
+      "say": "Visibility can stretch beyond three hundred feet in every direction.",
+      "head": "*300+ Feet* of Visibility"
+    },
+    {
+      "say": "The water stays freezing, hovering around just above zero.",
+      "head": "*Freezing*, Just Above Zero",
+      "sfx_at": [["zero.", "shimmer"]]
+    },
+    {
+      "say": "Tens of thousands of people snorkel here every single year.",
+      "head": "*Thousands* Snorkel Here Yearly"
+    },
+    {
+      "say": "You can literally touch one continent with each hand.",
+      "head": "*One Hand* on Each Continent"
+    },
+    {
+      "say": "Two continents, one crack, and some of the clearest water on the planet.",
+      "head": "*Two Continents*, One Crack",
+      "sfx_at": [["planet.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us if you'd brave this icy swim.",
+      "head": "Would *You* Brave This?"
+    }
+  ],
+  "next": "Map quiz: can you guess the world's highest capital city",
+  "caption": "At Silfra in Iceland, you can snorkel in the crack where the North American and Eurasian plates are pulling apart, through some of the clearest water on Earth, over 300 feet of visibility. Would you brave this freezing swim between continents?",
+  "hashtags": ["#MapMysteries", "#Iceland", "#Geography", "#MapFacts"],
+  "poster": "A diver snorkeling through a narrow underwater crack in blue-green glacier-clear water, with rocky walls on either side labeled one continent each, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Silfra is a water-filled fissure in Thingvellir National Park, Iceland, about 40 km northeast of Reykjavik, formed by earthquakes in 1789 as the North American and Eurasian tectonic plates pulled apart; the plates are still drifting apart at roughly 2 cm per year. It sits within a roughly 5 km wide rift zone containing about 100 such fissures.", "source": "PADI, 'Silfra dive site'; Thingvellir National Park, 'Silfra'"},
+    {"claim": "Silfra's water comes from glacial meltwater originating at Langjokull glacier, which seeps through porous underground lava rock for an estimated 30 to 100 years before emerging at Silfra, filtered to some of the clearest water in the world, with visibility commonly cited around 100 meters (about 300+ feet). The water stays at about 2-4 degrees Celsius year-round, and roughly 50,000 people snorkel or dive there annually.", "source": "Wikipedia, 'Silfra'; Scuba Diving Magazine, 'Five Fascinating Facts About Silfra Fissure'"}
+  ]
+}

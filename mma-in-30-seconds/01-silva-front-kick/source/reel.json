@@ -1,0 +1,50 @@
+{
+  "title": "The Kick Nobody Saw Coming",
+  "number": 1,
+  "lines": [
+    {
+      "say": "At UFC 126, Anderson Silva faced Vitor Belfort for the middleweight title.",
+      "head": "The *Kick* Nobody Saw Coming"
+    },
+    {
+      "say": "For most of round one, both fighters circled, feeling each other out.",
+      "head": "A Slow, *Tense* Start"
+    },
+    {
+      "say": "Then Silva threw a kick no one expected.",
+      "head": "Then Silva *Struck*",
+      "sfx_at": [["kick", "ping"]]
+    },
+    {
+      "say": "A front kick straight up the middle, landing clean on Belfort's chin.",
+      "head": "Not a *Punch*, a Kick",
+      "sfx_at": [["chin.", "whoosh"]]
+    },
+    {
+      "say": "Belfort dropped instantly, and Silva followed with two more punches.",
+      "head": "Down in an *Instant*",
+      "sfx_at": [["dropped", "pop"]]
+    },
+    {
+      "say": "The ref stopped it before Belfort could answer.",
+      "head": "Over *Before* It Started"
+    },
+    {
+      "say": "It became the first front kick knockout in UFC history.",
+      "head": "A *First* for the UFC",
+      "sfx_at": [["first", "shimmer"]]
+    },
+    {
+      "say": "Fans still call it one of the greatest knockouts ever.",
+      "head": "Still the *Greatest*"
+    }
+  ],
+  "next": "The fighter who finally dethroned Anderson Silva",
+  "caption": "One kick became one of the most replayed moments in MMA history. Had you ever seen Anderson Silva's front kick KO before?",
+  "hashtags": ["#MMAHistory", "#AndersonSilva", "#Fighting", "#MMAFacts"],
+  "poster": "Two fighter silhouettes squared off inside a glowing red octagon, one mid front-kick, with the title text stamped across the top like a fight poster.",
+  "facts": [
+    {"claim": "At UFC 126 on February 5, 2011, Anderson Silva knocked out Vitor Belfort with a front kick to the chin followed by punches, at 3:25 of round one, to retain the UFC middleweight title.", "source": "Sherdog, 'Silva Front Kick KOs Belfort at UFC 126'; UFC.com"},
+    {"claim": "It is widely cited as the first front-kick knockout in UFC history and earned Silva a Knockout of the Night bonus.", "source": "Sportskeeda, 'Watch: When Anderson Silva knocked out Vitor Belfort with a front kick at UFC 126'"}
+  ]
+}

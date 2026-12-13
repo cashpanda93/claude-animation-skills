@@ -1,0 +1,69 @@
+{
+  "title": "Why Every Flat Map Is \"Wrong\"",
+  "number": 40,
+  "lines": [
+    {
+      "say": "Here's why every flat map secretly lies to you.",
+      "head": "*Every Map* Is Wrong"
+    },
+    {
+      "say": "Every flat map you've ever seen is lying to you a little.",
+      "head": "*Flat Maps* Lie a Little"
+    },
+    {
+      "say": "Earth is a sphere, and spheres don't flatten cleanly.",
+      "head": "*Spheres* Don't Flatten Cleanly",
+      "sfx_at": [["cleanly.", "ping"]]
+    },
+    {
+      "say": "Try peeling an orange and then pressing the skin completely flat.",
+      "head": "*Peel an Orange* and Flatten"
+    },
+    {
+      "say": "It tears, stretches, and never quite lies flat.",
+      "head": "It *Tears and Stretches*"
+    },
+    {
+      "say": "Mapmakers run into the exact same problem.",
+      "head": "*Mapmakers* Face the Same Problem"
+    },
+    {
+      "say": "Every flat map has to distort something to work.",
+      "head": "Something Always *Gets Distorted*",
+      "sfx_at": [["work.", "whoosh"]]
+    },
+    {
+      "say": "Some stretch size, some bend shape, some warp distance.",
+      "head": "*Size*, *Shape*, or *Distance*"
+    },
+    {
+      "say": "The most common map style badly blows up land near the poles.",
+      "head": "*Blows Up* Land Near Poles"
+    },
+    {
+      "say": "That's why Greenland looks huge compared to Africa on some maps.",
+      "head": "*Greenland* Looks Huge Because",
+      "sfx_at": [["maps.", "shimmer"]]
+    },
+    {
+      "say": "There's no perfect fix, only different trade-offs.",
+      "head": "No *Perfect Fix*, Just Trade-offs"
+    },
+    {
+      "say": "Every flat map is a little bit wrong, on purpose.",
+      "head": "*A Little Wrong*, on Purpose"
+    },
+    {
+      "say": "Like, follow, share, and tell us which map you trust.",
+      "head": "Which Map Do *You* Trust?"
+    }
+  ],
+  "next": "The huge country with no permanent rivers at all",
+  "caption": "You can't flatten a sphere without distorting it, like peeling an orange and pressing the skin flat. Every map projection trades one kind of distortion for another. Which map do you trust?",
+  "hashtags": ["#MapMysteries", "#MapProjections", "#Geography", "#MapFacts"],
+  "poster": "A globe being peeled like an orange with the peel flattening and tearing into a distorted rectangular world map, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "There is no way to flatten a sphere onto a plane without introducing distortion, commonly illustrated by trying to peel an orange and press the peel flat (it tears and stretches); every map projection must distort at least one of shape, area, distance, or direction.", "source": "Tableau, 'The Unicorn of Map Projections'; Esri ArcGIS, 'About map projections'"},
+    {"claim": "The widely used Mercator projection preserves angles/shape (useful for navigation) but severely inflates the apparent area of landmasses near the poles, which is why Greenland appears comparable in size to Africa on a Mercator map despite being about 14 times smaller in real area; no single projection minimizes all four types of distortion at once, so mapmakers choose trade-offs suited to their purpose.", "source": "Tableau, 'The Unicorn of Map Projections'; Esri ArcGIS, 'About map projections'"}
+  ]
+}

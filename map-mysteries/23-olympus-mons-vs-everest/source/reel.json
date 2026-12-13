@@ -1,0 +1,69 @@
+{
+  "title": "The Volcano That Makes Everest Look Small",
+  "number": 23,
+  "lines": [
+    {
+      "say": "Everest is Earth's tallest mountain, but Mars has it beat by a lot.",
+      "head": "*Everest* Isn't Even Close"
+    },
+    {
+      "say": "Meet Olympus Mons, the largest volcano in the entire solar system.",
+      "head": "Meet *Olympus Mons*"
+    },
+    {
+      "say": "It stands about 22 kilometers tall.",
+      "head": "*22 Kilometers* Tall",
+      "sfx_at": [["tall.", "ping"]]
+    },
+    {
+      "say": "That's roughly two and a half Mount Everests, stacked on top of each other.",
+      "head": "*2.5 Everests* Stacked Up"
+    },
+    {
+      "say": "Its base alone is about the size of the state of Arizona.",
+      "head": "Base the Size of *Arizona*"
+    },
+    {
+      "say": "So why can Mars grow a mountain this big?",
+      "head": "*Why* Grow So Big?"
+    },
+    {
+      "say": "Earth's crust keeps shifting, so volcanoes move off their hot spots.",
+      "head": "*Earth's Crust* Keeps Shifting"
+    },
+    {
+      "say": "Mars' crust stays still, so eruptions pile up in the same spot for ages.",
+      "head": "*Mars' Crust* Stays Still",
+      "sfx_at": [["ages.", "whoosh"]]
+    },
+    {
+      "say": "Layer after layer built up into a mountain bigger than a country.",
+      "head": "*Layer by Layer*, It Grew"
+    },
+    {
+      "say": "Mars has no sea level, so scientists measure height from its base instead.",
+      "head": "No *Sea Level* on Mars"
+    },
+    {
+      "say": "Even by that measure, nothing on Earth comes close.",
+      "head": "*Nothing* on Earth Compares"
+    },
+    {
+      "say": "It's a top target for future Mars missions.",
+      "head": "A Top *Mars Mission* Target",
+      "sfx_at": [["missions.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us if you'd dare to climb it.",
+      "head": "Would *You* Climb It?"
+    }
+  ],
+  "next": "The land on Earth that no country wants to claim",
+  "caption": "Mars' Olympus Mons is roughly two and a half Mount Everests stacked up, with a base the size of Arizona. Would you dare to climb it?",
+  "hashtags": ["#MapMysteries", "#Mars", "#SpaceFacts", "#MapFacts"],
+  "poster": "A colossal red volcano towering over a tiny Mount Everest silhouette for scale, a starry Martian sky above, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Olympus Mons on Mars is the largest known volcano in the solar system, with a base roughly 600 km across (about the size of Arizona) and a height commonly cited as around 22 km, often described as about two and a half times the height of Mount Everest (about 8,850 m).", "source": "Space.com, 'Olympus Mons: The largest volcano in the solar system'"},
+    {"claim": "Because Mars' crust does not shift the way Earth's plates do, magma kept erupting from the same hot spot for a very long time, letting lava layers build up into one enormous shield volcano instead of a chain of smaller ones; height is measured from the volcano's base since Mars has no sea level.", "source": "EBSCO Research Starters, 'Olympus Mons'; NASA Mars Exploration"}
+  ]
+}

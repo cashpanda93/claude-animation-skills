@@ -1,0 +1,69 @@
+{
+  "title": "Why This African Country Is a Long, Thin Sliver",
+  "number": 52,
+  "lines": [
+    {
+      "say": "The Gambia is one of the strangest shapes on the map.",
+      "head": "A *Strange Shape* on Maps"
+    },
+    {
+      "say": "It's a thin sliver of land, swallowed almost entirely by Senegal.",
+      "head": "*Swallowed* by Senegal"
+    },
+    {
+      "say": "The country stretches over three hundred kilometers inland from the coast.",
+      "head": "*300+ Kilometers* Inland",
+      "sfx_at": [["coast.", "ping"]]
+    },
+    {
+      "say": "Yet it's barely fifty kilometers wide at its widest point.",
+      "head": "Just *50 Kilometers* Wide"
+    },
+    {
+      "say": "There's a popular legend about why the border looks like that.",
+      "head": "A *Popular Legend* Explains Why"
+    },
+    {
+      "say": "Supposedly, a British gunboat sailed up the river firing cannons.",
+      "head": "A *British Gunboat* Fired Cannons"
+    },
+    {
+      "say": "Wherever the cannonballs landed became the edge of the colony.",
+      "head": "*Cannonballs* Marked the Edge"
+    },
+    {
+      "say": "It's a great story, but historians say it never actually happened.",
+      "head": "*Historians Say* It's False",
+      "sfx_at": [["happened.", "whoosh"]]
+    },
+    {
+      "say": "The real border came from an eighteen eighty nine treaty.",
+      "head": "An *1889 Treaty*, Really"
+    },
+    {
+      "say": "Surveyors just drew lines running parallel to the river itself.",
+      "head": "*Surveyors* Traced the River"
+    },
+    {
+      "say": "Britain kept the river, France took everything else around it.",
+      "head": "*Britain Kept* the River"
+    },
+    {
+      "say": "The myth just explains the shape better than paperwork does.",
+      "head": "The *Myth* Fits Better",
+      "sfx_at": [["does.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us which version you believed first.",
+      "head": "Which *Version* Did You Believe?"
+    }
+  ],
+  "next": "The radar map that revealed almost all of Venus's hidden surface",
+  "caption": "The Gambia is a thin sliver of land, barely 50 km wide but over 300 km long, almost entirely surrounded by Senegal. Legend says a British gunboat fired cannons up the river to mark the border, but historians say that's false: the real line came from an 1889 Anglo-French treaty and later surveys. Which version did you believe?",
+  "hashtags": ["#MapMysteries", "#Gambia", "#Africa", "#Geography"],
+  "poster": "A narrow, winding sliver of land tracing a river, almost completely enclosed by a much larger neighboring country, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "The Gambia is the smallest country in mainland Africa, a narrow strip of land roughly 320-330 km long (east to west from the Atlantic coast) but only about 48-50 km wide at its widest point, with a land area around 10,000-10,120 sq km. It is almost entirely surrounded by Senegal, sharing a 749 km land border with it, except for its short Atlantic coastline.", "source": "CIA World Factbook, 'The Gambia'; Wikipedia, 'Geography of the Gambia'"},
+    {"claim": "A popular legend holds that The Gambia's borders were drawn based on the range of a British gunboat's cannons fired up the Gambia River, with the land within cannon-shot range becoming British territory. Historians and sources including Atlas Obscura say there is no documentary evidence for this story; the actual border was set by the 1889 Anglo-French Convention and demarcated by a Franco-British boundary survey commission (which began surveying around 1891), running in lines roughly parallel to the Gambia River.", "source": "Atlas Obscura, 'The True History of the Gambia's Bizarre Origin Story'; Al Jazeera, 'Ever wonder why Africa's borders appear so strange?'"}
+  ]
+}

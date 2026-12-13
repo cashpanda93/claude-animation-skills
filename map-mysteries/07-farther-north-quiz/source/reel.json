@@ -1,0 +1,85 @@
+{
+  "title": "Farther North Than You Think",
+  "number": 7,
+  "lines": [
+    {
+      "say": "This map quiz will mess with your head.",
+      "head": "This *quiz* will mess you"
+    },
+    {
+      "say": "Which city sits farther north: London or Calgary?",
+      "head": "*London* or Calgary?",
+      "sfx_at": [["Calgary", "ping"]]
+    },
+    {
+      "say": "Most people guess Calgary. It feels colder, more arctic.",
+      "head": "Feels *colder*, more arctic"
+    },
+    {
+      "say": "Wrong. London is actually farther north, by a hair.",
+      "head": "*London* wins, barely",
+      "sfx_at": [["Wrong", "pop"]]
+    },
+    {
+      "say": "Round two. Winnipeg or Paris?",
+      "head": "*Winnipeg* or Paris?",
+      "sfx_at": [["Paris", "ping"]]
+    },
+    {
+      "say": "Winnipeg wins again, sitting a degree north of Paris.",
+      "head": "*Winnipeg* wins again",
+      "sfx_at": [["wins", "pop"]]
+    },
+    {
+      "say": "Last one. Rome or Chicago?",
+      "head": "*Rome* or Chicago?",
+      "sfx_at": [["Chicago", "ping"]]
+    },
+    {
+      "say": "It is basically a tie, within a tenth of a degree.",
+      "head": "Basically a *tie*"
+    },
+    {
+      "say": "So why does London feel so much milder than Calgary?",
+      "head": "Why does *London* feel milder?"
+    },
+    {
+      "say": "Ocean currents. Warm water drifts across the Atlantic toward Europe.",
+      "head": "*Ocean currents* carry warmth",
+      "sfx_at": [["currents", "whoosh"]]
+    },
+    {
+      "say": "That current can add twenty degrees to a January afternoon.",
+      "head": "Plus *20 degrees* in January",
+      "sfx_at": [["twenty", "ping"]]
+    },
+    {
+      "say": "Latitude sets the angle of sunlight. Currents decide if you freeze.",
+      "head": "Latitude *vs* ocean currents"
+    },
+    {
+      "say": "Three cities. Same line on the globe. Totally different winters.",
+      "head": "Same line, different *winters*",
+      "sfx_at": [["different", "swell"]]
+    },
+    {
+      "say": "How many did you guess right?",
+      "head": "How many did *you* guess?"
+    },
+    {
+      "say": "Like, follow, share, and comment your score.",
+      "head": "Comment your *score*"
+    }
+  ],
+  "next": "A country you can fly over entirely in ten minutes",
+  "caption": "London sits farther north than Calgary, Winnipeg beats Paris, and Rome ties Chicago. Latitude says they should have the same winter. Ocean currents say otherwise. How many did you get right?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapQuiz", "#MapFacts"],
+  "poster": "A world strip with three latitude lines and paired city pins (London/Calgary, Winnipeg/Paris, Rome/Chicago), a big VS badge, Atlas the globe mascot looking puzzled.",
+  "facts": [
+    {"claim": "London (about 51.5 degrees N) sits slightly farther north than Calgary (about 51.0 degrees N), despite Calgary's reputation for harsher winters.", "source": "Brilliant Maps, city latitude comparisons"},
+    {"claim": "Winnipeg (about 49.9 degrees N) is farther north than Paris (about 48.8 degrees N) by roughly a degree of latitude.", "source": "WorldAtlas, 'How far north most of Europe actually sits compared to the US'"},
+    {"claim": "Rome and Chicago sit at almost identical latitude, both near 41.9 degrees north.", "source": "WorldAtlas, 'How far north most of Europe actually sits compared to the US'"},
+    {"claim": "London's average January high is about 47F while Calgary's is in the low 30s F, a gap driven by warm ocean currents reaching western Europe.", "source": "LiveScience, 'Why do European cities have milder winters'"},
+    {"claim": "Scientists attribute Europe's milder winters at northern latitudes partly to ocean heat carried inland by prevailing winds off the Atlantic.", "source": "LiveScience, 'Why do European cities have milder winters'"}
+  ]
+}

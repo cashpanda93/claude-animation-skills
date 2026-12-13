@@ -1,0 +1,70 @@
+{
+  "title": "Map Quiz: Can You Guess the World's Highest Capital?",
+  "number": 50,
+  "lines": [
+    {
+      "say": "Quick map quiz: which capital city sits highest above sea level?",
+      "head": "*Highest Capital* Quiz"
+    },
+    {
+      "say": "Is it La Paz, Bolivia? Thimphu, Bhutan? Or somewhere else?",
+      "head": "*La Paz* or *Thimphu*?"
+    },
+    {
+      "say": "The answer is La Paz, Bolivia, by a wide margin.",
+      "head": "*La Paz* Wins, Easily",
+      "sfx_at": [["margin.", "ping"]]
+    },
+    {
+      "say": "La Paz sits about three thousand six hundred meters up.",
+      "head": "*3,600 Meters* Up"
+    },
+    {
+      "say": "That's nearly forty percent of the height of Mount Everest.",
+      "head": "*40%* of Everest's Height"
+    },
+    {
+      "say": "Thimphu, Bhutan comes in way lower, around two thousand three hundred meters.",
+      "head": "*Thimphu* Is Much Lower",
+      "sfx_at": [["meters.", "whoosh"]]
+    },
+    {
+      "say": "But here's the twist: La Paz isn't even Bolivia's official capital.",
+      "head": "*Not* the Official Capital?"
+    },
+    {
+      "say": "On paper, Bolivia's constitutional capital is actually Sucre.",
+      "head": "*Sucre* Is the Real One"
+    },
+    {
+      "say": "La Paz just happens to be where the government actually works.",
+      "head": "*La Paz* Just Runs Things",
+      "sfx_at": [["works.", "shimmer"]]
+    },
+    {
+      "say": "So the highest capital title comes with an asterisk.",
+      "head": "An *Asterisk* on the Title"
+    },
+    {
+      "say": "Altitude sickness is a real concern for new visitors there.",
+      "head": "*Altitude Sickness* Is Real"
+    },
+    {
+      "say": "Highest seat of government on Earth, technically unofficial.",
+      "head": "*Highest*, Technically Unofficial",
+      "sfx_at": [["unofficial.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us if you guessed it right.",
+      "head": "Did *You* Guess Right?"
+    }
+  ],
+  "next": "The longest border on Earth, shared by just two countries",
+  "caption": "Quick map quiz: the world's highest capital is La Paz, Bolivia, about 3,600 meters up, nearly 40% of Everest's height. But here's the twist: La Paz isn't even Bolivia's official capital, that's Sucre. Did you guess right?",
+  "hashtags": ["#MapMysteries", "#MapQuiz", "#Bolivia", "#Geography"],
+  "poster": "A city built up a steep mountainside at extreme altitude with snow-capped peaks behind it, a giant question mark hovering above, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "La Paz, Bolivia is widely cited as the world's highest capital city (seat of government), at roughly 3,640-3,650 meters above sea level, nearly 40% of Mount Everest's height; Thimphu, Bhutan, often cited as the next-highest, sits at roughly 2,320-2,334 meters, well over a kilometer lower.", "source": "Guinness World Records, 'Highest capital'; WorldAtlas, 'The Highest Capital Cities in the World'"},
+    {"claim": "La Paz is Bolivia's seat of government (executive, legislative, and electoral branches), but it is not the country's constitutional capital on paper; Bolivia's constitution names Sucre as the official capital, and Sucre still hosts the judicial branch (Bolivia's Supreme Court), a split dating back to the aftermath of the 1899 Federal War.", "source": "Wikipedia, 'Bolivia'; Wikipedia, 'Sucre'"}
+  ]
+}

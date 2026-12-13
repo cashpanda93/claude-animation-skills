@@ -1,0 +1,69 @@
+{
+  "title": "The Country With the Most Time Zones",
+  "number": 30,
+  "lines": [
+    {
+      "say": "France has more time zones than any country on Earth.",
+      "head": "*Most Time Zones* on Earth"
+    },
+    {
+      "say": "Twelve time zones, officially, more than any other nation on the planet.",
+      "head": "*12 Time Zones* Total",
+      "sfx_at": [["planet.", "ping"]]
+    },
+    {
+      "say": "Not Russia. Not the United States. France.",
+      "head": "Not *Russia* or *the US*"
+    },
+    {
+      "say": "Mainland France itself sits in just one single time zone.",
+      "head": "*Mainland France*: Just One Zone"
+    },
+    {
+      "say": "All those extra zones come from territories scattered across the globe.",
+      "head": "Thanks to *Overseas Territories*"
+    },
+    {
+      "say": "French Guiana in South America keeps its own time.",
+      "head": "*French Guiana* Keeps Its Time"
+    },
+    {
+      "say": "So does Tahiti, way out in the Pacific Ocean.",
+      "head": "*Tahiti* in the Pacific",
+      "sfx_at": [["Ocean.", "whoosh"]]
+    },
+    {
+      "say": "Add islands scattered through the Caribbean and the Indian Ocean too.",
+      "head": "Plus *Caribbean* and *Indian Ocean*"
+    },
+    {
+      "say": "There's even a tiny territory near Antarctica.",
+      "head": "Even a Slice *Near Antarctica*"
+    },
+    {
+      "say": "Counting that one, France technically touches thirteen time zones.",
+      "head": "*13 Zones*, Counting Antarctica",
+      "sfx_at": [["zones.", "shimmer"]]
+    },
+    {
+      "say": "Russia and the U.S. each only manage eleven.",
+      "head": "*Russia* and *the US*: Eleven"
+    },
+    {
+      "say": "It's one country alone, spread across almost every time zone on the map.",
+      "head": "*One Country*, Nearly Every Zone"
+    },
+    {
+      "say": "Like, follow, share, and tell us which zone you're in.",
+      "head": "What *Zone* Are You In?"
+    }
+  ],
+  "next": "China spans five time zones but uses just one",
+  "caption": "France has 12 time zones (13 counting its Antarctic claim), more than Russia or the US, all thanks to overseas territories scattered across the globe. Which zone are you in?",
+  "hashtags": ["#MapMysteries", "#France", "#TimeZones", "#MapFacts"],
+  "poster": "A world map with glowing pins scattered across South America, the Pacific, the Caribbean, the Indian Ocean and Antarctica, each pin trailing a tiny clock, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "France has 12 time zones (13 for part of the year, counting a shift in Saint Pierre and Miquelon, or its Antarctic claim), more than any other country; Russia and the United States each have 11.", "source": "Guinness World Records, 'Country with the most time zones'; timeanddate.com"},
+    {"claim": "Mainland France itself uses a single time zone; the extra zones come from overseas territories and collectivities in South America (French Guiana), the Caribbean, the Indian Ocean, the Pacific (including French Polynesia/Tahiti) and the French Southern and Antarctic Lands.", "source": "Wikipedia, 'Time in France'; Guinness World Records"}
+  ]
+}

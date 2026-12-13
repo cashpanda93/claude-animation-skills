@@ -1,0 +1,70 @@
+{
+  "title": "Map Quiz: Which City Sits on Two Continents?",
+  "number": 43,
+  "lines": [
+    {
+      "say": "Here's a map quiz most people get wrong the first time.",
+      "head": "*Two Continents* Quiz"
+    },
+    {
+      "say": "Quick quiz: which major city sits on two different continents?",
+      "head": "Which *City*? Two Continents"
+    },
+    {
+      "say": "One famous city actually straddles Europe and Asia at once.",
+      "head": "*Straddles* Europe and Asia",
+      "sfx_at": [["once.", "ping"]]
+    },
+    {
+      "say": "That city is Istanbul, split by a strait called the Bosphorus.",
+      "head": "*Istanbul* Splits the Difference"
+    },
+    {
+      "say": "The Bosphorus is only about thirty-one kilometers long.",
+      "head": "*31 Kilometers* of Water"
+    },
+    {
+      "say": "One side of the city sits in Europe, the other in Asia.",
+      "head": "*Europe* on One Side"
+    },
+    {
+      "say": "Two bridges and an underwater rail line link the two sides.",
+      "head": "*Bridges* Link the Sides",
+      "sfx_at": [["sides.", "whoosh"]]
+    },
+    {
+      "say": "Millions of people cross continents just commuting to work.",
+      "head": "Commuting *Across Continents*"
+    },
+    {
+      "say": "Istanbul began on the European side, founded over two thousand years ago.",
+      "head": "*2,000 Years* of History",
+      "sfx_at": [["ago.", "shimmer"]]
+    },
+    {
+      "say": "Today most of its business still happens on that European side.",
+      "head": "*Business* Stays in Europe"
+    },
+    {
+      "say": "No other major city in the world does this quite like Istanbul.",
+      "head": "*No Other* City Like It"
+    },
+    {
+      "say": "One city, two continents, one incredible daily commute.",
+      "head": "*One City*, Two Continents",
+      "sfx_at": [["commute.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us which continent you'd live on.",
+      "head": "Which *Continent* Would You Pick?"
+    }
+  ],
+  "next": "Every country that the equator actually runs through",
+  "caption": "Quick map quiz: which major city sits on two continents at once? It's Istanbul, split by the Bosphorus strait, with Europe on one side and Asia on the other. Which continent would you live on?",
+  "hashtags": ["#MapMysteries", "#MapQuiz", "#Istanbul", "#Geography"],
+  "poster": "A city skyline split down the middle by a winding blue strait, one side labeled EUROPE and the other ASIA, a bridge connecting them, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Istanbul, Turkey is widely described as the only major city in the world situated on two continents, split by the Bosphorus strait, which forms the natural boundary between Europe and Asia; the Bosphorus is about 31 km long.", "source": "Amusing Planet, 'Istanbul, The City That Lies in Two Continents'; WorldAtlas, 'Which City Is in Two Continents?'"},
+    {"claim": "Two road bridges (the Bosphorus Bridge, opened 1988, and the Fatih Sultan Mehmet Bridge, opened 1988/2004) and the Marmaray undersea rail tunnel connect Istanbul's European and Asian sides; the city's historic core and most of its commercial center are on the European side, where it was founded as ancient Byzantium around 660 BCE.", "source": "WorldAtlas, 'Bosphorus Strait'; Istanbul.com, 'The Geography of Istanbul'"}
+  ]
+}

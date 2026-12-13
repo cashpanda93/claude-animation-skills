@@ -1,0 +1,81 @@
+{
+  "title": "The State That's Always Drawn Too Small",
+  "number": 20,
+  "lines": [
+    {
+      "say": "Look at any US map. Alaska is probably too small.",
+      "head": "*Alaska* is drawn too small"
+    },
+    {
+      "say": "Most maps stick it in a tiny box.",
+      "head": "Shoved into a *tiny box*"
+    },
+    {
+      "say": "That box makes Alaska look smaller than Texas.",
+      "head": "Looks *smaller* than Texas",
+      "sfx_at": [["Texas.", "ping"]]
+    },
+    {
+      "say": "It's usually squeezed in next to a tiny Hawaii too.",
+      "head": "Squeezed in next to *Hawaii*"
+    },
+    {
+      "say": "In reality, Alaska is way bigger than Texas.",
+      "head": "Actually *bigger* than Texas",
+      "sfx_at": [["Texas.", "pop"]]
+    },
+    {
+      "say": "Almost two and a half times bigger, in fact.",
+      "head": "*2.5x* bigger, in fact"
+    },
+    {
+      "say": "Alaska alone is bigger than Texas, California, and Montana combined.",
+      "head": "Bigger than *3 states* combined",
+      "sfx_at": [["combined.", "pop"]]
+    },
+    {
+      "say": "If you drop real Alaska onto the lower 48...",
+      "head": "Drop it on *the map*"
+    },
+    {
+      "say": "it stretches from California all the way to Florida.",
+      "head": "*Coast to coast*, basically"
+    },
+    {
+      "say": "So why is it always drawn so small?",
+      "head": "Why *shrink it* at all",
+      "sfx_at": [["small?", "ping"]]
+    },
+    {
+      "say": "The US is too wide to fit it at scale.",
+      "head": "Just *too wide* to fit"
+    },
+    {
+      "say": "So mapmakers shrink it down and tuck it into a corner.",
+      "head": "Shrunk and *tucked away*"
+    },
+    {
+      "say": "It's one of the biggest, most underestimated places on Earth.",
+      "head": "*Underestimated*, to say the least"
+    },
+    {
+      "say": "Next time you see that tiny box, remember what's really there.",
+      "head": "Remember *what's really there*",
+      "sfx_at": [["there.", "pop"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us what else gets drawn too small.",
+      "head": "What else gets *shrunk*"
+    }
+  ],
+  "next": "The war zone that became a wildlife paradise",
+  "caption": "Most US maps squeeze Alaska into a tiny inset box, making it look smaller than Texas. In reality, Alaska is almost 2.5 times bigger than Texas, and bigger than Texas, California, and Montana combined. Dropped onto the lower 48 at true scale, it stretches coast to coast. What else do you think gets drawn too small on maps?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapFacts", "#Alaska"],
+  "poster": "Atlas the globe mascot standing next to a tiny inset map box labeled ALASKA, while a huge glowing outline of the real state looms behind it over a map of the US.",
+  "facts": [
+    {"claim": "Alaska covers about 663,300 square miles, nearly two and a half times the area of Texas (about 268,600 square miles).", "source": "Alaska Business Magazine, 'How Big is Alaska?'; WorldAtlas, 'How big Alaska is compared to the lower 48'"},
+    {"claim": "Alaska's land area (about 663,300 sq mi) is larger than the combined area of Texas, California, and Montana (roughly 579,300 sq mi together).", "source": "Alaska Business Magazine; WorldAtlas"},
+    {"claim": "Most maps and atlases place Alaska in a small inset box near Hawaii, at a different (smaller) scale than the rest of the United States, because the true geographic span of Alaska and the continental US is too wide to fit on one page at a single scale.", "source": "WorldAtlas, 'How big Alaska is compared to the lower 48'; Brilliant Maps"},
+    {"claim": "When overlaid at true scale onto the lower 48 states, Alaska's length stretches from the West Coast to roughly the East Coast of the continental United States.", "source": "Matador Network, 'Mapped: The real size of Alaska'"}
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Mars Has Ice Caps You Can See From Earth",
+  "number": 29,
+  "lines": [
+    {
+      "say": "Mars has ice caps bright enough to see from Earth.",
+      "head": "*Ice Caps* You Can See"
+    },
+    {
+      "say": "Even a small telescope will show bright white patches at its poles.",
+      "head": "Spot Them *With a Telescope*"
+    },
+    {
+      "say": "Underneath, they're mostly water ice mixed with dust.",
+      "head": "Mostly *Water Ice* and Dust"
+    },
+    {
+      "say": "Every winter, a layer of frozen carbon dioxide forms on top.",
+      "head": "*Frozen CO2* Forms on Top",
+      "sfx_at": [["top.", "ping"]]
+    },
+    {
+      "say": "That's right, dry ice, freezing straight out of the thin Martian air.",
+      "head": "That's *Frozen Dry Ice*"
+    },
+    {
+      "say": "As much as a quarter of Mars' atmosphere freezes onto the poles.",
+      "head": "*A Quarter* of the Air"
+    },
+    {
+      "say": "When spring arrives, the sun warms that ice back into gas.",
+      "head": "Spring *Turns It* to Gas",
+      "sfx_at": [["gas.", "whoosh"]]
+    },
+    {
+      "say": "The caps shrink through summer, then grow again each winter.",
+      "head": "*Shrink* Then *Grow* Again"
+    },
+    {
+      "say": "The south cap even keeps a permanent layer the north loses completely.",
+      "head": "*North and South* Differ"
+    },
+    {
+      "say": "Astronomers have tracked these caps from backyard telescopes for over a century.",
+      "head": "*Over a Century* of Watching",
+      "sfx_at": [["century.", "shimmer"]]
+    },
+    {
+      "say": "It's one of the easiest alien weather patterns to watch from home.",
+      "head": "*Alien Weather* You Can Watch"
+    },
+    {
+      "say": "Next time you look up, remember another planet is having its own seasons.",
+      "head": "*Another Planet*, Its Own Seasons"
+    },
+    {
+      "say": "Like, follow, share, and tell us what you'd study next.",
+      "head": "What Would *You* Study?"
+    }
+  ],
+  "next": "The country with the most time zones in the world",
+  "caption": "Mars has real ice caps bright enough to spot through a small backyard telescope, growing and shrinking with the Martian seasons. What would you study next?",
+  "hashtags": ["#MapMysteries", "#Mars", "#SpaceFacts", "#MapFacts"],
+  "poster": "A red Mars globe with glowing white polar ice caps at top and bottom, a small telescope silhouette in the foreground pointed at it, a starry sky behind, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Mars has two polar ice caps built mainly from layered water ice and dust, visible as bright white patches through amateur telescopes from Earth.", "source": "ASU Mars Education (marsed.asu.edu); Wikipedia, 'Martian polar ice caps'"},
+    {"claim": "Each winter a seasonal layer of frozen carbon dioxide (dry ice) forms over the caps; NASA JPL estimates roughly 25-30% of Mars' thin CO2 atmosphere freezes out onto the poles in winter, then sublimates back to gas in spring and summer, and the caps have been tracked from Earth-based telescopes since the 19th century.", "source": "NASA JPL, 'Growth and Retreat of the CO2 Ice at the Martian Poles'; ASU Mars Education"}
+  ]
+}

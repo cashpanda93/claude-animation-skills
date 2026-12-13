@@ -1,0 +1,32 @@
+{
+  "title": "The Town Split by a Crooked Border",
+  "lines": [
+    {"say": "This house has two front doors, in two countries.", "head": "Two doors, *two countries*", "sfx_at": [["two", "ping"]]},
+    {"say": "Welcome to Baarle, half Dutch, half Belgian.", "head": "Welcome to *Baarle*"},
+    {"say": "On a map, it looks like a jigsaw puzzle exploded.", "head": "A *jigsaw* exploded", "sfx_at": [["exploded", "reveal"]]},
+    {"say": "Belgium has twenty two islands of land inside the Netherlands here.", "head": "*22* Belgian islands"},
+    {"say": "Seven of those even hide a tiny Dutch patch inside.", "head": "*7* hide a Dutch patch"},
+    {"say": "In all, Baarle is split into about twenty six pieces.", "head": "*26* pieces total"},
+    {"say": "So how do you know which country you're standing in?", "head": "Which *country* are you in?"},
+    {"say": "Look down. A line of white crosses runs along the street.", "head": "Follow the *white crosses*"},
+    {"say": "Cross it, and your taxes and mailbox change country.", "head": "Even your *mailbox* changes"},
+    {"say": "One house on Loveren street sits on the line.", "head": "One house, *on the line*"},
+    {"say": "Its front door decides everything.", "head": "The *front door* decides"},
+    {"say": "So the owners moved the door to pick their country.", "head": "They *moved the door*"},
+    {"say": "Shops here used to close on different days, depending on the side.", "head": "Different *closing days*"},
+    {"say": "During border disputes, one country's law stopped at a kitchen wall.", "head": "Law stops at *kitchen wall*", "sfx_at": [["wall", "hush"]]},
+    {"say": "Would you want to live in a house with two addresses?", "head": "Two *addresses*. Would you?"}
+  ],
+  "next": "Guess the country by its outline",
+  "caption": "This house has two front doors in two different countries. Would you want two addresses?",
+  "hashtags": ["#MapMysteries", "#Geography", "#Belgium", "#Netherlands"],
+  "poster": "A quiet European street seen from above, a dotted border line zig-zagging between red-roofed houses with small flags on doors, Atlas the globe standing on the line looking surprised, headline 'Two doors, two countries'.",
+  "facts": [
+    {"claim": "Baarle-Hertog (Belgium) and Baarle-Nassau (Netherlands) form a tangle of enclaves: Belgium has about 22 exclaves inside Dutch territory, with the municipality made up of roughly 26 separate parcels in total", "source": "Wikipedia, 'Baarle-Hertog' and 'Baarle-Nassau'"},
+    {"claim": "Seven of those Belgian enclaves contain a smaller Dutch counter-enclave inside them", "source": "Wikipedia, 'Baarle-Hertog'"},
+    {"claim": "White crosses and markers set into the pavement trace the border through streets and squares", "source": "Atlas Obscura, 'House with Two Numbers'; Brussels Times, 'Hidden Belgium: the house with a border running through the front door'"},
+    {"claim": "A house straddling the border belongs to the country where its front door is located; one home on Loveren street has a Belgian number (Loveren 2) and a Dutch number (Loveren 19) because the border runs through it", "source": "Atlas Obscura; Brussels Times"},
+    {"claim": "Historic accounts describe shopping-hour and licensing rules that differed by side of a building during the era before EU harmonisation", "source": "Dutch Genealogy, 'The Bizarre Borders of Baarle'; Wanderlust, 'The town that straddles Belgium and the Netherlands'"}
+  ],
+  "number": 2
+}

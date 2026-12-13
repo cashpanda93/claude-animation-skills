@@ -1,0 +1,30 @@
+{
+  "name": "Map Mysteries",
+  "status": "new",
+  "engine": "studio",
+  "notes": "New page. Goes live after Dec 19, in the 4:00 PM ET slot. Build the first reels ahead, hold for owner approval.",
+  "bio": "Strange borders, map quizzes, and worlds beyond ours. New reel every day.",
+  "tone": "curious, playful, a little competitive on the quizzes; every place claim fact-checked against an atlas or primary source",
+  "slot_et": "4:00 PM ET",
+  "length_s": [45, 60],
+  "words": [115, 145],
+  "voice": {"kokoro": "bf_isabella", "speed": 1.08},
+  "mood": "playful",
+  "palette": {
+    "bg": ["#0E3E63", "#071F33"],
+    "accent": "#E8D7A8",
+    "accent2": "#5CC8FF",
+    "ink": "#FFFFFF",
+    "ink_dark": "#071F33",
+    "plate": "#071F33",
+    "accent_ink": "#071F33"
+  },
+  "fonts": {"head": "Poppins", "body": "Inter"},
+  "background": "atlas",
+  "seed": 17,
+  "mascot": {"name": "Atlas", "kind": "atlas", "desc": "a small spinning globe with a friendly face, ocean blue and parchment continents, a map pin tucked behind it"},
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another map mystery.",
+  "end_title": "NEW MAP TOMORROW",
+  "caption_style": {"hashtags": ["#MapMysteries", "#Geography", "#MapFacts"]},
+  "slug": "map-mysteries"
+}
