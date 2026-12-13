@@ -36,20 +36,20 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 
 ## 2. MMA in 30 Seconds, series 2 (from Jan 1)
 
-Engine: moves from the series-1 stick-figure kit to `studio/make.py` for series 2 (no stick figures), per `studio/pages/mma-in-30-seconds.json`. Checked `claude/determined-franklin-bmr5he` first: `nunes-two-belts` and `why-octagon` are already built in series 1, so they are not in this queue.
+Engine: moves from the series-1 stick-figure kit to `studio/make.py` for series 2 (no stick figures), per `studio/pages/mma-in-30-seconds.json`. Checked `claude/determined-franklin-bmr5he` first: series 1 holds 20 reels (couture-43, first-womens-fight, gracie-shamrock, griffin-bonnar, holm-rousey, jimmerson-one-glove, jon-jones-youngest, khabib-retires, liddell-ortiz, masvidal-askren, mcgregor-aldo, ngannou-road, nunes-two-belts, serra-gsp, silva-sonnen, ufc-100, ufc-history, ufc-wwe-tko, ufc12-weight-classes, ufc205-msg, why-octagon); none of them overlap this queue's 10 topics. Engine additions this build: an `octagon` mascot (red-and-white cage badge, in `studio/mascots.py`) and a `cage` chain-link background style (in `studio/core/look.py`), both saved under `engine-changes/` for merging into `claude/reel-studio-engine`.
 
-| # | Topic | Status |
-|---|---|---|
-| 1 | Silva front kick | queued |
-| 2 | Weidman-Silva | queued |
-| 3 | GSP-Bisping | queued |
-| 4 | Demetrious Johnson | queued |
-| 5 | Khabib-McGregor | queued |
-| 6 | Zhang-Jedrzejczyk | queued |
-| 7 | Adesanya-Pereira | queued |
-| 8 | Holloway at UFC 300 | queued |
-| 9 | Fedor | queued |
-| 10 | First two-division champion | queued |
+| # | Slug | Topic | Status |
+|---|---|---|---|
+| 1 | silva-front-kick | Silva front kick KO of Belfort (UFC 126) | built |
+| 2 | weidman-silva | Weidman KO of Silva (UFC 162) | built |
+| 3 | gsp-bisping | GSP's comeback sub of Bisping (UFC 217) | built |
+| 4 | — | Demetrious Johnson | queued |
+| 5 | — | Khabib-McGregor | queued |
+| 6 | — | Zhang-Jedrzejczyk | queued |
+| 7 | — | Adesanya-Pereira | queued |
+| 8 | — | Holloway at UFC 300 | queued |
+| 9 | — | Fedor | queued |
+| 10 | — | First two-division champion | queued |
 
 ## 3. Deep Space Daily, series 2 (from Jan 2)
 

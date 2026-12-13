@@ -1,0 +1,47 @@
+{
+  "name": "MMA in 30 Seconds",
+  "status": "active",
+  "engine": "stick-figure (legacy) -> studio from series 2",
+  "engine_path": "skills/stick-figure/engine/make.sh",
+  "notes": "Queued reels stay as built. New reels from Dec 30 move to the studio's higher-standard look (no stick figures). Never imply UFC affiliation; caption carries 'Unofficial, not affiliated with the UFC'.",
+  "facebook": "https://www.facebook.com/profile.php?id=61597361045838",
+  "bio": "MMA history and fight stories in 30 seconds. New reels daily. Not affiliated with the UFC or any promotion.",
+  "slot_et": "4:00 AM (do not disrupt)",
+  "length_s": [
+    26,
+    35
+  ],
+  "words": [
+    75,
+    90
+  ],
+  "voice": {
+    "kokoro": "am_michael",
+    "speed": 1.1
+  },
+  "mood": "tense",
+  "background": "cage",
+  "palette": {
+    "bg": [
+      "#1A0000",
+      "#000000"
+    ],
+    "accent": "#E10600",
+    "accent2": "#FFFFFF",
+    "ink": "#FFFFFF",
+    "ink_dark": "#1A0000",
+    "plate": "#1A0000",
+    "accent_ink": "#FFFFFF"
+  },
+  "fonts": {"head": "Poppins", "body": "Inter"},
+  "seed": 23,
+  "mascot": {
+    "name": "octagon motif",
+    "kind": "octagon",
+    "desc": "a red-and-white eight-sided cage badge with a friendly face"
+  },
+  "cta": "Like, follow, share, and comment, and come back tomorrow",
+  "end_title": "NEW FIGHT STORY TOMORROW",
+  "caption_style": {"hashtags": ["#MMAHistory", "#Fighting", "#MMAFacts", "#CombatSports"]},
+  "slug": "mma-in-30-seconds"
+}

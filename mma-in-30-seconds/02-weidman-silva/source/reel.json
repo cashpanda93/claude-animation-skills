@@ -1,0 +1,50 @@
+{
+  "title": "The Fighter Who Finally Beat the Unbeatable",
+  "number": 2,
+  "lines": [
+    {
+      "say": "Anderson Silva hadn't lost a fight in the UFC for almost seven years.",
+      "head": "The Fighter Who *Beat* Silva"
+    },
+    {
+      "say": "Then an undefeated wrestler named Chris Weidman stepped into the cage.",
+      "head": "Then Came *Chris Weidman*"
+    },
+    {
+      "say": "Midway through round two, Silva dropped his hands and started taunting him.",
+      "head": "Silva Got *Cocky*",
+      "sfx_at": [["taunting", "ping"]]
+    },
+    {
+      "say": "He waved Weidman forward like the fight was already decided.",
+      "head": "A *Dare*, Not a Guard"
+    },
+    {
+      "say": "Weidman answered with a short left hook, right through the taunt.",
+      "head": "One *Left Hook*",
+      "sfx_at": [["hook,", "whoosh"]]
+    },
+    {
+      "say": "Silva collapsed, and the ref stopped it in round two.",
+      "head": "Down Went the *Legend*",
+      "sfx_at": [["collapsed,", "pop"]]
+    },
+    {
+      "say": "It ended Silva's seven-year reign and his seventeen-fight win streak.",
+      "head": "*Seven Years* Ended"
+    },
+    {
+      "say": "Weidman became champion, and MMA got one of its biggest shocks ever.",
+      "head": "The *Upset* of the Decade",
+      "sfx_at": [["champion,", "shimmer"]]
+    }
+  ],
+  "next": "The fight everyone still argues about: GSP vs Bisping",
+  "caption": "Anderson Silva seemed unbeatable, until one taunt went badly wrong. Did you watch this fight live when it happened?",
+  "hashtags": ["#MMAHistory", "#ChrisWeidman", "#Fighting", "#MMAFacts"],
+  "poster": "Two fighter silhouettes in the octagon, one with hands dropped and taunting, the other cocked back mid-punch, title text stamped across the top like a fight poster.",
+  "facts": [
+    {"claim": "Chris Weidman knocked out Anderson Silva with a left hook at UFC 162 on July 6, 2013, at the MGM Grand in Las Vegas, with the referee stopping the fight at 1:18 of round two.", "source": "UFC.com, 'Ten Count: Weidman Ends Silva's Reign'"},
+    {"claim": "The loss ended Silva's undefeated run in the UFC, a streak of 17 fights, and nearly seven years as middleweight champion; Silva had dropped his hands and was taunting Weidman when he was caught.", "source": "Bleacher Report, 'How Weidman Killed the King at UFC 162'; Yahoo Sports"}
+  ]
+}
