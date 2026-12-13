@@ -1,0 +1,2 @@
+script: backwards  |  heard: backward
+script: reel  |  heard: real

@@ -1,0 +1,3 @@
+script words (without CTA): 148  (target 140-160)
+voice ends 57.8s, CTA 3.1s, video 58.9s
+longest line: #8 4.3s

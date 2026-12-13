@@ -20,7 +20,7 @@ voice = os.environ.get('ELEVEN_VOICE_ID', '5gaEGrWSk4v20HMfIhgC')
 model = os.environ.get('ELEVEN_MODEL', 'eleven_multilingual_v2')
 out = sys.argv[1] if len(sys.argv) > 1 else 'audio/vo_el.mp3'
 
-text = ' '.join(json.load(open('script.json')))
+text = ' '.join(json.load(open(os.environ.get('TTS_SCRIPT', 'script.json'))))  # TTS_SCRIPT: another list of lines (make.sh uses it for the call to action)
 body = json.dumps({
     'text': text,
     'model_id': model,

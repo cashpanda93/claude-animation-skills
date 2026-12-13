@@ -1,0 +1,1034 @@
+{
+ "keys": {
+  "sand": "y",
+  "mine": "y",
+  "champion": "y",
+  "sea": "y",
+  "ngannou": "y",
+  "cameroon": "y",
+  "europe": "y",
+  "morocco": "y",
+  "spain": "y",
+  "boat": "y",
+  "paris": "y",
+  "gym": "y",
+  "train": "y",
+  "2021": "y",
+  "heavyweight": "y",
+  "world": "y",
+  "greatest": "y",
+  "rise": "y",
+  "like": "y",
+  "share": "y",
+  "comment": "y",
+  "tomorrow": "y",
+  "poor": "r",
+  "nothing": "r",
+  "failing": "r",
+  "homeless": "r",
+  "drops": "r",
+  "left": "r",
+  "hook": "r",
+  "miocic": "r",
+  "follow": "r"
+ },
+ "pulse": [
+  "l",
+  1,
+  -0.1
+ ],
+ "resolve": [
+  "l",
+  5,
+  -0.1
+ ],
+ "root": 36,
+ "hush": [
+  [
+   "w",
+   "drops",
+   0,
+   -0.05
+  ]
+ ],
+ "sfx": [
+  [
+   "impact",
+   0.0,
+   0.6
+  ],
+  [
+   "swell",
+   0.0,
+   0.4
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    1,
+    -0.25
+   ],
+   0.5
+  ],
+  [
+   "whoosh2",
+   [
+    "w",
+    "sea",
+    0,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    2,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "thud",
+   [
+    "w",
+    "digging",
+    0,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "thud",
+   [
+    "w",
+    "digging",
+    0,
+    0.4
+   ],
+   0.4
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    3,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "Europe",
+    0,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "failing",
+    0,
+    0.1
+   ],
+   0.5
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "again",
+    0,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "again",
+    -1,
+    0.0
+   ],
+   0.55
+  ],
+  [
+   "swell",
+   [
+    "l",
+    5,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "Spain",
+    0,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "Paris",
+    0,
+    0.2
+   ],
+   0.4
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    6,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "bell",
+   [
+    "l",
+    7,
+    -0.1
+   ],
+   0.5
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "drops",
+    0,
+    -0.05
+   ],
+   1.0
+  ],
+  [
+   "roar",
+   [
+    "w",
+    "drops",
+    0,
+    0.15
+   ],
+   0.8
+  ],
+  [
+   "bell",
+   [
+    "l",
+    8,
+    -0.1
+   ],
+   0.5
+  ],
+  [
+   "crash",
+   [
+    "w",
+    "champion",
+    -1,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "roar",
+   [
+    "w",
+    "world",
+    0,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    9,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    10,
+    -0.2
+   ],
+   0.5
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "like",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "follow",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "share",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "comment",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "tomorrow",
+    -1,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "impact",
+   [
+    "e",
+    -0.55
+   ],
+   0.7
+  ]
+ ],
+ "shots": [
+  {
+   "scene": "journey",
+   "poster": true,
+   "stops": [
+    [
+     560,
+     2500,
+     "CAMEROON",
+     0
+    ],
+    [
+     360,
+     1760,
+     "MOROCCO",
+     [
+      "w",
+      "Europe",
+      0,
+      0.0
+     ]
+    ],
+    [
+     440,
+     1360,
+     "SPAIN",
+     [
+      "w",
+      "Spain",
+      0,
+      0.0
+     ],
+     "boat"
+    ],
+    [
+     580,
+     620,
+     "PARIS",
+     [
+      "w",
+      "Paris",
+      0,
+      0.2
+     ]
+    ]
+   ],
+   "regions": [
+    [
+     "AFRICA",
+     540,
+     2200
+    ],
+    [
+     "EUROPE",
+     540,
+     1000
+    ]
+   ],
+   "lines": [
+    [
+     "SAND MINE",
+     "#ffd23a"
+    ],
+    [
+     "TO CHAMPION",
+     "#fff"
+    ]
+   ],
+   "sizes": [
+    150,
+    130
+   ],
+   "ys": [
+    220,
+    380
+   ],
+   "orbit": 0,
+   "at": 0,
+   "tr": "punch",
+   "py": 60
+  },
+  {
+   "at": [
+    "l",
+    1,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "teal",
+   "lines": [
+    [
+     "FIRST,",
+     520,
+     120,
+     "#fff",
+     0.0
+    ],
+    [
+     "CROSS",
+     680,
+     170,
+     "#ffd23a",
+     0.3
+    ],
+    [
+     "THE SEA",
+     840,
+     150,
+     "#ffd23a",
+     0.45
+    ]
+   ],
+   "flash": 0.5,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    2,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "orange",
+   "lines": [
+    [
+     "CAMEROON",
+     520,
+     140,
+     "#fff",
+     0.0
+    ],
+    [
+     "DIGGING SAND",
+     690,
+     100,
+     "#ffd23a",
+     0.5
+    ],
+    [
+     "AS A CHILD",
+     800,
+     90,
+     "#fff",
+     0.8
+    ]
+   ],
+   "char": {
+    "col": "#2f63c9",
+    "x": 160,
+    "y": 1800,
+    "s": 640,
+    "eyes": "squint",
+    "mouth": "flat"
+   },
+   "tr": "whip"
+  },
+  {
+   "scene": "journey",
+   "stops": [
+    [
+     560,
+     2500,
+     "CAMEROON",
+     0
+    ],
+    [
+     360,
+     1760,
+     "MOROCCO",
+     [
+      "w",
+      "Europe",
+      0,
+      0.0
+     ]
+    ],
+    [
+     440,
+     1360,
+     "SPAIN",
+     [
+      "w",
+      "Spain",
+      0,
+      0.0
+     ],
+     "boat"
+    ],
+    [
+     580,
+     620,
+     "PARIS",
+     [
+      "w",
+      "Paris",
+      0,
+      0.2
+     ]
+    ]
+   ],
+   "regions": [
+    [
+     "AFRICA",
+     540,
+     2200
+    ],
+    [
+     "EUROPE",
+     540,
+     1000
+    ]
+   ],
+   "travel": 1.0,
+   "orbit": 0,
+   "at": [
+    "l",
+    3,
+    -0.1
+   ],
+   "title": "LEAVING FOR EUROPE",
+   "tr": "cut"
+  },
+  {
+   "scene": "journey",
+   "stops": [
+    [
+     560,
+     2500,
+     "CAMEROON",
+     0
+    ],
+    [
+     360,
+     1760,
+     "MOROCCO",
+     [
+      "w",
+      "Europe",
+      0,
+      0.0
+     ]
+    ],
+    [
+     440,
+     1360,
+     "SPAIN",
+     [
+      "w",
+      "Spain",
+      0,
+      0.0
+     ],
+     "boat"
+    ],
+    [
+     580,
+     620,
+     "PARIS",
+     [
+      "w",
+      "Paris",
+      0,
+      0.2
+     ]
+    ]
+   ],
+   "regions": [
+    [
+     "AFRICA",
+     540,
+     2200
+    ],
+    [
+     "EUROPE",
+     540,
+     1000
+    ]
+   ],
+   "travel": 1.0,
+   "orbit": 0,
+   "at": [
+    "l",
+    4,
+    -0.1
+   ],
+   "title": "1 YEAR IN MOROCCO",
+   "labels": [
+    [
+     "FAILED",
+     480,
+     420,
+     64,
+     "#ff4d4d",
+     "#221c22",
+     0.5
+    ],
+    [
+     "AGAIN",
+     480,
+     520,
+     64,
+     "#ff4d4d",
+     "#221c22",
+     1.1
+    ],
+    [
+     "AND AGAIN",
+     480,
+     620,
+     64,
+     "#ff4d4d",
+     "#221c22",
+     1.6
+    ]
+   ],
+   "tr": "cut"
+  },
+  {
+   "scene": "journey",
+   "stops": [
+    [
+     560,
+     2500,
+     "CAMEROON",
+     0
+    ],
+    [
+     360,
+     1760,
+     "MOROCCO",
+     [
+      "w",
+      "Europe",
+      0,
+      0.0
+     ]
+    ],
+    [
+     440,
+     1360,
+     "SPAIN",
+     [
+      "w",
+      "Spain",
+      0,
+      0.0
+     ],
+     "boat"
+    ],
+    [
+     580,
+     620,
+     "PARIS",
+     [
+      "w",
+      "Paris",
+      0,
+      0.2
+     ]
+    ]
+   ],
+   "regions": [
+    [
+     "AFRICA",
+     540,
+     2200
+    ],
+    [
+     "EUROPE",
+     540,
+     1000
+    ]
+   ],
+   "travel": 1.0,
+   "orbit": 0,
+   "at": [
+    "l",
+    5,
+    -0.1
+   ],
+   "title": "BY BOAT",
+   "tr": "cut"
+  },
+  {
+   "scene": "journey",
+   "stops": [
+    [
+     560,
+     2500,
+     "CAMEROON",
+     0
+    ],
+    [
+     360,
+     1760,
+     "MOROCCO",
+     [
+      "w",
+      "Europe",
+      0,
+      0.0
+     ]
+    ],
+    [
+     440,
+     1360,
+     "SPAIN",
+     [
+      "w",
+      "Spain",
+      0,
+      0.0
+     ],
+     "boat"
+    ],
+    [
+     580,
+     620,
+     "PARIS",
+     [
+      "w",
+      "Paris",
+      0,
+      0.2
+     ]
+    ]
+   ],
+   "regions": [
+    [
+     "AFRICA",
+     540,
+     2200
+    ],
+    [
+     "EUROPE",
+     540,
+     1000
+    ]
+   ],
+   "travel": 1.0,
+   "orbit": 0,
+   "at": [
+    "w",
+    "then",
+    -1,
+    -0.1
+   ],
+   "title": "PARIS \u00b7 HOMELESS",
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    6,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "blue",
+   "lines": [
+    [
+     "A PARIS GYM",
+     520,
+     120,
+     "#fff",
+     0.0
+    ],
+    [
+     "SLEEP.",
+     690,
+     130,
+     "#ffd23a",
+     0.4
+    ],
+    [
+     "TRAIN.",
+     830,
+     130,
+     "#ffd23a",
+     0.7
+    ]
+   ],
+   "icon": "glove",
+   "iconAt": [
+    480,
+    1150,
+    0.9
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    7,
+    -0.1
+   ],
+   "scene": "fight",
+   "kind": "punch",
+   "hit": [
+    "w",
+    "drops",
+    0,
+    -0.05
+   ],
+   "a": "#2f63c9",
+   "b": "#e0392f",
+   "bs": 720,
+   "labels": [
+    [
+     "UFC 260 \u00b7 2021",
+     480,
+     300,
+     60,
+     "#fff",
+     "#221c22",
+     0.15
+    ]
+   ],
+   "pop": "KO",
+   "popY": 520,
+   "tr": "cut",
+   "as": 780
+  },
+  {
+   "at": [
+    "l",
+    8,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "HEAVYWEIGHT",
+     520,
+     120,
+     "#fff",
+     0.0
+    ],
+    [
+     "CHAMPION",
+     680,
+     150,
+     "#ffd23a",
+     0.25
+    ]
+   ],
+   "icon": "belt",
+   "iconAt": [
+    600,
+    1000,
+    0.9
+   ],
+   "char": {
+    "col": "#2f63c9",
+    "x": 150,
+    "y": 1800,
+    "s": 700,
+    "at": 0.3
+   },
+   "flash": 0.6,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    9,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "GREATEST RISE",
+     540,
+     102,
+     "#fff",
+     0.0
+    ],
+    [
+     "IN MMA?",
+     690,
+     130,
+     "#ffd23a",
+     0.3
+    ],
+    [
+     "NAME A BETTER ONE",
+     830,
+     78,
+     "#ffd23a",
+     0.6
+    ]
+   ],
+   "icon": "trophy",
+   "iconAt": [
+    480,
+    1150,
+    0.7
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    10,
+    -0.1
+   ],
+   "scene": "cta",
+   "q": [
+    "GREATEST RISE IN MMA?",
+    "NAME A BETTER ONE"
+   ],
+   "tr": "cut"
+  },
+  {
+   "scene": "journey",
+   "poster": true,
+   "stops": [
+    [
+     560,
+     2500,
+     "CAMEROON",
+     0
+    ],
+    [
+     360,
+     1760,
+     "MOROCCO",
+     [
+      "w",
+      "Europe",
+      0,
+      0.0
+     ]
+    ],
+    [
+     440,
+     1360,
+     "SPAIN",
+     [
+      "w",
+      "Spain",
+      0,
+      0.0
+     ],
+     "boat"
+    ],
+    [
+     580,
+     620,
+     "PARIS",
+     [
+      "w",
+      "Paris",
+      0,
+      0.2
+     ]
+    ]
+   ],
+   "regions": [
+    [
+     "AFRICA",
+     540,
+     2200
+    ],
+    [
+     "EUROPE",
+     540,
+     1000
+    ]
+   ],
+   "lines": [
+    [
+     "SAND MINE",
+     "#ffd23a"
+    ],
+    [
+     "TO CHAMPION",
+     "#fff"
+    ]
+   ],
+   "sizes": [
+    150,
+    130
+   ],
+   "ys": [
+    220,
+    380
+   ],
+   "orbit": 0,
+   "at": [
+    "e",
+    -0.55
+   ],
+   "tr": "cut",
+   "loopEnd": true,
+   "py": 60
+  }
+ ]
+}

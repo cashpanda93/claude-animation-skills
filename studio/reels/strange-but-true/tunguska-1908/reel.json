@@ -1,0 +1,146 @@
+{
+  "title": "Tunguska, 1908",
+  "lines": [
+    {
+      "say": "In nineteen oh eight, a mystery blast over Siberia flattened millions of trees.",
+      "head": "Millions of trees *flattened*",
+      "sfx_at": [
+        [
+          "blast",
+          "sub",
+          0.7
+        ]
+      ]
+    },
+    {
+      "say": "It was the morning of June thirtieth, over a remote Siberian river.",
+      "head": "June 30, *1908*"
+    },
+    {
+      "say": "Witnesses saw a fireball streak across the sky.",
+      "head": "A *fireball*"
+    },
+    {
+      "say": "Then, miles above the forest, it blew apart.",
+      "head": "Exploded *in the air*",
+      "sfx_at": [
+        [
+          "blew",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "NASA estimates the blast at ten to thirty megatons.",
+      "head": "*10 to 30* megatons"
+    },
+    {
+      "say": "Trees went down across about eight hundred thirty square miles.",
+      "head": "*830* square miles"
+    },
+    {
+      "say": "Seen from above, the fallen forest forms a giant butterfly shape.",
+      "head": "A *butterfly* of trees"
+    },
+    {
+      "say": "Almost forty miles away, a man was thrown off his porch.",
+      "head": "Thrown off his *porch*"
+    },
+    {
+      "say": "Instruments as far away as England recorded the shock wave.",
+      "head": "Felt in *England*",
+      "sfx_at": [
+        [
+          "england",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "So remote that few people were hurt, though reindeer herds died.",
+      "head": "So *remote*"
+    },
+    {
+      "say": "Scientists didn't reach the site until nineteen twenty-seven.",
+      "head": "First visit: *1927*"
+    },
+    {
+      "say": "And when they did, they found no crater.",
+      "head": "*No crater*",
+      "sfx_at": [
+        [
+          "crater",
+          "hush"
+        ]
+      ]
+    },
+    {
+      "say": "Most scientists now think a space rock burst in the air.",
+      "head": "A *space rock*"
+    },
+    {
+      "say": "Perhaps one hundred sixty to two hundred sixty feet wide.",
+      "head": "*160 to 260* feet?"
+    },
+    {
+      "say": "Some still argue it was a comet.",
+      "head": "Or a *comet*?"
+    },
+    {
+      "say": "Millions of trees, and no crater. Comet or asteroid: what's your guess?",
+      "head": "Comet or *asteroid*?"
+    }
+  ],
+  "next": "Lake Nyos",
+  "caption": "In 1908, something exploded over Siberia and flattened millions of trees, but left no crater. Comet or asteroid?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#Tunguska",
+    "#Space",
+    "#History"
+  ],
+  "poster": "Night sky over Siberian forest: a blazing fireball streaking down above rows of flattened trees, Hoot the owl watching, headline 'Millions of trees flattened'.",
+  "facts": [
+    {
+      "claim": "On 30 June 1908 at about 7:15 a.m. an object exploded in the air over remote Siberia, near the Podkamennaya Tunguska River",
+      "source": "NASA, '115 Years Ago: The Tunguska Asteroid Impact Event'; Smithsonian Magazine"
+    },
+    {
+      "claim": "Witnesses reported a fireball crossing the sky; the energy was deposited about 6 to 9 miles up",
+      "source": "NASA (115 Years Ago; 'Tunguska Revisited', 2019)"
+    },
+    {
+      "claim": "NASA modelling puts the energy at 10 to 30 megatons",
+      "source": "NASA, 'Tunguska Revisited: 111-Year-Old Mystery Impact Inspires New, More Optimistic Asteroid Predictions' (2019)"
+    },
+    {
+      "claim": "Millions of trees were flattened in a butterfly-shaped zone of about 830 square miles (2,150 km2)",
+      "source": "NASA (115 Years Ago); Smithsonian Magazine"
+    },
+    {
+      "claim": "At the Vanavara trading post, about 60 km (37 miles) away, a man was thrown from his porch",
+      "source": "Wikipedia, Tunguska event (citing Krinov 1966)"
+    },
+    {
+      "claim": "Barographs across the world recorded the air wave, including in London, England",
+      "source": "Wikipedia, Tunguska event; Smithsonian Magazine, 'The Last Massive Exploding Meteor Hit Earth in 1908'"
+    },
+    {
+      "claim": "Very few human casualties (at least three deaths are reported in some accounts); herds of reindeer perished",
+      "source": "NASA History, '115 Years Ago: The Tunguska Asteroid Impact Event'; Wikipedia, Tunguska event"
+    },
+    {
+      "claim": "Leonid Kulik's expedition reached the site in 1927; no crater and no fragments were found",
+      "source": "NASA (115 Years Ago; Tunguska Revisited)"
+    },
+    {
+      "claim": "A NASA Ames model favours a stony body about 164 to 262 ft (50 to 80 m) across (estimate; other estimates differ)",
+      "source": "NASA, 'Tunguska Revisited' (2019)"
+    },
+    {
+      "claim": "An airburst of a stony asteroid is the most accepted explanation; some research argues for a comet",
+      "source": "NASA; Smithsonian Magazine"
+    }
+  ],
+  "number": 7
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Why a walk after meals helps",
+  "number": 3,
+  "lines": [
+    {"say": "Move after you eat, and your muscles soak up more sugar.", "head": "Muscles *soak up* sugar"},
+    {"say": "After a meal, your blood sugar rises.", "head": "Blood sugar *rises*", "sfx_at": [["rises", "tick"]]},
+    {"say": "Usually, insulin acts like a key, letting sugar into your cells.", "head": "Insulin is the *key*"},
+    {"say": "Working muscles also open a side door, pulling sugar in on their own.", "head": "A *side door*", "sfx_at": [["door", "shimmer"]]},
+    {"say": "Researchers pooled seven trials where adults ate, then sat for hours.", "head": "*Seven* trials"},
+    {"say": "Some sat still, some stood often, some took light walks.", "head": "Sit, stand or *walk*"},
+    {"say": "Many breaks lasted just two to five minutes.", "head": "*2 to 5* minutes", "sfx_at": [["five", "ping"]]},
+    {"say": "Standing breaks lowered blood sugar after meals.", "head": "Standing *helped*"},
+    {"say": "Light walking did better, lowering blood sugar and insulin.", "head": "Walking did *better*", "sfx_at": [["better", "shimmer"]]},
+    {"say": "No gym needed. A slow, easy pace counted.", "head": "Easy pace *counts*"},
+    {"say": "These were short one-day studies; long-term effects need more research.", "head": "Long term: *open*"},
+    {"say": "But health guidelines agree: sit less, and move more, at any pace.", "head": "Sit less, *move more*"},
+    {"say": "Move after meals, and let your muscles soak it up.", "head": "Move after *meals*", "sfx_at": [["soak", "reveal"]]},
+    {"say": "So after dinner, is it the couch, or a quick stroll?", "head": "Couch or *stroll*?", "sfx_at": [["stroll", "pop"]]}
+  ],
+  "next": "Why slow breathing calms you",
+  "caption": "Moving after you eat helps your muscles soak up blood sugar, and even an easy stroll counts. After dinner, is it the couch or a quick stroll? Not medical advice.",
+  "hashtags": ["#UpgradeDaily", "#Biohacking", "#BloodSugar", "#WalkingHabit"],
+  "poster": "Deep teal frame: Volt the battery striding in sneakers past a dinner plate while a tall gold blood-sugar spike labelled SIT flattens into a calm teal curve labelled WALK, glowing sugar dots streaming into a muscle; headline 'Muscles soak up sugar'.",
+  "facts": [
+    {"claim": "Evidence STRONG: the body breaks most food down into glucose, blood sugar goes up after eating, and insulin acts like a key that lets sugar into cells", "source": "CDC, Diabetes Basics"},
+    {"claim": "Evidence STRONG: contracting (working) skeletal muscle takes up glucose through signals that bypass insulin's pathway, an insulin-independent increase in glucose uptake", "source": "Stanford & Goodyear, Exercise and type 2 diabetes: molecular mechanisms regulating glucose uptake in skeletal muscle, Advances in Physiology Education 2014"},
+    {"claim": "Evidence STRONG (for the short-term effect measured): a meta-analysis of seven randomised crossover trials compared prolonged sitting with standing breaks and light-intensity walking breaks over a single day; adults were mostly overweight or with obesity", "source": "Buffey et al., Sports Medicine 2022 (PMC9325803)"},
+    {"claim": "Breaks in the trials ranged from 2 minutes every 20 minutes to 5 minutes every 30 minutes (some used 10 minutes every hour, one up to 30 minutes)", "source": "Buffey et al., Sports Medicine 2022"},
+    {"claim": "Evidence MIXED: standing breaks lowered post-meal glucose versus sitting, but their effect on insulin was not significant", "source": "Buffey et al., Sports Medicine 2022"},
+    {"claim": "Evidence STRONG (short-term): light-intensity walking breaks lowered both post-meal glucose and insulin versus sitting, and did better than standing", "source": "Buffey et al., Sports Medicine 2022"},
+    {"claim": "Evidence EARLY: the trials lasted one day each; the authors call for testing in everyday (free-living) settings, so long-term effects are not established", "source": "Buffey et al., Sports Medicine 2022"},
+    {"claim": "Evidence STRONG (strong WHO recommendation): adults should limit sedentary time, and replacing it with physical activity of any intensity, including light, provides health benefits", "source": "WHO 2020 guidelines on physical activity and sedentary behaviour (Bull et al., BJSM 2020)"}
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "title": "Does stretching prevent injury?",
+  "number": 14,
+  "lines": [
+    {
+      "say": "That pre-workout stretch may not protect you at all.",
+      "head": "Stretching: injury *shield*?"
+    },
+    {
+      "say": "One army trial followed about fifteen hundred recruits.",
+      "head": "*1,538* recruits",
+      "sfx_at": [
+        [
+          "recruits",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Half did short leg stretches before each session. Half didn't.",
+      "head": "Stretch vs *no stretch*",
+      "sfx_at": [
+        [
+          "stretches",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Injury rates came out almost the same.",
+      "head": "Injuries: *about equal*",
+      "sfx_at": [
+        [
+          "almost",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "A CDC review found too little evidence to back stretching.",
+      "head": "Review: *no clear link*",
+      "sfx_at": [
+        [
+          "little",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "A bigger review pooled twenty-five trials.",
+      "head": "*25* trials pooled",
+      "sfx_at": [
+        [
+          "pooled",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Stretching showed no protective effect.",
+      "head": "Stretching: *no effect*",
+      "sfx_at": [
+        [
+          "protective",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Strength training cut injuries to under a third.",
+      "head": "Strength: *under 1/3*",
+      "sfx_at": [
+        [
+          "injuries",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Balance training roughly halved them.",
+      "head": "Balance: *about half*",
+      "sfx_at": [
+        [
+          "roughly",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "One soccer warm-up mixes running, jumps, strength and balance.",
+      "head": "A *moving* warm-up",
+      "sfx_at": [
+        [
+          "jumps",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Across six trials, it cut injuries about thirty percent.",
+      "head": "Injuries *-30%*",
+      "sfx_at": [
+        [
+          "thirty",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "And stretching barely touched next-day soreness.",
+      "head": "Soreness: *barely moved*",
+      "sfx_at": [
+        [
+          "barely",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Long holds right before exercise can even sap a little strength.",
+      "head": "Long holds: *small dip*",
+      "sfx_at": [
+        [
+          "sap",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Stretching still builds flexibility. It just isn't an injury shield.",
+      "head": "Flexible, *not armored*",
+      "sfx_at": [
+        [
+          "flexibility",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "So, do you stretch first, or warm up by moving?",
+      "head": "Stretch or *move*?",
+      "sfx_at": [
+        [
+          "stretch",
+          "pop"
+        ]
+      ]
+    }
+  ],
+  "next": "Do power poses really work?",
+  "caption": "That pre-workout stretch may not cut your injury risk, but strength and balance work did in the trials. Do you stretch first, or warm up by moving? Not medical advice.",
+  "hashtags": [
+    "#UpgradeDaily",
+    "#Stretching",
+    "#InjuryPrevention",
+    "#Fitness"
+  ],
+  "poster": "Deep teal frame: a big translucent teal shield with a jagged gold crack down its middle, inside it a faceless athlete silhouette bends into a hamstring stretch; a gold question mark floats beside it and Volt the battery stands to the right in a thinking pose; headline 'Stretching: injury shield?'.",
+  "facts": [
+    {
+      "claim": "Evidence STRONG: in a randomized trial of 1,538 male army recruits over 12 weeks of training, both groups did active warm-ups and the stretch group added a supervised 20-second static stretch of six major leg muscle groups at each warm-up; injury risk was about the same (hazard ratio for all injuries 0.95, 95% CI 0.77-1.18), and the authors concluded pre-exercise stretching did not produce clinically meaningful reductions in injury risk",
+      "source": "Pope et al., A randomized trial of preexercise stretching for prevention of lower-limb injury, Medicine & Science in Sports & Exercise 2000 (PubMed 10694106)"
+    },
+    {
+      "claim": "Evidence MIXED: a systematic review by CDC researchers found stretching was not significantly associated with fewer total injuries (pooled OR 0.93, 0.78-1.11) and concluded there is not sufficient evidence to endorse or discontinue routine stretching before or after exercise to prevent injury among competitive or recreational athletes",
+      "source": "Thacker et al., The impact of stretching on sports injury risk: a systematic review of the literature, Medicine & Science in Sports & Exercise 2004 (PubMed 15076777)"
+    },
+    {
+      "claim": "Evidence STRONG for stretching, MIXED for strength and balance: a meta-analysis of 25 randomized trials (26,610 participants, 3,464 injuries) found stretching had no beneficial effect (RR 0.963), while strength training reduced sports injuries to less than a third (RR 0.315) and proprioception (balance) training roughly halved them (RR 0.550); the strength and balance estimates rest on fewer trials with wide confidence intervals",
+      "source": "Lauersen, Bertelsen & Andersen, The effectiveness of exercise interventions to prevent sports injuries, British Journal of Sports Medicine 2014 (PubMed 24100287)"
+    },
+    {
+      "claim": "Evidence STRONG: the FIFA 11+ warm-up (running drills plus strength, plyometric/jumping and balance exercises, about 20 minutes) reduced injury risk in soccer players by about 30% (RR 0.70, 0.52-0.93) across 6 randomized trials with 6,344 players",
+      "source": "Sadigursky et al., The FIFA 11+ injury prevention program for soccer players: a systematic review, BMC Sports Science, Medicine and Rehabilitation 2017 (PMC5704377)"
+    },
+    {
+      "claim": "Evidence STRONG: a Cochrane review of 12 studies found stretching before, after, or before and after exercise does not produce clinically important reductions in delayed-onset muscle soreness in healthy adults (about 0.5 to 1 point on a 100-point scale one day later in small studies; about 4 points in one large trial)",
+      "source": "Herbert, de Noronha & Kamper, Stretching to prevent or reduce muscle soreness after exercise, Cochrane Database of Systematic Reviews 2011 (CD004577)"
+    },
+    {
+      "claim": "Evidence MIXED: a review of acute stretching studies found static stretching right before testing lowered performance on average by about 3.7%, about 1.1% with holds under 60 s per muscle group and about 4.6% with 60 s or more; stretching had no clear effect on all-cause or overuse injuries, and it increases joint range of motion",
+      "source": "Behm et al., Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active individuals: a systematic review, Applied Physiology, Nutrition, and Metabolism 2016 (PubMed 26642915)"
+    }
+  ]
+}

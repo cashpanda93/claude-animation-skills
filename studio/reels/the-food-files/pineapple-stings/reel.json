@@ -1,0 +1,36 @@
+{
+  "title": "Why pineapple stings your tongue",
+  "number": 16,
+  "lines": [
+    {"say": "Ever eaten fresh pineapple and felt your tongue sting?", "head": "Why does it *sting*?", "sfx_at": [["sting", "tick"]]},
+    {"say": "The culprit: bromelain, an enzyme in the fruit.", "head": "Meet *bromelain*"},
+    {"say": "Bromelain breaks down proteins, snipping them into tiny pieces.", "head": "Protein *snipper*", "sfx_at": [["snipping", "shimmer"]]},
+    {"say": "That's why cooks use pineapple to tenderize meat.", "head": "Meat *tenderizer*"},
+    {"say": "But the lining of your mouth has proteins too.", "head": "Your mouth: *protein*"},
+    {"say": "Bromelain breaks down some of the mucus that protects it.", "head": "Shield *down*", "sfx_at": [["mucus", "pop"]]},
+    {"say": "Then the fruit's acid stings the tender skin underneath.", "head": "Acid *sting*"},
+    {"say": "Some scientists think tiny needle crystals add a prickle too.", "head": "Tiny *needles*?"},
+    {"say": "So in a tiny way, your pineapple is digesting you back!", "head": "It *bites* back", "sfx_at": [["digesting", "swell"]]},
+    {"say": "Don't panic. Your mouth replaces those cells quickly.", "head": "Quick *repair*"},
+    {"say": "Want pineapple with no sting? Add heat.", "head": "Add *heat*", "sfx_at": [["heat", "ping"]]},
+    {"say": "Cooking, grilling, or canning makes the enzyme unravel.", "head": "Enzyme *off*"},
+    {"say": "That's why canned pineapple doesn't sting.", "head": "Canned: no *sting*"},
+    {"say": "Bonus: fresh pineapple can stop gelatin from setting.", "head": "Runny *jelly*", "sfx_at": [["bonus", "pop"]]},
+    {"say": "Gelatin is protein too, so bromelain snips it apart.", "head": "Snipped *apart*"},
+    {"say": "Grilled, canned, or fresh: how do you eat your pineapple?", "head": "How do *you* eat it?"}
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Salt doesn't make water boil faster",
+  "caption": "That pineapple sting is an enzyme breaking down proteins in your mouth, and a little heat switches it off. Grilled, canned or fresh: how do you eat yours?",
+  "hashtags": ["#TheFoodFiles", "#FoodScience", "#Pineapple", "#FoodFacts"],
+  "poster": "Warm kitchen counter: a big golden pineapple with a juicy wedge cut out, red zap lines sparking off the wedge, a red 'OUCH!' stamp slanting across, Chef Tomato surprised, headline 'Why does it sting?'.",
+  "facts": [
+    {"claim": "The tingling or raw feeling from eating fresh pineapple is likely caused by bromelain, a protease (protein-digesting enzyme complex) in the fruit", "source": "Live Science, 'Why does eating pineapple make your mouth tingle?' (citing a 2019 letter in Annals of Allergy, Asthma and Immunology); McGill Office for Science and Society (2023)"},
+    {"claim": "Bromelain breaks proteins down into smaller pieces (amino acids and peptides), which is why pineapple works as a meat tenderizer and bromelain is used in meat tenderizers", "source": "Live Science; Scientific American, 'Solidifying Science: Why Can Certain Fruits Ruin Your Gelatin Dessert?'"},
+    {"claim": "Bromelain is mucolytic: it may break down some of the mucus (mucin proteins) that protects the mouth's lining, leaving it more sensitive to the fruit's acidity (pH about 3 to 4); experts call this a likely combination of enzyme plus acid (script presents it as the explanation, with the crystal part hedged)", "source": "McGill OSS; Live Science (Paul Takhistov, Rutgers; Alessandro Colletti, University of Turin)"},
+    {"claim": "Needle-shaped calcium oxalate crystals (raphides) are another proposed contributor that may prick the mouth's lining (script hedges: 'Some scientists think')", "source": "McGill Office for Science and Society (2023), citing a 2014 study from Japan's National Institute of Agrobiological Sciences"},
+    {"claim": "The mouth quickly replaces the cells affected, so lasting harm is unlikely", "source": "Live Science (citing Bon Appetit)"},
+    {"claim": "Heat (cooking, grilling) deactivates the enzyme; canned pineapple doesn't cause the effect because the heat used in canning destroys the enzymes", "source": "McGill OSS; Live Science (citing Bon Appetit); Scientific American (boiling or steaming about five minutes inactivates fruit proteases)"},
+    {"claim": "Fresh pineapple can stop gelatin desserts from setting because bromelain breaks down gelatin, which is a protein made from collagen", "source": "McGill OSS; Scientific American"}
+  ]
+}

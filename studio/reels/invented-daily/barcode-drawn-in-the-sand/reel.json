@@ -1,0 +1,147 @@
+{
+  "title": "The barcode was first drawn in sand",
+  "number": 4,
+  "lines": [
+    {
+      "say": "The barcode was first drawn in sand.",
+      "head": "First drawn in *sand*"
+    },
+    {
+      "say": "In 1948, a supermarket boss wanted faster checkouts.",
+      "head": "Faster *checkouts*"
+    },
+    {
+      "say": "A student named Bernard Silver overheard and told Joe Woodland.",
+      "head": "Two *students*"
+    },
+    {
+      "say": "The story goes, Woodland was on a Florida beach,",
+      "head": "A *beach* idea",
+      "sfx_at": [
+        [
+          "beach",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "drawing Morse code dots and dashes in the sand.",
+      "head": "*Morse* code"
+    },
+    {
+      "say": "He dragged them down: dots became thin lines, dashes thick ones.",
+      "head": "Dots and dashes *stretch*",
+      "sfx_at": [
+        [
+          "dragged",
+          "swell"
+        ]
+      ]
+    },
+    {
+      "say": "Their 1952 patent even showed a round, bullseye version,",
+      "head": "A *bullseye* code"
+    },
+    {
+      "say": "readable from any angle.",
+      "head": "Any *angle*"
+    },
+    {
+      "say": "In 1974, an Ohio store scanned its first barcode.",
+      "head": "First store *scan*"
+    },
+    {
+      "say": "Reportedly, it was a pack of gum.",
+      "head": "A pack of *gum*",
+      "sfx_at": [
+        [
+          "gum",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "So how does it work?",
+      "head": "How does it *work*?"
+    },
+    {
+      "say": "A laser sweeps across the stripes.",
+      "head": "A *laser* sweep"
+    },
+    {
+      "say": "White spaces bounce the light back. Black bars barely do.",
+      "head": "*Light* or *dark*",
+      "sfx_at": [
+        [
+          "black",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "A sensor turns that pattern into digits.",
+      "head": "Stripes to *digits*"
+    },
+    {
+      "say": "It's a product number, not the price.",
+      "head": "Not the *price*"
+    },
+    {
+      "say": "The store's computer looks the price up.",
+      "head": "Price *lookup*",
+      "sfx_at": [
+        [
+          "price",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "What would you put a barcode on?",
+      "head": "Barcode *on what*?"
+    }
+  ],
+  "next": "Your fridge doesn't make cold",
+  "caption": "The barcode began as Morse code dragged through beach sand. What would you put a barcode on?",
+  "hashtags": [
+    "#InventedDaily",
+    "#Inventions",
+    "#HowItWorks",
+    "#Barcode"
+  ],
+  "poster": "Dark circuit-board frame: a sunset beach where dots and dashes in the sand stretch into glowing barcode stripes, a red laser line sweeping across them, Gizmo the robot amazed, headline 'First drawn in sand'.",
+  "facts": [
+    {
+      "claim": "In 1948, Drexel graduate student Bernard Silver overheard a supermarket executive ask the engineering dean for a way to capture product data automatically at checkout, and passed the challenge to fellow student N. Joseph Woodland",
+      "source": "Wikipedia, Norman Joseph Woodland; Smithsonian Magazine, history of the bar code; National Inventors Hall of Fame, Woodland and Silver"
+    },
+    {
+      "claim": "HEDGED ('the story goes'): on a Florida beach (Smithsonian and History.com: Miami Beach, January 1949) Woodland drew Morse code dots and dashes in the sand and pulled them downward with his fingers, so dots became thin lines and dashes thick ones",
+      "source": "Wikipedia, Norman Joseph Woodland; Smithsonian Magazine; History.com, This Day in History June 26"
+    },
+    {
+      "claim": "Woodland and Silver filed their patent on 20 October 1949; it was granted on 7 October 1952 (US 2,612,994, 'Classifying Apparatus and Method') and covered both linear and circular bull's-eye designs",
+      "source": "Wikipedia, Norman Joseph Woodland; History.com; National Inventors Hall of Fame"
+    },
+    {
+      "claim": "The bull's-eye design could be read from any angle",
+      "source": "Smithsonian Magazine; History.com"
+    },
+    {
+      "claim": "HEDGED ('reportedly'): on 26 June 1974 the first UPC-marked item was scanned at Marsh Supermarket in Troy, Ohio; History.com says a pack of Wrigley's Juicy Fruit gum, Smithsonian says 'legend holds' it was the gum",
+      "source": "Smithsonian Magazine; History.com"
+    },
+    {
+      "claim": "Scanners sweep a laser's light across the black-and-white bars",
+      "source": "History.com; Smithsonian Magazine"
+    },
+    {
+      "claim": "White areas reflect most light, black areas the least; a photoelectric cell turns this into on-off pulses that a circuit converts into digits",
+      "source": "Explain that Stuff, Barcodes and barcode scanners"
+    },
+    {
+      "claim": "The barcode identifies the product; the price lives in the store's database, which the computerised register looks up",
+      "source": "History.com; Explain that Stuff"
+    }
+  ]
+}

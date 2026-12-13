@@ -1,0 +1,110 @@
+{
+  "title": "Why do cats purr?",
+  "number": 2,
+  "lines": [
+    {
+      "say": "Cats purr when they're happy, and even when they're nervous!",
+      "head": "Purring isn't just *happy*!",
+      "sfx_at": [
+        [
+          "nervous",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Hi, I'm Pip! Let's listen closely.",
+      "head": "Listen *closely*"
+    },
+    {
+      "say": "A purr is a soft, rumbly hum.",
+      "head": "A rumbly *hum*",
+      "sfx_at": [
+        [
+          "rumbly",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Cats purr breathing in, and breathing out!",
+      "head": "In *and* out"
+    },
+    {
+      "say": "Scientists think tiny throat pads help make that low sound.",
+      "head": "Tiny throat *pads*",
+      "sfx_at": [
+        [
+          "pads",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Kittens start purring when they're just a few days old.",
+      "head": "Purring *kittens*"
+    },
+    {
+      "say": "Mom purrs back, as if to say, I'm right here.",
+      "head": "Mom purrs *back*",
+      "sfx_at": [
+        [
+          "back",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Cozy cats purr, like when you pet them gently.",
+      "head": "Cozy *cats*"
+    },
+    {
+      "say": "But some cats purr at the vet, too.",
+      "head": "Purring at the *vet*"
+    },
+    {
+      "say": "Scientists think purring may help them feel calm, like a lullaby.",
+      "head": "A cat *lullaby*"
+    },
+    {
+      "say": "So a purr can mean happy, or help a cat feel better.",
+      "head": "Happy *or* calming"
+    },
+    {
+      "say": "If you could purr, when would you do it?",
+      "head": "When would *you* purr?"
+    }
+  ],
+  "cta": "Like, follow, and share this with a cat lover. Comment below, and come back tomorrow for another Little Big Fact!",
+  "next": "The biggest animal ever",
+  "caption": "Cats don't only purr when they're happy! If you could purr, when would you do it?",
+  "hashtags": [
+    "#LittleBigFacts",
+    "#CatFacts",
+    "#KidsLearning",
+    "#AnimalFacts"
+  ],
+  "poster": "Cosy living room: a ginger cat curled on a cushion with soft purr waves rising, Pip the fox listening, headline 'Purring isn't just happy!'.",
+  "facts": [
+    {
+      "claim": "Cats purr when content (petting, feeding, nursing) and also under duress, such as at the vet or when recovering from injury",
+      "source": "Scientific American, 'Why do cats purr?'"
+    },
+    {
+      "claim": "The purr is a low vibration made while breathing in and out",
+      "source": "Scientific American; Live Science"
+    },
+    {
+      "claim": "Pads of tissue in the vocal folds may help produce the low purring sound (2023 study on excised larynges; hedged as 'scientists think')",
+      "source": "Smithsonian Magazine (Current Biology study, 2023)"
+    },
+    {
+      "claim": "Kittens start purring a few days after birth; the mother checks on them and purrs back",
+      "source": "Live Science, 'Why do cats purr?'"
+    },
+    {
+      "claim": "Purring may help cats self-soothe when sick or scared (hedged as 'scientists think ... may')",
+      "source": "Live Science; Scientific American"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "title": "Why onions make you cry",
+  "lines": [
+    {
+      "say": "Your onion is fighting back.",
+      "head": "Onions *fight back*",
+      "sfx_at": [
+        [
+          "fighting",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Inside every onion cell, two ingredients are kept apart.",
+      "head": "Two *hidden* ingredients"
+    },
+    {
+      "say": "When your knife cuts through, they mix.",
+      "head": "The knife *mixes* them",
+      "sfx_at": [
+        [
+          "cuts",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "One is an enzyme that turns the other into an unstable acid.",
+      "head": "An *unstable* acid"
+    },
+    {
+      "say": "Then a second enzyme turns that acid into a gas.",
+      "head": "Then comes a *gas*",
+      "sfx_at": [
+        [
+          "gas",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Scientists call it the lachrymatory factor. Basically, the tear maker.",
+      "head": "The *tear maker*"
+    },
+    {
+      "say": "The gas floats up and reaches your eyes.",
+      "head": "Up to your *eyes*"
+    },
+    {
+      "say": "It irritates the nerves there, so your eyes make tears to wash it away.",
+      "head": "Tears *wash* it away"
+    },
+    {
+      "say": "Scientists think it helps protect onions from being eaten.",
+      "head": "Onion *self-defense*"
+    },
+    {
+      "say": "So how do you cry less?",
+      "head": "How to cry *less*",
+      "sfx_at": [
+        [
+          "less",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Use a sharp knife. It crushes fewer cells.",
+      "head": "Use a *sharp* knife"
+    },
+    {
+      "say": "Chilling the onion first might help too.",
+      "head": "*Chill* it first"
+    },
+    {
+      "say": "Or wear goggles, like me!",
+      "head": "Or wear *goggles*",
+      "sfx_at": [
+        [
+          "goggles",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Now you know why your onion fights back.",
+      "head": "Now you *know*"
+    },
+    {
+      "say": "What's your trick for cutting onions without crying?",
+      "head": "Your onion *trick*?"
+    }
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Why does bread go stale?",
+  "caption": "Your onion is fighting back, and that's why you cry. What's your trick for cutting onions without tears?",
+  "hashtags": [
+    "#TheFoodFiles",
+    "#FoodScience",
+    "#CookingTips",
+    "#KitchenHacks"
+  ],
+  "poster": "Warm kitchen frame: a grumpy cartoon onion on a cutting board with a knife, Chef Tomato in goggles beside it, headline 'Onions fight back'.",
+  "facts": [
+    {
+      "claim": "Onion cells keep an enzyme (alliinase) and sulfur compounds apart; cutting breaks cells and mixes them",
+      "source": "Library of Congress, Everyday Mysteries; Royal Society of Chemistry Education"
+    },
+    {
+      "claim": "The enzyme makes an unstable sulfenic acid, which a second enzyme turns into a gas (syn-propanethial-S-oxide), the lachrymatory factor",
+      "source": "Library of Congress; Live Science; RSC Education"
+    },
+    {
+      "claim": "The gas irritates nerves in the eye and tears flush it away",
+      "source": "Library of Congress; Live Science"
+    },
+    {
+      "claim": "The reaction is thought to defend the onion against being eaten (worded as 'scientists think')",
+      "source": "RSC Education"
+    },
+    {
+      "claim": "A sharp knife crushes fewer cells; chilling 'might help'; goggles block the gas",
+      "source": "RSC Education; Library of Congress"
+    }
+  ],
+  "number": 1
+}

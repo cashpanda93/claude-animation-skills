@@ -1,0 +1,33 @@
+{
+  "title": "How rainbows happen",
+  "number": 11,
+  "lines": [
+    {"say": "Every rainbow hides a secret circle!", "head": "A secret *circle*!", "sfx_at": [["circle", "ping"]]},
+    {"say": "Hi, I'm Pip! How do rainbows happen?", "head": "How do *rainbows* happen?"},
+    {"say": "Sunlight looks white, but it's many colours mixed together.", "head": "White light hides *colours*"},
+    {"say": "When sunlight shines into a raindrop, it bends.", "head": "Light *bends*"},
+    {"say": "It bounces off the back, then bends again.", "head": "Bounce, then *bend*!"},
+    {"say": "That spreads the colours apart, like a fan!", "head": "A colour *fan*!", "sfx_at": [["fan", "shimmer"]]},
+    {"say": "Red goes on top, and violet on the bottom.", "head": "*Red* on top"},
+    {"say": "To see one, the sun must be behind you.", "head": "Sun *behind* you"},
+    {"say": "Here's the secret: rainbows are really whole circles!", "head": "A whole *circle*!"},
+    {"say": "From up in a plane, you might see the whole ring!", "head": "See it from a *plane*"},
+    {"say": "Sometimes a second rainbow appears, with its colours flipped!", "head": "A *double* rainbow!", "sfx_at": [["flipped", "pop"]]},
+    {"say": "Try making one with a garden hose on a sunny day!", "head": "Make your *own*!"},
+    {"say": "Which rainbow colour is your favourite?", "head": "Your *favourite*?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Elephants say hello with trunks",
+  "caption": "Every rainbow is secretly a whole circle, painted by sunlight inside raindrops! Which rainbow colour is your favourite?",
+  "hashtags": ["#LittleBigFacts", "#Rainbow", "#KidsLearning", "#ScienceForKids"],
+  "poster": "Sky after rain: a big bright rainbow arc over green hills, its hidden lower half drawn as a dotted line to make a full circle, a sparkling raindrop, Pip the fox amazed, headline 'A secret circle!'.",
+  "facts": [
+    {"claim": "Sunlight is made up of many wavelengths, or colours, of light", "source": "NOAA SciJinks, 'What Causes a Rainbow?'"},
+    {"claim": "Light bends (refracts) entering a raindrop, reflects off the back of the drop, and bends again leaving it, spreading the colours apart", "source": "NOAA SciJinks, 'What Causes a Rainbow?'; Met Office, 'How are rainbows formed?'"},
+    {"claim": "In a rainbow, red is on the top and violet on the bottom", "source": "NOAA SciJinks, 'What Causes a Rainbow?'; Met Office, 'Rainbows'"},
+    {"claim": "To see a rainbow, the sun must be behind you and water droplets in front", "source": "Met Office, 'Rainbows'; NOAA SciJinks"},
+    {"claim": "A rainbow is really a full circle; the ground usually hides the lower part, and from aircraft or high places you may see the whole circle", "source": "NOAA SciJinks; Met Office, 'Rainbows'"},
+    {"claim": "A secondary (double) rainbow is fainter, sits outside the first, and has its colours reversed", "source": "NOAA SciJinks; Met Office, 'What is a double rainbow?'"},
+    {"claim": "You can make a rainbow with a garden hose or sprinkler by standing between it and the sun", "source": "USGS Water Science School, 'Rainbows: Water and Light'"}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Snowflakes have six sides",
+  "number": 18,
+  "lines": [
+    {"say": "Look closely! Every snowflake has six sides!", "head": "Snowflakes have six *sides*!"},
+    {"say": "Hi, I'm Pip! Let's find out why.", "head": "Why *six*?"},
+    {"say": "Water is made of teeny tiny bits called molecules.", "head": "Tiny *molecules*"},
+    {"say": "High in a cold cloud, they hold hands and freeze.", "head": "Hold *hands*"},
+    {"say": "They link up in rings of six, like a honeycomb!", "head": "Rings of *six*", "sfx_at": [["honeycomb", "pop"]]},
+    {"say": "So a tiny ice crystal starts with six corners.", "head": "Six *corners*"},
+    {"say": "More water sticks on, and the corners grow into arms!", "head": "Six *arms*!", "sfx_at": [["arms", "shimmer"]]},
+    {"say": "All six arms grow in the same cold air, so they look alike.", "head": "Same *air*"},
+    {"say": "But each flake drifts its own way, so most look a bit different!", "head": "One of a *kind*"},
+    {"say": "Snowflakes are clear like glass. Lots together look white!", "head": "Clear like *glass*", "sfx_at": [["glass", "ping"]]},
+    {"say": "If you caught a snowflake, what would yours look like?", "head": "Your *snowflake*?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Polar bears have black skin",
+  "caption": "Every snowflake has six sides, because tiny bits of water link up in rings of six! If you caught a snowflake, what would yours look like?",
+  "hashtags": ["#LittleBigFacts", "#WinterScience", "#KidsLearning", "#ScienceForKids"],
+  "poster": "Soft blue winter sky over snowy hills and little pine trees with gentle falling snow: one giant sparkling six-armed snowflake in the middle, a glowing number badge 1 to 6 on each arm tip, Pip the fox in a cosy striped scarf waving, headline 'Snowflakes have six sides!'.",
+  "facts": [
+    {"claim": "All snowflakes contain six sides or points; ice molecules join to one another in a hexagonal structure (script: 'every snowflake has six sides')", "source": "Met Office, 'Snowflakes' (Learn about weather: snow)"},
+    {"claim": "A water molecule is made of three atoms, two hydrogen and one oxygen, and water molecules cling to each other by hydrogen bonding (script: 'teeny tiny bits called molecules', 'hold hands')", "source": "American Museum of Natural History, OLogy, 'What is water?'"},
+    {"claim": "Snowflakes form in clouds when water vapour condenses on a particle and grow slowly in the cloud; the crystal structure of frozen ice is a six-sided shape", "source": "NOAA SciJinks, 'How Do Snowflakes Form?'"},
+    {"claim": "As water freezes, the molecules crystallise into a six-ring or hexagonal structure, and that hexagonal shape persists as the snowflake grows (script: 'rings of six')", "source": "Smithsonian Magazine, 'Snowflakes May Have Different Designs, But They Always Have Six Sides'"},
+    {"claim": "Six-fold symmetry derives from the hexagonal ice lattice; a small crystal is a hexagonal prism and branches sprout from its six corners as it grows", "source": "K. G. Libbrecht, Caltech, SnowCrystals.com FAQs"},
+    {"claim": "The six arms grow on their own but feel the same conditions at the same times, so they grow about the same way; each crystal takes a slightly different path through the clouds, so crystals tend to look different (script hedges: 'most look a bit different')", "source": "K. G. Libbrecht, Caltech, SnowCrystals.com FAQs; NOAA SciJinks"},
+    {"claim": "Individual ice crystals are clear; snow looks white because light scatters off many ice surfaces", "source": "K. G. Libbrecht, Caltech, SnowCrystals.com FAQs; Met Office, 'Snowflakes'"}
+  ]
+}

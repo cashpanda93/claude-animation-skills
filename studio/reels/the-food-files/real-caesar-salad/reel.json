@@ -1,0 +1,38 @@
+{
+  "title": "The Caesar salad was invented in Mexico",
+  "number": 15,
+  "lines": [
+    {"say": "Caesar salad wasn't invented in Rome. Try Mexico!", "head": "Made in *Mexico*?", "sfx_at": [["mexico", "tick"]]},
+    {"say": "And it's not named after Julius Caesar.", "head": "Not *that* Caesar"},
+    {"say": "It's named after Caesar Cardini, an Italian immigrant.", "head": "Caesar *Cardini*", "sfx_at": [["cardini", "shimmer"]]},
+    {"say": "In the nineteen twenties, he ran a restaurant in Tijuana.", "head": "Tijuana, *1920s*"},
+    {"say": "Back then, alcohol was banned in the United States.", "head": "*Prohibition*"},
+    {"say": "So Americans crossed the border for food and drinks.", "head": "Over the *border*"},
+    {"say": "The story goes: on the Fourth of July, the kitchen was swamped.", "head": "*July 4th* rush", "sfx_at": [["swamped", "pop"]]},
+    {"say": "Supplies ran low, so he grabbed what was left.", "head": "Use what's *left*"},
+    {"say": "Romaine, egg, parmesan, olive oil, and Worcestershire sauce.", "head": "Pantry *rescue*"},
+    {"say": "Tossed right at the table, it was a hit.", "head": "Tossed *tableside*", "sfx_at": [["hit", "swell"]]},
+    {"say": "Julia Child ate it there as a kid, whole leaves, by hand.", "head": "Eaten by *hand*"},
+    {"say": "Plot twist: the original had no anchovies!", "head": "No *anchovies*!", "sfx_at": [["twist", "pop"]]},
+    {"say": "Cardini thought they were too strong.", "head": "Too *strong*"},
+    {"say": "The savoury hint came from Worcestershire sauce, which contains anchovies.", "head": "Sneaky *anchovies*", "sfx_at": [["contains", "ping"]]},
+    {"say": "Some historians say his brother Alex added them later.", "head": "Brother *Alex*"},
+    {"say": "Team anchovy, or team no anchovy?", "head": "Team *anchovy*?"}
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Why pineapple stings your tongue",
+  "caption": "The Caesar salad was born in Tijuana, Mexico, and the original didn't even have anchovies. Are you team anchovy or team no anchovy?",
+  "hashtags": ["#TheFoodFiles", "#FoodHistory", "#CaesarSalad", "#FoodFacts"],
+  "poster": "Warm kitchen counter: a big wooden bowl of whole romaine leaves with croutons and parmesan shavings, a crossed-out Roman laurel wreath on the left, a red 'MADE IN MEXICO?' stamp slanting across, Chef Tomato surprised, headline 'Made in Mexico?'.",
+  "facts": [
+    {"claim": "The Caesar salad was created in Tijuana, Mexico, by Italian immigrant restaurateur Caesar Cardini, who ran his restaurant there partly to attract Americans escaping Prohibition", "source": "National Geographic, 'The story behind Caesar salad'; NPR, 'The Caesar salad turns 100' (July 2024); Wikipedia, 'Caesar salad'"},
+    {"claim": "The salad is named after Caesar Cardini; the idea that it was named after or invented by Julius Caesar is a myth", "source": "Wikipedia, 'Caesar salad'"},
+    {"claim": "During Prohibition, American tourists flocked to Tijuana's nightclubs and restaurants where drinks were legal", "source": "NPR (Jeffrey Pilcher interview); National Geographic"},
+    {"claim": "According to Cardini's daughter Rosa, the salad was improvised during a Fourth of July rush (usually dated 1924) when supplies ran short, and tossed tableside for flair (script hedges: 'The story goes'; the year is not spoken)", "source": "Wikipedia, 'Caesar salad'; NPR ('As the story goes'); National Geographic ('The world may never know the true inventor')"},
+    {"claim": "The pantry staples used were romaine lettuce, egg, parmesan, olive oil and Worcestershire sauce (garlic, lemon or lime, pepper and croutons also appear in early accounts)", "source": "NPR; National Geographic; Wikipedia (Julia Child's description)"},
+    {"claim": "Julia Child recalled eating the salad at Cardini's restaurant in the 1920s (she was born in 1912, so a child), with whole romaine leaves meant to be picked up by the stem and eaten with the fingers", "source": "Wikipedia, 'Caesar salad' (citing Child's 'From Julia Child's Kitchen')"},
+    {"claim": "The original dressing had Worcestershire sauce but no anchovies; Cardini considered anchovies too strong", "source": "Wikipedia, 'Caesar salad' (citing Rosa Cardini and other sources)"},
+    {"claim": "Worcestershire sauce contains anchovies", "source": "Wikipedia, 'Worcestershire sauce'; Lea & Perrins ingredient list"},
+    {"claim": "Some historians credit Caesar's brother Alex Cardini with the version most restaurants use today, which adds minced anchovies (script hedges: 'Some historians say')", "source": "National Geographic, 'The story behind Caesar salad'; Wikipedia, 'Caesar salad'"}
+  ]
+}

@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Poppins';font-weight:500;src:url(fonts/poppins-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:600;src:url(fonts/poppins-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Poppins';font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2) format('woff2')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0d0930}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0d0930;font-family:'Poppins',sans-serif}
+svg{position:absolute;left:0;top:0}
+.tag{position:absolute;left:0;top:0;padding:14px 26px 16px;border-radius:16px;font:600 34px/1.15 'Poppins';color:#fff;white-space:nowrap;
+  text-align:center;transform-origin:50% 50%;visibility:hidden;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.cap{position:absolute;left:60px;width:960px;top:1380px;text-align:center;font:500 38px/1.3 'Poppins';color:#fff;letter-spacing:-.005em;
+  text-shadow:0 2px 16px rgba(10,5,40,.75);opacity:0}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140c3f"/><stop offset=".55" stop-color="#0c0830"/><stop offset="1" stop-color="#26103f"/>
+    </linearGradient>
+    <radialGradient id="haze" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#3a1f86" stop-opacity=".45"/><stop offset="1" stop-color="#3a1f86" stop-opacity="0"/></radialGradient>
+    <filter id="glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="glowSm" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="soft" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="6"/></filter>
+    <linearGradient id="marsBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a66"/><stop offset="1" stop-color="#b8402f"/>
+    </linearGradient>
+    <linearGradient id="goldEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffe49a"/><stop offset="1" stop-color="#ffc93b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <rect width="1080" height="1920" fill="url(#haze)"/>
+  <g id="stars"></g>
+  <g id="scene">
+    <g id="gHorizon"></g>
+    <g id="gMarsPlanet"></g>
+    <g id="gHeight"></g>
+    <g id="gMech"></g>
+    <g id="gOrbiter"></g>
+    <g id="gTopDown"></g>
+    <g id="gSlope"></g>
+    <g id="gPullback"></g>
+  </g>
+</svg>
+<div class="tag" id="tagpill" style="background:#7d4fff"></div>
+<div class="cap" id="cap"></div>
+<script src="vendor/gsap.min.js"></script>
+<script>
+(function () {
+const SPEC = __SPEC__;
+const gsap = window.gsap;
+const tl = gsap.timeline({ paused: true });
+const NS = 'http://www.w3.org/2000/svg';
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+let seed = 7;
+const rnd = () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const GOLD = '#ffc93b', PURPLE = '#7d4fff', GREEN = '#3cf2a0', MARS1 = '#ff8a66', MARS2 = '#b8402f', MARS3 = '#8a2d20';
+
+// ---------------------------------------------- starfield (dots + sparkles), twinkling throughout
+const sg = document.getElementById('stars');
+for (let i = 0; i < 170; i++) {
+  const x = rnd() * 1080, y = rnd() * 1920, r = rnd() < .85 ? 1 + rnd() * 2.2 : 3 + rnd() * 1.5;
+  const c = el('circle', { cx: x.toFixed(1), cy: y.toFixed(1), r: r.toFixed(1), fill: rnd() < .6 ? '#6f5fd6' : '#d9d2ff', opacity: (.35 + rnd() * .6).toFixed(2) }, sg);
+  if (i % 4 === 0) tl.to(c, { opacity: .12, duration: .5 + rnd() * .6, yoyo: true, repeat: 20, ease: 'sine.inOut' }, rnd() * .6);
+}
+for (let i = 0; i < 16; i++) {
+  const x = rnd() * 1080, y = rnd() * 1920, s = 6 + rnd() * 7;
+  const p = el('path', { d: `M${x},${y - s} Q${x},${y} ${x + s},${y} Q${x},${y} ${x},${y + s} Q${x},${y} ${x - s},${y} Q${x},${y} ${x},${y - s}Z`, fill: '#b9aaff', opacity: .7 }, sg);
+  tl.to(p, { opacity: .2, duration: .7, yoyo: true, repeat: 12, ease: 'sine.inOut' }, rnd());
+}
+
+// ---------------------------------------------- shared helpers
+const S = SPEC.starts, D = SPEC.durs, DURATION = SPEC.duration;
+const groups = ['gHorizon','gMarsPlanet','gHeight','gMech','gOrbiter','gTopDown','gSlope','gPullback'].map(id => document.getElementById(id));
+groups.forEach(g => gsap.set(g, { opacity: 0 }));
+const show = (g, t, dur) => tl.to(g, { opacity: 1, duration: dur || .3, ease: 'power1.out' }, t);
+const hide = (g, t, dur) => tl.to(g, { opacity: 0, duration: dur || .3, ease: 'power1.out' }, t);
+// a group pop-in: scales from `from` up to 1 with a little overshoot, anchored at (cx,cy)
+const pop = (g, cx, cy, t, from) => {
+  from = from === undefined ? 0 : from;
+  const st = { p: 0 };
+  const f = () => g.setAttribute('transform', `translate(${cx} ${cy}) scale(${Math.max(1e-3, from + (1 - from) * st.p)}) translate(${-cx} ${-cy})`);
+  f(); tl.to(st, { p: 1, duration: .4, ease: 'back.out(2.2)', onUpdate: f }, t);
+};
+const pulse = (g, cx, cy, t, amt) => {
+  amt = amt || .07;
+  tl.fromTo(g, { scale: 1, svgOrigin: `${cx} ${cy}` }, { scale: 1 + amt, svgOrigin: `${cx} ${cy}`, duration: .12, ease: 'power2.out', immediateRender: false }, t);
+  tl.to(g, { scale: 1, svgOrigin: `${cx} ${cy}`, duration: .4, ease: 'back.out(2)' }, t + .12);
+};
+// a flat-shaded planet/body: glow halo, body fill, blotches/bands, dark night-side crescent, highlight
+function planet(parent, cx, cy, r, cols, opts) {
+  opts = opts || {};
+  const g = el('g', {}, parent);
+  const id = 'cp' + Math.floor(rnd() * 1e9);
+  const cp = el('clipPath', { id }, g); el('circle', { cx, cy, r }, cp);
+  el('circle', { cx, cy, r: r * 1.14, fill: cols[0], opacity: .5, filter: 'url(#glow)' }, g);
+  const body = el('g', { 'clip-path': `url(#${id})` }, g);
+  el('circle', { cx, cy, r, fill: cols[0] }, body);
+  if (opts.earth) {
+    for (const [dx, dy, a, b] of [[-.3, -.2, .5, .35], [.35, .25, .4, .3], [.1, -.55, .3, .18]]) el('ellipse', { cx: cx + dx * r, cy: cy + dy * r, rx: a * r, ry: b * r, fill: '#3fd28f' }, body);
+  } else {
+    for (let k = 0; k < 5; k++) el('ellipse', { cx: cx + (rnd() - .3) * r * 1.2, cy: cy + (rnd() - .5) * r * 1.4, rx: r * (.16 + rnd() * .18), ry: r * (.09 + rnd() * .1), fill: cols[1], opacity: .75 }, body);
+  }
+  el('ellipse', { cx: cx - r * .55, cy, rx: r * 1.02, ry: r * 1.25, fill: '#1c1653', opacity: .78 }, body);
+  el('circle', { cx: cx + r * .35, cy: cy - r * .38, r: r * .22, fill: '#fff', opacity: .16, filter: 'url(#soft)' }, body);
+  if (opts.bump) {        // a small volcano bump on the limb, catching gold rim light
+    const bx = cx + r * .52, by = cy - r * .42;
+    el('ellipse', { cx: bx, cy: by, rx: r * .22, ry: r * .13, fill: MARS3 }, body);
+    el('path', { d: `M${bx - r * .22},${by} Q${bx},${by - r * .07} ${bx + r * .22},${by}`, fill: 'none', stroke: GOLD, 'stroke-width': 2.5, opacity: .85 }, body);
+  }
+  return g;
+}
+// a rounded label pill, positioned and centred at (cx,cy) immediately; pop-in/out scheduled separately
+function tagEl(cx, cy, text, color, fontSize) {
+  const d = document.createElement('div'); d.className = 'tag'; d.textContent = text;
+  d.style.background = color; if (fontSize) d.style.font = `600 ${fontSize}px/1.15 'Poppins'`;
+  document.getElementById('root').appendChild(d);
+  gsap.set(d, { visibility: 'hidden', scale: 0 });
+  const w = d.offsetWidth, h = d.offsetHeight;
+  gsap.set(d, { x: cx - w / 2, y: cy - h / 2 });
+  return d;
+}
+function showPill(d, t) { tl.set(d, { visibility: 'visible' }, t); tl.fromTo(d, { scale: 0 }, { scale: 1, duration: .3, ease: 'back.out(2.3)' }, t); }
+function hidePill(d, t) { tl.to(d, { scale: 0, duration: .22, ease: 'power2.in' }, t); tl.set(d, { visibility: 'hidden' }, t + .22); }
+
+// ====================================================================================
+// BEAT 0 (0-3s): Mars horizon, volcano dwarfing the frame
+// ====================================================================================
+(function () {
+  const g = document.getElementById('gHorizon');
+  el('circle', { cx: 540, cy: 1180, r: 300, fill: GOLD, opacity: .16, filter: 'url(#glow)' }, g);
+  el('path', { d: 'M-60,1920 L-60,1560 Q220,1280 540,1180 Q860,1280 1140,1560 L1140,1920 Z', fill: 'url(#marsBody)' }, g);
+  for (let k = 0; k < 5; k++) el('ellipse', { cx: 540 + (rnd() - .5) * 700, cy: 1600 + rnd() * 250, rx: 70 + rnd() * 60, ry: 22 + rnd() * 14, fill: MARS3, opacity: .35 }, g);
+  el('path', { d: 'M-60,1560 Q220,1280 540,1180 Q860,1280 1140,1560', fill: 'none', stroke: GOLD, 'stroke-width': 4, opacity: .8 }, g);
+  gsap.set(g, { opacity: 1 });
+  tl.fromTo(g, { scale: 1, svgOrigin: '540 1920' }, { scale: 1.07, svgOrigin: '540 1920', duration: D[0], ease: 'none' }, S[0]);
+  hide(g, S[0] + D[0], .3);
+})();
+
+// ====================================================================================
+// BEAT 1 (3.5-8.6s): full Mars, Olympus Mons visible on the limb
+// ====================================================================================
+(function () {
+  const g = document.getElementById('gMarsPlanet');
+  planet(g, 540, 860, 300, [MARS1, MARS2], { bump: true });
+  show(g, S[1], .25);
+  pop(g, 540, 860, S[1]);
+  hide(g, S[2], .3);
+})();
+
+// ====================================================================================
+// BEAT 2 (8.6-13.8s): height comparison, Olympus Mons vs Mount Everest
+// ====================================================================================
+(function () {
+  const g = document.getElementById('gHeight');
+  const base = 1300;
+  show(g, S[2], .3);
+  const everest = el('path', { d: `M300,${base} L380,1080 L460,${base} Z`, fill: '#9aa4c0' }, g);
+  el('path', { d: 'M365,1105 L380,1080 L398,1108 L380,1098 Z', fill: '#fff', opacity: .9 }, g);
+  const oly = el('g', {}, g);
+  el('path', { d: `M610,${base} L760,580 L910,${base} Z`, fill: 'url(#marsBody)' }, oly);
+  el('path', { d: `M610,${base} L760,580`, fill: 'none', stroke: GOLD, 'stroke-width': 4, opacity: .85 }, oly);
+  el('line', { x1: 120, y1: base, x2: 980, y2: base, stroke: '#4a3e86', 'stroke-width': 3, opacity: .6 }, g);
+  gsap.set(everest, { svgOrigin: `380 ${base}`, scaleY: 0 });
+  gsap.set(oly, { svgOrigin: `760 ${base}`, scaleY: 0 });
+  const tEverest = tagEl(380, 1050, 'EVEREST', '#5a6a9e', 30);
+  const tOly = tagEl(760, 545, 'OLYMPUS MONS', PURPLE, 30);
+  const tBadge = tagEl(540, 820, '2.5× TALLER', GOLD, 34); tBadge.style.color = '#2a1250';
+  tl.to(everest, { scaleY: 1, duration: .5, ease: 'back.out(1.6)' }, S[2] + .1);
+  showPill(tEverest, S[2] + .35);
+  tl.to(oly, { scaleY: 1, duration: .6, ease: 'back.out(1.6)' }, S[2] + .9);
+  showPill(tOly, S[2] + 1.3);
+  showPill(tBadge, S[2] + 2.3);
+  pulse(oly, 760, base, S[2] + D[2] - .35, .05);
+  hide(g, S[3], .3); hidePill(tEverest, S[3]); hidePill(tOly, S[3]); hidePill(tBadge, S[3]);
+})();
+
+// ====================================================================================
+// BEATS 3-8 (13.8-34.7s): the mechanism — crust cutaway, Earth's drifting plates vs Mars's fixed crust, lava piling up
+// ====================================================================================
+(function () {
+  const g = document.getElementById('gMech');
+  const topY = 980, h = 260, leftX = 140, w = 800;
+  // rock bands
+  const bandCols = ['#3a2f66', '#4a3b7a', '#3a2f66', '#2e2554'];
+  for (let k = 0; k < 4; k++) el('rect', { x: leftX, y: topY + k * (h / 4), width: w, height: h / 4 + 1, fill: bandCols[k], rx: k === 0 ? 24 : 0 }, g);
+  el('rect', { x: leftX, y: topY, width: w, height: h, fill: 'none', stroke: '#5c4aa8', 'stroke-width': 2, opacity: .5, rx: 24 }, g);
+  const magma = el('circle', { cx: 540, cy: topY + h, r: 68, fill: GOLD, filter: 'url(#glowSm)' }, g);
+  tl.to(magma, { opacity: .55, duration: .8, yoyo: true, repeat: 40, ease: 'sine.inOut' }, S[3]);
+  const label = tagEl(300, topY - 60, 'EARTH', '#2f8cff', 30);
+  // drift arrow (Earth state)
+  const arrow = el('g', {}, g); arrow.style.opacity = 0;
+  el('path', { d: 'M560,' + (topY + 40) + ' h300', stroke: GOLD, 'stroke-width': 6, fill: 'none', 'stroke-linecap': 'round' }, arrow);
+  el('path', { d: 'M860,' + (topY + 24) + ' l36,16 l-36,16 Z', fill: GOLD }, arrow);
+  // Hawaii chain: small volcano bumps forming to the right, on the crust's top edge
+  const chain = el('g', {}, g);
+  const bumps = [];
+  [[650, 46], [730, 60], [810, 74], [890, 56]].forEach(([x, hh]) => {
+    const b = el('path', { d: `M${x - 34},${topY} L${x},${topY - hh} L${x + 34},${topY} Z`, fill: MARS1 }, chain);
+    gsap.set(b, { svgOrigin: `${x} ${topY}`, scaleY: 0 }); bumps.push(b);
+  });
+  // no-entry / locked icon (Mars state)
+  const lock = el('g', { opacity: 0 }, g);
+  el('circle', { cx: 760, cy: topY + 40, r: 26, fill: 'none', stroke: GOLD, 'stroke-width': 6 }, lock);
+  el('line', { x1: 742, y1: topY + 22, x2: 778, y2: topY + 58, stroke: GOLD, 'stroke-width': 6, 'stroke-linecap': 'round' }, lock);
+  // layer stack: Mars's lava piling up in one spot
+  const stackCols = [MARS2, '#c14f38'];
+  const stack = [];
+  for (let k = 0; k < 9; k++) {
+    const ww = 300 - k * 20, yy = topY - 22 - k * 24;
+    const r = el('rect', { x: 540 - ww / 2, y: yy, width: ww, height: 22, rx: 6, fill: stackCols[k % 2] }, g);
+    gsap.set(r, { svgOrigin: `540 ${yy + 22}`, scaleY: 0 }); stack.push(r);
+  }
+
+  show(g, S[3], .3);
+  showPill(label, S[3] + .25);
+  // beat4: Earth, crust drifts away from the hotspot
+  tl.to(arrow, { opacity: .9, duration: .4 }, S[4]);
+  // beat5: chain of smaller volcanoes forms (Hawaii)
+  bumps.forEach((b, i) => tl.to(b, { scaleY: 1, duration: .32, ease: 'back.out(1.7)' }, S[5] + i * (D[5] / bumps.length)));
+  // beat6: Mars has no moving plates — swap label, arrow + chain fade, lock icon flashes
+  tl.to(arrow, { opacity: 0, duration: .3 }, S[6]);
+  tl.to(chain, { opacity: 0, duration: .3 }, S[6]);
+  hidePill(label, S[6]);
+  const label2 = tagEl(300, topY - 60, 'MARS', MARS2, 30);
+  showPill(label2, S[6] + .1);
+  tl.fromTo(lock, { opacity: 0, scale: 0 }, { opacity: 1, scale: 1, duration: .25, ease: 'back.out(2.4)' }, S[6] + .2);
+  tl.to(lock, { opacity: 0, duration: .3 }, S[6] + D[6] - .2);
+  // beat7: crust stayed in place for a very long time — first two layers rise, slow and deliberate
+  tl.to(stack[0], { scaleY: 1, duration: .6, ease: 'power2.out' }, S[7] + .1);
+  tl.to(stack[1], { scaleY: 1, duration: .6, ease: 'power2.out' }, S[7] + .9);
+  // beat8: eruption after eruption — the rest pile up quickly
+  for (let k = 2; k < stack.length; k++) tl.to(stack[k], { scaleY: 1, duration: .28, ease: 'back.out(1.4)' }, S[8] + (k - 2) * (D[8] / (stack.length - 2)));
+
+  hide(g, S[9], .3); hidePill(label2, S[9]);
+})();
+
+// ====================================================================================
+// BEAT 9 (34.7-43.7s): measuring Olympus Mons from orbit with a laser altimeter
+// ====================================================================================
+(function () {
+  const g = document.getElementById('gOrbiter');
+  el('path', { d: 'M40,1760 Q540,1880 1040,1760 L1040,1920 L40,1920 Z', fill: 'url(#marsBody)' }, g);
+  el('path', { d: 'M40,1760 Q540,1880 1040,1760', fill: 'none', stroke: GOLD, 'stroke-width': 3, opacity: .6 }, g);
+  el('path', { d: 'M420,1770 Q540,1700 660,1770 Q600,1740 540,1745 Q480,1740 420,1770 Z', fill: MARS3, opacity: .9 }, g);
+  const sat = el('g', {}, g);
+  el('rect', { x: -26, y: -9, width: 52, height: 18, rx: 4, fill: '#cdd3ff' }, sat);
+  el('rect', { x: -70, y: -4, width: 40, height: 8, fill: '#8d7dff' }, sat);
+  el('rect', { x: 30, y: -4, width: 40, height: 8, fill: '#8d7dff' }, sat);
+  el('circle', { cx: 0, cy: -9, r: 7, fill: GOLD }, sat);
+  const laser = el('line', { stroke: GOLD, 'stroke-width': 3, opacity: .55 }, g);
+  const state = { x: 170, y: 460 };
+  const SAT_Y = 460, SURF_Y = 1800;
+  const upd = () => { sat.setAttribute('transform', `translate(${state.x} ${SAT_Y})`); laser.setAttribute('x1', state.x); laser.setAttribute('y1', SAT_Y + 10); laser.setAttribute('x2', state.x); laser.setAttribute('y2', SURF_Y); };
+  upd();
+  show(g, S[9], .3);
+  tl.to(state, { x: 920, duration: D[9] - .3, ease: 'power1.inOut', onUpdate: upd }, S[9] + .15);
+  tl.to(laser, { opacity: .15, duration: .18, yoyo: true, repeat: Math.floor((D[9] - .3) / .36), ease: 'none' }, S[9] + .15);
+  hide(g, S[10], .3);
+})();
+
+// ====================================================================================
+// BEATS 10-11 (43.7-48.9s): driving around the base, top-down
+// ====================================================================================
+(function () {
+  const g = document.getElementById('gTopDown');
+  const cx = 540, cy = 950, r = 340;
+  for (let k = 0; k < 3; k++) el('circle', { cx, cy, r: r - 60 - k * 90, fill: 'none', stroke: '#8a2d20', 'stroke-width': 2, opacity: .35 }, g);
+  el('circle', { cx, cy, r, fill: 'url(#marsBody)' }, g);
+  const circumference = 2 * Math.PI * r;
+  const ring = el('circle', { cx, cy, r, fill: 'none', stroke: GOLD, 'stroke-width': 10, 'stroke-dasharray': circumference, transform: `rotate(-90 ${cx} ${cy})` }, g);
+  gsap.set(ring, { attr: { 'stroke-dashoffset': circumference } });
+  const dot = el('circle', { r: 16, fill: '#fff', filter: 'url(#soft)' }, g);
+  const state = { a: 0 };
+  const upd = () => { const rad = (state.a - 90) * Math.PI / 180; dot.setAttribute('cx', cx + r * Math.cos(rad)); dot.setAttribute('cy', cy + r * Math.sin(rad)); };
+  upd();
+  const totalDur = D[10] + D[11];
+  const clock = tagEl(cx, cy, '~1 FULL DAY', GOLD, 36); clock.style.color = '#2a1250';
+  gsap.set(clock, { visibility: 'hidden', scale: 0 });
+
+  show(g, S[10], .3);
+  tl.to(ring, { attr: { 'stroke-dashoffset': 0 }, duration: totalDur - .4, ease: 'none' }, S[10] + .15);
+  tl.to(state, { a: 360, duration: totalDur - .4, ease: 'none', onUpdate: upd }, S[10] + .15);
+  showPill(clock, S[10] + totalDur - .5);
+  hide(g, S[12], .3); hidePill(clock, S[12]);
+})();
+
+// ====================================================================================
+// BEAT 12 (48.9-54.0s): slopes so gentle you might not notice the mountain
+// ====================================================================================
+(function () {
+  const g = document.getElementById('gSlope');
+  el('path', { d: 'M-40,1960 L-40,1300 Q540,1250 1120,1210 L1120,1960 Z', fill: 'url(#marsBody)' }, g);
+  el('path', { d: 'M-40,1300 Q540,1250 1120,1210', fill: 'none', stroke: GOLD, 'stroke-width': 4, opacity: .85 }, g);
+  const angle = tagEl(220, 1120, 'SLOPE: ~5°', '#7d4fff', 28);
+  show(g, S[12], .3);
+  showPill(angle, S[12] + .4);
+  tl.fromTo(g, { x: -16 }, { x: 16, duration: D[12], ease: 'none' }, S[12]);
+  hide(g, S[13], .3); hidePill(angle, S[13]);
+})();
+
+// ====================================================================================
+// BEATS 13-14 (54.0-59.5s): pull back — could this happen on Earth too?
+// ====================================================================================
+(function () {
+  const g = document.getElementById('gPullback');
+  const mars = planet(g, 540, 850, 160, [MARS1, MARS2], { bump: true });
+  const earth = planet(g, 700, 850, 160, ['#3aa0ff', '#2b7fe0'], { earth: true });
+  gsap.set(earth, { opacity: 0 });
+  pop(mars, 540, 850, S[13]);
+  show(g, S[13], .3);
+  tl.to(mars, { x: -170, duration: .6, ease: 'power2.inOut' }, S[14]);
+  tl.to(earth, { opacity: 1, duration: .4 }, S[14]);
+  pop(earth, 700, 850, S[14], .4);
+  pulse(mars, 370, 850, S[14] + D[14] - .5, .06);
+  pulse(earth, 700, 850, S[14] + D[14] - .5, .06);
+  hide(g, S[15], .3);
+})();
+
+// ====================================================================================
+// BEAT 15 (59.2-63.8s): end card — like, comment, share, subscribe, each popping on its spoken word
+// ====================================================================================
+(function () {
+  const ICONS = {   // Material Design icons (Apache 2.0), 24x24
+    like: 'M2 21h4V9H2v12zm20-11c0-1.1-.9-2-2-2h-6.3l1-4.6v-.3c0-.4-.2-.8-.4-1.1L13.2 1 6.6 7.6C6.2 7.9 6 8.4 6 9v10c0 1.1.9 2 2 2h9c.8 0 1.5-.5 1.8-1.2l3-7.1c.1-.2.2-.5.2-.7v-2z',
+    comment: 'M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z',
+    share: 'M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z',
+    subscribe: 'M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z',
+  };
+  const ROWS = [
+    ['like', 'Like', '#2f8cff', '#fff'],
+    ['comment', 'Comment', GREEN, '#0d2a1e'],
+    ['share', 'Share', PURPLE, '#fff'],
+    ['subscribe', 'Subscribe', '#ff3d6e', '#fff'],
+  ];
+  const offs = SPEC.cta_offsets;
+  const rowY = [640, 820, 1000, 1180];
+  let last;
+  ROWS.forEach(([key, label, bg, fg], i) => {
+    const d = document.createElement('div');
+    d.className = 'tag';
+    d.style.cssText += `background:${bg};color:${fg};font:600 48px/1 'Poppins';padding:20px 40px 22px 26px;border-radius:999px;display:flex;align-items:center;gap:18px`;
+    d.innerHTML = `<svg width="56" height="56" viewBox="0 0 24 24" style="position:static"><path d="${ICONS[key]}" fill="${key === 'subscribe' ? GOLD : fg}"/></svg><span>${label}</span>`;
+    document.getElementById('root').appendChild(d);
+    gsap.set(d, { visibility: 'hidden', scale: 0 });
+    gsap.set(d, { x: 540 - d.offsetWidth / 2, y: rowY[i] - d.offsetHeight / 2 });
+    showPill(d, S[15] + offs[i]);
+    last = d;
+  });
+  // subscribe gets a final punch once the line lands
+  tl.to(last, { scale: 1.12, duration: .14, ease: 'power2.out' }, S[15] + offs[3] + .7);
+  tl.to(last, { scale: 1, duration: .45, ease: 'back.out(2.5)' }, S[15] + offs[3] + .84);
+})();
+
+// ---------------------------------------------- tag pill (top, on-screen text, <=5 words) and captions (bottom, full narration)
+const pill = document.getElementById('tagpill');
+gsap.set(pill, { visibility: 'hidden', scale: 0 });
+// recompute width after text is set, then position centred at (540, 230)
+function placePill(text) {
+  pill.style.visibility = 'visible'; pill.textContent = text;
+  const w0 = pill.offsetWidth, h0 = pill.offsetHeight;
+  pill.style.visibility = 'hidden';
+  return { x: 540 - w0 / 2, y: 230 - h0 / 2 };
+}
+SPEC.tags.forEach((text, i) => {
+  if (!text) return;
+  let j = i + 1; while (j < SPEC.tags.length && !SPEC.tags[j]) j++;
+  const tOut = j < SPEC.tags.length ? S[j] - .3 : DURATION - .1;
+  const pos = placePill(text);
+  tl.call(() => { pill.textContent = text; gsap.set(pill, { x: pos.x, y: pos.y }); }, null, S[i]);
+  showPill(pill, S[i]);
+  hidePill(pill, Math.max(S[i] + .5, tOut));
+});
+
+const cap = document.getElementById('cap');
+SPEC.caps.forEach((text, i) => {
+  tl.call(() => { cap.textContent = text; }, null, S[i]);
+  tl.to(cap, { opacity: 1, duration: .12 }, S[i]);
+  tl.to(cap, { opacity: 0, duration: .12 }, S[i] + D[i] - .1);
+});
+
+tl.set({}, {}, DURATION);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+})();
+</script>
+</div>
+</body></html>

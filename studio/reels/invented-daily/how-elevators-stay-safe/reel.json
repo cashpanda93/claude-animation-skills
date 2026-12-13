@@ -1,0 +1,139 @@
+{
+  "title": "Why elevators don't just fall",
+  "number": 18,
+  "lines": [
+    {
+      "say": "Snap an elevator's cable, and it won't fall.",
+      "head": "Snap the *cable*?"
+    },
+    {
+      "say": "Early hoists hung on ropes, and ropes can snap.",
+      "head": "Ropes *snap*"
+    },
+    {
+      "say": "In 1854, Otis rose above a New York crowd.",
+      "head": "*1854*, New York"
+    },
+    {
+      "say": "Then he had the hoisting rope cut.",
+      "head": "Cut the *rope*!",
+      "sfx_at": [
+        [
+          "cut",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "The platform dropped just a few inches, and stopped.",
+      "head": "It *stopped*"
+    },
+    {
+      "say": "The story goes, he said: All safe, gentlemen!",
+      "head": "\"All *safe*!\"",
+      "sfx_at": [
+        [
+          "safe",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "The secret: a wagon spring, bent by the rope's pull.",
+      "head": "A *wagon spring*"
+    },
+    {
+      "say": "If the rope snapped, the spring flew straight.",
+      "head": "*Snap*, straight!"
+    },
+    {
+      "say": "Its ends jammed into teeth along the rails.",
+      "head": "Locked in *teeth*",
+      "sfx_at": [
+        [
+          "teeth",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Today, a speed sensor called a governor watches every ride.",
+      "head": "Meet the *governor*"
+    },
+    {
+      "say": "If the car goes too fast, weights inside fling outward.",
+      "head": "Too *fast*?",
+      "sfx_at": [
+        [
+          "fling",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "That locks a rope, which yanks brakes under the car.",
+      "head": "*Yank* the brakes"
+    },
+    {
+      "say": "Steel wedges grip the rails, and the car stops.",
+      "head": "Wedges *grip*",
+      "sfx_at": [
+        [
+          "grip",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Big elevators also hang on many spare cables.",
+      "head": "*Backup* cables"
+    },
+    {
+      "say": "Would you have stood on Otis's platform that day?",
+      "head": "Would *you* ride?"
+    }
+  ],
+  "next": "The first traffic light exploded",
+  "caption": "In 1854, Elisha Otis had the rope above his own platform cut, and a simple spring caught him; today a speed-sensing governor and rail-gripping brakes do the job. Would you have stood on that platform?",
+  "hashtags": [
+    "#InventedDaily",
+    "#Inventions",
+    "#HowItWorks",
+    "#Elevators"
+  ],
+  "poster": "Dark circuit-board frame: a glowing see-through elevator shaft with steel guide rails, the car held still below a snapped cable whose frayed gold end whips upward in sparks beside a red SNAP! pill, orange brake wedges gripping both rails in bursts of sparks, Gizmo the robot amazed inside the lit car, a speed gauge back in the green and a green SAFE! pill, headline 'Snap the cable?'.",
+  "facts": [
+    {
+      "claim": "In 1854 at the New York Crystal Palace (the city's world's fair), Otis stood on a raised hoist platform and had the hoisting rope cut; the platform dropped only a few inches before the safety device stopped it and the crowd cheered",
+      "source": "ASME, Elisha Graves Otis; Otis Elevator Company history; Wikipedia, Elisha Otis (1854, Crystal Palace); Scientific American, Hold the Elevator (1854 world's fair). PBS They Made America dates it 1853 and says Otis cut the ropes himself, so the reel says only that he 'had the rope cut'"
+    },
+    {
+      "claim": "'All safe, gentlemen, all safe' is the line attributed to Otis (Otis Elevator Company history; American Heritage; PBS gives 'All safe, ladies and gentlemen, all safe'); the reel hedges it with 'The story goes'",
+      "source": "Otis Elevator Company history; American Heritage, All Safe, Gentlemen, All Safe!; PBS They Made America"
+    },
+    {
+      "claim": "The platform was raised well above the spectators (American Heritage: thirty feet or so); the reel says only 'high above a crowd'",
+      "source": "American Heritage, All Safe, Gentlemen, All Safe!"
+    },
+    {
+      "claim": "Otis's brake: a wagon spring fixed on top of the platform and tied to the lifting rope was held bent by the load; if the rope broke, the tension vanished, the spring straightened and its ends caught in saw-toothed ratchet bars or notches on the guide rails at each side",
+      "source": "ASME, Elisha Graves Otis; American Heritage; PBS They Made America (toothed wooden guide rails, spring thrown outward into the notches)"
+    },
+    {
+      "claim": "A modern governor is a speed-sensing device linked by a rope to the car; when it spins too fast, flyweights swing outward and trip a device that grabs the governor rope, which sets the safeties",
+      "source": "Otis Elevator Company, High-rise safety systems; HowStuffWorks, How Elevators Work (flyweights, governor rope jerks a lever linkage that operates the brakes)"
+    },
+    {
+      "claim": "The safeties on the car clamp onto the hoistway rails, bringing the car to a stop; one style of emergency brake under the cab wedges itself onto the rail when overspeed is detected",
+      "source": "Otis Elevator Company, High-rise safety systems; TK Elevator, Emergency brake"
+    },
+    {
+      "claim": "High-rise elevators move on many cables, far more than are needed to support a fully loaded car",
+      "source": "Otis Elevator Company, High-rise safety systems"
+    },
+    {
+      "claim": "Hook 'Snap an elevator's cable, and it won't fall' rests on the backup cables and the governor and safeties described above; it is the purpose of the safety system, not a promise about every lift ever built",
+      "source": "Production note"
+    }
+  ]
+}

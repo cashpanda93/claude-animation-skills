@@ -1,0 +1,124 @@
+{
+  "title": "Why does chili burn?",
+  "number": 8,
+  "lines": [
+    {
+      "say": "A chili pepper can't actually burn you. It tricks you.",
+      "head": "Chili *tricks* you",
+      "sfx_at": [
+        [
+          "tricks",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "The trick is a chemical called capsaicin.",
+      "head": "Meet *capsaicin*"
+    },
+    {
+      "say": "Your mouth has heat sensors that warn you about hot food.",
+      "head": "Tiny *heat* sensors"
+    },
+    {
+      "say": "Capsaicin switches those same sensors on.",
+      "head": "Switched *on*"
+    },
+    {
+      "say": "So your brain gets the message: fire!",
+      "head": "Brain says *fire*!"
+    },
+    {
+      "say": "But nothing is actually hot.",
+      "head": "Nothing is *hot*"
+    },
+    {
+      "say": "Finding this sensor helped win a Nobel Prize in twenty twenty-one.",
+      "head": "A *Nobel* Prize",
+      "sfx_at": [
+        [
+          "nobel",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "So why doesn't water help much?",
+      "head": "Why not *water*?"
+    },
+    {
+      "say": "Capsaicin is an oil, and oil and water don't mix.",
+      "head": "Oil and *water*"
+    },
+    {
+      "say": "In a Penn State study, milk was a top fix, even skim.",
+      "head": "Milk *helps*"
+    },
+    {
+      "say": "Fizzy drinks did poorly.",
+      "head": "Fizzy *flops*"
+    },
+    {
+      "say": "Want a milder chili? Scrape out the pale ribs inside.",
+      "head": "Scrape the *ribs*"
+    },
+    {
+      "say": "That's the hottest part, not the seeds.",
+      "head": "Not the *seeds*"
+    },
+    {
+      "say": "And birds? They don't seem to feel the burn at all.",
+      "head": "Birds don't *care*",
+      "sfx_at": [
+        [
+          "burn",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "They gobble up chilies and spread the seeds.",
+      "head": "Seed *spreaders*"
+    },
+    {
+      "say": "What's the spiciest thing you've ever eaten?",
+      "head": "Your *spiciest*?"
+    }
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Who invented the sandwich?",
+  "caption": "A chili pepper can't actually burn you. It just tricks your brain! What's the spiciest thing you've ever eaten?",
+  "hashtags": [
+    "#TheFoodFiles",
+    "#FoodScience",
+    "#SpicyFood",
+    "#KitchenHacks"
+  ],
+  "poster": "Warm kitchen frame: a glossy red chili with cartoon flames that turn out to be a costume (a zip down the flame), a heat-sensor dial in the red, Chef Tomato looking amazed, headline 'Chili tricks you'.",
+  "facts": [
+    {
+      "claim": "Capsaicin, the pungent compound in chili peppers, activates the TRPV1 receptor, a heat sensor that responds to temperatures perceived as painful, causing the burning sensation",
+      "source": "Nobel Prize in Physiology or Medicine 2021, press release (Nobel Assembly at Karolinska Institutet)"
+    },
+    {
+      "claim": "David Julius's use of capsaicin to identify TRPV1 was part of the 2021 Nobel Prize in Physiology or Medicine",
+      "source": "NobelPrize.org press release, 2021; UCSF News"
+    },
+    {
+      "claim": "Capsaicin is an oil and is insoluble in cold water; something fatty helps dissolve it",
+      "source": "PBS NOVA, 'From jumping horses to jalapeños: the science of spicy peppers'"
+    },
+    {
+      "claim": "In a Penn State study of 72 people, whole milk, skim milk and Kool-Aid reduced the burn most; carbonated drinks performed poorly; all drinks, water included, reduced it somewhat (so the script says water doesn't help 'much')",
+      "source": "Penn State News (2019), Nolden and Hayes, Physiology & Behavior"
+    },
+    {
+      "claim": "The hottest part of a pepper is the white tissue that holds the seeds (the placenta), not the seeds",
+      "source": "Popular Science, 'Finding What Puts The Heat In Hot Peppers'"
+    },
+    {
+      "claim": "Capsaicin deters mammals but not birds; birds eat wild chilies and pass the seeds whole, spreading them (hedged: birds 'don't seem to' feel it)",
+      "source": "Scientific American, 'Chili's Heat Deters Poor Seed Spreaders' (Tewksbury and Nabhan, Nature 2001)"
+    }
+  ]
+}

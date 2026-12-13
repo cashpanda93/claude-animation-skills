@@ -1,0 +1,142 @@
+{
+  "title": "Why you shouldn't rinse raw chicken",
+  "number": 20,
+  "lines": [
+    {
+      "say": "Rinsing raw chicken? Food safety experts say don't.",
+      "head": "Rinse it? *Don't*"
+    },
+    {
+      "say": "Raw chicken can carry germs like salmonella and campylobacter.",
+      "head": "It can carry *germs*"
+    },
+    {
+      "say": "And rinsing doesn't kill them.",
+      "head": "Rinsing won't *kill* them"
+    },
+    {
+      "say": "Instead, the water splashes.",
+      "head": "It *splashes*",
+      "sfx_at": [
+        [
+          "splashes",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Droplets can carry germs onto your sink and counter,",
+      "head": "Onto the *sink*"
+    },
+    {
+      "say": "and even your hands, clothes and cooking tools.",
+      "head": "Hands, clothes, *tools*"
+    },
+    {
+      "say": "In a USDA study of home cooks,",
+      "head": "A USDA *study*",
+      "sfx_at": [
+        [
+          "study",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "sixty percent who rinsed poultry had bacteria in the sink.",
+      "head": "*60%*: germs in the sink"
+    },
+    {
+      "say": "Even after cleaning, some still did.",
+      "head": "Some *still* did"
+    },
+    {
+      "say": "From there, germs can reach foods you won't cook, like salad.",
+      "head": "Then onto *salad*"
+    },
+    {
+      "say": "So what actually makes chicken safe? Heat!",
+      "head": "The real fix: *heat*",
+      "sfx_at": [
+        [
+          "heat",
+          "swell"
+        ]
+      ]
+    },
+    {
+      "say": "Cook it to a hundred and sixty five degrees Fahrenheit.",
+      "head": "*165°F* inside"
+    },
+    {
+      "say": "Check with a food thermometer in the thickest part.",
+      "head": "Use a *thermometer*"
+    },
+    {
+      "say": "Heat kills the germs that rinsing only spreads around.",
+      "head": "Heat *kills* germs"
+    },
+    {
+      "say": "Raw chicken is ready to cook, straight from the pack.",
+      "head": "Pack to *pan*"
+    },
+    {
+      "say": "Then wash your hands, and clean and sanitize surfaces.",
+      "head": "Wash *hands*, not chicken",
+      "sfx_at": [
+        [
+          "hands",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Did you grow up rinsing chicken? Will you stop?",
+      "head": "Rinse or *skip*?"
+    }
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "When people thought tomatoes were poison",
+  "caption": "Rinsing raw chicken doesn't kill germs, it just splashes them around your kitchen; heat is what makes it safe. Did you grow up rinsing chicken?",
+  "hashtags": [
+    "#TheFoodFiles",
+    "#FoodSafety",
+    "#KitchenHacks",
+    "#FoodScience"
+  ],
+  "poster": "Warm kitchen: a raw chicken breast sits in a steel sink under a running tap, droplets spraying outward in a wide arc with a few cute green germs riding them, a big red 'DON'T RINSE!' stamp slanting across the top, Chef Tomato looking surprised at the right, headline 'Rinse it? Don't'.",
+  "facts": [
+    {
+      "claim": "Food safety agencies advise not washing or rinsing raw chicken; CDC: 'Raw chicken is ready to cook. It doesn't need to be washed first.'",
+      "source": "CDC, 'Chicken and Food Poisoning'; USDA FSIS, 'Washing Food: Does it Promote Food Safety?'; UK Food Standards Agency, 'Campylobacter'"
+    },
+    {
+      "claim": "Raw chicken can be contaminated with Campylobacter, Salmonella or Clostridium perfringens (script names salmonella and campylobacter)",
+      "source": "CDC, 'Chicken and Food Poisoning'"
+    },
+    {
+      "claim": "Washing or brining does not destroy bacteria; cooking to the right temperature kills them",
+      "source": "USDA, 'Washing Raw Poultry: Our Science, Your Choice' (20 Aug 2019); USDA FSIS, 'Washing Food'"
+    },
+    {
+      "claim": "Washing raw chicken can spread campylobacter by splashing it onto hands, work surfaces, clothing and cooking equipment",
+      "source": "UK Food Standards Agency, 'Campylobacter' (now on GOV.UK); USDA FSIS, 'Washing Food' (bacteria can be splashed on kitchen surfaces)"
+    },
+    {
+      "claim": "In the USDA observational study, 60 percent of participants who washed or rinsed raw poultry had bacteria in their sink afterward, and 14 percent still had bacteria in the sink after cleaning it (script: 'some sinks still had them')",
+      "source": "USDA, 'Washing Raw Poultry: Our Science, Your Choice' (20 Aug 2019)"
+    },
+    {
+      "claim": "Keep raw chicken and its juices away from ready-to-eat foods such as salads (the study's salad-transfer percentages are not spoken, because non-washers also spread bacteria to lettuce at a similar rate)",
+      "source": "CDC, 'Chicken and Food Poisoning'; USDA (20 Aug 2019)"
+    },
+    {
+      "claim": "Poultry (whole, parts or ground) is safe to eat at an internal temperature of 165 F, checked with a food thermometer in the thickest part",
+      "source": "USDA FSIS, 'Washing Food'; CDC, 'Chicken and Food Poisoning'; UK FSA (check the thickest part: steaming hot, no pink, juices clear)"
+    },
+    {
+      "claim": "Wash hands after handling raw poultry, and clean and sanitize sinks and countertops",
+      "source": "USDA (20 Aug 2019): clean with hot soapy water, then apply a sanitizer; UK FSA, 'Campylobacter'"
+    }
+  ]
+}

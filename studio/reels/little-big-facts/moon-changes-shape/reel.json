@@ -1,0 +1,29 @@
+{
+  "title": "Why the Moon changes shape",
+  "number": 5,
+  "lines": [
+    {"say": "The Moon never really changes shape. It just looks that way!", "head": "The Moon *tricks* us!", "sfx_at": [["looks", "ping"]]},
+    {"say": "Hi, I'm Pip! Let's look up.", "head": "Let's look *up*!"},
+    {"say": "The Moon doesn't make its own light.", "head": "No light of its *own*"},
+    {"say": "Sunlight shines on it, like a flashlight on a ball.", "head": "*Sunlight* on a ball", "sfx_at": [["flashlight", "tick"]]},
+    {"say": "So half of the Moon is always lit up.", "head": "Always *half* lit"},
+    {"say": "The Moon travels around and around the Earth.", "head": "Around the *Earth*"},
+    {"say": "So we see different parts of its sunny side.", "head": "A different *slice*"},
+    {"say": "A thin little slice is called a crescent.", "head": "*Crescent* Moon"},
+    {"say": "See the whole sunny side? That's a full Moon!", "head": "*Full* Moon!", "sfx_at": [["full", "shimmer"]]},
+    {"say": "The whole trip takes about twenty-nine and a half days.", "head": "About a *month*"},
+    {"say": "So the Moon isn't changing. Our view of it is!", "head": "Our *view* changes"},
+    {"say": "What shape was the Moon the last time you saw it?", "head": "What did *you* see?"}
+  ],
+  "cta": "Like, follow, share it with a stargazer, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Penguins give pebbles",
+  "caption": "The Moon never really changes shape, it only looks that way! What shape was the Moon the last time you saw it?",
+  "hashtags": ["#LittleBigFacts", "#MoonPhases", "#SpaceForKids", "#KidsLearning"],
+  "poster": "Starry night over soft hills: a big glowing Moon half lit by sunlight, a row of crescent, half and full Moons, Pip with a telescope, headline 'The Moon tricks us!'.",
+  "facts": [
+    {"claim": "The Moon's shape doesn't change through the month; our view of it does", "source": "NASA Space Place, 'What Are the Moon's Phases?'"},
+    {"claim": "The Moon does not produce its own light; it reflects sunlight", "source": "NASA Space Place"},
+    {"claim": "The Sun always lights one half of the Moon; which part we see depends on where the Moon is in its orbit around Earth", "source": "NASA Space Place"},
+    {"claim": "Phases include crescent and full; it takes about 29.5 days from one new moon to the next", "source": "NASA Space Place"}
+  ]
+}

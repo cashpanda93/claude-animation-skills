@@ -1,0 +1,115 @@
+{
+  "title": "Sound is faster underwater",
+  "number": 8,
+  "lines": [
+    {
+      "say": "Sound moves more than four times faster underwater.",
+      "head": "4x faster *underwater*",
+      "sfx_at": [
+        [
+          "underwater",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "In air, sound covers about eleven hundred feet every second.",
+      "head": "Air: *1,100* ft/s"
+    },
+    {
+      "say": "In seawater, it's almost five thousand feet a second.",
+      "head": "Water: *4,900* ft/s"
+    },
+    {
+      "say": "That's a whole mile in about one second.",
+      "head": "A mile in *1 second*"
+    },
+    {
+      "say": "But isn't water denser? Shouldn't that slow it down?",
+      "head": "Denser = *slower*?"
+    },
+    {
+      "say": "Denser does slow sound. But stiffness speeds it up.",
+      "head": "*Stiffness* wins"
+    },
+    {
+      "say": "Air is squishy and easy to squeeze.",
+      "head": "Air is *squishy*"
+    },
+    {
+      "say": "Water barely squeezes at all, so it passes each push along fast.",
+      "head": "Water *pushes back*",
+      "sfx_at": [
+        [
+          "fast",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "In steel, sound races more than fifteen times faster than in air.",
+      "head": "*Steel* is faster still"
+    },
+    {
+      "say": "But your brain finds a sound partly by when it hits each ear.",
+      "head": "Two-ear *timing*"
+    },
+    {
+      "say": "Underwater, it reaches both ears almost at once.",
+      "head": "*Same* time"
+    },
+    {
+      "say": "So underwater sounds seem to come from everywhere.",
+      "head": "From *everywhere*",
+      "sfx_at": [
+        [
+          "everywhere",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "In the ocean's deep sound channel, it can travel thousands of miles.",
+      "head": "*Thousands* of miles"
+    },
+    {
+      "say": "Have you ever tried to talk to someone underwater?",
+      "head": "Ever *talked* underwater?"
+    }
+  ],
+  "next": "Lightning vs the Sun",
+  "caption": "Sound moves more than four times faster underwater than in air. Have you ever tried to talk to someone underwater?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#OceanScience",
+    "#ScienceFacts"
+  ],
+  "poster": "Bright blue frame split by a wavy water line: small slow sound rings in the air above, big fast rings racing through the sea below past a whale, a gold '4x' badge, Spark the lightbulb in a snorkel mask, headline '4x faster underwater'.",
+  "facts": [
+    {
+      "claim": "Sound travels about 1,500 m/s (4,921 ft/s) in seawater and about 340 m/s (1,115 ft/s) in air, roughly 4.4 times faster",
+      "source": "NOAA Ocean Service, 'How does sound in air differ from sound in water?'; DOSITS (University of Rhode Island), 'How fast does sound travel?'"
+    },
+    {
+      "claim": "At about 4,900 ft/s, sound covers a mile (5,280 ft) in about 1.1 seconds",
+      "source": "Arithmetic from the NOAA figure"
+    },
+    {
+      "claim": "In a fluid, sound speed depends on stiffness (bulk modulus) and density: greater density slows sound, but liquids are very hard to compress, so sound is faster in them than in easily compressed air",
+      "source": "OpenStax University Physics Vol. 1, 17.2 Speed of Sound"
+    },
+    {
+      "claim": "Sound in steel travels about 5,960 m/s, more than 15 times its speed in air (331 to 343 m/s)",
+      "source": "OpenStax University Physics Vol. 1, Table 17.1"
+    },
+    {
+      "claim": "Underwater, sound reaches both ears almost at the same time, so it seems to come from all directions",
+      "source": "Indiana Public Media, 'A Moment of Science: Listening Underwater' (2019)"
+    },
+    {
+      "claim": "The ocean's sound channel lets sound travel thousands of miles without losing much energy",
+      "source": "NOAA Ocean Service, 'How does sound in air differ from sound in water?'"
+    }
+  ]
+}

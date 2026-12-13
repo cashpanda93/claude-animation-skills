@@ -1,0 +1,202 @@
+{
+ "title": "12 · The Pale Blue Dot",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "mood": "awe",
+ "seed": 172,
+ "accent": "#6fc3ff",
+ "climax": 11,
+ "hooks": [
+  "Everyone who ever lived fits inside less than one pixel.",
+  "Six billion kilometres out, a spacecraft turned around for one last look.",
+  "This tiny speck is the most humbling photo ever taken."
+ ],
+ "cta": "Like, follow, share it with someone you love, and comment. See you tomorrow!",
+ "lines": [
+  {
+   "say": "Everyone who ever lived fits inside less than one pixel.",
+   "head": "ALL OF US: *ONE PIXEL*",
+   "shot": "A single pale blue point inside a sunbeam in deep space",
+   "cam": "Slow push toward the dot",
+   "prompt": "A single tiny pale blue point of light suspended inside a faint diagonal beam of scattered sunlight in vast deep space",
+   "sfx": "boom"
+  },
+  {
+   "say": "In 1990, Voyager 1 was racing out beyond the planets.",
+   "head": "VOYAGER 1 · *1990*",
+   "shot": "Voyager 1 speeding away past the outer planets' orbits",
+   "cam": "Chase",
+   "prompt": "A small spacecraft with a large dish antenna speeding away from the distant Sun past faint planetary orbit rings"
+  },
+  {
+   "say": "Carl Sagan pushed to turn its camera around for one last look.",
+   "head": "ONE LAST *LOOK*",
+   "shot": "The spacecraft's camera platform swings back toward the Sun",
+   "cam": "Orbit around the spacecraft",
+   "prompt": "A deep-space probe's camera boom rotating to face back toward a distant bright Sun, no people"
+  },
+  {
+   "say": "On February fourteenth, it shot sixty frames of the planets.",
+   "head": "*60* FRAMES",
+   "shot": "A mosaic of frames assembling across the sky",
+   "cam": "Grid assembles",
+   "prompt": "A mosaic of sixty glowing frames assembling across a dark sky, each holding a faint planet",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "From six billion kilometres away, Earth was smaller than one pixel.",
+   "head": "*6 BILLION* KM AWAY",
+   "shot": "Zoom into one frame until a single pixel fills the screen",
+   "cam": "Crash zoom to a pixel",
+   "prompt": "An extreme zoom into a single glowing pixel within a grainy deep-space image",
+   "sfx_at": [
+    [
+     "pixel",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "A pale blue speck, caught in a beam of scattered sunlight.",
+   "head": "A *PALE BLUE* DOT",
+   "shot": "The dot inside the band of light",
+   "cam": "Hold, breathe",
+   "prompt": "A faint pale blue speck inside a soft band of scattered golden sunlight across deep space"
+  },
+  {
+   "say": "That beam isn't a spotlight. It's sunlight bouncing inside the camera.",
+   "head": "THE BEAM: *GLARE*",
+   "shot": "Cutaway of a camera lens with light bouncing inside",
+   "cam": "Lens zoom inside the optics",
+   "prompt": "A cutaway of a camera lens with rays of sunlight bouncing between glass elements, creating streaks of glare"
+  },
+  {
+   "say": "How do we know it's Earth? Navigators knew exactly where to look.",
+   "head": "HOW DO WE *KNOW*?",
+   "shot": "Orbit diagram with planets placed and a pointing line",
+   "cam": "Lines draw",
+   "prompt": "A glowing diagram of planetary orbits with a precise targeting line drawn to one tiny blue planet",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The images waited on a tape recorder, then trickled home over months.",
+   "head": "*MONTHS* TO GET HOME",
+   "shot": "Data packets travelling down a long beam to Earth",
+   "cam": "Track the packets",
+   "prompt": "Streams of glowing data travelling along a thin beam across the solar system toward Earth"
+  },
+  {
+   "say": "Soon after, the cameras were switched off. Voyager 1 never took another photo.",
+   "head": "ITS *LAST* PHOTOS",
+   "shot": "The camera powers down; the view goes dark",
+   "cam": "Fade to black",
+   "prompt": "A lone spacecraft drifting into darkness as its camera light fades out",
+   "sfx_at": [
+    [
+     "off",
+     "hush"
+    ]
+   ]
+  },
+  {
+   "say": "Picture a grain of sand, seen from half a kilometre away.",
+   "head": "SAND GRAIN AT *500 M*",
+   "shot": "A single grain of sand at the end of a long line, distance counter",
+   "cam": "Long pull back",
+   "prompt": "A single grain of sand glinting at the far end of a long glowing measuring line across a dark plain",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "That's us. Every war, every song, everyone you love.",
+   "head": "*EVERYONE* YOU LOVE",
+   "shot": "The dot, with fragments of human life swirling into it",
+   "cam": "Slow push to the dot",
+   "prompt": "Tiny warm lights of cities, music and life swirling down into a single pale blue dot, no faces",
+   "sfx_at": [
+    [
+     "us",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Sagan wrote: a lonely speck in the great enveloping cosmic dark.",
+   "head": "A *LONELY* SPECK",
+   "shot": "Pull back until the dot is nearly lost in the dark",
+   "cam": "Endless pull back",
+   "prompt": "A single pale blue point almost lost in an immense dark starfield"
+  },
+  {
+   "say": "If you could add one sentence to that photo, what would it say?",
+   "head": "YOUR *ONE* SENTENCE?",
+   "shot": "The dot in its beam with an empty frame around it",
+   "cam": "Hold",
+   "prompt": "A pale blue dot within a beam of light, framed like a photograph, empty space around it"
+  }
+ ],
+ "facts": [
+  [
+   "Voyager 1 took the Pale Blue Dot image on 14 February 1990",
+   "NASA/JPL",
+   "Measured"
+  ],
+  [
+   "Carl Sagan advocated turning the cameras back toward the Sun for the 'Family Portrait'",
+   "NASA/JPL; Sagan, Pale Blue Dot (1994)",
+   "Established"
+  ],
+  [
+   "The Family Portrait mosaic was 60 frames",
+   "NASA/JPL",
+   "Measured"
+  ],
+  [
+   "Distance about 6 billion km (~40 AU) from the Sun",
+   "NASA/JPL",
+   "Measured"
+  ],
+  [
+   "Earth filled about 0.12 of a pixel",
+   "NASA/JPL",
+   "Measured"
+  ],
+  [
+   "The light band is scattered sunlight in the camera optics (the camera pointed close to the Sun)",
+   "NASA/JPL",
+   "Established"
+  ],
+  [
+   "Pointing was planned from known planetary positions (ephemerides)",
+   "NASA/JPL",
+   "Established"
+  ],
+  [
+   "Images were stored on the onboard tape recorder and sent back between March and May 1990",
+   "NASA/JPL",
+   "Established"
+  ],
+  [
+   "The cameras were switched off afterwards to save power and memory; these were Voyager 1's last images",
+   "NASA/JPL",
+   "Established"
+  ],
+  [
+   "Scale: Earth (12,742 km) at 6 billion km subtends ~2.1 microradians, like a ~1 mm grain at ~470 m",
+   "Arithmetic",
+   "Calculated; grain size is an assumption"
+  ],
+  [
+   "Quote: 'a lonely speck in the great enveloping cosmic dark'",
+   "Sagan, Pale Blue Dot (1994)",
+   "Verbatim"
+  ]
+ ],
+ "caption": "In 1990, Voyager 1 turned around six billion kilometres from home and caught Earth as a speck smaller than a single pixel. If you could add one sentence to that photo, what would it say?",
+ "hashtags": [
+  "#PaleBlueDot",
+  "#Voyager1",
+  "#CarlSagan",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Bees understand zero",
+  "number": 15,
+  "lines": [
+    {"say": "Honeybees seem to understand zero, the number for nothing.", "head": "Bees get *zero*"},
+    {"say": "Zero is so strange, Roman numerals had no symbol for it.", "head": "No Roman *zero*", "sfx_at": [["Roman", "tick"]]},
+    {"say": "In 2018, bees were shown pairs of cards.", "head": "The card *test*"},
+    {"say": "Each card showed a different number of shapes.", "head": "Count the *shapes*"},
+    {"say": "Fewer shapes meant sugar water; more meant a bitter drink.", "head": "Fewer means *sugar*", "sfx_at": [["sugar", "ping"]]},
+    {"say": "Using one to six shapes, they learned to pick fewer.", "head": "Rule: *fewer wins*"},
+    {"say": "Then came a card they'd never seen: a blank one.", "head": "A *blank* card", "sfx_at": [["blank", "pop"]]},
+    {"say": "Against one shape, they chose the blank more often than chance.", "head": "Blank beats *one*"},
+    {"say": "Against six, they did even better.", "head": "Zero vs *six*"},
+    {"say": "So they seem to rank zero below one, at the very bottom.", "head": "Zero comes *first*", "sfx_at": [["bottom", "shimmer"]]},
+    {"say": "Before, it was seen in monkeys, a chimp and a parrot.", "head": "The zero *club*"},
+    {"say": "Bees do it with less than a million brain cells.", "head": "Under 1M *neurons*"},
+    {"say": "Your brain has about eighty-six billion.", "head": "You: *86 billion*", "sfx_at": [["billion", "reveal"]]},
+    {"say": "If a bee can grasp nothing, what else could it learn?", "head": "What *else*?"}
+  ],
+  "next": "Can hot water freeze faster?",
+  "caption": "In a 2018 study, honeybees ranked a blank card below one, as if they get the idea of zero. If a bee can grasp nothing, what else could it learn?",
+  "hashtags": ["#MindblownMinute", "#DidYouKnow", "#Honeybees", "#ScienceFacts"],
+  "poster": "A cute honeybee hovering over a blank white card that glows gold, next to a card with three dark shapes, a giant outlined gold 0 beside them, a gold BEES GET 0! badge, Spark the lightbulb gasping, headline 'Bees get zero'.",
+  "facts": [
+    {"claim": "Honeybees were trained to choose the image with fewer elements (a 'less than' rule) using stimuli with one to six elements, then, without training on it, ordered an empty set (zero) below the other numbers; the authors say this is comparable to African grey parrots, nonhuman primates and preschool children", "source": "Howard, Avargues-Weber, Garcia, Greentree & Dyer, 'Numerical ordering of zero in honey bees', Science 360(6393):1124-1126 (2018), PubMed 29880690"},
+    {"claim": "Roman numerals had no symbol for zero; zero as a number in its own right is first recorded in Brahmagupta's work in 628 AD", "source": "The Conversation, 'Bees join an elite group of species that understands the concept of zero as a number' (2018), by the study authors"},
+    {"claim": "Bees chose between two cards with different numbers of black shapes; a correct choice gave sugar (sweetened) water and a wrong one a bitter quinine solution", "source": "CNRS press release 'Bees and the thought of naught' (2018); NPR, 'Math Bee: Honeybees Seem To Understand The Notion Of Zero' (2018)"},
+    {"claim": "Bees were trained until they chose correctly at least 80% of the time, then shown an empty set as a new stimulus", "source": "The Conversation (2018)"},
+    {"claim": "With a blank card versus one shape, bees picked the blank more often than chance but were not very good at it; with zero versus six they did much better (a distance effect). Hedged in the script with 'seem to'", "source": "NPR (2018); The Conversation (2018)"},
+    {"claim": "Zero ability had earlier been shown in rhesus and vervet monkeys, a chimpanzee and an African grey parrot; this was the first such evidence in an insect", "source": "The Conversation (2018); CNRS press release (2018)"},
+    {"claim": "Honeybee brains have fewer than one million neurons, compared with about 86 billion (86,000 million) in a human brain", "source": "RMIT University news, 'Honeybees zero in on nothing' (2018); NPR (2018)"}
+  ]
+}

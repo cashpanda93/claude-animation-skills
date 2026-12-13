@@ -1,0 +1,28 @@
+{
+  "title": "Cows can have best friends",
+  "number": 7,
+  "lines": [
+    {"say": "Cows can have best friends!", "head": "Cows have *best friends*!", "sfx_at": [["friends", "ping"]]},
+    {"say": "Hi, I'm Pip! Let's visit the farm.", "head": "To the *farm*!"},
+    {"say": "Cows live together in groups called herds.", "head": "Herd *life*"},
+    {"say": "And many cows have a favorite buddy they like to stay near.", "head": "A favorite *buddy*"},
+    {"say": "A scientist in England studied dairy cows and their buddies.", "head": "A cow *study*"},
+    {"say": "Each cow spent half an hour away from the herd.", "head": "Time *apart*"},
+    {"say": "Sometimes with her best buddy, sometimes with another cow.", "head": "Buddy or *not*?"},
+    {"say": "With her best buddy there, her heart beat slower.", "head": "A calmer *heart*", "sfx_at": [["slower", "tick"]]},
+    {"say": "And she seemed less worried.", "head": "Less *worry*"},
+    {"say": "Scientists think buddies help cows feel safe and calm.", "head": "Buddies *help*", "sfx_at": [["calm", "shimmer"]]},
+    {"say": "So yes, cows can have best friends, just like you!", "head": "Just like *you*!"},
+    {"say": "What's your favorite thing to do with your best friend?", "head": "Your best *friend*?"}
+  ],
+  "cta": "Like, follow, share this with your best friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Why leaves change colour",
+  "caption": "Cows can have best friends! What's your favorite thing to do with your best friend?",
+  "hashtags": ["#LittleBigFacts", "#Cows", "#FarmAnimals", "#KidsLearning"],
+  "poster": "Sunny farm with a red barn: two cows standing close with a heart above them, Pip leaning on the fence, headline 'Cows have best friends!'.",
+  "facts": [
+    {"claim": "Dairy cattle form preferred partners: cows found near each other much more often than chance", "source": "K. McLennan, PhD thesis 'Social Bonds in Dairy Cattle', University of Northampton (2013; reported in 2014)"},
+    {"claim": "In a 30-minute separation from the herd, cows paired with a preferred partner had a significantly lower heart rate and fewer agitated behaviours than when paired with a familiar non-preferred cow", "source": "McLennan, University of Northampton"},
+    {"claim": "The author concludes the cows were receiving social support from their preferred partners (hedged as 'scientists think')", "source": "McLennan, University of Northampton"}
+  ]
+}

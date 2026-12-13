@@ -1,0 +1,146 @@
+{
+  "title": "Dyatlov Pass",
+  "lines": [
+    {
+      "say": "In nineteen fifty-nine, nine hikers fled their tent on a freezing night.",
+      "head": "Nine hikers *fled* their tent",
+      "sfx_at": [
+        [
+          "fled",
+          "sub",
+          0.7
+        ]
+      ]
+    },
+    {
+      "say": "They were on a winter ski trek in the Ural Mountains.",
+      "head": "The *Ural* Mountains"
+    },
+    {
+      "say": "Ten set out. One turned back.",
+      "head": "*10* set out"
+    },
+    {
+      "say": "On the night of February first, something drove them out.",
+      "head": "February *1959*"
+    },
+    {
+      "say": "Searchers found the tent slashed, as if cut from the inside.",
+      "head": "Cut from *inside*",
+      "sfx_at": [
+        [
+          "inside",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Footprints showed some walked out in socks, or barefoot.",
+      "head": "Out in their *socks*"
+    },
+    {
+      "say": "Sadly, none of the nine survived.",
+      "head": "*None* survived",
+      "sfx_at": [
+        [
+          "none",
+          "hush"
+        ]
+      ]
+    },
+    {
+      "say": "Several had serious injuries.",
+      "head": "*Unexplained* injuries"
+    },
+    {
+      "say": "Soviet officials closed the case, blaming a compelling natural force.",
+      "head": "A *natural force*"
+    },
+    {
+      "say": "Rumors filled the gap: aliens, secret weapons, even a yeti.",
+      "head": "Aliens? *Weapons*?"
+    },
+    {
+      "say": "In twenty nineteen, prosecutors reopened the case, and pointed to an avalanche.",
+      "head": "*2019*: avalanche?"
+    },
+    {
+      "say": "In twenty twenty-one, two scientists tested that with computer models.",
+      "head": "A *2021* study",
+      "sfx_at": [
+        [
+          "computer",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "They suggest the cut for the tent weakened the slope.",
+      "head": "A cut in the *slope*"
+    },
+    {
+      "say": "Hours later, wind-piled snow may have slid down as a small slab.",
+      "head": "A small *snow slab*"
+    },
+    {
+      "say": "They even borrowed animation code from the film Frozen.",
+      "head": "Help from *Frozen*"
+    },
+    {
+      "say": "Still, they say it isn't fully solved.",
+      "head": "Not fully *solved*"
+    },
+    {
+      "say": "What do you think drove nine hikers out into the night?",
+      "head": "What *drove* them out?"
+    }
+  ],
+  "next": "Tunguska, 1908",
+  "caption": "In 1959, nine hikers left their tent on a freezing night and never came back. What do you think happened?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#DyatlovPass",
+    "#Mystery",
+    "#History"
+  ],
+  "poster": "Moonlit snowy mountain slope: a lone torn tent glowing faintly, a trail of footprints leading away into the dark, Hoot the owl watching, headline 'Nine hikers fled their tent'.",
+  "facts": [
+    {
+      "claim": "Ten set out on a ski trek in the Ural Mountains (Soviet Union) on 27 January 1959; one member turned back on 28 January",
+      "source": "Gaume & Puzrin, Communications Earth & Environment (2021), via EPFL/EurekAlert release"
+    },
+    {
+      "claim": "The nine died on the night of 1 to 2 February 1959",
+      "source": "EurekAlert / EPFL release on the 2021 study"
+    },
+    {
+      "claim": "The tent had a slash suggesting it was cut from inside; footprints show some went out barefoot or in socks",
+      "source": "Smithsonian Magazine, 'Scientists May Have Finally Unraveled the Mystery of the Dyatlov Pass Incident'"
+    },
+    {
+      "claim": "Some bodies were found two months later; several had serious injuries (chest and skull fractures; not described in the reel)",
+      "source": "EurekAlert / EPFL release"
+    },
+    {
+      "claim": "Soviet authorities closed the case citing a 'compelling natural force'; prosecutors reopened it in 2019 and favoured an avalanche",
+      "source": "EurekAlert / EPFL release"
+    },
+    {
+      "claim": "Popular theories included aliens, secret weapons tests and a yeti",
+      "source": "Smithsonian Magazine"
+    },
+    {
+      "claim": "The 2021 study argues the cut into the slope plus wind-deposited snow could have released a small slab avalanche at least nine hours later",
+      "source": "Gaume & Puzrin (2021); EurekAlert"
+    },
+    {
+      "claim": "The team used animation code from the film Frozen to model the injuries",
+      "source": "Smithsonian Magazine"
+    },
+    {
+      "claim": "The authors say they do not claim to have solved the mystery; other experts dispute parts of it",
+      "source": "Smithsonian Magazine (Gaume quote; McElwaine critique)"
+    }
+  ],
+  "number": 6
+}

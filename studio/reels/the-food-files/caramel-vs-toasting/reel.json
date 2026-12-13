@@ -1,0 +1,152 @@
+{
+  "title": "Caramel vs toasting",
+  "number": 12,
+  "lines": [
+    {
+      "say": "Toast and caramel turn brown for totally different reasons.",
+      "head": "Same brown? *Nope!*",
+      "sfx_at": [
+        [
+          "different",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Caramel is just sugar and heat.",
+      "head": "Sugar + *heat*"
+    },
+    {
+      "say": "Around one hundred seventy degrees Celsius, sugar breaks apart.",
+      "head": "About *170°C*"
+    },
+    {
+      "say": "The pieces rebuild into brown, buttery-tasting molecules.",
+      "head": "Buttery *brown*",
+      "sfx_at": [
+        [
+          "buttery",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Toast is different: bread also has protein.",
+      "head": "Bread has *protein*"
+    },
+    {
+      "say": "Heat both, and you get the Maillard reaction.",
+      "head": "The *Maillard* reaction",
+      "sfx_at": [
+        [
+          "Maillard",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Sugars react with amino acids, the building blocks of protein.",
+      "head": "Sugar + *amino acids*"
+    },
+    {
+      "say": "It makes hundreds of flavour compounds: that toasty smell.",
+      "head": "*Hundreds* of flavours"
+    },
+    {
+      "say": "It starts lower, around one hundred forty degrees.",
+      "head": "Starts near *140°C*"
+    },
+    {
+      "say": "French chemist Louis Camille Maillard described it in nineteen twelve.",
+      "head": "Described in *1912*"
+    },
+    {
+      "say": "It browns steak, coffee beans, chocolate and fried chicken too.",
+      "head": "It browns *lots*"
+    },
+    {
+      "say": "So why doesn't boiled food go brown?",
+      "head": "Boiled = *pale*"
+    },
+    {
+      "say": "Water keeps it near one hundred degrees. Too cool!",
+      "head": "Stuck at *100°C*",
+      "sfx_at": [
+        [
+          "cool",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Plot twist: caramelized onions? Much of that brown is Maillard too.",
+      "head": "Onions? *Maillard!*",
+      "sfx_at": [
+        [
+          "twist",
+          "swell"
+        ]
+      ]
+    },
+    {
+      "say": "A pinch of baking soda browns them even faster.",
+      "head": "Baking soda = *faster*"
+    },
+    {
+      "say": "So, crispy toast or sticky caramel: which brown wins?",
+      "head": "Toast or *caramel*?"
+    }
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Fortune cookies came from Japan",
+  "caption": "Toast and caramel both go brown, but they're two different reactions, and your onions are in on the secret. Crispy toast or sticky caramel, which brown wins?",
+  "hashtags": [
+    "#TheFoodFiles",
+    "#FoodScience",
+    "#MaillardReaction",
+    "#Caramel"
+  ],
+  "poster": "Warm kitchen counter split in two: a golden slice of toast with a melting butter pat on the left, a steel pot of glossy amber caramel with a wooden spoon drizzling a caramel ribbon on the right, a red VS badge between them, Chef Tomato surprised, headline 'Same brown? Nope!'.",
+  "facts": [
+    {
+      "claim": "Caramelization is browning by sugar and heat alone, with no amino acids involved; the Maillard reaction is between sugars and amino acids, a separate process",
+      "source": "University of Richmond, Chemistry of Cooking course, 'Browning Reactions Part 2'; Wikipedia, 'Caramelization' and 'Maillard reaction'"
+    },
+    {
+      "claim": "Sucrose caramelizes at about 170 C (338 F); course notes give 320-350 F, so the script says 'around' 170 C",
+      "source": "Wikipedia, 'Caramelization' (table of caramelization temperatures); University of Richmond, Chemistry of Cooking, 'Browning Reactions Part 2'"
+    },
+    {
+      "claim": "Caramelization produces diacetyl, known for a butter-like taste",
+      "source": "Wikipedia, 'Caramelization'"
+    },
+    {
+      "claim": "The Maillard reaction is the browning reaction behind the flavour of toast, baked bread, fried foods, roasted coffee, and roasted cacao for chocolate",
+      "source": "NC State CALS, 'The Science of Steak on the Grill' (Keith Harris); American Chemical Society press release on the Maillard reaction (2016, via EurekAlert)"
+    },
+    {
+      "claim": "The Maillard reaction can produce hundreds of different flavour compounds",
+      "source": "Wikipedia, 'Maillard reaction'"
+    },
+    {
+      "claim": "The Maillard reaction proceeds rapidly from about 140 to 165 C (280 to 330 F)",
+      "source": "Wikipedia, 'Maillard reaction'"
+    },
+    {
+      "claim": "French chemist Louis-Camille Maillard first described the reaction in 1912",
+      "source": "Scientific American, 'Food Chemists Celebrate Tasty Centennial' (2012 podcast); Smithsonian Magazine, 'Why Food Smells So Good When It's Browning'; Wikipedia, 'Maillard reaction'"
+    },
+    {
+      "claim": "While food is wet its temperature can't climb above the boiling point of water, so boiled, poached or steamed foods don't get Maillard browning; water holds down the temperature until it evaporates",
+      "source": "Modernist Cuisine, 'The Maillard Reaction'; NC State CALS, 'The Science of Steak on the Grill'"
+    },
+    {
+      "claim": "The browning of 'caramelized' onions is Maillard browning, so the caramel label is a misnomer (script hedges: 'a lot of that brown')",
+      "source": "University of Richmond, Chemistry of Cooking course, 'Browning Reactions Part 2'"
+    },
+    {
+      "claim": "A more alkaline pH speeds the Maillard reaction; a little baking soda makes onions brown faster (too much makes them mushy)",
+      "source": "Modernist Cuisine, 'The Maillard Reaction'; Khymos (Martin Lersch), 'Is there a way to speed up the browning of onions?'; Wikipedia, 'Maillard reaction' (lye on pretzels)"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "Mindblown Minute",
+  "status": "new",
+  "engine": "studio",
+  "facebook": "https://www.facebook.com/profile.php?id=61597528979450",
+  "bio": "Quick facts about science, your body and nature. New reel every day.",
+  "tone": "upbeat, punchy, curious did-you-know facts",
+  "slot_et": "12:00 PM ET",
+  "length_s": [
+    40,
+    55
+  ],
+  "words": [
+    105,
+    135
+  ],
+  "voice": {
+    "kokoro": "af_bella",
+    "speed": 1.0
+  },
+  "mood": "bright",
+  "palette": {
+    "bg": [
+      "#0066FF",
+      "#00113D"
+    ],
+    "accent": "#FFD700",
+    "accent2": "#5CE1FF",
+    "ink": "#FFFFFF",
+    "ink_dark": "#06163F",
+    "plate": "#03123A"
+  },
+  "fonts": {
+    "head": "Poppins",
+    "body": "Inter"
+  },
+  "background": "sparks",
+  "mascot": {
+    "name": "Spark",
+    "kind": "spark",
+    "desc": "cheerful yellow lightbulb with a face and rays"
+  },
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another mind-blowing minute!",
+  "end_title": "NEW FACT TOMORROW",
+  "caption_style": {
+    "hashtags": [
+      "#MindblownMinute",
+      "#DidYouKnow",
+      "#ScienceFacts"
+    ]
+  },
+  "slug": "mindblown-minute"
+}

@@ -1,0 +1,145 @@
+{
+  "title": "How a QR code stores data",
+  "number": 15,
+  "lines": [
+    {
+      "say": "QR codes were invented to track car parts.",
+      "head": "Made for *car parts*?"
+    },
+    {
+      "say": "In 1994, Japan's Denso Wave needed faster scanning.",
+      "head": "*1994*, Japan"
+    },
+    {
+      "say": "Each box needed several barcodes, scanned one by one.",
+      "head": "One at a *time*"
+    },
+    {
+      "say": "And a barcode held only about twenty characters.",
+      "head": "Only *20* characters",
+      "sfx_at": [
+        [
+          "twenty",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "So they built a grid of tiny squares.",
+      "head": "A grid of *squares*"
+    },
+    {
+      "say": "Black squares mean one, white squares mean zero.",
+      "head": "Black *1*, white *0*"
+    },
+    {
+      "say": "Those bits spell out letters, numbers or links.",
+      "head": "Bits become *words*"
+    },
+    {
+      "say": "To find it, scanners look for the three corner squares.",
+      "head": "The *finder* squares",
+      "sfx_at": [
+        [
+          "corner",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Their stripes go one, one, three, one, one.",
+      "head": "*1:1:3:1:1*"
+    },
+    {
+      "say": "That ratio rarely appears in print.",
+      "head": "Rare on *purpose*"
+    },
+    {
+      "say": "So scanners spot it from any angle.",
+      "head": "Any *angle*",
+      "sfx_at": [
+        [
+          "angle",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "The clever part: spare backup data is woven in.",
+      "head": "Built-in *backup*"
+    },
+    {
+      "say": "At the top setting, it survives about thirty percent damage.",
+      "head": "*30%* can be ruined",
+      "sfx_at": [
+        [
+          "thirty",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "That's why some codes can hide a logo inside.",
+      "head": "Room for a *logo*"
+    },
+    {
+      "say": "And Denso Wave let anyone use it for free.",
+      "head": "Free for *everyone*"
+    },
+    {
+      "say": "What's the weirdest place you've ever scanned one?",
+      "head": "Weirdest *scan*?"
+    }
+  ],
+  "next": "How a pin tumbler lock works",
+  "caption": "QR codes were invented in 1994 to track car parts, and those three corner squares are the secret to scanning them from any angle. What's the weirdest place you've ever scanned one?",
+  "hashtags": [
+    "#InventedDaily",
+    "#Inventions",
+    "#HowItWorks",
+    "#QRCode"
+  ],
+  "poster": "Dark circuit-board frame: a cardboard car-parts box with a gear and spark plug spilling out, a big glowing stylised QR pattern on its side with its three corner finder squares lit orange, cyan scanner brackets locking onto it and a scan line sweeping, little 1 and 0 digits floating off the squares, Gizmo the robot amazed, headline 'Made for car parts?'.",
+  "facts": [
+    {
+      "claim": "The QR code was invented in 1994 at Denso Wave (a Denso group company in Japan; Masahiro Hara led the work) to keep track of automobile parts",
+      "source": "Wikipedia, QR code; IEEE Spectrum, How a Board Game and Skyscrapers Inspired the Development of the QR Code; Japan Patent Office, QR Code innovation story"
+    },
+    {
+      "claim": "Car-parts boxes carried several barcodes each, which had to be scanned and slowed production and distribution; Denso wanted a code that held more",
+      "source": "IEEE Spectrum"
+    },
+    {
+      "claim": "A one-dimensional barcode holds only about 20 alphanumeric characters (the JPO's figure; IEEE notes a UPC holds 12 digits), so it is said as 'about twenty'",
+      "source": "Japan Patent Office, QR Code innovation story; IEEE Spectrum"
+    },
+    {
+      "claim": "A QR code is a grid of black and white square modules; black (dark) modules stand for binary 1 and white for 0, and the bits encode numbers, letters, bytes (such as web links) or kanji",
+      "source": "Wikipedia, QR code; KEYENCE, What is a QR code?"
+    },
+    {
+      "claim": "Three corners carry position detection (finder) patterns with a black-white ratio of 1:1:3:1:1; Hara chose a pattern that rarely occurs in printed material after surveying printed pages",
+      "source": "Japan Patent Office, QR Code innovation story; IEEE Spectrum (about three months of testing ratios); KEYENCE"
+    },
+    {
+      "claim": "Because the 1:1:3:1:1 ratio is the same along any line through the centre, scanners can find the code's position and orientation and read it from any direction",
+      "source": "KEYENCE, What is a QR code?; Japan Patent Office"
+    },
+    {
+      "claim": "Reed-Solomon error correction adds redundant data; four levels restore about 7% (L), 15% (M), 25% (Q) and 30% (H) of the code, so at the top level about 30% can be dirty or damaged and still read",
+      "source": "KEYENCE, What is a QR code?; IEEE Spectrum; Wikipedia, QR code"
+    },
+    {
+      "claim": "Logos and other embellishments can be placed in a QR code because the scanner treats them as errors that error correction repairs (said as 'some codes')",
+      "source": "Wikipedia, QR code"
+    },
+    {
+      "claim": "Denso made the QR code specification and patent freely available so anyone could use it without permission (Wikipedia: free use within the JIS/ISO standards; QR Code is a Denso Wave trademark)",
+      "source": "Japan Patent Office, QR Code innovation story; Wikipedia, QR code"
+    },
+    {
+      "claim": "The QR patterns drawn in this reel are stylised, random and deliberately non-scannable",
+      "source": "Production note"
+    }
+  ]
+}

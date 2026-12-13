@@ -1,0 +1,36 @@
+{
+  "title": "Play-Doh started as a wallpaper cleaner",
+  "number": 14,
+  "lines": [
+    {"say": "Play-Doh began life as a wallpaper cleaner.", "head": "A *wallpaper* cleaner?"},
+    {"say": "In the 1930s, coal heat left sooty grime on wallpaper.", "head": "*Sooty* walls"},
+    {"say": "A Cincinnati soap company sold squishy putty to wipe off the soot.", "head": "Roll away the *soot*"},
+    {"say": "Its main ingredients: flour, water and salt.", "head": "Flour, water, *salt*", "sfx_at": [["salt", "tick"]]},
+    {"say": "After World War Two, homes switched to oil and gas.", "head": "Bye-bye *coal*"},
+    {"say": "Washable vinyl wallpaper arrived too, and sales sank.", "head": "Sales *sank*"},
+    {"say": "Then a nursery teacher read about crafting with the putty.", "head": "A teacher's *idea*"},
+    {"say": "Her class loved squishing it into shapes.", "head": "Kids *loved* it", "sfx_at": [["loved", "pop"]]},
+    {"say": "Luckily, her brother-in-law ran the company.", "head": "It's all in the *family*"},
+    {"say": "In 1956, it hit stores as a children's toy.", "head": "Now it's a *toy*", "sfx_at": [["toy", "reveal"]]},
+    {"say": "She and her husband named it Play-Doh!", "head": "Hello, *Play-Doh*!"},
+    {"say": "It first came only in white, then red, yellow and blue.", "head": "Then came *color*", "sfx_at": [["blue", "shimmer"]]},
+    {"say": "Since then, billions of cans have been sold.", "head": "*Billions* of cans"},
+    {"say": "In 2018, its famous smell even became a trademark.", "head": "A trademarked *smell*"},
+    {"say": "What was the first thing you ever made with Play-Doh?", "head": "What did *you* make?"}
+  ],
+  "next": "How a QR code stores data",
+  "caption": "Play-Doh began as a putty for rolling coal soot off wallpaper, until a nursery teacher handed it to her class. What was the first thing you ever made with Play-Doh?",
+  "hashtags": ["#InventedDaily", "#Inventions", "#HowItWorks", "#PlayDoh"],
+  "poster": "Dark circuit-board frame: a panel of patterned wallpaper smeared with grey coal soot, a ball of beige putty rolling across it leaving a bright clean stripe, and on the clean side the putty bursting into colourful red, yellow and blue dough shapes beside an open dough can, Gizmo the robot amazed, headline 'A wallpaper cleaner?'.",
+  "facts": [
+    {"claim": "Play-Doh was first made in Cincinnati in the 1930s as a wallpaper cleaner: Kutol Products, a soap company, sold a soft, pliable compound for wiping coal soot off wallpaper (the Strong dates the Kroger contract to 1933)", "source": "Smithsonian Magazine, The Accidental Invention of Play-Doh; The Strong National Museum of Play, The History of Play-Doh; Wikipedia, Play-Doh"},
+    {"claim": "The original cleaner was a non-toxic, clay-like compound made from water, salt and flour (Hasbro says the compound is still primarily water, salt and flour)", "source": "The Strong National Museum of Play; Wikipedia, Play-Doh"},
+    {"claim": "After World War II, homes moved from coal heating to oil and gas (Smithsonian adds electricity), cutting indoor soot, and washable vinyl wallpaper made cleaners less needed; sales dropped by the early 1950s", "source": "The Strong National Museum of Play; Wikipedia, Play-Doh; Smithsonian Magazine"},
+    {"claim": "Kay Zufall, a nursery school teacher and Joe McVicker's sister-in-law, read an article about making crafts/modelling with wallpaper cleaner, tried it with her pupils, who loved it, and persuaded McVicker, who was running Kutol, to sell it as a toy (said without her name in speech; 'ran the company' because Joseph McVicker took over after his father died in 1949)", "source": "Smithsonian Magazine; Wikipedia, Play-Doh; The Strong National Museum of Play"},
+    {"claim": "Play-Doh debuted as a children's toy in 1956 (Woodward & Lothrop, Macy's and Marshall Field's); the Strong gives 1955 as the official introduction, so the store year 1956 is used", "source": "Smithsonian Magazine; Wikipedia, Play-Doh; The Strong National Museum of Play"},
+    {"claim": "Zufall and her husband suggested the name Play-Doh; the McVickers had wanted 'Rainbow Modeling Compound'", "source": "Smithsonian Magazine; Wikipedia, Play-Doh"},
+    {"claim": "Play-Doh was first sold only in white (off-white); red, yellow and blue followed by 1957", "source": "Smithsonian Magazine; The Strong National Museum of Play"},
+    {"claim": "Billions of cans have been sold (the Strong: more than two billion since 1955; Smithsonian citing Fortune: more than three billion since 1956; said only as 'billions')", "source": "The Strong National Museum of Play; Smithsonian Magazine"},
+    {"claim": "Hasbro registered Play-Doh's scent as a trademark with the US Patent and Trademark Office in 2018 (received 18 May 2018)", "source": "Smithsonian Magazine; Wikipedia, Play-Doh"}
+  ]
+}

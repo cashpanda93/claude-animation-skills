@@ -1,0 +1,215 @@
+{
+ "title": "10 · Why astronauts float (gravity is still 90% up there)",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "mood": "awe",
+ "seed": 149,
+ "accent": "#ffa94d",
+ "climax": 16,
+ "hooks": [
+  "On the space station, gravity is nearly as strong as here.",
+  "Astronauts don't float because there's no gravity.",
+  "The space station is falling. It just keeps missing."
+ ],
+ "cta": "Like, follow, share with a future astronaut, and comment. Back tomorrow!",
+ "lines": [
+  {
+   "say": "On the space station, gravity is nearly as strong as here.",
+   "head": "GRAVITY UP THERE? *90%*",
+   "shot": "A space station above Earth's glowing limb at sunrise",
+   "cam": "Slow push-in",
+   "prompt": "A space station silhouetted above Earth's curved glowing limb at orbital sunrise, solar panels catching gold light",
+   "sfx": "boom"
+  },
+  {
+   "say": "About ninety percent as strong, in fact.",
+   "head": "*90%* AS STRONG",
+   "shot": "Two gravity bars: ground 100%, station 90%",
+   "cam": "Bars grow",
+   "prompt": "Two glowing columns of light, one at the ground and one in orbit, nearly the same height"
+  },
+  {
+   "say": "So why does everything float?",
+   "head": "SO WHY *FLOAT*?",
+   "shot": "Inside a station module: tools and water drops drifting",
+   "cam": "Slow drift",
+   "prompt": "Inside a space station module, a wrench, a pen and water droplets drifting in the air, soft cabin light, no people",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Because the station is falling. Constantly.",
+   "head": "IT'S *FALLING*",
+   "shot": "The station with a big downward arrow",
+   "cam": "Snap zoom",
+   "prompt": "A space station with a glowing arrow pointing down toward Earth, sense of falling"
+  },
+  {
+   "say": "Imagine dropping in an elevator whose cable snapped.",
+   "head": "THE CABLE *SNAPS*",
+   "shot": "An elevator car in a shaft; the cable breaks",
+   "cam": "Track with the car",
+   "prompt": "An elevator car in a tall shaft, its cable snapping, sparks, the car beginning to fall",
+   "sfx_at": [
+    [
+     "snapped",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "You and everything around you would fall together, and you'd float.",
+   "head": "FALL TOGETHER = *FLOAT*",
+   "shot": "Inside the falling car: objects hang in the air",
+   "cam": "Locked to the car",
+   "prompt": "Inside a falling elevator, a bag, keys and a coffee cup hanging in mid-air together"
+  },
+  {
+   "say": "But the station never hits the ground.",
+   "head": "IT NEVER *LANDS*",
+   "shot": "Station falling toward Earth but sliding sideways",
+   "cam": "Wide",
+   "prompt": "A space station above Earth with a falling arrow and a sideways arrow",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "It's also moving sideways, about twenty-eight thousand kilometers an hour.",
+   "head": "*28,000* KM/H SIDEWAYS",
+   "shot": "Speed streaks past the station; counter",
+   "cam": "Speed lines",
+   "prompt": "A space station streaking sideways above Earth with motion streaks",
+   "sfx_at": [
+    [
+     "twenty",
+     "ping"
+    ]
+   ]
+  },
+  {
+   "say": "As it falls, Earth's surface curves away beneath it.",
+   "head": "EARTH *CURVES AWAY*",
+   "shot": "The falling path follows the curve of Earth",
+   "cam": "Pull back",
+   "prompt": "A curved orbital path hugging Earth's curvature, the ground curving away below the falling station"
+  },
+  {
+   "say": "Newton imagined it with a cannon on a mountaintop.",
+   "head": "NEWTON'S *CANNON*",
+   "shot": "A cannon atop a giant mountain on Earth",
+   "cam": "Push-in",
+   "prompt": "A classical cannon on top of an impossibly tall mountain on a small Earth, a cannonball in flight"
+  },
+  {
+   "say": "Fire fast enough, and the ball falls around the planet forever.",
+   "head": "FAST ENOUGH = *ORBIT*",
+   "shot": "Arcs land farther, then one circles Earth",
+   "cam": "Arcs draw",
+   "prompt": "Glowing cannonball paths of increasing length around a small Earth, the last one wrapping all the way around"
+  },
+  {
+   "say": "How do we know gravity's still there?",
+   "head": "HOW DO WE *KNOW*?",
+   "shot": "Lens dive to Earth with gravity field rings",
+   "cam": "Lens zoom",
+   "prompt": "Earth surrounded by concentric rings of gravity that fade with distance",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gravity fades with distance squared.",
+   "head": "FADES WITH *DISTANCE²*",
+   "shot": "Field rings fading; a curve drops with height",
+   "cam": "Curve draws",
+   "prompt": "A glowing curve dropping with height above Earth, rings fading outward"
+  },
+  {
+   "say": "Four hundred kilometers up, that's only about ten percent weaker.",
+   "head": "*400 KM*: −10%",
+   "shot": "The station's dot on the curve; counter",
+   "cam": "Static",
+   "prompt": "A marker on the gravity curve at the station's height, only slightly below the surface value"
+  },
+  {
+   "say": "Shrink Earth to a basketball: the station flies under a centimeter above.",
+   "head": "BASKETBALL EARTH: *<1 CM*",
+   "shot": "Earth becomes a basketball; a hair-thin orbit ring",
+   "cam": "Zoom to the edge",
+   "prompt": "A basketball-sized Earth with a hair-thin glowing orbit ring hugging its surface"
+  },
+  {
+   "say": "It laps Earth every ninety minutes: about sixteen sunrises a day.",
+   "head": "*16* SUNRISES A DAY",
+   "shot": "Orbit loop with a clock and sunrise flashes counting up",
+   "cam": "Orbit",
+   "prompt": "Sixteen orbital sunrises flashing over Earth's limb in sequence, a space station silhouette"
+  },
+  {
+   "say": "They're not beyond gravity. They're falling, and missing.",
+   "head": "FALLING, AND *MISSING*",
+   "shot": "Station orbit with falling and sideways arrows forming the circle",
+   "cam": "Orbit",
+   "prompt": "A space station on a glowing circular orbit, arrows showing it constantly falling and missing Earth",
+   "sfx_at": [
+    [
+     "missing",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Would you take a ride on a zero-gravity flight?",
+   "head": "WOULD YOU *RIDE*?",
+   "shot": "A plane flying a parabola; YES / NO cards",
+   "cam": "Arc draws",
+   "prompt": "An aircraft flying a steep parabolic arc against a sunset sky, people floating inside, no faces"
+  }
+ ],
+ "facts": [
+  [
+   "ISS orbits ~400 km up (370-460 km)",
+   "NASA ISS facts",
+   "Measured"
+  ],
+  [
+   "Gravity at ~400 km is ~89% of surface gravity",
+   "(6371/6771)^2 = 0.886, Newton's inverse-square law",
+   "Calculated"
+  ],
+  [
+   "Astronauts float because the station is in free fall",
+   "NASA, 'What causes weightlessness?'",
+   "Established"
+  ],
+  [
+   "A falling elevator would make you weightless (equivalence)",
+   "Standard physics; parabolic 'zero-g' flights give ~20-25 s per arc",
+   "Established"
+  ],
+  [
+   "ISS orbital speed ~7.66 km/s ≈ 27,600 km/h",
+   "NASA ISS facts",
+   "Measured; voice says 'about twenty-eight thousand'"
+  ],
+  [
+   "Newton's cannonball thought experiment",
+   "Newton, A Treatise of the System of the World (1728)",
+   "Established"
+  ],
+  [
+   "Basketball Earth (24 cm): 400 km → ~0.75 cm",
+   "400/12,742 × 24 cm",
+   "Calculated"
+  ],
+  [
+   "One orbit ~92 minutes, ~15.5-16 sunrises a day",
+   "NASA ISS facts",
+   "Measured"
+  ]
+ ],
+ "caption": "Gravity on the space station is about 90 percent as strong as on the ground; astronauts float because the station is falling around Earth at about 28,000 km/h. Would you take a ride on a zero-gravity flight?",
+ "hashtags": [
+  "#ISS",
+  "#Gravity",
+  "#Astronauts",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}

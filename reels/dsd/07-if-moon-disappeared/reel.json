@@ -1,0 +1,238 @@
+{
+ "title": "07 · If the Moon disappeared: tides, nights and Earth's tilt",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "mood": "awe",
+ "seed": 97,
+ "accent": "#9be7ff",
+ "climax": 12,
+ "hooks": [
+  "Delete the Moon tonight, and the oceans would notice first.",
+  "Without the Moon, Earth's tilt could start to wander.",
+  "The Moon is drifting away. What if it simply vanished?"
+ ],
+ "cta": "Like, follow, share, and comment your pick. See you tomorrow!",
+ "lines": [
+  {
+   "say": "Delete the Moon tonight, and the oceans would notice first.",
+   "head": "DELETE THE *MOON*",
+   "shot": "The Moon dissolving into glowing dust above a dark ocean horizon",
+   "cam": "Slow push-in",
+   "prompt": "Our Moon breaking apart into luminous silver dust above a night ocean on Earth, low camera at the waterline, moonlight streaks on the water",
+   "sfx": "boom"
+  },
+  {
+   "say": "It can't vanish, but imagine it.",
+   "head": "*IMAGINE* IT",
+   "shot": "The Moon crumbles into particles that scatter",
+   "cam": "Push-in, particles drift",
+   "prompt": "The full Moon disintegrating into a slow cloud of glowing particles against a purple nebula, Earth's curved limb below"
+  },
+  {
+   "say": "Its gravity raises most of our ocean tides.",
+   "head": "MOON MAKES *TIDES*",
+   "shot": "Top-down Earth with an ocean bulge stretched toward the orbiting Moon",
+   "cam": "Slow orbit",
+   "prompt": "Top-down view of Earth with its oceans stretched into a glowing elongated bulge toward the Moon, gravity lines between them",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The Sun makes tides too, but less than half as strong.",
+   "head": "SUN: *LESS THAN HALF*",
+   "shot": "Two bars: Moon tide 100%, Sun tide 46%",
+   "cam": "Static frame, bars grow",
+   "prompt": "Sun and Moon pulling on Earth's oceans from opposite sides, the Moon's pull visibly stronger, warm and silver light"
+  },
+  {
+   "say": "So the tides would shrink dramatically.",
+   "head": "TIDES *SHRINK*",
+   "shot": "The bulge collapses to a thin ring; a harbour waterline drops",
+   "cam": "Push-in",
+   "prompt": "A harbour at night with the tide line dropping, boats settling on wet sand, starlight only"
+  },
+  {
+   "say": "Nights would go dark.",
+   "head": "NIGHTS GO *DARK*",
+   "shot": "Black beat, then a landscape with no Moon",
+   "cam": "Cut from black",
+   "prompt": "A quiet landscape under a moonless sky, the Milky Way overhead, deep shadows",
+   "sfx_at": [
+    [
+     "dark",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Every night as dark as a new moon.",
+   "head": "EVERY NIGHT *NEW MOON*",
+   "shot": "Moon phases strip; all turn dark",
+   "cam": "Slide across phases",
+   "prompt": "A row of Moon phases on a starfield, each one fading to black"
+  },
+  {
+   "say": "Corals that spawn by the full moon might lose their calendar.",
+   "head": "CORALS LOSE *TIME*",
+   "shot": "Coral reef releasing spawn under a full moon; the moon fades and the spawn hangs",
+   "cam": "Rise through the water",
+   "prompt": "An underwater coral reef releasing clouds of glowing spawn toward a full moon seen through the surface, then the moon fading"
+  },
+  {
+   "say": "Then there's Earth's tilt, about twenty-three and a half degrees.",
+   "head": "TILT: *23.5°*",
+   "shot": "Earth with its tilted axis; angle arc and counter",
+   "cam": "Slow orbit around Earth",
+   "prompt": "Earth in space with a glowing axis line tilted 23.5 degrees, an arc showing the angle, sunlight from one side",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "It gives us seasons, and the Moon steadies it.",
+   "head": "MOON *STEADIES* IT",
+   "shot": "Earth with the Moon's orbit ring like a gyroscope",
+   "cam": "Orbit",
+   "prompt": "Earth and the Moon's orbit drawn like a gyroscope ring around it, steadying its spin axis"
+  },
+  {
+   "say": "Today the tilt wobbles only a couple of degrees.",
+   "head": "WOBBLE: *~2°*",
+   "shot": "The axis rocks gently between two marks",
+   "cam": "Locked-off",
+   "prompt": "Earth's axis gently rocking within a narrow golden wedge"
+  },
+  {
+   "say": "Without the Moon, it could drift much further.",
+   "head": "WITHOUT IT: *DRIFT*",
+   "shot": "The Moon vanishes; the axis swings wider",
+   "cam": "Pull back",
+   "prompt": "Earth alone in space, its axis swinging through a wide arc, red warning tint"
+  },
+  {
+   "say": "Older models said wildly. Newer ones suggest ten to twenty degrees.",
+   "head": "*10-20°*, NOT WILD",
+   "shot": "Two model cards: OLD: up to 85°, NEW: 10-20°",
+   "cam": "Cards slide",
+   "prompt": "Two holographic simulation panels comparing a chaotic wide swing with a modest swing of Earth's axis",
+   "sfx_at": [
+    [
+     "newer",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "How do we track the Moon so precisely?",
+   "head": "HOW DO WE *KNOW*?",
+   "shot": "Lens dive onto the Moon's surface",
+   "cam": "Lens zoom",
+   "prompt": "A dive toward the grey cratered surface of the Moon, sunlight raking across craters",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Apollo astronauts left mirrors on it.",
+   "head": "MIRRORS ON THE *MOON*",
+   "shot": "A retroreflector panel on lunar soil",
+   "cam": "Slow push-in",
+   "prompt": "A flat panel of glass prisms resting on lunar soil, catching a sharp glint of light, no people"
+  },
+  {
+   "say": "Lasers show it drifting away almost four centimeters a year.",
+   "head": "*3.8 CM* A YEAR",
+   "shot": "A laser beam from Earth bounces back; the Moon edges outward",
+   "cam": "Wide, beam travels",
+   "prompt": "A thin green laser beam travelling from an observatory on Earth to the Moon and back across space",
+   "sfx_at": [
+    [
+     "centimeters",
+     "ping"
+    ]
+   ]
+  },
+  {
+   "say": "Shrink Earth to a basketball.",
+   "head": "EARTH = *BASKETBALL*",
+   "shot": "Earth becomes a basketball-sized globe",
+   "cam": "Match cut",
+   "prompt": "Earth shrunk to basketball size floating in a dark studio of stars",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The Moon becomes a tennis ball, about seven meters away.",
+   "head": "MOON: *7 M* AWAY",
+   "shot": "A tennis-ball Moon, a 7 m measuring line",
+   "cam": "Pan along the tape",
+   "prompt": "A tennis-ball-sized Moon floating seven metres from a basketball-sized Earth, a glowing measuring line between them"
+  },
+  {
+   "say": "Which would you miss most: tides, moonlight, or steady seasons?",
+   "head": "WHAT WOULD YOU *MISS*?",
+   "shot": "Three cards: TIDES, MOONLIGHT, SEASONS",
+   "cam": "Cards pop",
+   "prompt": "Three glowing panels showing ocean tides, moonlight on a landscape, and Earth's seasons"
+  }
+ ],
+ "facts": [
+  [
+   "The Moon can't suddenly vanish; this is a thought experiment",
+   "-",
+   "Framed as imagination in voice"
+  ],
+  [
+   "The Moon raises most of Earth's ocean tides",
+   "NOAA Tides & Currents, 'What causes tides?'",
+   "Established"
+  ],
+  [
+   "Solar tides are about 46% as strong as lunar tides",
+   "NOAA: the Sun's tide-generating force is about 46% of the Moon's",
+   "Measured"
+  ],
+  [
+   "Moonless nights would be as dark as new-moon nights",
+   "-",
+   "Logical (no moonlight)"
+  ],
+  [
+   "Many corals spawn on nights timed after the full moon",
+   "Babcock et al. 1986, Marine Biology (Great Barrier Reef mass spawning); Levy et al. 2007, Science (moonlight cue)",
+   "Established; 'might lose their calendar' is an inference"
+  ],
+  [
+   "Earth's axial tilt is ~23.4-23.5° and varies ~22.1-24.5° over ~41,000 years",
+   "NASA Earth Observatory, Milankovitch cycles",
+   "Measured"
+  ],
+  [
+   "The Moon stabilises Earth's tilt",
+   "Laskar, Joutel & Robutel 1993, Nature 361",
+   "Established"
+  ],
+  [
+   "Without the Moon: older models chaotic up to ~85°; newer simulations ~10-20° over billions of years",
+   "Laskar et al. 1993; Lissauer, Barnes & Chambers 2012, Icarus 217",
+   "UNSETTLED: model results; said honestly in voice"
+  ],
+  [
+   "Apollo crews left laser retroreflectors (Apollo 11, 14, 15)",
+   "NASA, Lunar Laser Ranging",
+   "Established"
+  ],
+  [
+   "The Moon recedes ~3.8 cm per year",
+   "Lunar Laser Ranging (Williams & Boggs 2016)",
+   "Measured; voice says 'almost four centimeters'"
+  ],
+  [
+   "Basketball ~24 cm → Moon 6.5 cm (tennis ball ~6.7 cm), 384,400 km = 30 Earth diameters → ~7.2 m",
+   "Arithmetic from NASA fact sheets",
+   "Calculated"
+  ]
+ ],
+ "caption": "If the Moon vanished, Earth would keep its tides, but they'd be less than half as big, nights would go dark, and our tilt could start to wander. Which would you miss most: the tides, the moonlight, or steady seasons?",
+ "hashtags": [
+  "#Moon",
+  "#Earth",
+  "#Astronomy",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}

@@ -1,0 +1,100 @@
+{
+  "title": "Penguins give pebbles",
+  "number": 6,
+  "lines": [
+    {
+      "say": "Some penguins give each other pebbles!",
+      "head": "Penguins give *pebbles*!",
+      "sfx_at": [
+        [
+          "pebbles",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Hi, I'm Pip! Let's waddle over.",
+      "head": "Let's *waddle*!"
+    },
+    {
+      "say": "Gentoo and Adelie penguins live around chilly Antarctica.",
+      "head": "Chilly *homes*"
+    },
+    {
+      "say": "There aren't many sticks, so they build pebble nests.",
+      "head": "Pebble *nests*"
+    },
+    {
+      "say": "A pebble nest keeps the eggs up off the cold ground.",
+      "head": "Off the *cold* ground"
+    },
+    {
+      "say": "A penguin coming home sometimes brings its partner a stone.",
+      "head": "A *stone* gift",
+      "sfx_at": [
+        [
+          "stone",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Penguin experts think it may help the pair feel close.",
+      "head": "Feeling *close*",
+      "sfx_at": [
+        [
+          "close",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "But some cheeky penguins sneak stones from their neighbors!",
+      "head": "Pebble *sneaks*!"
+    },
+    {
+      "say": "Soon, there are usually two eggs.",
+      "head": "*Two* eggs"
+    },
+    {
+      "say": "And both parents take turns keeping them warm.",
+      "head": "Taking *turns*"
+    },
+    {
+      "say": "So a little pebble can be a big deal for a penguin!",
+      "head": "A *big* little gift"
+    },
+    {
+      "say": "If you gave a friend a special pebble, who would it be?",
+      "head": "Who gets *your* pebble?"
+    }
+  ],
+  "cta": "Like, follow, share it with a friend, and comment below! Come back tomorrow for another Little Big Fact.",
+  "next": "Cows can have best friends",
+  "caption": "Some penguins give each other pebbles! If you gave a friend a special pebble, who would it be?",
+  "hashtags": [
+    "#LittleBigFacts",
+    "#Penguins",
+    "#AnimalFacts",
+    "#KidsLearning"
+  ],
+  "poster": "Snowy Antarctic scene: one penguin offering a shiny pebble to another beside a pebble nest, a little heart between them, Pip in a woolly hat, headline 'Penguins give pebbles!'.",
+  "facts": [
+    {
+      "claim": "Adelie penguins build nests out of pebbles they find on dry land, and stealing stones from other penguins is common",
+      "source": "Australian Antarctic Division, Adelie penguin page"
+    },
+    {
+      "claim": "Gentoo, Adelie and chinstrap penguins use pebbles because there is little else to build with; pebbles raise eggs off the frozen ground",
+      "source": "BBC Discover Wildlife"
+    },
+    {
+      "claim": "A penguin returning to the nest sometimes brings its mate a stone; a penguin expert describes a bonding aspect to presenting the rock (the 'perfect pebble proposal' story is a myth, so the script says 'sometimes' and 'may')",
+      "source": "SeaWorld and penguin expert Dyan DeNapoli, quoted by Snopes"
+    },
+    {
+      "claim": "By mid-November there are usually 2 eggs in an Adelie nest; gentoo parents share incubation",
+      "source": "Australian Antarctic Division; One Earth species profile"
+    }
+  ]
+}

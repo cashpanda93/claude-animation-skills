@@ -1,0 +1,30 @@
+{
+  "title": "Giraffes have seven neck bones, just like you",
+  "number": 9,
+  "lines": [
+    {"say": "Your neck and a giraffe's neck share a secret!", "head": "A neck *secret*!", "sfx_at": [["secret", "ping"]]},
+    {"say": "Hi, I'm Pip! Let's count some neck bones.", "head": "Count *neck bones*"},
+    {"say": "Touch the back of your neck. Feel the bumps?", "head": "Feel the *bumps*?"},
+    {"say": "Inside your neck are seven little bones.", "head": "*Seven* little bones"},
+    {"say": "How many are in a giraffe's long neck?", "head": "Giraffe neck: *how many*?"},
+    {"say": "Seven! The very same number as you!", "head": "*Seven*, the same!", "sfx_at": [["same", "shimmer"]]},
+    {"say": "But each giraffe neck bone is almost as long as a ruler!", "head": "Ruler-*long* bones", "sfx_at": [["ruler", "pop"]]},
+    {"say": "Big bones make a super long neck.", "head": "Super *long* neck"},
+    {"say": "It helps giraffes reach leaves high in the trees.", "head": "Reach up *high*"},
+    {"say": "Then a dark purple tongue wraps around the leaves.", "head": "A *purple* tongue"},
+    {"say": "No wonder giraffes are the tallest animals on Earth!", "head": "The *tallest* animal!", "sfx_at": [["tallest", "swell"]]},
+    {"say": "If you had a giraffe neck, what would you reach first?", "head": "What would *you* reach?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Hummingbirds fly backwards",
+  "caption": "Your neck and a giraffe's neck share a secret: the very same number of bones! If you had a giraffe neck, what would you reach first?",
+  "hashtags": ["#LittleBigFacts", "#GiraffeFacts", "#KidsLearning", "#AnimalFacts"],
+  "poster": "Sunny savanna: a big friendly giraffe with an x-ray neck showing seven glowing bones, a round 'YOU' portrait of a child with seven small neck bones, matching '7' badges, Pip the fox waving, headline 'A neck secret!'.",
+  "facts": [
+    {"claim": "A giraffe's neck has seven vertebrae, the same number as a human neck", "source": "Giraffe Conservation Foundation, 'Why do giraffe have such a long neck?'; San Diego Zoo Wildlife Alliance Library, Giraffe fact sheet (Characteristics)"},
+    {"claim": "Each giraffe neck vertebra is about 25 cm (10 inches) long, so 'almost as long as a ruler' (a school ruler is 30 cm / 12 in)", "source": "Giraffe Conservation Foundation, 'Why do giraffe have such a long neck?'"},
+    {"claim": "The long neck lets giraffes reach leaves, shoots and flowers high in trees", "source": "Giraffe Conservation Foundation, 'Why do giraffe have such a long neck?'"},
+    {"claim": "A giraffe's tongue is about 45 to 50 cm long, prehensile and a dark blue-black-purple colour", "source": "Giraffe Conservation Foundation, 'How long is a giraffe's tongue? What color is it?'; San Diego Zoo Wildlife Alliance Library fact sheet"},
+    {"claim": "Giraffes are the tallest animals, standing over 5 m (17 ft), up to about 18 ft", "source": "Giraffe Conservation Foundation; San Diego Zoo Wildlife Alliance Library fact sheet"}
+  ]
+}

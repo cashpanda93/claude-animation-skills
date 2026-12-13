@@ -1,0 +1,203 @@
+{
+  "title": "Do you really need eight glasses of water?",
+  "number": 8,
+  "lines": [
+    {
+      "say": "Eight glasses of water a day? No study proved it.",
+      "head": "8 glasses? *No proof*"
+    },
+    {
+      "say": "It may come from a 1940s tip: a milliliter per calorie.",
+      "head": "A *1940s* tip",
+      "sfx_at": [
+        [
+          "milliliter",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "But the next line said most of it is in food.",
+      "head": "Mostly *in food*",
+      "sfx_at": [
+        [
+          "food",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "A kidney expert later found no study behind it.",
+      "head": "No *study* found",
+      "sfx_at": [
+        [
+          "study",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Healthy people can mostly let thirst guide them.",
+      "head": "Let *thirst* guide",
+      "sfx_at": [
+        [
+          "thirst",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Thirst kicks in early, well before real dehydration.",
+      "head": "Thirst comes *early*",
+      "sfx_at": [
+        [
+          "before",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "About a fifth of your water comes from food.",
+      "head": "Food: about *a fifth*",
+      "sfx_at": [
+        [
+          "fifth",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "And coffee and tea count too.",
+      "head": "Coffee and tea *count*",
+      "sfx_at": [
+        [
+          "count",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Mild dehydration? One small study found a slight focus dip.",
+      "head": "A slight *focus dip*",
+      "sfx_at": [
+        [
+          "slight",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Those men felt more tired and tense.",
+      "head": "More *tired*, more *tense*"
+    },
+    {
+      "say": "Heat and long workouts raise your needs.",
+      "head": "Heat and sweat: *more*",
+      "sfx_at": [
+        [
+          "needs",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "But overdrinking is risky too: it dilutes your sodium.",
+      "head": "Too much: *risky*",
+      "sfx_at": [
+        [
+          "dilutes",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "In one marathon study, about one in eight finishers had low sodium.",
+      "head": "*1 in 8* runners",
+      "sfx_at": [
+        [
+          "eight",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "So eight glasses isn't wrong. It's just not a rule.",
+      "head": "Not wrong. *Not a rule*",
+      "sfx_at": [
+        [
+          "rule",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Thirst, a bottle or an app: how do you track water?",
+      "head": "How do *you* track?",
+      "sfx_at": [
+        [
+          "track",
+          "pop"
+        ]
+      ]
+    }
+  ],
+  "next": "Why spacing beats cramming",
+  "caption": "The eight-glasses-a-day rule has no study behind it, and food and other drinks count too. How do you keep track of your water? Not medical advice.",
+  "hashtags": [
+    "#UpgradeDaily",
+    "#Hydration",
+    "#HealthMyths",
+    "#Biohacking"
+  ],
+  "poster": "Deep teal frame: eight glasses of water in two rows with a gold '8 x 8?' stamp across them and Volt the battery pointing at them, a question mark glowing; headline '8 glasses? No proof'.",
+  "facts": [
+    {
+      "claim": "Evidence STRONG: a 2002 review by Dartmouth kidney physiologist Heinz Valtin found no scientific studies supporting the advice to drink at least eight 8-ounce glasses of water a day for healthy adults in temperate climates",
+      "source": "Valtin, American Journal of Physiology 2002 (PubMed 12376390); Dartmouth Medical School news release, 8 August 2002"
+    },
+    {
+      "claim": "Evidence MIXED: the rule may trace to a 1945 US Food and Nutrition Board suggestion of about 1 milliliter of water per calorie of food; Valtin thinks it was misread (the origin is his best guess, not certain)",
+      "source": "Dartmouth news release 2002; Scientific American, Fact or Fiction?: You Must Drink 8 Glasses of Water Daily"
+    },
+    {
+      "claim": "Evidence STRONG: the board's next sentence said most of that quantity is contained in prepared foods, which readers apparently overlooked",
+      "source": "Dartmouth news release 2002 quoting the 1945 Food and Nutrition Board text; Scientific American"
+    },
+    {
+      "claim": "Evidence STRONG: a 2004 National Academies panel concluded that the vast majority of healthy people adequately meet daily hydration needs by letting thirst be their guide, and set no rule of thumb for drinking",
+      "source": "National Academies news release, Report sets dietary intake levels for water, salt and potassium (2004); Scientific American"
+    },
+    {
+      "claim": "Evidence STRONG: thirst begins when blood concentration rises by less than 2 percent, while dehydration is generally defined as a rise of at least 5 percent",
+      "source": "Valtin 2002, as summarised in the Dartmouth news release"
+    },
+    {
+      "claim": "Evidence STRONG: about 80 percent of people's total water intake comes from drinks and about 20 percent from food",
+      "source": "National Academies news release 2004"
+    },
+    {
+      "claim": "Evidence STRONG: caffeinated drinks such as coffee and tea contribute to daily hydration about as much as non-caffeinated ones",
+      "source": "National Academies news release 2004; Dartmouth news release 2002"
+    },
+    {
+      "claim": "Evidence EARLY: in a crossover study of 26 healthy young men, mild dehydration (about 1.6 percent body mass loss) slightly worsened vigilance and working memory and raised tension/anxiety and fatigue; the authors called the effects limited but detectable",
+      "source": "Ganio et al., Mild dehydration impairs cognitive performance and mood of men, British Journal of Nutrition 2011"
+    },
+    {
+      "claim": "Evidence STRONG: prolonged physical activity and heat exposure increase water losses and needs",
+      "source": "National Academies news release 2004"
+    },
+    {
+      "claim": "Evidence STRONG: drinking far more fluid than the body loses can dilute blood sodium (hyponatremia), which can be dangerous",
+      "source": "Dartmouth news release 2002 (water intoxication); Harvard Gazette, Message to marathoners: Watch your fluid intake (2005)"
+    },
+    {
+      "claim": "Evidence MIXED: in a study of 2002 Boston Marathon runners, about 13 percent of finishers (roughly one in eight, extrapolated from the study sample) had some degree of low blood sodium, mainly linked to drinking too much and gaining weight during the race",
+      "source": "Almond et al., New England Journal of Medicine 2005, as reported by the Harvard Gazette, April 2005"
+    },
+    {
+      "claim": "Evidence MIXED (inference): eight glasses is a reasonable amount for many people but not a requirement backed by studies",
+      "source": "Valtin 2002; National Academies 2004"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "title": "Old windows are not melting",
+  "lines": [
+    {
+      "say": "Old church windows are not slowly melting.",
+      "head": "Glass is *not* melting",
+      "sfx_at": [
+        [
+          "melting",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "You've probably heard the myth.",
+      "head": "The *myth*"
+    },
+    {
+      "say": "Old window panes are often thicker at the bottom.",
+      "head": "Thicker at the *bottom*"
+    },
+    {
+      "say": "So, the story goes, glass must be flowing down.",
+      "head": "Slowly *flowing*?"
+    },
+    {
+      "say": "It's a great story. It's also wrong.",
+      "head": "Also *wrong*",
+      "sfx_at": [
+        [
+          "wrong",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Glass is a strange kind of solid.",
+      "head": "A *strange* solid"
+    },
+    {
+      "say": "Its atoms are jumbled like a liquid's, but locked in place.",
+      "head": "Jumbled, but *locked*"
+    },
+    {
+      "say": "At room temperature, sagging even a tiny bit would take billions of years.",
+      "head": "*Billions* of years"
+    },
+    {
+      "say": "And ancient Egyptian glass shows no sagging at all.",
+      "head": "*No* sagging"
+    },
+    {
+      "say": "So why are old panes so uneven?",
+      "head": "So why *uneven*?",
+      "sfx_at": [
+        [
+          "uneven",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Old glassmakers blew big cylinders of glass,",
+      "head": "Blown *cylinders*"
+    },
+    {
+      "say": "then sliced them open and flattened them.",
+      "head": "*Flattened* sheets"
+    },
+    {
+      "say": "Those sheets came out thicker in some spots.",
+      "head": "*Uneven* sheets"
+    },
+    {
+      "say": "And builders often set the thick edge at the bottom.",
+      "head": "Thick edge *down*",
+      "sfx_at": [
+        [
+          "bottom",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "The glass isn't melting. Builders just picked a side.",
+      "head": "Builders *picked* a side"
+    },
+    {
+      "say": "Which science myth did you believe the longest?",
+      "head": "Which myth *fooled* you?"
+    }
+  ],
+  "next": "Sound is faster underwater",
+  "caption": "Old church windows are not slowly melting. Which science myth did you believe the longest?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#MythBusting",
+    "#ScienceFacts"
+  ],
+  "poster": "Bright blue frame: a stained-glass style window with a drip crossed out and a MYTH stamp, Spark the lightbulb winking, headline 'Glass is not melting'.",
+  "facts": [
+    {
+      "claim": "The idea that old windows are thicker at the bottom because glass flows is a myth; glass is an amorphous solid",
+      "source": "Scientific American (Fact or Fiction?: Glass Is a (Supercooled) Liquid)"
+    },
+    {
+      "claim": "At room temperature, medieval glass would take billions of years to change shape even at the nanometre scale",
+      "source": "Penn State (John Mauro with Corning researchers, Journal of the American Ceramic Society 2018)"
+    },
+    {
+      "claim": "Ancient Egyptian glass vessels show none of this sagging",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "Old panes were made by blowing glass cylinders and flattening them, giving uneven sheets; installers preferred putting the thicker side at the bottom",
+      "source": "Scientific American"
+    }
+  ],
+  "number": 7
+}

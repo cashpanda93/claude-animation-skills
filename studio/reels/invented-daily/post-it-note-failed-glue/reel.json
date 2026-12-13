@@ -1,0 +1,137 @@
+{
+  "title": "The Post-it Note started as a failed glue",
+  "number": 6,
+  "lines": [
+    {
+      "say": "This sticky note began as a failed glue.",
+      "head": "A *failed* glue"
+    },
+    {
+      "say": "In 1968, chemist Spencer Silver wanted a stronger glue.",
+      "head": "*1968*: stronger glue"
+    },
+    {
+      "say": "Instead, he made one that barely stuck.",
+      "head": "Barely *sticks*",
+      "sfx_at": [
+        [
+          "barely",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "For years, nobody knew what it was for.",
+      "head": "No *use* yet"
+    },
+    {
+      "say": "Then his colleague Art Fry had a problem at church.",
+      "head": "A *church* problem"
+    },
+    {
+      "say": "His bookmarks kept falling out of his hymn book.",
+      "head": "Falling *bookmarks*"
+    },
+    {
+      "say": "In 1974, he coated them with Silver's glue. They stayed put.",
+      "head": "They *stayed* put",
+      "sfx_at": [
+        [
+          "stayed",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "So why does it peel off? Look closer.",
+      "head": "Look *closer*"
+    },
+    {
+      "say": "The glue is tiny sticky spheres.",
+      "head": "Tiny sticky *spheres*",
+      "sfx_at": [
+        [
+          "spheres",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Only their tops touch the page, so the grip is gentle.",
+      "head": "Only the *tops* touch"
+    },
+    {
+      "say": "Pull, and they let go without tearing paper.",
+      "head": "Lets go *gently*"
+    },
+    {
+      "say": "A 1977 test launch got a lukewarm welcome.",
+      "head": "*1977*: lukewarm"
+    },
+    {
+      "say": "Renamed Post-it Notes, they hit US stores in 1980.",
+      "head": "*1980*: Post-it Notes",
+      "sfx_at": [
+        [
+          "stores",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "And yellow? 3M says a nearby lab only had yellow scrap paper.",
+      "head": "Why *yellow*?"
+    },
+    {
+      "say": "What would you stick a Post-it on right now?",
+      "head": "Stick it *where*?"
+    }
+  ],
+  "next": "How a touchscreen feels your finger",
+  "caption": "Post-it Notes started as a glue that was too weak, until a choir singer needed bookmarks that stayed put. What would you stick a Post-it on right now?",
+  "hashtags": [
+    "#InventedDaily",
+    "#Inventions",
+    "#HowItWorks",
+    "#PostIt"
+  ],
+  "poster": "Dark circuit-board frame: a big yellow sticky note peeling up at one corner, a glowing lens showing tiny sticky spheres on its underside, Gizmo the robot amazed, headline 'A failed glue'.",
+  "facts": [
+    {
+      "claim": "In 1968 3M scientist Spencer Silver was working on stronger adhesives and instead made a weak, reusable, low-tack adhesive",
+      "source": "Wikipedia, Post-it note; National Inventors Hall of Fame, The Invention of the Post-it Note"
+    },
+    {
+      "claim": "The adhesive was strong enough to hold papers but weak enough to let them be pulled apart without tearing, and left no residue",
+      "source": "National Inventors Hall of Fame, The Invention of the Post-it Note"
+    },
+    {
+      "claim": "For about five years Silver promoted it inside 3M without finding a use",
+      "source": "Wikipedia, Post-it note; 3M Post-it, History of Post-it Notes"
+    },
+    {
+      "claim": "Art Fry, a 3M colleague who sang in a church choir, wanted a bookmark that would stay in his hymnal; in 1974 he used Silver's adhesive to make bookmarks that stuck without damaging the pages",
+      "source": "National Inventors Hall of Fame; 3M Post-it, History of Post-it Notes; Wikipedia, Post-it note"
+    },
+    {
+      "claim": "The adhesive is made of tiny acrylic microspheres (Silver's patent: acrylate-copolymer microspheres)",
+      "source": "National Inventors Hall of Fame; Wikipedia, Post-it note (US patent 3,691,140)"
+    },
+    {
+      "claim": "In a microsphere adhesive, contact is limited to the tops of the spheres, reducing contact area for a gentle, removable tack",
+      "source": "H.B. Fuller, Microsphere Adhesives"
+    },
+    {
+      "claim": "In 1977 3M test marketed the notes as Press 'n Peel in four cities with disappointing or mixed results (the name is shown on screen)",
+      "source": "Wikipedia, Post-it note; 3M Post-it, History of Post-it Notes"
+    },
+    {
+      "claim": "Renamed Post-it Notes, they launched across the US on 6 April 1980",
+      "source": "National Inventors Hall of Fame; Wikipedia, Post-it note"
+    },
+    {
+      "claim": "The canary yellow came about by chance: a lab next door only had yellow scrap paper",
+      "source": "3M Post-it, History of Post-it Notes; Wikipedia, Post-it note"
+    }
+  ]
+}

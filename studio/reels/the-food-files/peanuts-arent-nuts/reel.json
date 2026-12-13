@@ -1,0 +1,36 @@
+{
+  "title": "Peanuts aren't nuts",
+  "number": 11,
+  "lines": [
+    {"say": "Peanuts aren't actually nuts. So what are they?", "head": "Not a *nut*?!", "sfx_at": [["nuts", "tick"]]},
+    {"say": "A peanut is a legume, like beans, peas and lentils.", "head": "It's a *legume*"},
+    {"say": "That shell is really a pod, and inside are seeds.", "head": "Shell = *pod*"},
+    {"say": "And the plant grows in a strange way.", "head": "A *strange* plant"},
+    {"say": "Its flowers bloom in the air, then bend down toward the soil.", "head": "Flowers bend *down*"},
+    {"say": "They push into the dirt, and the pods grow underground.", "head": "Pods grow *underground*", "sfx_at": [["underground", "pop"]]},
+    {"say": "That's why peanuts are also called groundnuts.", "head": "Ground*nuts*!"},
+    {"say": "Botanists save the word nut for hard fruits like hazelnuts and acorns.", "head": "*True* nuts"},
+    {"say": "Peanuts even help the soil: bacteria on their roots add nitrogen.", "head": "Soil *helpers*"},
+    {"say": "In the early nineteen-hundreds, George Washington Carver urged farmers to grow them.", "head": "Grow *peanuts*!"},
+    {"say": "He's credited with about three hundred uses for peanuts.", "head": "About *300* uses"},
+    {"say": "But he didn't invent peanut butter. That's a myth.", "head": "Peanut butter? *Myth*", "sfx_at": [["myth", "swell"]]},
+    {"say": "Peanut and tree nut allergies are different, though some people have both.", "head": "Two *different* allergies"},
+    {"say": "So, smooth or crunchy: which side are you on?", "head": "Smooth or *crunchy*?"}
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Caramel vs toasting",
+  "caption": "Peanuts aren't nuts at all: they're legumes that grow their pods underground. Smooth or crunchy, which side are you on?",
+  "hashtags": ["#TheFoodFiles", "#FoodScience", "#FoodFacts", "#Peanuts"],
+  "poster": "Warm kitchen counter: a big peanut in its shell with a red NOT A NUT stamp, the shell cracked open to show two seeds like a pea pod, a pea pod beside it, Chef Tomato surprised, headline 'Not a nut?!'.",
+  "facts": [
+    {"claim": "Peanuts are not true nuts; they are legumes, close relatives of beans and peas (black-eyed pea)", "source": "National Park Service, Jimmy Carter NHP, 'The Mighty Peanut'; Cornell World Crops, 'Peanut (groundnut)'; Live Science, 'Why aren't peanuts, pecans and almonds real nuts?'"},
+    {"claim": "Peanuts grow in a pod and usually contain two seeds; the shell splits open easily", "source": "Live Science, 'Why aren't peanuts, pecans and almonds real nuts?'"},
+    {"claim": "After a flower is fertilized it grows down toward the soil, and the pod forms underground, about 2 inches deep", "source": "USDA ARS National Peanut Research Laboratory, 'Peanuts 101: The Basics'"},
+    {"claim": "The peanut is also called groundnut", "source": "Cornell World Crops, 'Peanut (groundnut)'"},
+    {"claim": "A true botanical nut is a dry, hard-shelled single-seeded fruit that does not split open, such as hazelnuts and acorns", "source": "Live Science, 'Why aren't peanuts, pecans and almonds real nuts?'"},
+    {"claim": "Peanuts produce their own nitrogen through bacteria living on their roots, which can restore depleted soil", "source": "Smithsonian Magazine, 'The Search for George Washington Carver's True Legacy' (2019); National Park Service, 'The Mighty Peanut'"},
+    {"claim": "George Washington Carver encouraged farmers to grow peanuts and is credited with about 300 uses for them (a count the Smithsonian notes may be inflated)", "source": "Smithsonian Magazine (2019); National Park Service, 'The Mighty Peanut'"},
+    {"claim": "Carver did not invent peanut butter", "source": "National Peanut Board, 'Who Invented Peanut Butter?'"},
+    {"claim": "Peanut allergy and tree nut allergy are different; about 30% of people with a peanut allergy also have a tree nut allergy", "source": "American Academy of Allergy, Asthma & Immunology (AAAAI), 'Peanut Allergy'"}
+  ]
+}

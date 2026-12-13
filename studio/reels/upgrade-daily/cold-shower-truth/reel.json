@@ -1,0 +1,123 @@
+{
+ "title": "What a cold shower really does",
+ "number": 5,
+ "lines": [
+  {
+   "say": "Step into a cold shower, and you gasp.",
+   "head": "The cold *gasp*"
+  },
+  {
+   "say": "A sudden drop in skin temperature triggers the cold shock response.",
+   "head": "Cold *shock*",
+   "sfx_at": [
+    [
+     "shock",
+     "tick"
+    ]
+   ]
+  },
+  {
+   "say": "A reflex gasp, fast breathing, and a racing heart.",
+   "head": "Gasp, pant, *race*"
+  },
+  {
+   "say": "In open water, that reflex can raise drowning risk.",
+   "head": "A real *risk*"
+  },
+  {
+   "say": "So, any upside? A Dutch trial tested about three thousand adults.",
+   "head": "*3,000* adults",
+   "sfx_at": [
+    [
+     "thousand",
+     "ping"
+    ]
+   ]
+  },
+  {
+   "say": "Warm showers ended with thirty to ninety seconds of cold.",
+   "head": "Warm, then *cold*"
+  },
+  {
+   "say": "They reported about twenty-nine percent fewer sick days off work.",
+   "head": "*29%* fewer sick days"
+  },
+  {
+   "say": "But they didn't have fewer days of illness.",
+   "head": "Not *less ill*"
+  },
+  {
+   "say": "And that famous dopamine boost? It comes from one small study.",
+   "head": "The *dopamine* hype",
+   "sfx_at": [
+    [
+     "dopamine",
+     "shimmer"
+    ]
+   ]
+  },
+  {
+   "say": "An hour-long cold soak raised blood dopamine; brains weren't measured.",
+   "head": "Blood, not *brain*"
+  },
+  {
+   "say": "A recent review found less stress twelve hours later, but data is thin.",
+   "head": "Stress: *a little less*"
+  },
+  {
+   "say": "After strength training, cold baths dampened muscle gains in one trial.",
+   "head": "Cold vs *muscle*"
+  },
+  {
+   "say": "So a cold shower is a jolt, not a cure.",
+   "head": "A jolt, not a *cure*",
+   "sfx_at": [
+    [
+     "jolt",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "Would you end your next shower cold?",
+   "head": "Would you go *cold*?",
+   "sfx_at": [
+    [
+     "cold",
+     "pop"
+    ]
+   ]
+  }
+ ],
+ "next": "The hidden cost of switching tasks",
+ "caption": "That cold-shower gasp is a reflex, and the real benefits are smaller than the hype. Would you end your next shower cold? Not medical advice.",
+ "hashtags": [
+  "#UpgradeDaily",
+  "#ColdShower",
+  "#Biohacking",
+  "#ScienceCheck"
+ ],
+ "poster": "Deep teal frame: a chrome shower head blasting icy blue water and frost sparkles onto a wide-eyed, gasping Volt the battery, a thermometer plunging beside him; headline 'The cold gasp'.",
+ "facts": [
+  {
+   "claim": "Evidence STRONG: a rapid drop in skin temperature triggers the cold shock response: a fast heart rate, a reflex inspiratory gasp in the first seconds, then hyperventilation; it may raise the risk of drowning",
+   "source": "Barwood et al., Rapid habituation of the cold shock response (PMC4580772), and the cold water immersion literature it cites"
+  },
+  {
+   "claim": "Evidence MIXED (one large but unblinded trial): 3,018 Dutch adults were randomised to end warm showers with 30, 60 or 90 seconds of cold for 30 days (or shower normally); cold showering cut self-reported sickness absence by 29% but did not reduce illness days; participants could not be blinded and outcomes were self-reported",
+   "source": "Buijze et al., The Effect of Cold Showering on Health and Work, PLOS ONE 2016"
+  },
+  {
+   "claim": "Evidence EARLY: the popular dopamine claim traces to one small study of young men; one-hour immersion in 14 C water raised plasma noradrenaline about 530% and plasma dopamine about 250%; brain dopamine and mood were not measured",
+   "source": "Sramek et al., European Journal of Applied Physiology 2000, as reviewed by ScienceBlog"
+  },
+  {
+   "claim": "Evidence MIXED: a 2025 systematic review and meta-analysis (11 studies, 3,177 people) found stress was lower only 12 hours after cold-water immersion, inflammation rose immediately after, and there is no long-term data; most studies were small and many enrolled only men",
+   "source": "Cain et al., Effects of cold-water immersion on health and wellbeing, PLOS ONE 2025"
+  },
+  {
+   "claim": "Evidence MIXED (one 12-week trial in 21 active men): 10 minutes of cold-water immersion after each strength session led to smaller gains in muscle mass and strength than active recovery",
+   "source": "Roberts et al., Journal of Physiology 2015 (PMC4594298)"
+  }
+ ]
+}

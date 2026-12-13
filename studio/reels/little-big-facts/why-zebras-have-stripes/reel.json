@@ -1,0 +1,32 @@
+{
+  "title": "Why zebras have stripes",
+  "number": 15,
+  "lines": [
+    {"say": "Zebra stripes might be a secret fly shield!", "head": "Fly *shield*!"},
+    {"say": "Hi, I'm Pip! Let's visit the zebras.", "head": "Hello, *zebras*!"},
+    {"say": "Every zebra has its very own stripe pattern.", "head": "All *different*"},
+    {"say": "And under all that fur, their skin is dark grey!", "head": "Dark *skin*"},
+    {"say": "So why the stripes? Scientists had lots of ideas.", "head": "Lots of *ideas*"},
+    {"say": "One big idea is about pesky biting flies.", "head": "Biting *flies*", "sfx_at": [["pesky", "ping"]]},
+    {"say": "Flies come to zebras just as much as to horses.", "head": "Here they *come*"},
+    {"say": "But near the stripes, many fly right past, or bump and bounce off!", "head": "*Bump!*", "sfx_at": [["bump", "pop"]]},
+    {"say": "Scientists even dressed horses in striped coats.", "head": "Striped *coats*!", "sfx_at": [["coats", "shimmer"]]},
+    {"say": "Far fewer flies landed on them!", "head": "Fewer *flies*"},
+    {"say": "Scientists think stripes may confuse the flies' eyes.", "head": "Dizzy *flies*"},
+    {"say": "If you had stripes, what colour would they be?", "head": "Your *stripes*?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Sleepy koalas",
+  "caption": "Zebra stripes might be a secret shield against biting flies! If you had stripes, what colour would they be?",
+  "hashtags": ["#LittleBigFacts", "#ZebraFacts", "#KidsLearning", "#AnimalFacts"],
+  "poster": "Sunny savanna: a big smiling zebra in the middle with little cartoon flies bouncing off its stripes (dotted bounce paths and tiny 'bump' stars), a soft glowing shield arc around it, Pip the fox waving in the corner, headline 'Fly shield!'.",
+  "facts": [
+    {"claim": "All zebras have a unique arrangement of stripes that can be used to identify individuals", "source": "San Diego Zoo Wildlife Alliance Library, Plains zebra fact sheet (Characteristics)"},
+    {"claim": "Zebra skin tone is uniform, dark grey to black", "source": "San Diego Zoo Wildlife Alliance Library, Plains zebra fact sheet (Characteristics)"},
+    {"claim": "Proposed functions of stripes include camouflage, confusing predators, body cooling, social recognition and avoiding biting flies", "source": "San Diego Zoo Wildlife Alliance Library, Plains zebra fact sheet; Caro et al., Nature Communications 2014 (UC Davis)"},
+    {"claim": "Biting flies selectively target un-striped surfaces; the biting-fly idea has the strongest support (script hedges: 'might', 'one big idea', 'scientists think')", "source": "San Diego Zoo Wildlife Alliance Library fact sheet; Caro et al., Nature Communications 2014"},
+    {"claim": "Flies were just as attracted to zebras as to horses from a distance, but close up they tended to fly past or bump into zebras and failed to land", "source": "UC Davis news, 'How zebra stripes disrupt flies' flight patterns' (Caro et al., PLOS ONE 2019); University of Bristol news, Feb 2019"},
+    {"claim": "Horses were dressed in black, white and black-and-white striped coats; the striped coats got far fewer fly landings", "source": "UC Davis news on Caro et al., PLOS ONE 2019"},
+    {"claim": "Stripes may dazzle flies once they are close enough to see them with their low-resolution eyes (script: 'may confuse the flies' eyes')", "source": "UC Davis news on Caro et al., PLOS ONE 2019"}
+  ]
+}

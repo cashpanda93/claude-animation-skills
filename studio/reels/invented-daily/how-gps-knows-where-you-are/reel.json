@@ -1,0 +1,125 @@
+{
+  "title": "How GPS knows where you are",
+  "number": 8,
+  "lines": [
+    {
+      "say": "GPS satellites have no idea where you are.",
+      "head": "They *can't* see you"
+    },
+    {
+      "say": "Your phone does all the math, just by listening.",
+      "head": "Your phone *listens*"
+    },
+    {
+      "say": "Two dozen or more satellites circle high above Earth.",
+      "head": "*24+* satellites"
+    },
+    {
+      "say": "Each one carries an atomic clock and keeps broadcasting the time.",
+      "head": "Atomic *clocks*",
+      "sfx_at": [
+        [
+          "atomic",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "That signal races to you at the speed of light.",
+      "head": "Speed of *light*"
+    },
+    {
+      "say": "Your phone checks how late each signal arrives.",
+      "head": "How *late*?"
+    },
+    {
+      "say": "Later means farther away, so time becomes distance.",
+      "head": "Time = *distance*",
+      "sfx_at": [
+        [
+          "distance",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "One satellite puts you somewhere on a giant invisible sphere.",
+      "head": "On a giant *sphere*"
+    },
+    {
+      "say": "Two satellites shrink that to a circle. Three, to two points.",
+      "head": "Narrowing *down*"
+    },
+    {
+      "say": "A fourth one corrects your phone's cheap clock. And you're found.",
+      "head": "Four = *found*",
+      "sfx_at": [
+        [
+          "found",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Timing must be near perfect, down to billionths of a second.",
+      "head": "*Billionths* of a second"
+    },
+    {
+      "say": "Even Einstein matters: orbiting clocks tick slightly fast.",
+      "head": "*Einstein* matters"
+    },
+    {
+      "say": "Uncorrected, your map would drift about ten kilometers every day.",
+      "head": "*10 km* a day",
+      "sfx_at": [
+        [
+          "drift",
+          "swell"
+        ]
+      ]
+    },
+    {
+      "say": "Could you still find your way without GPS?",
+      "head": "Lost *without* it?"
+    }
+  ],
+  "next": "How a falling spring became the Slinky",
+  "caption": "GPS satellites never see you: your phone listens to their clocks and works out where you are. Could you still find your way without GPS?",
+  "hashtags": [
+    "#InventedDaily",
+    "#HowItWorks",
+    "#Inventions",
+    "#GPS"
+  ],
+  "poster": "Dark circuit-board frame: a glowing blue Earth curve, three gold satellites beaming signal pulses down to a phone with a glowing orange map pin, signal rings converging, Gizmo the robot amazed, headline 'They can't see you'.",
+  "facts": [
+    {
+      "claim": "GPS satellites do not track anything on the ground; they are beacons broadcasting one-way signals, and the receiver does not transmit anything",
+      "source": "GPS.gov, Frequently Asked Questions; Wikipedia, Global Positioning System"
+    },
+    {
+      "claim": "GPS is a constellation of 24 or more satellites about 20,000 km up, each circling the Earth twice a day",
+      "source": "GPS.gov, How GPS Works poster; Ohio State University Astronomy, Real-World Relativity: The GPS Navigation System"
+    },
+    {
+      "claim": "The satellites broadcast timing signals from on-board atomic clocks; the signals travel at the speed of light",
+      "source": "GPS.gov, How GPS Works poster"
+    },
+    {
+      "claim": "A receiver measures each signal's travel time and uses distance = rate x time to find its distance from each satellite",
+      "source": "GPS.gov, How GPS Works poster"
+    },
+    {
+      "claim": "One range puts the receiver on a sphere; two spheres meet in a circle; three narrow it to two points; four ranges are needed for a 3D fix. Receivers use cheap quartz clocks and use the signals from four or more satellites to gauge and correct their own clock error",
+      "source": "Penn State GEOG 160, 5.2 Global Positioning Systems; GPS.gov, How GPS Works poster (at least four satellites); HowStuffWorks, How GPS Receivers Work (quartz clock reset from four or more satellites)"
+    },
+    {
+      "claim": "Satellite clock timing must be known to about 20-30 nanoseconds",
+      "source": "Ohio State University Astronomy, Real-World Relativity: The GPS Navigation System"
+    },
+    {
+      "claim": "Relativity makes orbiting GPS clocks run about 38 microseconds a day fast versus ground clocks; uncorrected, position errors would build up about 10 km each day",
+      "source": "Ohio State University Astronomy, Real-World Relativity: The GPS Navigation System"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Space is silent",
+  "number": 17,
+  "lines": [
+    {"say": "Shh! Out in space, sounds can't travel at all!", "head": "Space is *silent*!"},
+    {"say": "Hi, I'm Pip! Let's find out why.", "head": "Why so *quiet*?"},
+    {"say": "Sound is a tiny jiggle that passes through the air.", "head": "Sound *jiggles*"},
+    {"say": "When you clap, the air jiggles all the way to your ears.", "head": "Clap, *clap*!", "sfx_at": [["clap", "pop"]]},
+    {"say": "Sound can travel through water and walls, too.", "head": "Water and *walls*"},
+    {"say": "But space is almost totally empty. There's no air!", "head": "No *air*!"},
+    {"say": "With nothing to jiggle, a sound can't go anywhere.", "head": "Nothing to *jiggle*"},
+    {"say": "So how do astronauts talk on a spacewalk?", "head": "How do they *talk*?"},
+    {"say": "They use radios in their space suits!", "head": "Space *radios*!", "sfx_at": [["radios", "ping"]]},
+    {"say": "Radio waves are like invisible light. They zip through space!", "head": "Radio *waves*"},
+    {"say": "Inside the space station there's air, so they can chat!", "head": "Chat *inside*", "sfx_at": [["chat", "shimmer"]]},
+    {"say": "What sound would you miss most in quiet space?", "head": "Your *sound*?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Snowflakes have six sides",
+  "caption": "Out in space, sounds can't travel at all, so astronauts talk by radio! What sound would you miss most in quiet space?",
+  "hashtags": ["#LittleBigFacts", "#SpaceForKids", "#KidsLearning", "#ScienceForKids"],
+  "poster": "Deep blue starry space with the curve of Earth glowing below: a cute astronaut with a shiny gold visor floating beside a big bell whose sound rings fade away into a crossed-out 'no sound' badge, Pip the fox in a round glass space helmet waving, headline 'Space is silent!'.",
+  "facts": [
+    {"claim": "Sound has to have something to travel through or it won't go anywhere; the middle of space is very quiet; astronauts use radios to communicate", "source": "The Children's Museum of Indianapolis, 'Why can't astronauts whistle in space?' (2020)"},
+    {"claim": "Sound waves cannot travel in the vacuum of space because there is no medium; sound forms from vibrations in a gas (air)", "source": "NASA Science, Tour of the Electromagnetic Spectrum: Anatomy of an Electromagnetic Wave"},
+    {"claim": "Sound requires molecules to travel through, and space is a vacuum (script: 'almost totally empty')", "source": "Smithsonian National Air and Space Museum, How Things Fly, 'How does sound travel in space?'"},
+    {"claim": "Sound is made by vibrations and can move through solids, liquids and gases (script: water and walls)", "source": "TeachEngineering, University of Colorado Boulder, 'Traveling Sound' activity"},
+    {"claim": "On a spacewalk, a cap under the helmet holds earphones and microphones and connects to the spacesuit's two-way radio, so astronauts can talk to crewmates and mission control", "source": "NASA Johnson Space Center, 'Spacewalk Spacesuit Basics'"},
+    {"claim": "Electromagnetic waves, which include radio waves and light, can travel through the vacuum of space (script: 'like invisible light')", "source": "NASA Science, Tour of the Electromagnetic Spectrum: Anatomy of an Electromagnetic Wave"},
+    {"claim": "The space station has air inside, so sound behaves as on Earth and astronauts can whistle back and forth; inside spacecraft it can even get loud", "source": "The Children's Museum of Indianapolis (2020); ESA, 'How loud is space?' (2020)"}
+  ]
+}

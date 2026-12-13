@@ -5,7 +5,8 @@ const buf = document.createElement('canvas'); buf.width = W; buf.height = H; con
 const WARP = window.WARP || null;
 function warpMap(x, from, to) { const A = WARP.anchors; if (x <= A[0][from]) return x - A[0][from] + A[0][to]; for (let i = 0; i < A.length - 1; i++) if (x <= A[i + 1][from]) { const k = (x - A[i][from]) / (A[i + 1][from] - A[i][from]); return A[i][to] + k * (A[i + 1][to] - A[i][to]); } const L = A[A.length - 1]; return x - L[from] + L[to]; }
 const toOld = t => WARP ? warpMap(t, 1, 0) : t, toNew = t => WARP ? warpMap(t, 0, 1) : t;
-const DUR = WARP ? WARP.new_end + 0.6 : SHOTS[SHOTS.length - 1].end;
+const CTA = window.CTA || null;  // the like/comment/share/subscribe ending (tools/cta.py, web/cta.js)
+const DUR = Math.max(WARP ? WARP.new_end + 0.6 : SHOTS[SHOTS.length - 1].end, CTA ? CTA.end + 0.8 : 0);
 window.SHOT_SPANS = SHOTS.map((s, i) => [toNew(s.start), i === SHOTS.length - 1 ? DUR : toNew(s.end)]);
 const TOTAL_FRAMES = Math.round(DUR * FPS);
 
@@ -16,8 +17,9 @@ for (let k = 0; k < 4; k++) { const g = document.createElement('canvas'); g.widt
 // captions: 1-3 word chunks
 const CHUNKS = (() => {
   const ch = []; let cur = null;
-  WORDS.forEach((w, i) => {
-    const prev = WORDS[i - 1];
+  const ALL = CTA ? WORDS.concat(CTA.words) : WORDS;
+  ALL.forEach((w, i) => {
+    const prev = ALL[i - 1];
     const brk = !cur || cur.words.length >= 2 || (cur.text + ' ' + w.w).length > 13 || /[.,?!]$/.test(prev ? prev.w : '') || (prev && prev.line !== w.line);
     if (brk) { cur = { words: [w], text: w.w, s: w.s, e: w.e }; ch.push(cur); } else { cur.words.push(w); cur.text += ' ' + w.w; cur.e = w.e; }
   });
@@ -29,10 +31,15 @@ const capText = s => s.toLowerCase().replace(/[-\u2013\u2014]/g, ' ').replace(/[
 function drawCaption(ctx, t) {
   const c = CHUNKS.find(c => t >= c.s && t < c.e); if (!c) return;
   const k = clamp((t - c.s) / .1); const sc = .82 + .18 * backOut(k);
+  const KEY = new Set((window.KEYWORDS || []).map(w => w.toLowerCase()));
+  const ws = c.words.map(w => ({ s: capText(w.w).toUpperCase(), key: KEY.has(capText(w.w)), on: t >= w.s }));
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.translate(540, 1345); ctx.scale(sc, sc);
-  ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 5;
-  text(ctx, capText(c.text), 0, 0, 70, '#fff', '#111', 13, 'Poppins', 700);
-  ctx.shadowColor = 'transparent'; text(ctx, capText(c.text), 0, 0, 70, '#fff', '#111', 0, 'Poppins', 700);
+  ctx.font = '700 74px Poppins'; ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.lineJoin = 'round';
+  const gap = 22, widths = ws.map(w => ctx.measureText(w.s).width); let x = -(widths.reduce((a, b) => a + b, 0) + gap * (ws.length - 1)) / 2;
+  ws.forEach((w, i) => {
+    ctx.shadowColor = 'rgba(0,0,0,.7)'; ctx.shadowBlur = 20; ctx.shadowOffsetY = 5; ctx.strokeStyle = '#120a04'; ctx.lineWidth = 14; ctx.strokeText(w.s, x, 0);
+    ctx.shadowColor = 'transparent'; ctx.fillStyle = w.key ? '#f2c15a' : (w.on ? '#fff' : 'rgba(255,255,255,.78)'); ctx.fillText(w.s, x, 0); x += widths[i] + gap;
+  });
   ctx.restore();
 }
 function renderShot(ctx, i, t) {
@@ -66,6 +73,7 @@ function renderFrame(f) {
   const g = out.createRadialGradient(540, 900, 500, 540, 960, 1250); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(10,5,20,.32)'); out.fillStyle = g; out.fillRect(0, 0, W, H);
   out.globalCompositeOperation = 'overlay'; out.globalAlpha = .07; const gr = grains[f % 4]; const pat = out.createPattern(gr, 'repeat'); out.fillStyle = pat; out.translate((f * 37) % 256, (f * 91) % 256); out.fillRect(-256, -256, W + 512, H + 512);
   out.restore();
+  if (CTA && tNew >= CTA.start) drawCTA(out, tNew);
   drawCaption(out, tNew);
 }
 window.renderFrame = renderFrame; window.TOTAL_FRAMES = TOTAL_FRAMES; window.DUR = DUR;

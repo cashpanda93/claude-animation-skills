@@ -1,0 +1,32 @@
+{
+  "title": "Do blue-light glasses actually work?",
+  "number": 12,
+  "lines": [
+    {"say": "Blue-light glasses probably won't fix your tired eyes.", "head": "Blue-light glasses: *worth it*?"},
+    {"say": "A big research review pooled seventeen trials.", "head": "*17* trials", "sfx_at": [["seventeen", "tick"]]},
+    {"say": "Compared with clear lenses, eye strain was about the same.", "head": "Eye strain: *no difference*", "sfx_at": [["same", "pop"]]},
+    {"say": "Most filter only about ten to twenty-five percent of blue light.", "head": "Blocks only *10-25%*", "sfx_at": [["ten", "tick"]]},
+    {"say": "And screens give off about a thousandth of daylight's blue light.", "head": "Screen vs *sunlight*", "sfx_at": [["thousandth", "ping"]]},
+    {"say": "So why the ache? Hours of close focus.", "head": "The real cause: *close focus*", "sfx_at": [["hours", "tick"]]},
+    {"say": "At screens, we also blink less fully, which dries the eyes.", "head": "Fewer *full blinks*", "sfx_at": [["blink", "pop"]]},
+    {"say": "Eye doctors suggest the twenty-twenty-twenty rule.", "head": "The *20-20-20* rule", "sfx_at": [["suggest", "shimmer"]]},
+    {"say": "Every twenty minutes, look twenty feet away for twenty seconds.", "head": "Look *20 feet* away", "sfx_at": [["feet", "tick"]]},
+    {"say": "Sleep is murkier: blue light at night can delay your body clock.", "head": "Sleep: *murkier*", "sfx_at": [["delay", "ping"]]},
+    {"say": "But six sleep trials of the glasses split down the middle.", "head": "Sleep trials *split*", "sfx_at": [["split", "tick"]]},
+    {"say": "Harvard Health suggests no bright screens two to three hours before bed.", "head": "Dim screens *before bed*", "sfx_at": [["bright", "reveal"]]},
+    {"say": "Have blue-light glasses ever actually helped you?", "head": "Did they help *you*?", "sfx_at": [["ever", "pop"]]}
+  ],
+  "next": "Do you really need 10,000 steps a day?",
+  "caption": "A big review found blue-light glasses made little difference to screen eye strain, and the fix that eye doctors suggest is free. Have blue-light glasses ever actually helped you? Not medical advice.",
+  "hashtags": ["#UpgradeDaily", "#BlueLight", "#EyeStrain", "#ScreenTime"],
+  "poster": "Deep teal frame: a glowing laptop on the left beams wavy blue light rays at Volt the battery, who wears big amber-tinted blue-light glasses; one ray bounces off a lens while the rest reach it, a gold question mark floats above Volt; headline 'Blue-light glasses: worth it?'.",
+  "facts": [
+    {"claim": "Evidence MIXED: a Cochrane systematic review of 17 randomised controlled trials (619 adults; follow-up from under a day to five weeks) found blue-light filtering lenses may make no difference to visual fatigue (eye strain) from computer use compared with non-filtering lenses over the short term (low-certainty evidence); the authors say their findings do not support prescribing them to the general population", "source": "Singh et al., Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults, Cochrane Database of Systematic Reviews 2023 (CD013244); University of Melbourne / EurekAlert press release, Aug 2023"},
+    {"claim": "Evidence STRONG: blue-light filtering lenses typically filter about 10-25% of blue light, depending on the product; the review authors note that blue light from screens is about a thousandth of what we get from natural daylight", "source": "Cochrane review authors (Singh, Downie), University of Melbourne / EurekAlert press release, Aug 2023"},
+    {"claim": "Evidence MIXED: digital eye strain is linked to sustained near work (focusing and converging up close) and to changes in blinking: many studies find lower blink rates and more incomplete blinks during screen use, and incomplete blinks may matter more for dry eye; one small study (25 people) found similar blink rates but more incomplete blinks on a screen than on paper; the review adds that the low levels of blue light from devices are not considered a hazard", "source": "Sheppard & Wolffsohn, Digital eye strain: prevalence, measurement and amelioration, BMJ Open Ophthalmology 2018; Chu, Rosenfield & Portello, Blink patterns: reading from a computer screen versus hard copy, Optometry and Vision Science 2014"},
+    {"claim": "Evidence EARLY: the 20-20-20 rule (every 20 minutes, look at something about 20 feet away for 20 seconds) is promoted by the American Optometric Association and the American Academy of Ophthalmology; short, frequent breaks can relax focusing, but the rule itself has little direct trial evidence", "source": "American Optometric Association, The benefits of blinking; Texas Medical Center News quoting the American Academy of Ophthalmology; Sheppard & Wolffsohn 2018"},
+    {"claim": "Evidence STRONG: light at night suppresses melatonin and blue light does so more strongly; in a Harvard experiment, 6.5 hours of blue light suppressed melatonin about twice as long as green light and shifted circadian rhythms by about 3 hours versus 1.5 hours", "source": "Harvard Health Publishing, Blue light has a dark side"},
+    {"claim": "Evidence EARLY: for sleep, six trials (148 participants) in the Cochrane review split: three reported better sleep scores with blue-light filtering lenses and three found no significant difference; the evidence was rated very low certainty", "source": "Singh et al., Cochrane Database of Systematic Reviews 2023 (CD013244)"},
+    {"claim": "Evidence MIXED: Harvard Health's tips include avoiding bright screens beginning two to three hours before bed (it also mentions blue-blocking glasses for night-shift workers or heavy night-time device users)", "source": "Harvard Health Publishing, Blue light has a dark side"}
+  ]
+}

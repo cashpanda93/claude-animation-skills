@@ -1,0 +1,35 @@
+{
+  "title": "When ketchup was medicine",
+  "number": 5,
+  "lines": [
+    {"say": "In the 1830s, Americans were told ketchup was medicine.", "head": "Ketchup was *medicine*", "sfx_at": [["medicine", "tick"]]},
+    {"say": "Not long before, many people thought tomatoes were poisonous.", "head": "Poison *tomatoes*?"},
+    {"say": "Then a doctor named John Cook Bennett made a bold claim.", "head": "A *bold* claim"},
+    {"say": "He said tomatoes could help with diarrhea and indigestion.", "head": "A tummy *cure*"},
+    {"say": "And he shared recipes, including tomato ketchup.", "head": "Ketchup *recipes*"},
+    {"say": "Newspapers spread his ideas far and wide.", "head": "Tomato *fever*"},
+    {"say": "Soon, sellers were pushing tomato pills.", "head": "Tomato *pills*", "sfx_at": [["pills", "pop"]]},
+    {"say": "One jingle promised: tomato pills will cure all your ills.", "head": "Cure all your *ills*"},
+    {"say": "There was just one problem.", "head": "One *problem*", "sfx_at": [["problem", "ping"]]},
+    {"say": "Many of those tomato pills had no tomato in them at all.", "head": "No *tomato* inside", "sfx_at": [["no", "reveal"]]},
+    {"say": "One doctor called it a tax on the gullible.", "head": "A tax on the *gullible*"},
+    {"say": "By about 1850, the pill craze had fizzled out.", "head": "The craze *fizzles*"},
+    {"say": "But the tomato won. People kept eating it, and the ketchup.", "head": "The tomato *won*", "sfx_at": [["won", "shimmer"]]},
+    {"say": "So ketchup went from medicine to burger topping.", "head": "Medicine to *burgers*"},
+    {"say": "What's the strangest food fad you've ever heard of?", "head": "Strangest food *fad*?"}
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Why do apples turn brown?",
+  "caption": "In the 1830s, Americans were told tomatoes and ketchup were medicine. What's the strangest food fad you've ever heard of?",
+  "hashtags": ["#TheFoodFiles", "#FoodHistory", "#Ketchup", "#HistoryFacts"],
+  "poster": "Warm kitchen frame: an old-fashioned medicine bottle of red tomato 'cure' with a vintage label and a spoon, Chef Tomato amazed beside it, headline 'Ketchup was medicine'.",
+  "facts": [
+    {"claim": "Many Americans considered tomatoes poisonous or unappealing until about the 1820s", "source": "JSTOR Daily, 'Tomatoes as Medicine' (after Andrew F. Smith, Pharmacy in History, 1991)"},
+    {"claim": "Dr. John Cook Bennett promoted tomatoes in 1835 as treating diarrhea and indigestion, and published recipes including tomato catsup", "source": "JSTOR Daily; Popular Science, 'Ketchup was once a diarrhea cure'; Mental Floss"},
+    {"claim": "His lecture was reprinted in newspapers such as the Cleveland Herald and the Maine Farmer", "source": "Mental Floss, 'When Tomatoes Were Marketed as Medicine'"},
+    {"claim": "Tomato pills were sold from the mid-1830s (Miles, Phelps from 1837); a jingle claimed 'tomato pills will cure all your ills'", "source": "Popular Science; JSTOR Daily; Mental Floss"},
+    {"claim": "Many so-called tomato pills contained no tomato (reported by the medical community around 1840)", "source": "Mental Floss; Popular Science"},
+    {"claim": "Physician William Darlington called tomato cure-alls 'a means of levying an additional tax upon the credulous' (paraphrased as 'a tax on the gullible')", "source": "JSTOR Daily"},
+    {"claim": "The craze lasted to about 1850, by which time Americans ate tomatoes and ketchup as food", "source": "Mental Floss; JSTOR Daily (1865 American Agriculturist praising tomatoes as food)"}
+  ]
+}

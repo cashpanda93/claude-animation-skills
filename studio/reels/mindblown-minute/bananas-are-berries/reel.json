@@ -1,0 +1,129 @@
+{
+  "title": "Bananas are berries, strawberries aren't",
+  "lines": [
+    {
+      "say": "A banana is a berry. A strawberry isn't.",
+      "head": "Bananas are *berries*",
+      "sfx_at": [
+        [
+          "berry",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Blame the botanists.",
+      "head": "Blame *botanists*"
+    },
+    {
+      "say": "To a botanist, a true berry starts as one flower,",
+      "head": "Starts as *one* flower"
+    },
+    {
+      "say": "with just one ovary inside.",
+      "head": "Just *one* ovary"
+    },
+    {
+      "say": "That ovary swells into soft, fleshy fruit, with seeds inside.",
+      "head": "Fleshy, with *seeds*"
+    },
+    {
+      "say": "A banana ticks every box.",
+      "head": "Banana: *berry*",
+      "sfx_at": [
+        [
+          "box",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Even the peel counts. It's the berry's outer skin.",
+      "head": "Peel = *skin*"
+    },
+    {
+      "say": "Now look at a strawberry.",
+      "head": "Now, the *strawberry*",
+      "sfx_at": [
+        [
+          "strawberry",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Its flower has many ovaries, not just one.",
+      "head": "*Many* ovaries"
+    },
+    {
+      "say": "And the juicy red part grows from the base that held the flower.",
+      "head": "A swollen *base*"
+    },
+    {
+      "say": "Those little dots on the outside aren't just seeds.",
+      "head": "Not just *seeds*"
+    },
+    {
+      "say": "Each one is a tiny fruit, with a seed inside.",
+      "head": "Each dot: a *fruit*",
+      "sfx_at": [
+        [
+          "tiny",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "So the berry club gets weird.",
+      "head": "The *berry* club"
+    },
+    {
+      "say": "Grapes, tomatoes and even watermelons are in.",
+      "head": "Watermelon? *Berry*"
+    },
+    {
+      "say": "Raspberries and blackberries? Out.",
+      "head": "Raspberry? *Out*"
+    },
+    {
+      "say": "Bananas in. Strawberries out.",
+      "head": "Banana *in*, strawberry *out*"
+    },
+    {
+      "say": "Which fruit do you think is secretly a berry?",
+      "head": "Guess a *secret* berry"
+    }
+  ],
+  "next": "Why we get goosebumps",
+  "caption": "To a botanist, a banana is a berry and a strawberry isn't. Which fruit do you think is secretly a berry?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#PlantScience",
+    "#ScienceFacts"
+  ],
+  "poster": "Bright blue frame: a smiling banana wearing a 'BERRY' badge beside a strawberry with a red cross, Spark the lightbulb amazed, headline 'Bananas are berries'.",
+  "facts": [
+    {
+      "claim": "Botanically, a berry develops from one flower with one ovary and has fleshy layers, usually with two or more seeds",
+      "source": "Live Science, quoting Judy Jernstedt, UC Davis plant sciences"
+    },
+    {
+      "claim": "Bananas meet the definition; the peel is the outer layer (exocarp)",
+      "source": "Live Science (UC Davis); McGill Office for Science and Society"
+    },
+    {
+      "claim": "A strawberry's flower has more than one ovary, so it is not a true berry; it is an aggregate accessory fruit whose flesh comes from the receptacle",
+      "source": "Live Science; Royal Horticultural Society"
+    },
+    {
+      "claim": "The dots on a strawberry are achenes, each a small fruit containing a seed",
+      "source": "Live Science; Royal Horticultural Society"
+    },
+    {
+      "claim": "Grapes, tomatoes and watermelons are botanical berries; raspberries and blackberries are not",
+      "source": "Live Science; McGill Office for Science and Society"
+    }
+  ],
+  "number": 4
+}

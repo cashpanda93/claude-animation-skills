@@ -1,0 +1,138 @@
+{
+  "title": "The lake that turns animals to stone",
+  "lines": [
+    {
+      "say": "In Tanzania, there's a lake that seems to turn animals to stone.",
+      "head": "Animals turned to *stone*",
+      "sfx_at": [
+        [
+          "stone",
+          "sub",
+          0.7
+        ]
+      ]
+    },
+    {
+      "say": "Birds and bats lie on its shore, stiff and chalky, like statues.",
+      "head": "Like *statues*"
+    },
+    {
+      "say": "This is Lake Natron.",
+      "head": "Lake *Natron*"
+    },
+    {
+      "say": "Its water is almost as caustic as household ammonia.",
+      "head": "Caustic as *ammonia*"
+    },
+    {
+      "say": "And in the heat, it can reach a hundred and forty degrees Fahrenheit.",
+      "head": "Up to *140°F*",
+      "sfx_at": [
+        [
+          "hundred",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "The secret is natron, a natural salt made of soda ash and baking soda.",
+      "head": "The salt: *natron*"
+    },
+    {
+      "say": "Ancient Egyptians used natron to dry out their mummies.",
+      "head": "Egypt's *mummy* salt"
+    },
+    {
+      "say": "No one knows for sure how the animals die.",
+      "head": "How do they *die*?"
+    },
+    {
+      "say": "One idea: the glassy water looks like open sky.",
+      "head": "Mistaken for *sky*?"
+    },
+    {
+      "say": "Once they die, the salty water dries out and preserves their bodies.",
+      "head": "*Preserved* by salt"
+    },
+    {
+      "say": "So they don't really turn to stone. They become natural mummies.",
+      "head": "Natural *mummies*",
+      "sfx_at": [
+        [
+          "mummies",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "And those famous statue photos? A photographer posed them himself.",
+      "head": "The photos were *posed*"
+    },
+    {
+      "say": "Still, the lake isn't lifeless. Salt-loving microbes can tint it blood red.",
+      "head": "*Red* water"
+    },
+    {
+      "say": "About three quarters of the world's lesser flamingos hatch here.",
+      "head": "*75%* of flamingos",
+      "sfx_at": [
+        [
+          "flamingos",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "So, would you visit the lake that turns animals to stone?",
+      "head": "Would you *visit*?"
+    }
+  ],
+  "next": "The dancing plague of 1518",
+  "caption": "A lake in Tanzania leaves birds looking like stone statues. Would you visit it?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#LakeNatron",
+    "#Nature",
+    "#TrueStory"
+  ],
+  "poster": "Night over a red salt lake: chalky stone-white bird statues on dark rocks by the water, Hoot the owl watching, headline 'Animals turned to stone'.",
+  "facts": [
+    {
+      "claim": "Lake Natron's water has a pH measured as high as 10.5, close to ammonia",
+      "source": "Smithsonian Magazine, 'This Alkaline African Lake Turns Animals Into Stone'; Live Science"
+    },
+    {
+      "claim": "The water can reach 140 F (60 C); the lake is very shallow (about 0.5 m)",
+      "source": "Smithsonian Magazine; Live Science"
+    },
+    {
+      "claim": "Natron is a mix of sodium carbonate (soda ash) and baking soda (sodium bicarbonate)",
+      "source": "Smithsonian Magazine"
+    },
+    {
+      "claim": "Ancient Egyptians used natron to dehydrate bodies in mummification",
+      "source": "McGill Office for Science and Society; Sandison, 'The Use of Natron in Mummification in Ancient Egypt', Journal of Near Eastern Studies"
+    },
+    {
+      "claim": "No one knows for certain how the animals die; the photographer suspects birds mistake the reflective surface for sky (hedged as one idea)",
+      "source": "Live Science; Smithsonian Magazine"
+    },
+    {
+      "claim": "Carcasses dry out and are chemically preserved (calcified mummies), not turned to stone",
+      "source": "National Geographic, 'Lake That Turns Animals to Stone? Not So Deadly as Photos Suggest' (2013); Live Science"
+    },
+    {
+      "claim": "The photographer collected the dead animals and posed them for the famous images",
+      "source": "National Geographic (2013); Live Science"
+    },
+    {
+      "claim": "Salt-loving haloarchaea and cyanobacteria tint the water red as it shrinks",
+      "source": "Live Science"
+    },
+    {
+      "claim": "About 75% of the world's lesser flamingos hatch at Lake Natron (estimate)",
+      "source": "Live Science; Smithsonian Magazine, 'The Deadly Lake Where 75 Percent of the World's Lesser Flamingos Are Born'"
+    }
+  ],
+  "number": 2
+}

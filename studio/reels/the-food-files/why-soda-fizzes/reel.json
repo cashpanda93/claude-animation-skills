@@ -1,0 +1,33 @@
+{
+  "title": "Why soda fizzes",
+  "number": 10,
+  "lines": [
+    {"say": "A closed soda has almost no bubbles. So where's the fizz hiding?", "head": "Where's the *fizz*?", "sfx_at": [["fizz", "tick"]]},
+    {"say": "It's carbon dioxide, dissolved right into the drink.", "head": "Hidden *CO2*"},
+    {"say": "At the factory, it's pushed in under high pressure.", "head": "Pushed in under *pressure*"},
+    {"say": "The sealed lid keeps that pressure trapped, so the gas stays dissolved.", "head": "Sealed *tight*"},
+    {"say": "Crack it open, and the pressure drops. Hiss!", "head": "Pressure drops. *Hiss*!", "sfx_at": [["hiss", "pop"]]},
+    {"say": "So the gas escapes as bubbles.", "head": "Here come the *bubbles*"},
+    {"say": "But bubbles need a place to start: tiny scratches, dust, or rough spots.", "head": "Tiny *starting* spots"},
+    {"say": "So bubbles often rise in lines from the same spots.", "head": "Bubble *lines*"},
+    {"say": "It's also why a bumpy candy can make a soda erupt.", "head": "Candy *geyser*!", "sfx_at": [["erupt", "swell"]]},
+    {"say": "Cold soda holds its gas better, so warm soda goes flat faster.", "head": "Keep it *cold*"},
+    {"say": "And that tingle? It's partly taste.", "head": "Fizz is a *taste*"},
+    {"say": "Studies in mice found sour-sensing taste cells detect carbon dioxide.", "head": "*Sour* cells sense it"},
+    {"say": "Pour slowly down the side of the glass to keep more fizz.", "head": "Pour *slowly*"},
+    {"say": "Are you team super fizzy, or team a little flat?", "head": "*Fizzy* or flat?"}
+  ],
+  "next": "Peanuts aren't nuts",
+  "caption": "A closed soda has almost no bubbles, so where is all that fizz hiding? Are you team super fizzy, or team a little flat?",
+  "hashtags": ["#TheFoodFiles", "#FoodScience", "#KitchenHacks", "#Soda"],
+  "poster": "Warm kitchen: a soda bottle with its cap popping off, a burst of bubbles and tiny CO2 molecules spilling out, a glass with bubble streams beside it, Chef Tomato amazed, headline 'Where's the fizz?'.",
+  "facts": [
+    {"claim": "Soda's fizz is carbon dioxide dissolved in the drink; it is injected under high pressure and the drink is supersaturated", "source": "Royal Society of Chemistry (Education in Chemistry), 'The chemistry of fizzy drinks and the perfect pour'; Live Science, 'Why does soda fizz?'"},
+    {"claim": "The sealed container holds the pressure, keeping the gas dissolved (Henry's law); opening it releases the pressure and the gas escapes with a hiss as bubbles", "source": "Live Science, 'Why does soda fizz?'; RSC Education"},
+    {"claim": "Bubbles form at nucleation sites: microscopic dents, scratches and bumps on surfaces", "source": "American Chemical Society outreach activity guide, 'Unleashing Carbon Dioxide' (Eckerd College)"},
+    {"claim": "A Mentos candy's surface is bumpy and full of pits, so it triggers rapid bubbling (the soda geyser); the brand is not named in the reel", "source": "American Chemical Society, 'Unleashing Carbon Dioxide' activity guide"},
+    {"claim": "CO2 dissolves more readily in cold liquid; warming pushes gas out, so warm soda goes flat faster", "source": "Live Science, 'Why does soda fizz?'"},
+    {"claim": "Carbonation is sensed partly through sour-sensing taste cells, via the enzyme carbonic anhydrase 4; shown in mice (Chandrashekar et al., Science, 2009). Hedged as 'partly' and 'studies in mice'", "source": "ScienceDaily, 'The taste of carbonation' (NIH/NIDCR, October 2009)"},
+    {"claim": "Pouring slowly down the side of a glass releases less CO2, so the drink stays fizzier", "source": "RSC Education; Live Science"}
+  ]
+}

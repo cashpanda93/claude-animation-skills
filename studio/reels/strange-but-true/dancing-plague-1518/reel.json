@@ -1,0 +1,148 @@
+{
+  "title": "The dancing plague of 1518",
+  "lines": [
+    {
+      "say": "In fifteen eighteen, hundreds of people started dancing, and couldn't stop.",
+      "head": "Dancing they *couldn't stop*",
+      "sfx_at": [
+        [
+          "dancing",
+          "sub",
+          0.7
+        ]
+      ]
+    },
+    {
+      "say": "It began that July, in Strasbourg.",
+      "head": "*Strasbourg*, 1518"
+    },
+    {
+      "say": "One woman stepped into the street and began to dance.",
+      "head": "One woman *dancing*"
+    },
+    {
+      "say": "She kept going for most of a week.",
+      "head": "For *days*"
+    },
+    {
+      "say": "Within days, more than thirty people had joined her.",
+      "head": "*30+* dancers",
+      "sfx_at": [
+        [
+          "thirty",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "One chronicle says about four hundred joined within a month.",
+      "head": "Up to *400*?"
+    },
+    {
+      "say": "So the city leaders tried a strange cure: more dancing.",
+      "head": "The cure: *more dancing*"
+    },
+    {
+      "say": "They opened halls, built a stage, and paid musicians to play.",
+      "head": "Hired *musicians*",
+      "sfx_at": [
+        [
+          "musicians",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "The idea: let them dance it out. It only made things worse.",
+      "head": "It made it *worse*"
+    },
+    {
+      "say": "Some accounts say dancers collapsed, and even died.",
+      "head": "Dancers *collapsed*"
+    },
+    {
+      "say": "Historians still debate how many.",
+      "head": "Deaths still *debated*",
+      "sfx_at": [
+        [
+          "debate",
+          "hush"
+        ]
+      ]
+    },
+    {
+      "say": "Finally, the dancers were taken to a saint's shrine in the hills.",
+      "head": "A *saint's* shrine"
+    },
+    {
+      "say": "There, they were given red shoes and prayed over. Slowly, it faded.",
+      "head": "Little *red shoes*",
+      "sfx_at": [
+        [
+          "red",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Why? Historians suspect mass hysteria, after famine and disease.",
+      "head": "*Mass hysteria*?"
+    },
+    {
+      "say": "Others blamed a toxic mold on bread, but that idea has big holes.",
+      "head": "Moldy bread? *Unlikely*"
+    },
+    {
+      "say": "Could fear alone make hundreds of people dance until they dropped?",
+      "head": "Could *fear* do this?"
+    }
+  ],
+  "next": "Boston's great molasses flood",
+  "caption": "In 1518, hundreds of people in Strasbourg danced for days and couldn't stop. What do you think caused it?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#DancingPlague",
+    "#History",
+    "#TrueStory"
+  ],
+  "poster": "Moonlit medieval street: rows of timber-framed houses and a ring of dancing silhouettes, Hoot the owl watching, headline 'Dancing they couldn't stop'.",
+  "facts": [
+    {
+      "claim": "The dancing began in Strasbourg in July 1518 (reportedly 14 July) with one woman, usually named Frau Troffea",
+      "source": "National Geographic; Public Domain Review, 'The Dancing Plague of 1518'; History.com"
+    },
+    {
+      "claim": "She danced for four to six days (most of a week)",
+      "source": "Public Domain Review; History.com"
+    },
+    {
+      "claim": "More than thirty people were dancing within days / by the end of the first week",
+      "source": "National Geographic; Public Domain Review"
+    },
+    {
+      "claim": "About 400 were affected within a month, per the Imlin family chronicle (contemporary estimate)",
+      "source": "Public Domain Review; National Geographic"
+    },
+    {
+      "claim": "The council turned guild halls into dance floors, built a stage and paid musicians, believing the dancers had to dance it out; it backfired",
+      "source": "Public Domain Review; History.com"
+    },
+    {
+      "claim": "Some accounts report collapses and deaths; the toll is unknown and debated",
+      "source": "National Geographic ('some accounts'); Public Domain Review ('final toll is unknown')"
+    },
+    {
+      "claim": "Dancers were taken to a shrine of Saint Vitus near Saverne, given red shoes and prayed over; the outbreak faded by September",
+      "source": "Public Domain Review; National Geographic"
+    },
+    {
+      "claim": "Mass hysteria / stress-induced mass psychogenic illness after famine and disease is the leading explanation (historian John Waller)",
+      "source": "National Geographic; History.com"
+    },
+    {
+      "claim": "Ergot (toxic mold on rye) was proposed in the 1950s but is considered incomplete: the typical gangrene symptoms are not reported",
+      "source": "National Geographic"
+    }
+  ],
+  "number": 3
+}

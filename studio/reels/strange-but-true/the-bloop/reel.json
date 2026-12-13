@@ -1,0 +1,135 @@
+{
+  "title": "The Bloop, the ocean's mystery sound",
+  "number": 11,
+  "lines": [
+    {
+      "say": "Nobody could explain this ocean sound.",
+      "head": "A *mystery* sound"
+    },
+    {
+      "say": "The year was 1997. Scientists called it the Bloop.",
+      "head": "1997: *the Bloop*"
+    },
+    {
+      "say": "NOAA's underwater microphones picked it up.",
+      "head": "Listening *underwater*"
+    },
+    {
+      "say": "It was very low, and incredibly loud.",
+      "head": "Low and *loud*"
+    },
+    {
+      "say": "Microphones more than two thousand miles apart all heard it.",
+      "head": "Heard *2,000 miles* apart",
+      "sfx_at": [
+        [
+          "heard",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Sped up sixteen times, the rumble rises into an eerie bloop.",
+      "head": "Sped up *16x*"
+    },
+    {
+      "say": "It came from the remote South Pacific, far off the coast of Chile.",
+      "head": "Far off *Chile*"
+    },
+    {
+      "say": "So what made it?",
+      "head": "What *made it*?"
+    },
+    {
+      "say": "Some guessed a giant squid, or an unknown giant creature.",
+      "head": "A giant *creature*?"
+    },
+    {
+      "say": "But it seemed too loud for any known animal.",
+      "head": "Too loud for *animals*"
+    },
+    {
+      "say": "Horror fans noticed something eerie.",
+      "head": "Something *eerie*"
+    },
+    {
+      "say": "A classic horror story put a made-up monster city in those waters.",
+      "head": "A *made-up* monster city"
+    },
+    {
+      "say": "The real answer came years later, from Antarctica.",
+      "head": "The answer: *Antarctica*",
+      "sfx_at": [
+        [
+          "antarctica",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Microphones near the ice heard sound after sound like it.",
+      "head": "Sound after *sound*"
+    },
+    {
+      "say": "It was an icequake: an iceberg cracking off an Antarctic glacier.",
+      "head": "An *icequake*",
+      "sfx_at": [
+        [
+          "cracking",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Now scientists record tens of thousands of these sounds a year.",
+      "head": "*Tens of thousands* a year"
+    },
+    {
+      "say": "If you heard the Bloop in the dark, would you guess monster or ice?",
+      "head": "Monster or *ice*?"
+    }
+  ],
+  "next": "Phineas Gage and the iron rod",
+  "caption": "In 1997, underwater microphones thousands of miles apart caught a sound so loud nobody could explain it. If you heard the Bloop in the dark, would you guess monster or ice?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#Ocean",
+    "#Mystery",
+    "#Science"
+  ],
+  "poster": "A dark deep-ocean cross-section at night: a hydrophone on a mooring line glowing green, a huge glowing sound wave labelled BLOOP rolling across the water, a faint unknown shape in the deep, an iceberg at the edge of the frame, Hoot the owl on a float, headline 'A mystery sound'.",
+  "facts": [
+    {
+      "claim": "In 1997 NOAA hydrophones (underwater microphones) listening for undersea volcanic activity in the southern Pacific recorded a strange, powerful, extremely loud sound, later called the Bloop",
+      "source": "NOAA Ocean Service, 'What is the Bloop?'"
+    },
+    {
+      "claim": "It was a very low-frequency sound, and the recording is played sped up 16 times so it can be heard as a 'bloop'",
+      "source": "NOAA PMEL Acoustics, 'Bloop' sound page; ScienceAlert (2023)"
+    },
+    {
+      "claim": "It was picked up by hydrophones more than 2,000 miles (3,219 km) apart",
+      "source": "NOAA Ocean Service, 'What is the Bloop?'"
+    },
+    {
+      "claim": "Researchers narrowed its origin to the South Pacific, far off the southern coast of Chile (about 1,500 miles west of southern Chile)",
+      "source": "ScienceAlert (2023); Gizmodo/io9 'Meet the Bloop' (2012)"
+    },
+    {
+      "claim": "Theories included giant squid, whales and an unknown sea creature; it was considered too loud to come from a single known animal (hedged as 'seemed')",
+      "source": "NOAA Ocean Service; ScienceAlert (2023)"
+    },
+    {
+      "claim": "Fans of H.P. Lovecraft noted the sound came from the same general region of the South Pacific as his fictional sunken city R'lyeh (about a thousand miles apart, so the script says 'those same waters', not the same spot; the story is not named)",
+      "source": "Gizmodo/io9 'Meet the Bloop' (2012)"
+    },
+    {
+      "claim": "In 2005 NOAA identified the source with hydrophones deployed closer to Antarctica: an icequake, an iceberg cracking and breaking away from an Antarctic glacier",
+      "source": "NOAA Ocean Service; NOAA PMEL Acoustics; ScienceAlert (2023)"
+    },
+    {
+      "claim": "NOAA seismologist Robert Dziak said in 2012 that its hydrophones detect tens of thousands of similar ice sounds each year (name kept off the voice)",
+      "source": "ScienceAlert (2023)"
+    }
+  ]
+}

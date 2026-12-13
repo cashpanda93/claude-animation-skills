@@ -1,0 +1,198 @@
+{
+ "title": "16 · Neptune, found with a pen",
+ "voice": "am_michael",
+ "speed": 1.12,
+ "mood": "tense",
+ "seed": 216,
+ "accent": "#3f8cff",
+ "climax": 12,
+ "hooks": [
+  "This planet was found with a pen before anyone saw it.",
+  "Since we discovered Neptune, it has orbited the Sun exactly once.",
+  "Math pointed at an empty patch of sky, and a planet was there."
+ ],
+ "cta": "Like, follow, share, and comment your guess. See you tomorrow!",
+ "lines": [
+  {
+   "say": "This planet was found with a pen before anyone saw it.",
+   "head": "FOUND WITH *A PEN*",
+   "shot": "A quill writing equations that glow into the blue disk of Neptune",
+   "cam": "Push in",
+   "prompt": "Glowing handwritten orbital equations on aged paper dissolving into the deep blue planet Neptune hanging in space",
+   "sfx": "boom"
+  },
+  {
+   "say": "In 1781, we discovered Uranus. Then it misbehaved.",
+   "head": "URANUS *MISBEHAVED*",
+   "shot": "Uranus on its orbit, drifting off the dotted predicted path",
+   "cam": "Track",
+   "prompt": "The pale cyan planet Uranus drifting slightly off a glowing dotted orbital path"
+  },
+  {
+   "say": "It ran ahead of schedule, then fell behind.",
+   "head": "AHEAD, THEN *BEHIND*",
+   "shot": "Predicted vs actual position markers sliding apart",
+   "cam": "Hold",
+   "prompt": "Two markers on an orbit, a predicted position and the real planet, sliding apart"
+  },
+  {
+   "say": "Something unseen seemed to tug on it.",
+   "head": "AN *UNSEEN* PULL",
+   "shot": "An invisible force arrow from the dark",
+   "cam": "Slow push",
+   "prompt": "A faint glowing gravitational pull reaching toward a planet from an empty patch of dark space",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "In France, Urbain Le Verrier calculated where that something must be.",
+   "head": "LE VERRIER'S *MATH*",
+   "shot": "Pages of calculations filling with numbers, a cross marking the sky",
+   "cam": "Over the shoulder (no face)",
+   "prompt": "A candlelit desk covered in pages of orbital calculations, an ink cross marked on a star chart, no people visible"
+  },
+  {
+   "say": "In September 1846, Berlin astronomers aimed where he said.",
+   "head": "BERLIN, *1846*",
+   "shot": "A brass refractor telescope swinging toward the marked spot",
+   "cam": "Tilt",
+   "prompt": "A 19th-century brass refracting telescope in an observatory dome aimed at a starry sky, no people",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "That night, they found it, within one degree of his prediction.",
+   "head": "WITHIN *1°*",
+   "shot": "A star chart; a new dot appears beside the predicted cross",
+   "cam": "Lens zoom",
+   "prompt": "An old star chart overlaid on the real sky, a faint blue dot appearing right beside an ink cross",
+   "sfx_at": [
+    [
+     "found",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "How did math find it? Newton's gravity.",
+   "head": "HOW DID MATH *FIND IT*?",
+   "shot": "Gravity lines linking the Sun and planets",
+   "cam": "Pull back",
+   "prompt": "Glowing lines of gravitational pull connecting the Sun and the outer planets",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Subtract every known tug on Uranus: the leftover points to the culprit.",
+   "head": "THE LEFTOVER *TUG*",
+   "shot": "Arrows cancel out, one remaining arrow points to Neptune",
+   "cam": "Arrows resolve",
+   "prompt": "Several glowing force arrows cancelling around a planet, one arrow left pointing into the dark"
+  },
+  {
+   "say": "Galileo saw Neptune in 1612, and logged it as a star.",
+   "head": "GALILEO *MISSED IT*",
+   "shot": "An old notebook sketch of Jupiter's moons with a stray dot",
+   "cam": "Macro",
+   "prompt": "An aged notebook page with ink sketches of Jupiter and its moons and one small extra dot, candlelight"
+  },
+  {
+   "say": "One degree? About your little finger at arm's length.",
+   "head": "1° = YOUR *LITTLE FINGER*",
+   "shot": "A silhouette arm holding up a little finger against the night sky",
+   "cam": "Over the shoulder",
+   "prompt": "A silhouetted outstretched arm holding up a little finger against a starry sky, no face"
+  },
+  {
+   "say": "One lap around the Sun takes Neptune 165 years.",
+   "head": "ONE LAP: *165 YEARS*",
+   "shot": "Neptune's huge orbit with a year counter",
+   "cam": "Top-down",
+   "prompt": "The vast orbit of Neptune around a distant Sun, seen from above"
+  },
+  {
+   "say": "Since its discovery, it has finished one orbit: in 2011.",
+   "head": "ONE LAP DONE: *2011*",
+   "shot": "Neptune returns to its 1846 spot as the orbit closes",
+   "cam": "Hold",
+   "prompt": "Neptune completing one full glowing orbit, returning to its starting point",
+   "sfx_at": [
+    [
+     "one",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "The same trick now hunts a possible ninth planet, still unproven.",
+   "head": "PLANET NINE? *UNPROVEN*",
+   "shot": "Distant icy bodies with orbits clustered; an empty dashed orbit beyond",
+   "cam": "Pull back",
+   "prompt": "Faint icy worlds on long clustered orbits at the edge of the solar system, a dashed empty orbit beyond them"
+  },
+  {
+   "say": "What's still out there, waiting for the math?",
+   "head": "WHAT'S *OUT THERE*?",
+   "shot": "Neptune with equations glowing around it",
+   "cam": "Slow push",
+   "prompt": "The deep blue planet Neptune surrounded by faint glowing equations"
+  }
+ ],
+ "facts": [
+  [
+   "Uranus discovered by William Herschel, 1781",
+   "History of astronomy",
+   "Established"
+  ],
+  [
+   "Uranus's observed positions departed from predictions (ahead, then behind)",
+   "Bouvard's tables; 1820s-1840s observations",
+   "Established"
+  ],
+  [
+   "Le Verrier predicted the new planet's position (1846); John Couch Adams made independent calculations",
+   "Le Verrier 1846; Adams 1845",
+   "Established"
+  ],
+  [
+   "Galle and d'Arrest at Berlin Observatory found Neptune on 23 Sep 1846, within ~1° of Le Verrier's prediction",
+   "Berlin Observatory records",
+   "Established"
+  ],
+  [
+   "Method: Newtonian perturbation theory",
+   "Celestial mechanics",
+   "Established"
+  ],
+  [
+   "Galileo recorded Neptune in Dec 1612/Jan 1613 as a 'fixed star'",
+   "Galileo's notebooks; Kowal & Drake 1980, Nature",
+   "Documented"
+  ],
+  [
+   "Little finger at arm's length ≈ 1°",
+   "Common sky-measuring rule",
+   "Approximate"
+  ],
+  [
+   "Neptune's orbital period ≈ 164.8 years",
+   "NASA",
+   "Measured"
+  ],
+  [
+   "Neptune completed its first orbit since discovery on 11-12 July 2011",
+   "NASA",
+   "Calculated"
+  ],
+  [
+   "'Planet Nine' is a hypothesis from clustered orbits of distant objects; not detected",
+   "Batygin & Brown 2016",
+   "Unconfirmed"
+  ]
+ ],
+ "caption": "Neptune was predicted with pen and paper from Uranus's wobbles and found in 1846 within a degree of the spot, and it has only gone around the Sun once since. What do you think is still out there, waiting for the math?",
+ "hashtags": [
+  "#Neptune",
+  "#Astronomy",
+  "#Math",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}

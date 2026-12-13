@@ -1,0 +1,171 @@
+{
+  "title": "Do short breaks boost focus?",
+  "number": 20,
+  "lines": [
+    {
+      "say": "Do short breaks really boost your focus?",
+      "head": "Short breaks, *sharper focus*?"
+    },
+    {
+      "say": "In World War Two, radar operators missed blips on long watches.",
+      "head": "Radar watchers *missed blips*",
+      "sfx_at": [
+        [
+          "blips",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Lab volunteers watched a ticking clock hand for rare double jumps.",
+      "head": "The *clock test*",
+      "sfx_at": [
+        [
+          "double",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Within about half an hour, they were catching fewer.",
+      "head": "Misses rise *within 30 min*",
+      "sfx_at": [
+        [
+          "fewer",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Scientists call this slide the vigilance decrement.",
+      "head": "The *vigilance decrement*",
+      "sfx_at": [
+        [
+          "vigilance",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "In 2011, eighty-four people did a dull, fifty-minute task.",
+      "head": "*84 people*, 50 dull minutes",
+      "sfx_at": [
+        [
+          "dull",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Most groups got worse as the minutes dragged on.",
+      "head": "Most groups *slipped*",
+      "sfx_at": [
+        [
+          "worse",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "But one group, paused twice for a quick memory check, held steady.",
+      "head": "Two pauses: *held steady*",
+      "sfx_at": [
+        [
+          "steady",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "One big review pooled twenty-two experiments on short breaks.",
+      "head": "*22 experiments*, short breaks",
+      "sfx_at": [
+        [
+          "pooled",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "People felt a bit more energized and less tired.",
+      "head": "More energy, *less fatigue*",
+      "sfx_at": [
+        [
+          "energized",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "But work performance didn't clearly improve. Longer breaks did better.",
+      "head": "Performance: *not clear*",
+      "sfx_at": [
+        [
+          "clearly",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "And the famous Pomodoro timer? Two student studies disagree.",
+      "head": "Pomodoro: *mixed results*",
+      "sfx_at": [
+        [
+          "disagree",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "So breaks may refresh you, but they're no focus guarantee.",
+      "head": "Refresh, *not a guarantee*",
+      "sfx_at": [
+        [
+          "refresh",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Do you plan your breaks, or wait until you're fried?",
+      "head": "Planned, *or fried*?",
+      "sfx_at": [
+        [
+          "plan",
+          "pop"
+        ]
+      ]
+    }
+  ],
+  "next": "Why a steady sleep schedule helps",
+  "caption": "Attention slides on long, dull tasks, and short breaks may refresh you, but the focus boost is less clear than the hype. Do you plan your breaks, or wait until you're fried? Not medical advice.",
+  "hashtags": [
+    "#UpgradeDaily",
+    "#Focus",
+    "#Productivity",
+    "#StudyTips"
+  ],
+  "poster": "Deep teal frame: a FOCUS chart card where a teal line slides downhill, breaks at a glowing gold BREAK gap and restarts high, with a pulsing gold question mark over the jump; a red tomato kitchen timer on the desk below; Volt the battery thinking on the right; MIXED evidence badge; headline 'Short breaks, sharper focus?'.",
+  "facts": [
+    {
+      "claim": "Evidence STRONG: Mackworth's 1948 clock test simulated long watches by British air force radar operators in World War Two and studied the tendency of radar and sonar operators to miss rare signals late in their watch. Participants watched a pointer that jumped about once a second and pressed a button for rare double jumps, typically for two hours; detection dropped noticeably within about the first half hour (Wikipedia gives 10-15% in the first 30 minutes, then a more gradual decline; the percentage is not said aloud). This decline is the vigilance decrement, a core finding of vigilance research, usually significant within the first 15 minutes under most conditions. The chart in the reel is labelled SHAPE ONLY",
+      "source": "Wikipedia, Mackworth Clock; Wikipedia, Vigilance (psychology)"
+    },
+    {
+      "claim": "Evidence EARLY: Ariga & Lleras 2011: 84 participants in four groups did a repetitive visual vigilance task of about 50 minutes. Performance declined over time in most groups, while the group that held four digits in memory and was shown them twice during the task, briefly switching to respond, showed no decline. The authors propose 'goal habituation' and suggest brief, rare task switches could prevent the decrement. One study; the performance chart is labelled SHAPE ONLY. A later study (Ralph et al. 2017) found that both rest breaks and an intervening task reduced the response-time decrement, though detection accuracy did not differ",
+      "source": "Ariga & Lleras, Brief and rare mental 'breaks' keep you focused, Cognition 2011;118(3):439-443 (University of Illinois Experts page and Illinois News Bureau release, Feb 2011); Ralph et al., Psychological Research 2017;81:432-444"
+    },
+    {
+      "claim": "Evidence MIXED: a systematic review and meta-analysis of micro-breaks (breaks of no longer than 10 minutes) pooled 22 independent study samples from 19 publications (2,335 people; said as 'twenty-two experiments'). Micro-breaks raised vigor (d = .36, 9 samples) and lowered fatigue (d = .35, 9 samples), small effects, all self-reported; overall performance was not significantly improved (d = .16, 95% CI -.04 to .37, 15 samples), and longer breaks gave a bigger performance boost (meta-regression b = .07, p = .006). Performance gains appeared for clerical (2 studies) and creative tasks but not cognitively demanding tasks; only 4 of 22 studies had low risk of bias. The reel's SHORTER vs LONGER bars are labelled SHAPE ONLY",
+      "source": "Albulescu et al., 'Give me a break!' A systematic review and meta-analysis on the efficacy of micro-breaks for increasing well-being and performance, PLOS ONE 2022;17(8):e0272460 (PMC9432722)"
+    },
+    {
+      "claim": "Evidence EARLY: the Pomodoro Technique was developed by Francesco Cirillo in the late 1980s and named after a tomato-shaped kitchen timer; it uses work blocks (typically 25 minutes) separated by short breaks. Student studies disagree: Biwer et al. 2023 (87 students, one real study day) found students taking fixed breaks (24/6 or 12/3 minutes) reported less fatigue and distractedness and more concentration and motivation than students who took breaks when they chose, with the same task completion in less time; Smits, Wenzel & de Bruin 2025 (94 students, 2-hour session) found fatigue rose faster with Pomodoro breaks than with self-regulated breaks, with no difference in overall fatigue, flow or productivity. No break schedule is given as advice",
+      "source": "Wikipedia, Pomodoro Technique; Biwer et al., British Journal of Educational Psychology 2023;93(S2):353-367 (Maastricht University research portal); Smits, Wenzel & de Bruin, Behavioral Sciences 2025;15(7):861 (PMC12292963)"
+    },
+    {
+      "claim": "Evidence MIXED: summary lines (hook and 'breaks may refresh you, but they're no focus guarantee'): short breaks reliably help how people feel in the pooled trials, but a clear performance or focus benefit is not established; lab evidence that brief task switches stop the vigilance decrement comes from small studies",
+      "source": "Albulescu et al. 2022 (PMC9432722); Ariga & Lleras 2011; Smits et al. 2025 (PMC12292963)"
+    }
+  ]
+}

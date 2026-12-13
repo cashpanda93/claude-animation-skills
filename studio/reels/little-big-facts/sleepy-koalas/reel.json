@@ -1,0 +1,33 @@
+{
+  "title": "Sleepy koalas",
+  "number": 16,
+  "lines": [
+    {"say": "Koalas can sleep about twenty hours a day!", "head": "Sleepy *koalas*!"},
+    {"say": "Hi, I'm Pip! Shh, let's tiptoe closer.", "head": "Shh, *tiptoe*"},
+    {"say": "Koalas live in gum trees, called eucalyptus.", "head": "Gum *trees*"},
+    {"say": "They sniff the leaves to pick the tastiest ones.", "head": "Sniff *sniff*", "sfx_at": [["sniff", "pop"]]},
+    {"say": "But gum leaves give very little energy.", "head": "Low *energy*"},
+    {"say": "And their tummies work hard to digest them.", "head": "Busy *tummy*"},
+    {"say": "So koalas rest a lot, like a phone saving battery.", "head": "Saving *energy*", "sfx_at": [["battery", "ping"]]},
+    {"say": "They snooze tucked into a cosy fork in the branches.", "head": "Cosy *nook*"},
+    {"say": "On hot days, they hug the cool tree trunk!", "head": "Tree *hug*!", "sfx_at": [["hug", "shimmer"]]},
+    {"say": "They hardly drink. Most of their water comes from leaves!", "head": "Leafy *drink*"},
+    {"say": "They wake up mostly at night to munch.", "head": "Night *snack*", "sfx_at": [["night", "ping"]]},
+    {"say": "If you could nap like a koala, where would you sleep?", "head": "Your *nap*?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Space is silent",
+  "caption": "Koalas can snooze about twenty hours a day! If you could nap like a koala, where would you sleep?",
+  "hashtags": ["#LittleBigFacts", "#KoalaFacts", "#KidsLearning", "#AnimalFacts"],
+  "poster": "Sunny Australian bush: a big fluffy koala fast asleep, tucked into the fork of a pale gum tree with dangling blue-green leaves, floating 'Zzz' letters, a round day clock badge that is mostly night-blue for sleep, Pip the fox peeking in the corner, headline 'Sleepy koalas!'.",
+  "facts": [
+    {"claim": "Koalas may sleep for 18 to 22 hours, tucked into forks or nooks in the trees (script: 'about twenty hours a day')", "source": "National Geographic, Koala (Koalas 101)"},
+    {"claim": "An adult koala spends about 19-20 hours a day sitting or sleeping", "source": "San Diego Zoo Wildlife Alliance Library, Koala fact sheet (Behavior)"},
+    {"claim": "Koalas feed on eucalyptus (gum) leaves; smell plays a role in picking preferred leaves", "source": "San Diego Zoo Wildlife Alliance Library, Koala fact sheet (Diet)"},
+    {"claim": "Eucalyptus leaves are a low-energy food, and the low-energy lifestyle (low metabolism) goes with this diet", "source": "San Diego Zoo Wildlife Alliance Library, Koala fact sheet (Diet; Behavior)"},
+    {"claim": "Eucalyptus is hard to digest, so the koala's digestive system has to work hard", "source": "National Geographic, Koala"},
+    {"claim": "On hot days koalas hug tree trunks that are cooler than the air", "source": "Royal Society news 2014, 'Tree-hugging keeps koalas cool' (Briscoe et al., Biology Letters 2014)"},
+    {"claim": "Koalas usually don't drink much water; they get most of their moisture from the leaves", "source": "National Geographic, Koala; San Diego Zoo Wildlife Alliance Library (rarely drinks)"},
+    {"claim": "Koalas are most often described as nocturnal, with some activity in the day (script: 'mostly at night')", "source": "San Diego Zoo Wildlife Alliance Library, Koala fact sheet (Behavior)"}
+  ]
+}

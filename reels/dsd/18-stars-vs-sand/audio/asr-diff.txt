@@ -1,0 +1,2 @@
+script: earths  |  heard: earth
+script: pick  |  heard: pic

@@ -1,0 +1,135 @@
+{
+  "title": "How a pin tumbler lock works",
+  "number": 16,
+  "lines": [
+    {
+      "say": "Your house key is really a tiny ruler.",
+      "head": "Your key is a *ruler*?"
+    },
+    {
+      "say": "Inside the lock is a cylinder called the plug.",
+      "head": "Meet the *plug*"
+    },
+    {
+      "say": "Above it sit pin stacks: a key pin and a driver pin.",
+      "head": "*Pin* stacks",
+      "sfx_at": [
+        [
+          "driver",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Little springs push them down.",
+      "head": "*Springs* push down"
+    },
+    {
+      "say": "With no key, the driver pins reach into the plug.",
+      "head": "No key? *Blocked*"
+    },
+    {
+      "say": "They block the gap, called the shear line.",
+      "head": "The *shear line*",
+      "sfx_at": [
+        [
+          "shear",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "So the plug can't turn.",
+      "head": "*Jammed*"
+    },
+    {
+      "say": "The right key's cuts lift each stack to one exact height.",
+      "head": "Each cut = a *height*"
+    },
+    {
+      "say": "Every gap lines up with the shear line.",
+      "head": "All gaps *line up*",
+      "sfx_at": [
+        [
+          "lines",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Now the plug turns and pulls the bolt back.",
+      "head": "*Click*, it turns"
+    },
+    {
+      "say": "A wrong key leaves a pin in the way.",
+      "head": "Wrong key? *Stuck*"
+    },
+    {
+      "say": "Wooden pin locks did it about four thousand years ago.",
+      "head": "An *ancient* trick",
+      "sfx_at": [
+        [
+          "thousand",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "In the 1840s, Linus Yale Senior built a modern one.",
+      "head": "Enter *Yale*"
+    },
+    {
+      "say": "His son patented today's flat key in 1861.",
+      "head": "The *flat key*",
+      "sfx_at": [
+        [
+          "flat",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "How many keys are on your key ring right now?",
+      "head": "How many *keys*?"
+    }
+  ],
+  "next": "Bubble Wrap was meant to be wallpaper",
+  "caption": "Your house key is a tiny ruler: each cut lifts a stack of pins to one exact height so the lock can turn. How many keys are on your keyring right now?",
+  "hashtags": [
+    "#InventedDaily",
+    "#Inventions",
+    "#HowItWorks",
+    "#Locks"
+  ],
+  "poster": "Dark circuit-board frame: a big glowing see-through cutaway of a door lock, a silver key fully inside, five gold and silver pin stacks lifted so every gap sits exactly on a glowing orange shear line, ruler tick marks and height arrows above each cut, Gizmo the robot amazed, headline 'Your key is a ruler?'.",
+  "facts": [
+    {
+      "claim": "A pin tumbler lock has a plug that rotates inside an outer casing; turning the plug works the bolt",
+      "source": "Wikipedia, Pin tumbler lock"
+    },
+    {
+      "claim": "Holes, typically five or six, are drilled into the plug; each holds a key pin and a driver pin, and springs push the pins down into the plug",
+      "source": "Wikipedia, Pin tumbler lock; Lemelson-MIT, Linus Yale"
+    },
+    {
+      "claim": "Without the correct key the driver pins straddle the line where plug and casing meet (the shear line) and stop the plug turning; the correct key lifts each pin stack so the gaps align at the shear line and the plug turns",
+      "source": "Wikipedia, Pin tumbler lock; Lemelson-MIT (the key lifts the pins to the correct height so the lock can turn)"
+    },
+    {
+      "claim": "Pin locks with wooden pegs that a key lifted date back about 4,000 years (Lemelson-MIT: ancient Egypt, about 4,000 years ago; Encyclopedia.com: a wooden lock from Khorsabad 'possibly 4,000 years old'; Wikipedia gives 2500 to 1800 BCE in Mesopotamia), so the reel says 'about four thousand years ago' and names no country",
+      "source": "Lemelson-MIT, Linus Yale; Encyclopedia.com, Lock and Key; Wikipedia, Pin tumbler lock"
+    },
+    {
+      "claim": "Linus Yale Sr. created a modern pin tumbler lock in the 1840s (Wikipedia: 1848; Lemelson-MIT: Yale Lock Shop opened 1847), said as 'the 1840s'",
+      "source": "Wikipedia, Pin tumbler lock; Lemelson-MIT, Linus Yale"
+    },
+    {
+      "claim": "Linus Yale Jr. patented his cylinder pin tumbler lock in 1861, with a smaller flat key with serrated edges, the same basic style used today",
+      "source": "Wikipedia, Pin tumbler lock; Lemelson-MIT, Linus Yale; Encyclopedia.com, Lock and Key"
+    },
+    {
+      "claim": "The reel explains how a lock works only; it shows no way to open a lock without its key",
+      "source": "Production note"
+    }
+  ]
+}

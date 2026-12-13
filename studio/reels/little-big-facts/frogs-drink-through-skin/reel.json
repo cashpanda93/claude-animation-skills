@@ -1,0 +1,31 @@
+{
+  "title": "Frogs drink through their skin",
+  "number": 20,
+  "lines": [
+    {"say": "Guess what? Many frogs drink through their skin!", "head": "Frogs drink with their *skin*!"},
+    {"say": "Hi, I'm Pip! Meet a thirsty frog.", "head": "A *thirsty* frog"},
+    {"say": "You drink with your mouth, maybe from a cup.", "head": "You use a *cup*"},
+    {"say": "But many frogs don't use their mouths at all!", "head": "No *sipping*!", "sfx_at": [["mouths", "ping"]]},
+    {"say": "Water goes in through their thin, damp skin.", "head": "Thin, damp *skin*"},
+    {"say": "Many frogs have a special drinking patch on their tummy.", "head": "Drinking *patch*", "sfx_at": [["patch", "shimmer"]]},
+    {"say": "It reaches under their back legs, too.", "head": "Under the *legs*"},
+    {"say": "A thirsty frog presses its tummy on something wet.", "head": "Press on *wet*", "sfx_at": [["presses", "pop"]]},
+    {"say": "Then water soaks right in, like a sponge!", "head": "Like a *sponge*", "sfx_at": [["sponge", "ping"]]},
+    {"say": "Frogs even use their skin to help them breathe!", "head": "Breathe *too*!"},
+    {"say": "So frogs keep their skin nice and damp.", "head": "Stay *damp*"},
+    {"say": "Where would you sit to drink like a frog?", "head": "Where would *you* sit?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Caterpillar to butterfly",
+  "caption": "Many frogs don't sip water at all: they soak it up through a special patch of skin on their tummy! Where would you sit to drink like a frog?",
+  "hashtags": ["#LittleBigFacts", "#AnimalFacts", "#Frogs", "#KidsLearning"],
+  "poster": "Sunny pond bank with lily pads and reeds: a big, smiling green tree frog sits on a wet, shiny lily pad, a glowing blue 'drinking patch' along its tummy and under its back legs, little water drops floating up from the pad into the patch, a yellow 'TUMMY DRINKS!' tag beside it, Pip the fox waving from the bank, headline 'Frogs drink with their skin!'.",
+  "facts": [
+    {"claim": "Frogs drink and breathe through their thin skin; many frogs have a special drink patch on the underside of the body; frogs must stay moist and make mucus to keep from drying (script: 'Many frogs drink through their skin', 'thin, damp skin', 'help them breathe', 'keep their skin nice and damp')", "source": "American Museum of Natural History, 'Frogs: A Chorus of Colors', 'Thin Skin'"},
+    {"claim": "Frogs do not drink like we do; they absorb water through their skin at a 'drinking patch' on the belly and the underside of the thighs (script: 'drinking patch on their tummy', 'reaches under their back legs, too')", "source": "Burke Museum (University of Washington), 'All about frogs' blog, 'Do frogs drink water?'"},
+    {"claim": "Many frogs have a drink patch, an area on the belly that lets them absorb water through their semi-permeable skin", "source": "Smithsonian's National Zoo and Conservation Biology Institute, 'How to Care for Frogs'"},
+    {"claim": "Most land-dwelling amphibians take in water through their skin rather than by drinking with the mouth; when rehydrating, frogs and toads press the belly onto any surface with water, and the seat patch takes in most of the water (script hedges to 'many frogs don't use their mouths', 'presses its tummy on something wet')", "source": "ScienceDaily (2002) on Viborg and Hillyard, University of Copenhagen and University of Nevada, Las Vegas"},
+    {"claim": "The drinking patch is a skin area rich in blood vessels that lets frogs take in a lot of water (script: 'soaks right in, like a sponge', a comparison, not a claim about structure)", "source": "Live Science, 'How do frogs breathe and drink through their skin?' (quoting AMNH herpetologist Christopher Raxworthy)"},
+    {"claim": "Not used: the seat patch makes up about 10% of skin area but over 70% of water uptake in dehydrated toads (a toad figure, left out for simplicity)", "source": "ScienceDaily (2002) on Viborg and Hillyard"}
+  ]
+}

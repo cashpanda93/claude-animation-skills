@@ -1,0 +1,37 @@
+{
+  "title": "The town that lives in one building",
+  "number": 10,
+  "lines": [
+    {"say": "In one Alaska town, nearly everyone lives in one building.", "head": "A town in *one building*"},
+    {"say": "The town is Whittier, and its tower stands fourteen stories tall.", "head": "*14* stories tall"},
+    {"say": "About two hundred people live there through the winter.", "head": "About *200* people"},
+    {"say": "Nearly all of them live in that one tower.", "head": "*One* address",
+     "sfx_at": [["tower", "reveal"]]},
+    {"say": "Inside, there's a post office, a police station, and a clinic.", "head": "A town *inside*"},
+    {"say": "There's a church, a laundromat, and a couple of small stores.", "head": "Church to *store*"},
+    {"say": "And the school? It's across the street, through an underground tunnel.", "head": "A *tunnel* to school"},
+    {"say": "So students can walk to class underground.", "head": "Walk *underground*"},
+    {"say": "It started out as Army housing, built in the nineteen fifties.", "head": "Built for the *Army*"},
+    {"say": "Getting into town is strange too.", "head": "Getting *in*"},
+    {"say": "The only road in goes through a one-lane tunnel.", "head": "A *one-lane* tunnel"},
+    {"say": "It's about two and a half miles long, and cars and trains take turns.", "head": "Cars *and* trains",
+     "sfx_at": [["trains", "pop"]]},
+    {"say": "Traffic flips direction every half hour.", "head": "Every *half hour*"},
+    {"say": "And at night, it closes. Miss the last trip, and you're stuck until morning.", "head": "Closed at *night*",
+     "sfx_at": [["stuck", "swell"]]},
+    {"say": "Could you live in a town where your neighbors are all down the hall?", "head": "Could *you* live here?"}
+  ],
+  "next": "The Bloop, the ocean's mystery sound",
+  "caption": "Nearly everyone in Whittier, Alaska lives in one 14-story tower, with the post office, police and a clinic inside. Could you live in a town where your neighbors are all down the hall?",
+  "hashtags": ["#StrangeButTrue", "#Alaska", "#TrueStory", "#History"],
+  "poster": "Dusk in an Alaskan fjord: snowy mountains, dark water, and one tall pale 14-story tower glowing with rows of warm windows, a few faceless silhouettes on the snowy road, a tunnel mouth in the mountain, Hoot the owl on a snowbank, headline 'A town in one building'.",
+  "facts": [
+    {"claim": "Most of Whittier, Alaska's residents live in one building, Begich Towers, a 14-story former Army building", "source": "NPR, 'Welcome To Whittier, Alaska, A Community Under One Roof' (2015); Smithsonian Magazine, 'In This Alaskan Town, Every Resident Lives in the Same Building'"},
+    {"claim": "About 200 people live there in winter (Smithsonian: about 218 residents after the tourists leave; NPR: over 200)", "source": "Smithsonian Magazine; NPR (2015)"},
+    {"claim": "Inside are a post office, a police station, a clinic, a church, a laundromat and small stores", "source": "Smithsonian Magazine; NPR (2015)"},
+    {"claim": "The school is across the street and reached through an underground tunnel", "source": "Smithsonian Magazine"},
+    {"claim": "The building was built for the military and finished between 1953 and 1957 (NPR: a former Army barracks, a Cold War relic)", "source": "Smithsonian Magazine; NPR (2015)"},
+    {"claim": "The only road into Whittier runs through the Anton Anderson Memorial Tunnel, a one-lane tunnel about 2.5 miles long where cars and trains take turns; it is the longest combined vehicle-railroad tunnel in North America", "source": "Alaska DOT&PF, Whittier Tunnel and Project History pages; FHWA project profile (2.6 miles)"},
+    {"claim": "Traffic switches direction every half hour and the tunnel closes for the night at about 11 p.m., so anyone who misses the last trip is stuck until morning", "source": "Smithsonian Magazine"}
+  ]
+}

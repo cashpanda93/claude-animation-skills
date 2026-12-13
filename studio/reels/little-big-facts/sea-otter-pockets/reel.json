@@ -1,0 +1,110 @@
+{
+  "title": "Sea otters have secret pockets",
+  "lines": [
+    {
+      "say": "Did you know sea otters have a secret pocket?",
+      "head": "Otters have *pockets*!",
+      "sfx_at": [
+        [
+          "pocket",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Hi, I'm Pip! Let's find out.",
+      "head": "Hi, I'm *Pip*!"
+    },
+    {
+      "say": "Sea otters float on their backs in the ocean.",
+      "head": "Floating *otters*"
+    },
+    {
+      "say": "Under each arm, they have a stretchy fold of skin.",
+      "head": "A *stretchy* pocket",
+      "sfx_at": [
+        [
+          "stretchy",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "They keep snacks in it, and a favorite rock!",
+      "head": "Snacks and a *rock*"
+    },
+    {
+      "say": "They use the rock to crack open clams.",
+      "head": "Rock *tools*",
+      "sfx_at": [
+        [
+          "crack",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "That makes otters tool users, just like us!",
+      "head": "Tool *users*"
+    },
+    {
+      "say": "When they nap, they wrap up in seaweed, so they don't float away.",
+      "head": "Seaweed *blankets*"
+    },
+    {
+      "say": "Some otters even hold paws!",
+      "head": "Holding *paws*",
+      "sfx_at": [
+        [
+          "paws",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "And their fur is super thick.",
+      "head": "Super thick *fur*"
+    },
+    {
+      "say": "Up to about a million hairs, in a spot the size of a stamp!",
+      "head": "A *million* hairs"
+    },
+    {
+      "say": "If you had a secret pocket, what would you keep in it?",
+      "head": "Your secret *pocket*?"
+    }
+  ],
+  "cta": "Like, follow, share it with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Why do cats purr?",
+  "caption": "Sea otters have a secret pocket under each arm! What would you keep in yours?",
+  "hashtags": [
+    "#LittleBigFacts",
+    "#SeaOtters",
+    "#AnimalFacts",
+    "#KidsLearning"
+  ],
+  "poster": "Sunny sky-blue frame: a smiling sea otter floating on its back holding a rock, Pip the fox waving, headline 'Otters have pockets!'.",
+  "facts": [
+    {
+      "claim": "Sea otters have a loose pouch of skin under each forearm where they store food and a favourite rock",
+      "source": "NOAA Ocean Today; U.S. Department of the Interior"
+    },
+    {
+      "claim": "They use rocks to crack open shellfish, making them one of the few tool-using mammals",
+      "source": "U.S. Department of the Interior"
+    },
+    {
+      "claim": "They wrap themselves in kelp so they don't drift apart while resting",
+      "source": "U.S. Department of the Interior"
+    },
+    {
+      "claim": "Some otters hold paws while resting; it is not common (worded as 'some')",
+      "source": "Seattle Aquarium via Discover Magazine"
+    },
+    {
+      "claim": "Their fur has roughly 600,000 to 1,000,000 hairs per square inch (a US stamp is about one square inch)",
+      "source": "U.S. Department of the Interior; NOAA Ocean Today"
+    }
+  ],
+  "number": 1
+}

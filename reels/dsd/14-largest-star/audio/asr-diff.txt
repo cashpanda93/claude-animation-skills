@@ -1,0 +1,3 @@
+script: too  |  heard: two
+script: onecentimetre  |  heard: one centimeter
+script: supernovae  |  heard: supernova

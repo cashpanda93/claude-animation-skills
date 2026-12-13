@@ -1,0 +1,169 @@
+{
+  "title": "The microwave was invented by accident",
+  "number": 1,
+  "lines": [
+    {
+      "say": "The microwave oven was invented by accident.",
+      "head": "Invented by *accident*"
+    },
+    {
+      "say": "In the 1940s, Percy Spencer worked on radar.",
+      "head": "Working on *radar*"
+    },
+    {
+      "say": "Radar ran on magnetrons, tubes that make microwaves.",
+      "head": "The *magnetron*"
+    },
+    {
+      "say": "The story goes, a candy bar in his pocket melted.",
+      "head": "A melted *candy bar*"
+    },
+    {
+      "say": "So he tried popcorn.",
+      "head": "Next test: *popcorn*"
+    },
+    {
+      "say": "It popped all over the lab.",
+      "head": "Popcorn *everywhere*",
+      "sfx_at": [
+        [
+          "popped",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "The first microwave ovens went on sale in 1947.",
+      "head": "On sale in *1947*"
+    },
+    {
+      "say": "About six feet tall, around seven hundred fifty pounds.",
+      "head": "*6 ft*, *750 lb*",
+      "sfx_at": [
+        [
+          "pounds",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "And they cost thousands of dollars.",
+      "head": "Cost *thousands*"
+    },
+    {
+      "say": "So how does yours work?",
+      "head": "How does *yours* work?",
+      "sfx_at": [
+        [
+          "work",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Microwaves bounce around the metal box,",
+      "head": "Bouncing *microwaves*"
+    },
+    {
+      "say": "making water molecules in your food flip back and forth,",
+      "head": "Water *flips*"
+    },
+    {
+      "say": "about two and a half billion times a second.",
+      "head": "*2.45 billion* per second",
+      "sfx_at": [
+        [
+          "billion",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "That jiggling makes heat.",
+      "head": "Motion makes *heat*"
+    },
+    {
+      "say": "And no, it doesn't cook from the inside out.",
+      "head": "Not *inside out*",
+      "sfx_at": [
+        [
+          "inside",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "The outer layers heat first, then the heat spreads inward.",
+      "head": "*Outside* first"
+    },
+    {
+      "say": "All from one melted candy bar.",
+      "head": "One melted *candy bar*",
+      "sfx_at": [
+        [
+          "candy",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "What would you have tested first?",
+      "head": "Your first *test*?"
+    }
+  ],
+  "next": "How burrs inspired Velcro",
+  "caption": "The microwave oven started with a melted candy bar in an engineer's pocket. What would you have tested first?",
+  "hashtags": [
+    "#InventedDaily",
+    "#Inventions",
+    "#HowItWorks",
+    "#Microwave"
+  ],
+  "poster": "Dark circuit-board frame: a glowing microwave oven with popcorn bursting out, a melting candy bar in front, Gizmo the robot amazed, headline 'Invented by accident'.",
+  "facts": [
+    {
+      "claim": "Percy Spencer, an engineer at Raytheon, worked on magnetrons, the vacuum tubes that powered Allied radar in the 1940s",
+      "source": "Lemelson-MIT, Percy Spencer; History.com, How the Microwave Oven Was Invented"
+    },
+    {
+      "claim": "A magnetron is a high-powered vacuum tube that generates microwaves",
+      "source": "Lemelson-MIT, Percy Spencer"
+    },
+    {
+      "claim": "HEDGED: the story goes that a candy bar in his pocket melted near a working magnetron (1945). Lemelson-MIT and History.com say chocolate or candy bar; IEEE Spectrum notes the 1958 Reader's Digest version says a peanut bar, and that colleagues recalled a more gradual, team discovery",
+      "source": "Lemelson-MIT; History.com; IEEE Spectrum, A Brief History of the Microwave Oven"
+    },
+    {
+      "claim": "He then held popcorn kernels near a magnetron and they popped (Reader's Digest account: popcorn 'exploded all over the lab')",
+      "source": "Lemelson-MIT; History.com; IEEE Spectrum"
+    },
+    {
+      "claim": "The first commercial microwave oven, the Radarange, was marketed in 1947 (IEEE Spectrum dates Raytheon's unveiling to 1946)",
+      "source": "Lemelson-MIT; History.com"
+    },
+    {
+      "claim": "It stood about 6 feet tall (History.com: 'nearly six feet') and weighed about 750 pounds",
+      "source": "Lemelson-MIT; History.com"
+    },
+    {
+      "claim": "It cost thousands of dollars (Lemelson-MIT: $3,000; History.com: around $5,000), so the script says only 'thousands'",
+      "source": "Lemelson-MIT; History.com"
+    },
+    {
+      "claim": "Microwaves reflect off the metal interior of the oven",
+      "source": "US FDA, Microwave Oven Radiation; ARPANSA, Microwave ovens"
+    },
+    {
+      "claim": "Microwaves cause water molecules in food to vibrate, producing heat",
+      "source": "US FDA, Microwave Oven Radiation"
+    },
+    {
+      "claim": "Water molecules flip back and forth some 2.45 billion times a second",
+      "source": "McGill Office for Science and Society"
+    },
+    {
+      "claim": "Microwave ovens do not cook food from the inside out: microwaves heat the outer layers of thick foods and the heat conducts inward",
+      "source": "US FDA, Microwave Oven Radiation"
+    }
+  ]
+}

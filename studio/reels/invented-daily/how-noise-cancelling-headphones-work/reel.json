@@ -1,0 +1,129 @@
+{
+  "title": "How noise-cancelling headphones erase sound",
+  "number": 10,
+  "lines": [
+    {
+      "say": "Your headphones erase noise by adding more sound.",
+      "head": "Silence from *more* sound"
+    },
+    {
+      "say": "Sound is a wave of air pressure, squeezing and stretching.",
+      "head": "Sound is a *wave*"
+    },
+    {
+      "say": "Tiny microphones in the earcups listen to the noise.",
+      "head": "Mics *listen*",
+      "sfx_at": [
+        [
+          "microphones",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "A chip flips that wave upside down.",
+      "head": "Flip the *wave*"
+    },
+    {
+      "say": "Where the noise squeezes the air, the speaker stretches it.",
+      "head": "Push meets *pull*"
+    },
+    {
+      "say": "Peak meets valley, and the two cancel out.",
+      "head": "They *cancel*",
+      "sfx_at": [
+        [
+          "cancel",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Scientists call it destructive interference.",
+      "head": "Destructive *interference*"
+    },
+    {
+      "say": "And it keeps adjusting as the noise keeps changing.",
+      "head": "Always *adjusting*"
+    },
+    {
+      "say": "It works best on steady, low sounds, like an engine's hum.",
+      "head": "Best on *hum*",
+      "sfx_at": [
+        [
+          "hum",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Sudden or complex sounds, like voices, are harder to cancel.",
+      "head": "Voices *sneak* through"
+    },
+    {
+      "say": "So the padding blocks the rest, the old-fashioned way.",
+      "head": "Padding does the *rest*"
+    },
+    {
+      "say": "The idea was patented back in the 1930s.",
+      "head": "Patented in the *1930s*"
+    },
+    {
+      "say": "Bose says a noisy 1978 flight sparked its headphones.",
+      "head": "A noisy *flight*",
+      "sfx_at": [
+        [
+          "flight",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Its first noise-cancelling headset was made for pilots.",
+      "head": "Made for *pilots*"
+    },
+    {
+      "say": "What noise would you erase forever?",
+      "head": "Erase *what*?"
+    }
+  ],
+  "next": "The Popsicle was a drink left out overnight",
+  "caption": "Noise-cancelling headphones fight sound with more sound: a flipped wave that cancels the noise. What noise would you erase forever?",
+  "hashtags": [
+    "#InventedDaily",
+    "#HowItWorks",
+    "#Inventions",
+    "#Headphones"
+  ],
+  "poster": "Dark circuit-board frame: big over-ear headphones in the centre, a jagged orange noise wave hitting from the left, a cyan flipped wave inside the earcup, and a calm flat line coming out the other side, Gizmo the robot amazed, headline 'Silence from more sound'.",
+  "facts": [
+    {
+      "claim": "Sound travels as a pressure wave of compressions and rarefactions in the air",
+      "source": "Explain that Stuff, Noise-cancelling headphones; HowStuffWorks, How Noise-canceling Headphones Work"
+    },
+    {
+      "claim": "Active noise-cancelling headphones use a microphone (HowStuffWorks: placed inside the ear cup) that constantly samples the noise; the circuit makes a wave with the same amplitude and frequency, 180 degrees out of phase, and plays it through the speaker",
+      "source": "Explain that Stuff, Noise-cancelling headphones; HowStuffWorks, How Noise-canceling Headphones Work"
+    },
+    {
+      "claim": "Two identical waves 180 degrees out of phase cancel (destructive interference)",
+      "source": "Explain that Stuff, Noise-cancelling headphones; HowStuffWorks, How Noise-canceling Headphones Work"
+    },
+    {
+      "claim": "Active cancellation is best for continuous, low-frequency, constant-tone sounds such as engine hum, and less suited to complex varying sounds like voices",
+      "source": "Explain that Stuff, Noise-cancelling headphones"
+    },
+    {
+      "claim": "Headphone materials and seals block some noise passively, especially high frequencies (dense foam cuts roughly 15 to 20 dB)",
+      "source": "HowStuffWorks, How Noise-canceling Headphones Work; Explain that Stuff, Noise-cancelling headphones"
+    },
+    {
+      "claim": "Paul Lueg filed a noise-cancelling patent application in January 1933; it was granted in 1936",
+      "source": "Explain that Stuff, Noise-cancelling headphones"
+    },
+    {
+      "claim": "Bose says Amar Bose's 1978 flight, where aircraft noise drowned out his music, led to its noise-cancelling work; the 1989 Bose Aviation Headset was its first active noise reduction headset, made for pilots",
+      "source": "AOPA, Bose celebrates 25 years in aviation (13 May 2014)"
+    }
+  ]
+}

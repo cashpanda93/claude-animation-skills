@@ -1,0 +1,33 @@
+{
+  "title": "Why apples turn brown",
+  "number": 6,
+  "lines": [
+    {"say": "That brown on your apple isn't rot. It's a tiny chemical reaction.", "head": "Brown isn't *rot*", "sfx_at": [["rot", "tick"]]},
+    {"say": "Inside an apple, an enzyme called polyphenol oxidase waits in the cells.", "head": "A hidden *enzyme*"},
+    {"say": "When you cut or bite it, those cells break open.", "head": "Cut cells *break*", "sfx_at": [["cut", "tick"]]},
+    {"say": "Oxygen from the air rushes in.", "head": "Hello, *oxygen*"},
+    {"say": "The enzyme uses that oxygen to change natural compounds called polyphenols.", "head": "Polyphenols *change*"},
+    {"say": "They become brown pigments called melanins.", "head": "Brown *melanins*", "sfx_at": [["brown", "reveal"]]},
+    {"say": "Scientists think it helps defend the plant from pests and germs.", "head": "Plant *self-defense*"},
+    {"say": "So how do you keep slices fresh?", "head": "Stop the *brown*", "sfx_at": [["fresh", "ping"]]},
+    {"say": "Squeeze on some lemon juice.", "head": "Add *lemon* juice"},
+    {"say": "Its acid lowers the pH, so the enzyme slows right down.", "head": "Acid *slows* it"},
+    {"say": "Pineapple juice works too.", "head": "Or *pineapple*", "sfx_at": [["pineapple", "pop"]]},
+    {"say": "A sugar syrup coating also helps, by keeping oxygen out.", "head": "Syrup *blocks* air"},
+    {"say": "Or blanch them in boiling water, though they'll go soft.", "head": "Blanch, but *softer*"},
+    {"say": "So that brown isn't rot. It's your apple's chemical defense.", "head": "Not rot, *chemistry*"},
+    {"say": "How do you keep your apple slices from browning?", "head": "Your apple *trick*?"}
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Carrots weren't always orange",
+  "caption": "That brown on your apple isn't rot, it's chemistry. How do you keep your apple slices from browning?",
+  "hashtags": ["#TheFoodFiles", "#FoodScience", "#KitchenHacks", "#Apples"],
+  "poster": "Warm kitchen frame: a cut apple on a board, one half crisp white and the other turning brown, a lemon beside it, Chef Tomato amazed, headline 'Brown isn't rot'.",
+  "facts": [
+    {"claim": "Cutting releases the enzyme polyphenol oxidase, which had been held in check, and exposes it to polyphenols and oxygen", "source": "University of Wisconsin-Madison News, 'Curiosities: Why do apple slices turn brown?' (Rich Hartel, food science)"},
+    {"claim": "When oxygen enters damaged tissue, PPO oxidises phenolic compounds; the products form brown compounds (enzymatic browning)", "source": "Scientific American, Ask the Experts (Lynne McLandsborough, UMass Amherst food science)"},
+    {"claim": "The brown pigments belong to the melanin family", "source": "UW-Madison News (Hartel)"},
+    {"claim": "Enzymatic browning is believed to be a plant defence against pests and pathogens (hedged: 'scientists think')", "source": "UW-Madison News (Hartel)"},
+    {"claim": "Lemon or pineapple juice lowers the pH so PPO becomes less active; a sugar or syrup coating reduces oxygen diffusion; blanching in boiling water (4 to 5 min) nearly eliminates PPO activity but softens texture", "source": "Scientific American (McLandsborough)"}
+  ]
+}

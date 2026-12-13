@@ -1,0 +1,117 @@
+{
+  "title": "A day on Venus is longer than its year",
+  "number": 10,
+  "lines": [
+    {
+      "say": "On Venus, one day lasts longer than a whole year.",
+      "head": "Day longer than *a year*"
+    },
+    {
+      "say": "Venus spins incredibly slowly.",
+      "head": "A *slow* spin"
+    },
+    {
+      "say": "One full turn takes two hundred forty-three Earth days.",
+      "head": "1 spin: *243 days*",
+      "sfx_at": [
+        [
+          "forty",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "But it circles the Sun in just two hundred twenty-five.",
+      "head": "1 orbit: *225 days*"
+    },
+    {
+      "say": "So its year ends before its day does.",
+      "head": "Year wins the *race*",
+      "sfx_at": [
+        [
+          "before",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "And it spins backward compared to Earth.",
+      "head": "It spins *backward*"
+    },
+    {
+      "say": "So on Venus, the Sun rises in the west and sets in the east.",
+      "head": "Sunrise in the *west*",
+      "sfx_at": [
+        [
+          "west",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Venus is nearly the same size as Earth.",
+      "head": "Earth's *twin*?"
+    },
+    {
+      "say": "But you would never want to live there.",
+      "head": "Don't *move in*"
+    },
+    {
+      "say": "The surface is around nine hundred degrees Fahrenheit.",
+      "head": "About *900°F*"
+    },
+    {
+      "say": "That's hot enough to melt lead.",
+      "head": "It melts *lead*",
+      "sfx_at": [
+        [
+          "lead",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Thick clouds trap the heat in a runaway greenhouse effect.",
+      "head": "A *runaway* greenhouse"
+    },
+    {
+      "say": "And those clouds are made of sulfuric acid.",
+      "head": "*Acid* clouds"
+    },
+    {
+      "say": "If your day lasted longer than your year, how would you spend it?",
+      "head": "How would you *spend it*?"
+    }
+  ],
+  "next": "Sharks are older than trees",
+  "caption": "On Venus, one spin takes longer than one trip around the Sun. If your day lasted longer than your year, how would you spend it?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#Space",
+    "#ScienceFacts"
+  ],
+  "poster": "Deep-space panel with a big creamy-gold Venus swirling with clouds, a slow spin arrow around it, two calendar cards 'DAY 243' and 'YEAR 225' with a gold greater-than sign between them, Spark the lightbulb gasping, headline 'Day longer than a year'.",
+  "facts": [
+    {
+      "claim": "One rotation of Venus takes 243 Earth days, while one orbit of the Sun takes 225 Earth days, so its day (one spin) is longer than its year",
+      "source": "NASA Science, 'Venus: Facts'"
+    },
+    {
+      "claim": "Venus spins backward compared with Earth (retrograde), so the Sun would rise in the west and set in the east",
+      "source": "NASA Science, 'Venus: Facts'"
+    },
+    {
+      "claim": "Venus is nearly as large as Earth: equatorial diameter 12,104 km vs Earth's 12,756 km (about 95%)",
+      "source": "NASA Science, 'Venus: Facts'"
+    },
+    {
+      "claim": "The surface is about 900 °F (475 °C), hot enough to melt lead",
+      "source": "NASA Science, 'Venus: Facts'"
+    },
+    {
+      "claim": "The thick atmosphere traps heat in a runaway greenhouse effect, and its clouds are made of sulfuric acid",
+      "source": "NASA Science, 'Venus: Facts'"
+    }
+  ]
+}

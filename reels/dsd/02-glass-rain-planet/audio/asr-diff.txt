@@ -1,0 +1,2 @@
+script: follow  |  heard: follows
+script: pick  |  heard: pic

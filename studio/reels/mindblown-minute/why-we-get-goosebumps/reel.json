@@ -1,0 +1,129 @@
+{
+  "title": "Why we get goosebumps",
+  "lines": [
+    {
+      "say": "Goosebumps are your body trying to fluff up fur you don't have.",
+      "head": "Fluffing up *missing* fur",
+      "sfx_at": [
+        [
+          "fluff",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Every hair has a tiny muscle at its root.",
+      "head": "A *tiny* muscle"
+    },
+    {
+      "say": "When you're cold, a nerve tells it to tighten.",
+      "head": "Cold? *Tighten*",
+      "sfx_at": [
+        [
+          "tighten",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "The hair stands up, and the skin bumps.",
+      "head": "Hair *stands up*"
+    },
+    {
+      "say": "For furry animals, fluffed-up fur traps warm air.",
+      "head": "Trapped *warm* air"
+    },
+    {
+      "say": "Fear does it too.",
+      "head": "Fear does it *too*"
+    },
+    {
+      "say": "A puffed-up cat looks bigger to a dog.",
+      "head": "Puffed up, looks *bigger*",
+      "sfx_at": [
+        [
+          "bigger",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "We lost most of our fur, but kept the reflex.",
+      "head": "We kept the *reflex*"
+    },
+    {
+      "say": "Even a favorite song can do it.",
+      "head": "Songs give *chills*"
+    },
+    {
+      "say": "But scientists found a twist.",
+      "head": "Plot *twist*",
+      "sfx_at": [
+        [
+          "twist",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "In 2020, Harvard scientists studied goosebumps in mice.",
+      "head": "A *2020* study"
+    },
+    {
+      "say": "The same nerve also reaches the hair's stem cells.",
+      "head": "Nerve meets *stem cells*"
+    },
+    {
+      "say": "In long cold spells, it woke them, and new hair grew.",
+      "head": "New *hair* grows"
+    },
+    {
+      "say": "In mice, goosebumps may mean warmth now, more fur later.",
+      "head": "Warmth now, *fur* later"
+    },
+    {
+      "say": "Your body still fluffs up fur that isn't there.",
+      "head": "Fur that *isn't* there"
+    },
+    {
+      "say": "What gives you goosebumps every single time?",
+      "head": "What gives *you* goosebumps?"
+    }
+  ],
+  "next": "Why you can't tickle yourself",
+  "caption": "Goosebumps are your body trying to fluff up fur you don't have. What gives you goosebumps every time?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#HumanBody",
+    "#ScienceFacts"
+  ],
+  "poster": "Bright blue frame: a close-up of an arm with goosebumps and raised hairs beside a fluffed-up cartoon cat, Spark the lightbulb shivering with joy, headline 'Fluffing up missing fur'.",
+  "facts": [
+    {
+      "claim": "Goosebumps happen when tiny arrector pili muscles at hair follicles contract, pulling hairs upright, triggered by sympathetic nerve signals in the cold",
+      "source": "NIH Research Matters (2020); Harvard Stem Cell and Regenerative Biology"
+    },
+    {
+      "claim": "In animals with thick fur, raised hair expands the insulating layer of air",
+      "source": "Scientific American (Why do humans get goosebumps?)"
+    },
+    {
+      "claim": "Hair also stands up when animals feel threatened, making a cat look bigger to a dog; adrenaline drives the response",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "In people the reaction is largely useless because we lack a hair coat; emotional moments such as a song can trigger goosebumps",
+      "source": "Scientific American"
+    },
+    {
+      "claim": "A 2020 Harvard-led study in mice (Cell) found the sympathetic nerve also connects to hair follicle stem cells; prolonged cold activated them and new hair grew",
+      "source": "Shwartz et al., Cell 2020; Harvard SCRB; NIH Research Matters"
+    },
+    {
+      "claim": "Hedged: results are in mice; 'warmth now, fur later' is the researchers' short-term vs long-term framing",
+      "source": "Harvard SCRB; NIH Research Matters"
+    }
+  ],
+  "number": 5
+}

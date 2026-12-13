@@ -1,0 +1,34 @@
+{
+  "title": "Why slow breathing calms you",
+  "number": 4,
+  "lines": [
+    {"say": "Breathe out slowly, and your heart actually slows down.", "head": "Exhale, heart *slows*"},
+    {"say": "When you breathe in, your heart speeds up a little.", "head": "Inhale: *faster*", "sfx_at": [["speeds", "tick"]]},
+    {"say": "When you breathe out, it slows down again.", "head": "Exhale: *slower*"},
+    {"say": "The vagus nerve steers this, like a brake pedal.", "head": "The vagus *brake*", "sfx_at": [["brake", "ping"]]},
+    {"say": "At rest, most adults take about twelve to twenty breaths a minute.", "head": "*12 to 20* a minute"},
+    {"say": "Slow breathing means fewer than ten breaths a minute.", "head": "Slow: *under 10*"},
+    {"say": "Studies link it to bigger heart-rate swings.", "head": "Bigger heart *swings*", "sfx_at": [["swings", "shimmer"]]},
+    {"say": "People also report feeling calmer and less anxious.", "head": "Feeling *calmer*"},
+    {"say": "Twelve pooled trials found breathwork eased stress, but modestly.", "head": "Stress: *a bit lower*"},
+    {"say": "One small Stanford study tried a pattern called the cyclic sigh.", "head": "The *cyclic sigh*", "sfx_at": [["sigh", "shimmer"]]},
+    {"say": "A deep inhale, a short second sip, then a long, slow exhale.", "head": "In, in, *long out*"},
+    {"say": "In a month of five-minute sessions, it lifted mood more than meditation.", "head": "Mood *lifted*"},
+    {"say": "Breathe out slow, and your heart follows.", "head": "Your heart *follows*", "sfx_at": [["follows", "reveal"]]},
+    {"say": "Try one slow breath out right now. Did anything change?", "head": "Try it *now*", "sfx_at": [["change", "pop"]]}
+  ],
+  "next": "What a cold shower really does",
+  "caption": "Breathe out slowly and your heart rate dips, thanks to your vagus nerve. Try one slow breath out right now: did anything change? Not medical advice.",
+  "hashtags": ["#UpgradeDaily", "#Breathwork", "#StressRelief", "#Biohacking"],
+  "poster": "Deep teal frame: glowing lungs breathing out a long teal ribbon that curls toward a heart whose ECG beats spread wider apart, Volt the battery relaxed with closed eyes; headline 'Exhale, heart slows'.",
+  "facts": [
+    {"claim": "Evidence STRONG: in respiratory sinus arrhythmia, heart rate rises during inhalation and falls during exhalation, slowest at the end of the out-breath; it is driven by changing vagus nerve activity and is normal in healthy people", "source": "Wikipedia, Sinus arrhythmia (respiratory sinus arrhythmia); Zaccaro et al., Frontiers in Human Neuroscience 2018"},
+    {"claim": "Evidence STRONG: the normal resting breathing rate for adults is 12 to 20 breaths per minute", "source": "American Lung Association, Respiratory rate and vital signs"},
+    {"claim": "Evidence STRONG (definition): slow breathing techniques are those under 10 breaths per minute", "source": "Zaccaro et al., How Breath-Control Can Change Your Life, Frontiers in Human Neuroscience 2018"},
+    {"claim": "Evidence STRONG: slow breathing increases heart rate variability and respiratory sinus arrhythmia (bigger beat-to-beat swings), read as more vagal (rest-and-digest) activity; the review of 15 studies notes varied methods and no pooled analysis", "source": "Zaccaro et al., Frontiers in Human Neuroscience 2018"},
+    {"claim": "Evidence MIXED: slow breathing studies report more relaxation and comfort and less anxiety and arousal, mostly from self-report in small, varied studies", "source": "Zaccaro et al., Frontiers in Human Neuroscience 2018"},
+    {"claim": "Evidence MIXED: a meta-analysis of 12 randomised trials (785 adults) found breathwork lowered self-reported stress with a small-to-medium effect (g = -0.35); most studies had moderate risk of bias and the authors urge caution", "source": "Fincham et al., Scientific Reports 2023"},
+    {"claim": "Evidence EARLY: in one small remote randomised trial at Stanford (108 enrolled), 5 minutes a day of cyclic sighing for a month improved mood more than mindfulness meditation and lowered breathing rate; exploratory, self-reported adherence, no long-term follow-up", "source": "Balban et al., Cell Reports Medicine 2023 (PMC9873947); Stanford Medicine news, 2023"},
+    {"claim": "Cyclic sighing as described in the study: a slow inhale, a second shorter inhale to fill the lungs, then a slow full exhale, ideally inhaling through the nose", "source": "Balban et al., Cell Reports Medicine 2023"}
+  ]
+}

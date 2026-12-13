@@ -1,0 +1,3 @@
+script: ball  |  heard: bowl
+script: zerogravity  |  heard: zero gravity
+script: and  |  heard: in

@@ -1,0 +1,142 @@
+{
+  "title": "How Swiss cheese gets its holes",
+  "number": 18,
+  "lines": [
+    {
+      "say": "Who poked the holes in Swiss cheese?",
+      "head": "Who made the *holes*?"
+    },
+    {
+      "say": "Not mice! Cheesemakers call them eyes.",
+      "head": "They're called *eyes*",
+      "sfx_at": [
+        [
+          "eyes",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "The real hole makers are tiny bacteria.",
+      "head": "Tiny *bacteria*"
+    },
+    {
+      "say": "As the cheese ripens somewhere warm,",
+      "head": "Ripening *warm*"
+    },
+    {
+      "say": "they snack on lactic acid from the milk,",
+      "head": "Snack: *lactic acid*"
+    },
+    {
+      "say": "and give off carbon dioxide gas.",
+      "head": "Out comes *gas*",
+      "sfx_at": [
+        [
+          "carbon",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "The gas collects at weak spots, puffing up bubbles.",
+      "head": "Bubbles *grow*"
+    },
+    {
+      "say": "That takes about four weeks.",
+      "head": "About *4 weeks*"
+    },
+    {
+      "say": "But why do holes start where they do?",
+      "head": "But *where*?"
+    },
+    {
+      "say": "In twenty fifteen, Swiss scientists found a surprise.",
+      "head": "A 2015 *surprise*",
+      "sfx_at": [
+        [
+          "surprise",
+          "swell"
+        ]
+      ]
+    },
+    {
+      "say": "Tiny bits of hay!",
+      "head": "Tiny *hay* bits"
+    },
+    {
+      "say": "Hay dust from the barn drifts into the milk.",
+      "head": "From the *barn*"
+    },
+    {
+      "say": "Each speck holds tiny air bubbles where holes start.",
+      "head": "Hole *starters*"
+    },
+    {
+      "say": "But modern milking machines keep milk sealed and clean,",
+      "head": "Sealed and *clean*"
+    },
+    {
+      "say": "so fewer specks got in, and fewer holes formed.",
+      "head": "Fewer *holes*"
+    },
+    {
+      "say": "Add a little hay dust back, and the holes return.",
+      "head": "Hay *back in*",
+      "sfx_at": [
+        [
+          "return",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Now Emmental makers may add hay flower powder.",
+      "head": "Hay powder *allowed*"
+    },
+    {
+      "say": "Do you like cheese with big holes, or none at all?",
+      "head": "Holes or *no holes*?"
+    }
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Vanilla is pollinated by hand",
+  "caption": "Swiss cheese holes are blown by bacteria, but they start at tiny specks of hay. Do you like cheese with big holes, or none at all?",
+  "hashtags": [
+    "#TheFoodFiles",
+    "#FoodScience",
+    "#Cheese",
+    "#FoodFacts"
+  ],
+  "poster": "Warm kitchen counter: a big golden wedge of Swiss cheese full of round holes, a magnifier hovering over one hole showing a tiny bacterium puffing a gas bubble beside a golden strand of hay, a red 'WHO DID THIS?' stamp, headline 'Who made the holes?'.",
+  "facts": [
+    {
+      "claim": "The holes in Swiss-type cheese are called 'eyes'; a cheese without them is called 'blind'",
+      "source": "The Conversation, 'Why does Swiss cheese have holes?' (Curious Kids); Wikipedia, 'Eyes (cheese)'"
+    },
+    {
+      "claim": "Propionic bacteria (Propionibacterium freudenreichii subsp. shermanii) turn lactic acid into propionic acid and carbon dioxide; the gas is trapped at weak points in the curd and forms the eyes",
+      "source": "Wikipedia, 'Eyes (cheese)' (citing W. M. Clark, Journal of Dairy Science, 1917); The Conversation, 'Why does Swiss cheese have holes?'"
+    },
+    {
+      "claim": "Swiss cheese ripens warm, around 70 F, and it takes about four weeks at that temperature for the eyes to form",
+      "source": "The Conversation, 'Why does Swiss cheese have holes?'"
+    },
+    {
+      "claim": "In a study announced in May 2015, Agroscope and Empa found that microscopic hay particles in the milk act as 'eye starting points': they hold tiny air bubbles that the bacteria's carbon dioxide enlarges; the hay determines where and how many holes form",
+      "source": "Agroscope press release, 28 May 2015 (admin.ch); Swissinfo, 'Mystery solved: hay particles responsible for holes in Swiss cheese' (2015)"
+    },
+    {
+      "claim": "Closed modern milking systems replaced open pails in the barn; they cut contamination but also let fewer hay particles into the milk, so cheeses such as Emmental had too few holes in recent years",
+      "source": "Agroscope press release, 28 May 2015; Swiss Federal Administrative Court press release, 11 April 2025 (judgment B-6947/2023)"
+    },
+    {
+      "claim": "Using CT (X-ray computed tomography) scans over the 130-day ripening, researchers found the number of eyes could be controlled 'almost at will' by the amount of hay particles added (5 to 10 mg per 1,000 kg of milk is enough); script says 'a little hay dust'",
+      "source": "Agroscope press release, 28 May 2015; Swissinfo (2015)"
+    },
+    {
+      "claim": "In April 2025 the Swiss Federal Administrative Court allowed hay flower powder to be added in Emmentaler PDO production so the holes can form",
+      "source": "Swiss Federal Administrative Court press release, 'Enough holes in Emmental cheese', 11 April 2025"
+    }
+  ]
+}

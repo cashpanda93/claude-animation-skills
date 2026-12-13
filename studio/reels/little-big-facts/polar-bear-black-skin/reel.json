@@ -1,0 +1,33 @@
+{
+  "title": "Polar bears have black skin",
+  "number": 19,
+  "lines": [
+    {"say": "Guess what? Polar bears have black skin!", "head": "Polar bears have *black* skin!"},
+    {"say": "Hi, I'm Pip! Let's peek under the fur.", "head": "Peek *under*!"},
+    {"say": "Their fur looks as white as snow.", "head": "White as *snow*"},
+    {"say": "But each hair is see-through, like clear glass!", "head": "*Clear* hair!", "sfx_at": [["glass", "ping"]]},
+    {"say": "Inside each hair are tiny spaces full of air.", "head": "Full of *air*"},
+    {"say": "Light bounces all around, so the fur looks white.", "head": "Light *bounces*", "sfx_at": [["bounces", "shimmer"]]},
+    {"say": "Spot the black skin on its nose, lips and paw pads!", "head": "Spot the *black*"},
+    {"say": "Cubs are born with pink skin that turns black!", "head": "Pink to *black*", "sfx_at": [["pink", "pop"]]},
+    {"say": "Scientists think dark skin may soak up the sun's warmth.", "head": "Soak up *warmth*"},
+    {"say": "It may also block strong sunshine, like built-in sunscreen!", "head": "Built-in *sunscreen*", "sfx_at": [["sunscreen", "ping"]]},
+    {"say": "Under the skin, thick fat keeps them cosy.", "head": "Cosy *fat*"},
+    {"say": "What else looks white, but is really clear?", "head": "What *else*?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Frogs drink through their skin",
+  "caption": "Polar bears look white, but under their see-through fur their skin is black! What else looks white, but is really clear?",
+  "hashtags": ["#LittleBigFacts", "#AnimalFacts", "#PolarBears", "#KidsLearning"],
+  "poster": "Bright Arctic morning over blue sea and sparkling sea ice: a big friendly polar bear standing side-on, a round magnifying glass on its side showing jet-black skin under clear, glassy hairs, a yellow 'BLACK SKIN!' tag under the lens, Pip the fox in a cosy striped scarf waving from the ice, headline 'Polar bears have black skin!'.",
+  "facts": [
+    {"claim": "Polar bears have black skin underneath their white fur (script: 'Polar bears have black skin')", "source": "Polar Bears International, 'Why Do Polar Bears Have Black Skin?'"},
+    {"claim": "Polar bear fur has two layers, guard hairs and an undercoat; the hairs are pigment-free and transparent with a mostly hollow, air-filled core (script: 'see-through, like clear glass', 'tiny spaces full of air')", "source": "Polar Bears International, 'What Does Polar Bear Fur Feel Like?'; Polar Bears International, 'Adaptations'"},
+    {"claim": "The hairs scatter and reflect visible light, which makes the bear look white (script: 'Light bounces all around, so the fur looks white')", "source": "Polar Bears International, 'What Does Polar Bear Fur Feel Like?' and 'Adaptations'"},
+    {"claim": "The black skin is most easily seen on the nose, lips and foot pads", "source": "Polar Bears International, 'Why Do Polar Bears Have Black Skin?'"},
+    {"claim": "Newborn cubs have pink skin, which turns black at about 3-4 months old (script: 'born with pink skin that turns black')", "source": "Polar Bears International, 'Why Do Polar Bears Have Black Skin?'"},
+    {"claim": "Darker colours are better at absorbing heat from the sun, and the dark colour likely protects the bear against harmful UV light; PBI notes the exact purpose is still not known (script hedges: 'Scientists think ... may', 'It may also block strong sunshine')", "source": "Polar Bears International, 'Why Do Polar Bears Have Black Skin?'"},
+    {"claim": "A polar bear's body fat can measure up to about 11 cm thick and keeps it warm, especially in water (script: 'thick fat keeps them cosy'; no number used)", "source": "Polar Bears International, 'Adaptations' (up to 11.4 cm)"},
+    {"claim": "Not used: the popular idea that hollow hairs pipe sunlight down to the skin like fibre-optic cables; tests by D. Koon (St. Lawrence University, Applied Optics 1998) found almost no light travels along a hair", "source": "University of Alaska Fairbanks Geophysical Institute, Alaska Science Forum, 'Debunking the myth of polar bear hair'"}
+  ]
+}

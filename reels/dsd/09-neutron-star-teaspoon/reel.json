@@ -1,0 +1,216 @@
+{
+ "title": "09 · A teaspoon of neutron star",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "mood": "awe",
+ "seed": 131,
+ "accent": "#ff4fd8",
+ "climax": 12,
+ "hooks": [
+  "One teaspoon of this star would outweigh every human on Earth.",
+  "This star is heavier than the Sun and smaller than a city.",
+  "A neutron star packs a Sun into the length of Manhattan."
+ ],
+ "cta": "Like and follow, share it, and comment your answer. See you tomorrow!",
+ "lines": [
+  {
+   "say": "One teaspoon of this star would outweigh every human on Earth.",
+   "head": "1 TEASPOON > ALL *HUMANS*",
+   "shot": "A teaspoon of blazing blue star-matter in front of a spinning neutron star with lighthouse beams",
+   "cam": "Slow push-in",
+   "prompt": "A silver teaspoon holding a tiny blazing blue-white sphere of star matter, a spinning neutron star with twin light beams behind it",
+   "sfx": "boom"
+  },
+  {
+   "say": "It's a neutron star: what's left after a giant star explodes.",
+   "head": "WHAT'S *LEFT*",
+   "shot": "A red supergiant explodes; a tiny bright core remains",
+   "cam": "Push-in, shock ring",
+   "prompt": "A red supergiant star exploding into a supernova, a brilliant tiny core left glowing at the centre",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The core collapses so hard, protons and electrons merge into neutrons.",
+   "head": "CRUSHED INTO *NEUTRONS*",
+   "shot": "Protons and electrons fuse into neutrons as the core shrinks",
+   "cam": "Zoom into the core",
+   "prompt": "Subatomic particles being crushed together inside a collapsing stellar core, glowing particle trails"
+  },
+  {
+   "say": "More than our Sun's mass, in a ball twenty kilometers wide.",
+   "head": "A SUN IN *20 KM*",
+   "shot": "The Sun shrinks to a tiny blazing ball; counter",
+   "cam": "Pull back",
+   "prompt": "The Sun compressed into a tiny brilliant ball, with a faint outline of its original size around it"
+  },
+  {
+   "say": "That's about the length of Manhattan.",
+   "head": "AS LONG AS *MANHATTAN*",
+   "shot": "A neutron star laid over a long island for scale",
+   "cam": "Top-down",
+   "prompt": "A tiny glowing star hovering over a long narrow island city at night, seen from above, for scale"
+  },
+  {
+   "say": "So one teaspoon weighs billions of tons.",
+   "head": "*BILLIONS* OF TONS",
+   "shot": "A teaspoon with a speck of star matter; counter",
+   "cam": "Macro push-in",
+   "prompt": "Macro shot of a silver teaspoon with a glowing blue speck of ultra-dense matter, light bending around it",
+   "sfx_at": [
+    [
+     "billions",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "All eight billion of us together weigh roughly half a billion.",
+   "head": "ALL OF US: *0.5 BILLION*",
+   "shot": "Balance: the teaspoon outweighs a pile of 8 billion people icons",
+   "cam": "Static, beam tips",
+   "prompt": "A giant balance scale: one side a tiny teaspoon, the other a vast glowing crowd of tiny figures, the teaspoon side lower"
+  },
+  {
+   "say": "How do we know any of this?",
+   "head": "HOW DO WE *KNOW*?",
+   "shot": "Lens dive into a pulsar",
+   "cam": "Lens zoom",
+   "prompt": "A dive toward a pulsar, its twin beams sweeping past the camera",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Many neutron stars spin and sweep beams across space, like lighthouses.",
+   "head": "COSMIC *LIGHTHOUSES*",
+   "shot": "A pulsar with two beams sweeping round; pulses flash",
+   "cam": "Locked-off, beams sweep",
+   "prompt": "A spinning neutron star with two narrow beams of light sweeping through a nebula like a lighthouse"
+  },
+  {
+   "say": "We call them pulsars, first spotted in 1967.",
+   "head": "PULSARS: *1967*",
+   "shot": "A radio dish and a blip trace",
+   "cam": "Slow pan",
+   "prompt": "A large radio telescope dish under a starry sky, a pulse trace glowing above it"
+  },
+  {
+   "say": "The fastest spins seven hundred sixteen times a second.",
+   "head": "*716* SPINS A SECOND",
+   "shot": "Pulsar spinning into a blur; counter",
+   "cam": "Spin blur",
+   "prompt": "A neutron star spinning so fast it blurs into a disc, beams strobing",
+   "sfx_at": [
+    [
+     "seven",
+     "ping"
+    ]
+   ]
+  },
+  {
+   "say": "By timing pulses from pairs of them, astronomers weigh them precisely.",
+   "head": "TIMING = *WEIGHING*",
+   "shot": "Two pulsars orbiting; pulse ticks on a timeline",
+   "cam": "Orbit",
+   "prompt": "Two neutron stars orbiting each other, regular pulses of light marking time like a clock"
+  },
+  {
+   "say": "And an X-ray telescope on the space station measured their size.",
+   "head": "X-RAYS MEASURE *SIZE*",
+   "shot": "A space station with an X-ray telescope pointing at a pulsar",
+   "cam": "Track the station",
+   "prompt": "A space station orbiting Earth with a telescope pointed at a distant pulsar, X-ray light streaming in",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Mass divided by size gives that wild density.",
+   "head": "MASS ÷ SIZE",
+   "shot": "Mass ÷ size = density, the teaspoon returns",
+   "cam": "Cards slide",
+   "prompt": "The equation of mass and volume shown as glowing objects, resolving into a teaspoon of star matter"
+  },
+  {
+   "say": "The physics deep inside is still unsolved.",
+   "head": "CORE: *UNSOLVED*",
+   "shot": "Cutaway of a neutron star with a question mark at the core",
+   "cam": "Cutaway",
+   "prompt": "Cross-section of a neutron star: thin crust, dense layers, and a mysterious glowing core",
+   "sfx_at": [
+    [
+     "unsolved",
+     "reveal"
+    ]
+   ]
+  },
+  {
+   "say": "What would you put on the scale against one teaspoon of it?",
+   "head": "WHAT WOULD *YOU* WEIGH?",
+   "shot": "The balance with the teaspoon and an empty pan with a question mark",
+   "cam": "Static",
+   "prompt": "A balance scale with a glowing teaspoon on one side and an empty pan on the other"
+  }
+ ],
+ "facts": [
+  [
+   "Neutron stars are collapsed cores left by supernovae of massive stars",
+   "NASA Imagine the Universe, 'Neutron Stars'",
+   "Established"
+  ],
+  [
+   "In the collapse, protons and electrons combine into neutrons (inverse beta decay)",
+   "NASA; standard astrophysics",
+   "Established"
+  ],
+  [
+   "Typical mass ~1.4 Suns, diameter ~20-25 km",
+   "NASA; Özel & Freire 2016, ARA&A",
+   "Measured (masses 1.1-2.3 Suns)"
+  ],
+  [
+   "Manhattan is ~21.6 km long",
+   "NYC Department of City Planning",
+   "Measured"
+  ],
+  [
+   "A 5 mL teaspoon at ~4-7×10^17 kg/m³ weighs ~2-3.5 billion tonnes",
+   "Arithmetic from NASA density figures",
+   "Calculated; voice says 'billions of tons'"
+  ],
+  [
+   "All ~8 billion people weigh ~0.5 billion tonnes (≈62 kg average)",
+   "Walpole et al. 2012, BMC Public Health",
+   "Estimate"
+  ],
+  [
+   "Pulsars were discovered in 1967 (Jocelyn Bell Burnell & Antony Hewish)",
+   "Hewish et al. 1968, Nature 217",
+   "Established"
+  ],
+  [
+   "Fastest known pulsar spins 716 times a second (PSR J1748-2446ad)",
+   "Hessels et al. 2006, Science 311",
+   "Measured"
+  ],
+  [
+   "Masses are measured by timing pulsars in binary orbits",
+   "e.g. Antoniadis et al. 2013, Science 340",
+   "Established"
+  ],
+  [
+   "NICER, an X-ray telescope on the ISS, measured neutron-star radii (~12-13 km)",
+   "Riley et al. 2019; Miller et al. 2019, ApJL 887",
+   "Measured"
+  ],
+  [
+   "The state of matter in the core is unknown (equation of state unsolved)",
+   "Özel & Freire 2016",
+   "UNSETTLED; said in voice"
+  ]
+ ],
+ "caption": "A neutron star packs more than the Sun's mass into a ball about as long as Manhattan, so a single teaspoon of it weighs billions of tons. What would you put on the scale against it?",
+ "hashtags": [
+  "#NeutronStar",
+  "#Pulsar",
+  "#Astronomy",
+  "#Space",
+  "#DeepSpaceDaily"
+ ]
+}

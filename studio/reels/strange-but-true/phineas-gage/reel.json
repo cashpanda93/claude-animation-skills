@@ -1,0 +1,147 @@
+{
+  "title": "Phineas Gage and the iron rod",
+  "number": 12,
+  "lines": [
+    {
+      "say": "An iron rod shot through his head. He lived.",
+      "head": "Through his head. *He lived.*"
+    },
+    {
+      "say": "Vermont, eighteen forty-eight. Phineas Gage led a railroad crew.",
+      "head": "Vermont, *1848*"
+    },
+    {
+      "say": "He packed blasting powder into rock with an iron bar.",
+      "head": "Packing the *powder*"
+    },
+    {
+      "say": "Over three and a half feet of iron, thirteen pounds.",
+      "head": "*13 pounds* of iron"
+    },
+    {
+      "say": "Then a spark set off the powder too early.",
+      "head": "One *spark*",
+      "sfx_at": [
+        [
+          "spark",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "It shot up through his cheek and out the top of his head.",
+      "head": "*Straight through*"
+    },
+    {
+      "say": "It landed about eighty feet away.",
+      "head": "Landed *80 feet* away",
+      "sfx_at": [
+        [
+          "landed",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Within minutes he was talking, then rode an ox cart to town sitting up.",
+      "head": "Talking in *minutes*"
+    },
+    {
+      "say": "He told the doctor, here is business enough for you.",
+      "head": "*Business enough*"
+    },
+    {
+      "say": "Then friends noticed a change. He was no longer Gage.",
+      "head": "No longer *Gage*",
+      "sfx_at": [
+        [
+          "change",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "His doctor called him impatient, rude and foul-mouthed.",
+      "head": "A *new* temper"
+    },
+    {
+      "say": "It became an early clue that the brain shapes personality.",
+      "head": "The brain shapes *you*"
+    },
+    {
+      "say": "Yet he later drove stagecoaches in Chile for years.",
+      "head": "Stagecoaches in *Chile*"
+    },
+    {
+      "say": "He kept the bar until he died, about twelve years later.",
+      "head": "*12 years* with the bar"
+    },
+    {
+      "say": "Today his skull and the rod sit together at Harvard.",
+      "head": "Together at *Harvard*"
+    },
+    {
+      "say": "If an injury changed your personality, would you still be you?",
+      "head": "Still *you*?"
+    }
+  ],
+  "next": "The Great Emu War",
+  "caption": "In 1848 an iron bar shot through a railroad foreman's head, and within minutes he was talking. If an injury changed your personality, would you still be you?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#History",
+    "#Brain",
+    "#Science"
+  ],
+  "poster": "A moonlit Vermont rock cut at night with railroad tracks: a faceless silhouette of a foreman stands by the blast hole while a glowing iron bar streaks up into the sky trailing green sparks, a faint dashed path behind it, Hoot the owl on a boulder, headline 'Through his head. He lived.'",
+  "facts": [
+    {
+      "claim": "On 13 September 1848 near Cavendish, Vermont, Phineas Gage, 25, was foreman of a crew preparing the bed for the Rutland and Burlington Rail Road",
+      "source": "University of Akron, Malcolm Macmillan's 'The Phineas Gage story'; Smithsonian Magazine, 'Phineas Gage: Neuroscience's Most Famous Patient'"
+    },
+    {
+      "claim": "He was packing explosive powder into a hole in the rock with a tamping iron when the charge went off early (NPR: a spark set it off)",
+      "source": "Smithsonian Magazine; NPR (2017), 'Why brain scientists are still obsessed with the curious case of Phineas Gage'"
+    },
+    {
+      "claim": "The tamping iron was 3 ft 7 in (43 in) long, 1.25 in across and about 13.25 lb (Macmillan gives 13.5 lb), tapering to a point at one end; the script says 'over three and a half feet' and 'thirteen pounds'",
+      "source": "Harvard Medical School News, 'A New View of Phineas Gage'; Smithsonian Magazine; University of Akron"
+    },
+    {
+      "claim": "It entered under his left cheekbone, passed behind the left eye and out the top of his head (shown only as a dashed path on a faceless profile)",
+      "source": "University of Akron; NPR (2017)"
+    },
+    {
+      "claim": "The iron landed about 80 feet away (Macmillan: 25 to 30 yards; Smithsonian: 'several dozen feet'), hedged as 'about'",
+      "source": "University of Akron; Wikipedia 'Phineas Gage' (citing Harlow 1848); Smithsonian Magazine"
+    },
+    {
+      "claim": "He may not have lost consciousness, spoke within a few minutes, and sat upright in an ox cart for the ride of about three-quarters of a mile to his lodgings in the village",
+      "source": "Smithsonian Magazine; Wikipedia 'Phineas Gage' (citing Harlow 1848 and Williams)"
+    },
+    {
+      "claim": "He told the first doctor to arrive, 'Here is business enough for you'",
+      "source": "Smithsonian Magazine"
+    },
+    {
+      "claim": "Friends found him 'no longer Gage'; his doctor, John Harlow, described him as impatient of restraint, fitful, irreverent and grossly profane ('impatient, rude and foul-mouthed' is a plain paraphrase)",
+      "source": "University of Akron; Smithsonian Magazine; NPR (2017)"
+    },
+    {
+      "claim": "His case was the first to suggest a link between brain damage and personality change (the script says 'an early clue')",
+      "source": "Smithsonian Magazine"
+    },
+    {
+      "claim": "He later drove stagecoaches in Chile for nearly seven years, a job needing planning and focus; Macmillan argues he recovered more than the legend says (not voiced, implied by 'Yet')",
+      "source": "University of Akron; NPR (2017)"
+    },
+    {
+      "claim": "He kept the iron as a constant companion and died in San Francisco in May 1860 after seizures, about 12 years after the accident",
+      "source": "Harvard Medical School News; NPR (2017); Wikipedia 'Phineas Gage'"
+    },
+    {
+      "claim": "His skull and the tamping iron are kept together at Harvard Medical School's Warren Anatomical Museum",
+      "source": "Smithsonian Magazine; Harvard Medical School News; NPR (2017)"
+    }
+  ]
+}

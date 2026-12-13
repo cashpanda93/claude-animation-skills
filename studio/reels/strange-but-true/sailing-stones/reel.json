@@ -1,0 +1,43 @@
+{
+  "title": "Death Valley's Sailing Stones",
+  "number": 18,
+  "lines": [
+    {"say": "Death Valley has rocks that move by themselves.", "head": "Rocks that *move*"},
+    {"say": "They sit on a dry lakebed, Racetrack Playa.", "head": "Racetrack *Playa*"},
+    {"say": "Hundreds lie at the ends of long trails,", "head": "Long *trails*"},
+    {"say": "some weighing up to seven hundred pounds.", "head": "Up to *700 lb*", "sfx_at": [["seven", "pop"]]},
+    {"say": "For decades, nobody had ever seen one move.", "head": "Never *seen*"},
+    {"say": "Hurricane winds? Dust devils? Algae? Thick ice?", "head": "Wild *guesses*"},
+    {"say": "In twenty eleven, scientists from Scripps tried something new.", "head": "*2011*: a test"},
+    {"say": "They fitted fifteen rocks with GPS trackers, then waited.", "head": "*15* GPS rocks", "sfx_at": [["trackers", "ping"]]},
+    {"say": "One feared it would be the most boring experiment ever.", "head": "Most *boring* ever?"},
+    {"say": "In late twenty thirteen, rain and snow formed a pond.", "head": "A shallow *pond*"},
+    {"say": "Freezing nights covered it in ice thinner than a quarter inch.", "head": "Thin *ice*"},
+    {"say": "Around noon, the sun cracked the ice into giant panels.", "head": "Ice *cracks*", "sfx_at": [["cracked", "shimmer"]]},
+    {"say": "A light breeze, about ten miles an hour, pushed them,", "head": "A light *breeze*"},
+    {"say": "and the ice shoved the rocks across the slick mud.", "head": "Ice *pushes*"},
+    {"say": "They crept a few yards a minute, carving trails.", "head": "Slow *sailing*"},
+    {"say": "Rocks three football fields apart started moving at once.", "head": "All *at once*"},
+    {"say": "Even then, the biggest boulders weren't seen moving.", "head": "The *giants*?"},
+    {"say": "Do you think they sail the same way?", "head": "Same *way*?"}
+  ],
+  "next": "The Kentucky Meat Shower",
+  "caption": "For decades, rocks on a dry Death Valley lakebed slid across the ground and left long trails, and nobody saw how until scientists filmed thin ice and a light breeze pushing them in 2013. Do you think the biggest boulders sail the same way?",
+  "hashtags": ["#StrangeButTrue", "#DeathValley", "#Science", "#TrueStory"],
+  "poster": "A moonlit Racetrack Playa in Death Valley: a flat, cracked, pale lakebed stretching to dark mountains under a starry purple sky, three rocks sitting at the ends of long curving trails that glow faintly green across the mud, a big boulder in front with its trail sweeping out of frame, Hoot the owl perched on a small rock staring at it wide-eyed, headline 'Rocks that move'.",
+  "facts": [
+    {"claim": "Racetrack Playa is a dry lakebed in Death Valley National Park, about 3 miles long and 2 miles wide", "source": "National Park Service, 'The Racetrack' (nps.gov/deva)"},
+    {"claim": "Hundreds of rocks, some weighing as much as 320 kg (700 lb), sit on the playa, with trails that can stretch for hundreds of meters", "source": "National Park Service, 'Mystery Solved' news release; UC San Diego / Scripps news release (2014); NPS 'The Racetrack'"},
+    {"claim": "Scientists studied the moving rocks from the 1940s, but no one had seen them move before the 2013-2014 observations", "source": "National Park Service, 'Mystery Solved'; Norris et al., PLOS ONE 9(8): e105948 (2014), earliest cited report 1948"},
+    {"claim": "Earlier explanations included hurricane-force winds, dust devils, slick algal films and thick ice (or ice floating the rocks)", "source": "National Park Service, 'Mystery Solved'; Norris et al., PLOS ONE (2014), review of earlier hypotheses"},
+    {"claim": "Starting in winter 2011, a team led by Richard Norris of Scripps Institution of Oceanography installed a weather station and fitted 15 rocks (brought in from outside the park) with motion-activated GPS units; time-lapse cameras also watched the playa", "source": "UC San Diego / Scripps news release (2014); National Park Service, 'Mystery Solved'; Norris et al., PLOS ONE (2014). Names kept off the voice"},
+    {"claim": "Co-author Ralph Lorenz suspected the project would be 'the most boring experiment ever' (voiced as 'One feared it would be...')", "source": "UC San Diego / Scripps news release (2014)"},
+    {"claim": "In December 2013 rain and snow (late November storms) left a shallow pond on the playa, at most about 7 to 10 cm deep (on screen as ~3 IN)", "source": "National Park Service, 'Mystery Solved' (no more than 7 cm); Norris et al., PLOS ONE (2014) (rain of 3.61 cm and about 20 cm of snow; pond up to about 10 cm)"},
+    {"claim": "Freezing nights formed thin 'windowpane' ice, under about 5 mm (0.25 in) thick (the paper gives 3 to 6 mm)", "source": "National Park Service, 'Mystery Solved'; Norris et al., PLOS ONE (2014)"},
+    {"claim": "Around midday, sunlight broke the ice into large floating panels, tens of meters across", "source": "UC San Diego / Scripps news release (ice breakup 'just around noon'); Norris et al., PLOS ONE (2014) (panels 'tens of meters')"},
+    {"claim": "Light winds of about 3 to 5 m/s (about 10 mph) pushed the ice panels, which shoved the rocks across the mud", "source": "National Park Service, 'Mystery Solved'; UC San Diego / Scripps; Norris et al., PLOS ONE (2014) abstract (4-5 m/s)"},
+    {"claim": "The rocks moved about 2 to 6 meters per minute (voiced as 'a few yards a minute'), for a few seconds up to 16 minutes at a time", "source": "National Park Service, 'Mystery Solved'; UC San Diego / Scripps; Norris et al., PLOS ONE (2014) (2-5 m/min)"},
+    {"claim": "In one event, rocks three football fields apart began moving at the same time and traveled over 60 m (200 ft); the paper records more than 60 rocks moving on 20 December 2013", "source": "National Park Service, 'Mystery Solved'; UC San Diego / Scripps; Norris et al., PLOS ONE (2014)"},
+    {"claim": "The team had not seen the biggest rocks move and asked whether they move the same way (Richard Norris: 'we have not seen the really big boys move out there')", "source": "National Park Service, 'Mystery Solved'"}
+  ]
+}

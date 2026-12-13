@@ -1,0 +1,37 @@
+{
+  "title": "The Island of the Dolls",
+  "number": 15,
+  "lines": [
+    {"say": "Hundreds of old dolls hang from these trees.", "head": "The Island of the *Dolls*"},
+    {"say": "It sits in the canals of Xochimilco, in Mexico City.", "head": "*Xochimilco*, Mexico City"},
+    {"say": "You reach it by trajinera, a brightly painted boat.", "head": "By *trajinera*"},
+    {"say": "In the nineteen fifties, a quiet caretaker moved here.", "head": "A quiet *caretaker*"},
+    {"say": "Then the legend: a girl had drowned in the canal nearby.", "head": "The *legend*", "sfx_at": [["legend", "swell"]]},
+    {"say": "Soon after, he found a doll floating in the water.", "head": "A floating *doll*"},
+    {"say": "He hung it in a tree, to honor her.", "head": "Hung in a *tree*", "sfx_at": [["tree", "ping"]]},
+    {"say": "And he never stopped, fishing dolls from canals and trash.", "head": "He never *stopped*"},
+    {"say": "He even traded his vegetables for more dolls.", "head": "Traded for *dolls*"},
+    {"say": "He hung them as he found them, muddy, missing eyes or arms.", "head": "Just as he *found* them"},
+    {"say": "For about fifty years, the dolls kept multiplying.", "head": "About *fifty* years"},
+    {"say": "Some say they whisper at night. Others say it's just the wind.", "head": "Whispers or *wind*?", "sfx_at": [["whisper", "shimmer"]]},
+    {"say": "Even some of his relatives say he only imagined her.", "head": "Only *imagined*?"},
+    {"say": "No proof of her has ever been found.", "head": "No *proof*"},
+    {"say": "Today his family looks after it, and the dolls still hang.", "head": "The dolls *remain*"},
+    {"say": "Would you spend a night alone on the Island of the Dolls?", "head": "Would *you* stay?"}
+  ],
+  "next": "The Winchester Mystery House",
+  "caption": "A caretaker in Mexico City spent about fifty years hanging old dolls from the trees of one tiny island. Would you spend a night alone on the Island of the Dolls?",
+  "hashtags": ["#StrangeButTrue", "#IslandOfTheDolls", "#Mexico", "#TrueStory"],
+  "poster": "A misty moonlit island in a dark canal: a big twisted tree hung with dozens of old dolls on strings, swaying gently, a small wooden hut with a warm window, a brightly painted trajinera boat at the edge, water lilies, Hoot the owl on a mooring post, headline 'The Island of the Dolls'.",
+  "facts": [
+    {"claim": "Hundreds of old, weathered dolls hang from the trees of a small island (a chinampa) in the canals of Xochimilco, south of central Mexico City", "source": "Atlas Obscura, 'La Isla de las Munecas' ('hundreds' of dolls, about 17 miles south of central Mexico City); Wikipedia, 'The Island of the Dolls' (a chinampa in the Xochimilco channels, 'hundreds of dolls')"},
+    {"claim": "Visitors reach the island by trajinera, the brightly painted flat boats of Xochimilco", "source": "Wikipedia, 'The Island of the Dolls' (reached by trajinera); Wikipedia, 'Trajinera'"},
+    {"claim": "The caretaker, Julian Santana Barrera (not named in the voice), moved to the island in the 1950s; his great-nephew says he began building the site in 1950", "source": "Guinness World Records news, 'The haunting story of the man who built the Island of Dolls' (Oct 2022: 'moved to the island in the 1950s'); Malay Mail / AFP, Sept 2025 (began building the site in 1950)"},
+    {"claim": "Legend (told once, as a legend): a girl drowned in the canal; soon after he found a doll floating in the water and hung it in a tree to honor her (Wikipedia: the next day)", "source": "Wikipedia, 'The Island of the Dolls'; Guinness World Records news; Atlas Obscura"},
+    {"claim": "He kept collecting dolls from the canals and from trash, traded produce he grew for more dolls, and hung them as he found them, dirty and often missing eyes or limbs", "source": "Atlas Obscura, 'La Isla de las Munecas'; Guinness World Records news (rubbish dumps, canals, traded vegetables); Wikipedia (scoured the trash, traded produce)"},
+    {"claim": "He kept adding dolls for about fifty years, until he died in 2001 (his death is not voiced or shown)", "source": "Guinness World Records news ('over the next 50 or so years'; died 2001); Malay Mail / AFP (from 1950 until his death in 2001)"},
+    {"claim": "Some visitors and locals say the dolls whisper or move at night; others say it is just the wind", "source": "Guinness World Records news (locals claim the dolls come alive at night; others say it is just the wind); Wikipedia (visitors report whispering)"},
+    {"claim": "Most accounts, including his relatives, say he only imagined the drowning; no evidence of the girl's existence has been reported", "source": "Atlas Obscura, 'La Isla de las Munecas' ('most others, including his relatives, say Don Julian Santana only imagined the drowning'); Wikipedia, 'The Island of the Dolls'"},
+    {"claim": "After 2001 his family opened the island to visitors; his great-nephew and brothers oversee it (2025); the dolls still hang. Access has varied (Atlas Obscura noted it may be closed in Jan 2025), so the voice does not promise it is open", "source": "Wikipedia, 'The Island of the Dolls'; Malay Mail / AFP, Sept 2025; Atlas Obscura"}
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "title": "Why friends are a health upgrade",
+  "number": 11,
+  "lines": [
+    {
+      "say": "Your friends might be as good for you as quitting smoking.",
+      "head": "Friends: a *health upgrade*?"
+    },
+    {
+      "say": "One big review pooled a hundred forty-eight studies.",
+      "head": "*148* studies",
+      "sfx_at": [
+        [
+          "forty",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Stronger ties meant about fifty percent better survival odds.",
+      "head": "*~50%* better odds",
+      "sfx_at": [
+        [
+          "fifty",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "That's a bigger link than obesity or inactivity showed.",
+      "head": "Bigger than *inactivity*",
+      "sfx_at": [
+        [
+          "bigger",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "The U.S. Surgeon General says about half of adults have felt lonely.",
+      "head": "*1 in 2* felt lonely",
+      "sfx_at": [
+        [
+          "half",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "It also links isolation to heart disease, stroke and dementia.",
+      "head": "Heart, stroke, *dementia*",
+      "sfx_at": [
+        [
+          "heart",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "But these are correlations: health can shape friendships, too.",
+      "head": "Which comes *first*?",
+      "sfx_at": [
+        [
+          "correlations",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "In one experiment, volunteers got cold-virus nose drops.",
+      "head": "A *cold virus* test",
+      "sfx_at": [
+        [
+          "nose",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Those with fewer kinds of relationships caught colds more often.",
+      "head": "Fewer ties, *more colds*",
+      "sfx_at": [
+        [
+          "caught",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "And a Harvard study has tracked lives for over eighty years.",
+      "head": "*80+ years* of lives",
+      "sfx_at": [
+        [
+          "tracked",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "People happiest in their relationships at fifty were healthiest at eighty.",
+      "head": "Happy ties, *healthier at 80*",
+      "sfx_at": [
+        [
+          "healthiest",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Even commuters who chatted with a stranger enjoyed the ride more.",
+      "head": "Say *hi* to strangers",
+      "sfx_at": [
+        [
+          "enjoyed",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Who's one friend you could message today?",
+      "head": "Who will *you* message?",
+      "sfx_at": [
+        [
+          "message",
+          "pop"
+        ]
+      ]
+    }
+  ],
+  "next": "Do blue-light glasses actually work?",
+  "caption": "Big reviews link strong friendships to longer, healthier lives, and even a chat with a stranger can lift your day. Who's one friend you could message today? Not medical advice.",
+  "hashtags": [
+    "#UpgradeDaily",
+    "#Friendship",
+    "#Loneliness",
+    "#Wellbeing"
+  ],
+  "poster": "Deep teal frame: Volt the battery fully charged in the centre, linked by glowing teal lines to a ring of four faceless friend figures in warm colours, a heartbeat line pulsing through the links; headline 'Friends: a health upgrade?'.",
+  "facts": [
+    {
+      "claim": "Evidence MIXED: a meta-analysis of 148 studies (308,849 participants, average follow-up 7.5 years) found people with stronger social relationships had about 50% greater likelihood of survival (odds ratio 1.50); the authors say the effect is comparable with quitting smoking and exceeds well-known risk factors such as obesity and physical inactivity; the studies are observational and varied a lot",
+      "source": "Holt-Lunstad, Smith & Layton, Social Relationships and Mortality Risk: A Meta-analytic Review, PLOS Medicine 2010"
+    },
+    {
+      "claim": "Evidence MIXED: the 2023 US Surgeon General's advisory reports that about half of US adults have experienced loneliness, and links social isolation and loneliness to higher risk of heart disease, stroke and dementia (and likens the mortality risk to smoking up to 15 cigarettes a day)",
+      "source": "US Surgeon General, Our Epidemic of Loneliness and Isolation (HHS, 2023); PBS NewsHour, 2 May 2023"
+    },
+    {
+      "claim": "Evidence MIXED: these findings are associations; people cannot be randomly assigned to isolation, so health may also shape social ties",
+      "source": "Holt-Lunstad et al. 2010, limitations"
+    },
+    {
+      "claim": "Evidence EARLY: in a study of 276 healthy adults given nasal drops containing a common-cold virus, those with the least diverse social networks (1-3 types of relationships) had about 4.2 times the odds of developing a cold compared with those with 6 or more",
+      "source": "Cohen et al., Social ties and susceptibility to the common cold, JAMA 1997; Carnegie Mellon summary, Social Integration and Health: The Case of the Common Cold"
+    },
+    {
+      "claim": "Evidence MIXED: the Harvard Study of Adult Development has followed participants since 1938 (268 Harvard sophomores, later joined by 456 Boston inner-city men); the people most satisfied in their relationships at age 50 were the healthiest at age 80",
+      "source": "Harvard Gazette, Good genes are nice, but joy is better (April 2017), quoting director Robert Waldinger"
+    },
+    {
+      "claim": "Evidence EARLY: in field experiments, Chicago-area train and bus commuters asked to talk with a stranger reported a more positive commute than those asked to sit in solitude, though they had predicted the opposite",
+      "source": "Epley & Schroeder, Mistakenly Seeking Solitude, Journal of Experimental Psychology: General 2014; Chicago Booth press release"
+    }
+  ]
+}

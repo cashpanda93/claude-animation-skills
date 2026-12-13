@@ -1,0 +1,159 @@
+{
+  "title": "How long a habit really takes",
+  "number": 7,
+  "lines": [
+    {
+      "say": "Twenty-one days to build a habit? Science says it's longer.",
+      "head": "21 days? *Longer*"
+    },
+    {
+      "say": "That number comes from an old self-help book, not a habit study.",
+      "head": "From an *old book*",
+      "sfx_at": [
+        [
+          "book",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "People in one classic study picked a daily habit, like lunchtime fruit.",
+      "head": "One *daily* habit"
+    },
+    {
+      "say": "Each day, they rated how automatic it felt.",
+      "head": "How *automatic*?",
+      "sfx_at": [
+        [
+          "automatic",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Typically, it took about sixty-six days to level off.",
+      "head": "About *66 days*",
+      "sfx_at": [
+        [
+          "sixty",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "The range: eighteen days to an estimated two hundred fifty-four.",
+      "head": "18 to *254* days"
+    },
+    {
+      "say": "Exercise habits took about fifty percent longer than eating ones.",
+      "head": "Exercise: *slower*",
+      "sfx_at": [
+        [
+          "longer",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "Missing one day barely mattered, but lots of misses did.",
+      "head": "One miss? *Fine*",
+      "sfx_at": [
+        [
+          "barely",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Early repeats gave the biggest boost, then gains slowed.",
+      "head": "Fast start, then *plateau*"
+    },
+    {
+      "say": "A recent review of twenty studies agreed: often two months or more.",
+      "head": "*Two months* or more",
+      "sfx_at": [
+        [
+          "months",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Morning habits, and ones you choose yourself, stuck better.",
+      "head": "Morning, *your choice*",
+      "sfx_at": [
+        [
+          "stuck",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "So if day twenty-one feels hard, you're right on schedule.",
+      "head": "You're *on schedule*",
+      "sfx_at": [
+        [
+          "schedule",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "What habit are you on day one of?",
+      "head": "Your *day one*?",
+      "sfx_at": [
+        [
+          "one",
+          "pop"
+        ]
+      ]
+    }
+  ],
+  "next": "Do you really need eight glasses of water?",
+  "caption": "The 21-day habit rule comes from an old self-help book; studies point to about two months, give or take a lot. What habit are you on day one of? Not medical advice.",
+  "hashtags": [
+    "#UpgradeDaily",
+    "#HabitScience",
+    "#Habits",
+    "#Biohacking"
+  ],
+  "poster": "Deep teal frame: a calendar with day 21 struck through and a gold path running on to a glowing 66 flag, Volt the battery climbing the path; headline '21 days? Longer'.",
+  "facts": [
+    {
+      "claim": "Evidence STRONG: the popular '21 days' idea traces to Maxwell Maltz's 1960 book Psycho-Cybernetics, which said it usually takes a minimum of about 21 days to see a change in a mental image (for example after plastic surgery); it was not a habit-formation study",
+      "source": "UCL Behavioural Science and Health blog, Busting the 21 days habit formation myth (2012)"
+    },
+    {
+      "claim": "Evidence MIXED: in a 12-week study (96 recruited, 82 completed), people chose one daily eating, drinking or activity behaviour tied to a cue (e.g. a piece of fruit with lunch) and rated its automaticity each day",
+      "source": "Lally et al., How are habits formed: Modelling habit formation in the real world, European Journal of Social Psychology 2010; BPS Research Digest summary"
+    },
+    {
+      "claim": "Evidence MIXED: the typical (median) time for automaticity to level off was about 66 days, ranging from 18 days to a predicted 254 days; about half the participants had not reached a habit-level score by 84 days",
+      "source": "Lally et al. 2010; UCL news, How long does it take to form a habit? (2009); BPS Research Digest"
+    },
+    {
+      "claim": "Evidence EARLY: in that study, exercise behaviours took about 1.5 times as long to plateau as eating or drinking behaviours",
+      "source": "BPS Research Digest summary of Lally et al. 2010"
+    },
+    {
+      "claim": "Evidence EARLY: missing a single day had little effect on habit formation, but many missed repetitions lowered the automaticity people reached",
+      "source": "UCL news 2009; BPS Research Digest summary of Lally et al. 2010"
+    },
+    {
+      "claim": "Evidence EARLY: the most common pattern was large automaticity gains from early repetitions, shrinking to a plateau",
+      "source": "BPS Research Digest summary of Lally et al. 2010"
+    },
+    {
+      "claim": "Evidence MIXED: a systematic review of 20 studies (2,601 participants) found median habit formation times of 59 to 66 days (means 106 to 154 days, individual range 4 to 335 days) in the four studies that reported it, and concluded habits typically take about 2 to 5 months, refuting the 21-day notion",
+      "source": "Time to Form a Habit: A Systematic Review and Meta-Analysis of Health Behaviour Habit Formation and Its Determinants, Healthcare (Basel) 2024 (PMC11641623)"
+    },
+    {
+      "claim": "Evidence EARLY: in that review, morning practice and self-selected behaviours were linked to stronger habits",
+      "source": "the same review, Healthcare (Basel) 2024"
+    },
+    {
+      "claim": "Evidence MIXED (inference): since typical times run around two months or more, still finding a new habit effortful at day 21 is expected",
+      "source": "Lally et al. 2010; the 2024 systematic review in Healthcare (Basel)"
+    }
+  ]
+}

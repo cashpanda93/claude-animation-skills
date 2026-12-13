@@ -1,0 +1,39 @@
+{
+  "title": "Earth's Natural Nuclear Reactor",
+  "number": 17,
+  "lines": [
+    {"say": "Earth once built its own nuclear reactor.", "head": "Earth's own *reactor*"},
+    {"say": "In nineteen seventy two, French scientists checked uranium ore", "head": "*1972*, France"},
+    {"say": "from the Oklo mine, in Gabon, Africa.", "head": "The *Oklo* mine"},
+    {"say": "Some of its rare uranium two thirty five was missing.", "head": "Fuel *missing*", "sfx_at": [["missing", "ping"]]},
+    {"say": "Uranium is the same everywhere, even in Moon rocks.", "head": "Same *everywhere*"},
+    {"say": "But this ore came up short.", "head": "Came up *short*"},
+    {"say": "In the rock, they found leftovers of nuclear fission.", "head": "Fission *leftovers*"},
+    {"say": "That uranium had been burned, nearly two billion years ago.", "head": "Nearly *2 billion* years", "sfx_at": [["billion", "reveal"]]},
+    {"say": "The rock had been a natural nuclear reactor.", "head": "A *natural* reactor"},
+    {"say": "Back then, uranium was richer, like power plant fuel today.", "head": "*Richer* fuel"},
+    {"say": "Groundwater seeped in and slowed the neutrons, starting a chain reaction.", "head": "*Water* starts it"},
+    {"say": "The heat boiled the water off, and it shut down.", "head": "Heat *stops* it"},
+    {"say": "Then water returned, and it switched back on.", "head": "Back *on* again", "sfx_at": [["switched", "swell"]]},
+    {"say": "Trapped gas hints at thirty minutes on, then hours of rest.", "head": "*30* minutes on"},
+    {"say": "Off and on, for hundreds of thousands of years.", "head": "Pulsing for *ages*"},
+    {"say": "Much of its waste barely moved, a lesson for nuclear storage.", "head": "Waste that *stayed*"},
+    {"say": "It's the only natural reactor ever found. Could there be another?", "head": "Any *others*?"}
+  ],
+  "next": "Death Valley's Sailing Stones",
+  "caption": "In 1972, uranium from a mine in Gabon turned up missing some of its fuel, because nature had already run it as a nuclear reactor almost two billion years ago. Could there be another one hiding somewhere?",
+  "hashtags": ["#StrangeButTrue", "#Oklo", "#Science", "#TrueStory"],
+  "poster": "A night cutaway of the Earth in Gabon: a dark rainforest skyline and starry purple sky on top, and below the ground a cross-section of layered rock with a lens of ore glowing bright green like a reactor core, a glowing atom at its heart, groundwater drops seeping down through cracks and wisps of steam rising out of it, Hoot the owl standing on the surface peering down wide-eyed, headline 'Earth's own reactor'.",
+  "facts": [
+    {"claim": "In 1972 French scientists analysing uranium at the Pierrelatte (Tricastin) plant found ore from the Oklo mine in Gabon short of uranium-235; the CEA announced it in September 1972", "source": "IAEA, 'Oklo - A Nuclear Reactor' (June 1972 analysis at Pierrelatte, presented September 1972); Wikipedia, 'Natural nuclear fission reactor' (May 1972 mass spectrometry at Tricastin/Pierrelatte, CEA announcement 25 September 1972); IAEA Bulletin 59-2 (2018)"},
+    {"claim": "Normal uranium holds 0.720% U-235, the same in Earth rocks, Moon rocks and meteorites; the Oklo sample held 0.717% (IAEA gives 0.7202% vs 0.7171%)", "source": "Scientific American, 'The Workings of an Ancient Nuclear Reactor' (Meshik); IAEA Bulletin 59-2; IAEA, 'Oklo - A Nuclear Reactor'"},
+    {"claim": "Fission products found in the ore showed the U-235 had been used up by natural fission", "source": "IAEA Bulletin 59-2 ('fission products ... confirmed that fission had occurred naturally'); Scientific American (Meshik)"},
+    {"claim": "The reactions happened about 1.7 to 2 billion years ago (sources differ: IAEA Bulletin and Scientific American say about 2 billion, Wikipedia about 1.7 billion, IAEA 'Oklo' about 1.8 billion), so the voice says 'nearly two billion years ago'", "source": "IAEA Bulletin 59-2; Scientific American (Meshik); Wikipedia, 'Natural nuclear fission reactor'; IAEA, 'Oklo - A Nuclear Reactor'"},
+    {"claim": "Back then U-235 made up about 3% of uranium, similar to the enriched fuel used in most modern power stations; today it is about 0.72%, too low for a natural reactor", "source": "Scientific American (Meshik: 'roughly 3 percent'); Wikipedia (about 3.1%); IAEA, 'Oklo - A Nuclear Reactor' (over 3%)"},
+    {"claim": "Groundwater acted as a moderator, slowing neutrons so the chain reaction could run; when the heat boiled the water away the reaction stopped until water returned", "source": "Scientific American (Meshik); IAEA Bulletin 59-2; IAEA, 'Oklo - A Nuclear Reactor'"},
+    {"claim": "Xenon trapped in aluminium phosphate grains suggests the reactor ran about 30 minutes, then rested at least 2.5 hours (voiced as 'thirty minutes on, then hours of rest')", "source": "Scientific American (Meshik, based on Meshik et al., Physical Review Letters 2004); Wikipedia ('about 30 minutes' then '2 hours 30 minutes' cooling)"},
+    {"claim": "Fission ran off and on for a few hundred thousand years, at probably under 100 kW", "source": "Scientific American (Meshik: hundreds of thousands of years); Wikipedia (a few hundred thousand years, under 100 kW); American Nuclear Society, 'Oklo: Natural Nuclear Reactors' ('off and on' for hundreds of thousands of years)"},
+    {"claim": "Most non-volatile fission products and actinides moved only centimetres, so Oklo is studied as a natural analogue for nuclear waste storage (voiced as 'much of its waste barely moved')", "source": "Wikipedia, 'Natural nuclear fission reactor'; American Nuclear Society ('natural analog' for waste management and long-term repositories)"},
+    {"claim": "Oklo, with about 16 reactor zones, is the only known natural nuclear reactor site", "source": "Wikipedia ('the only known location'; sixteen sites); Scientific American (16 areas in the Oklo and Okelobondo mines)"}
+  ]
+}

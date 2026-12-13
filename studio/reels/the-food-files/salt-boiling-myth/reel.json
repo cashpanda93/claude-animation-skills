@@ -1,0 +1,35 @@
+{
+  "title": "Salt doesn't make water boil faster",
+  "number": 17,
+  "lines": [
+    {"say": "Think salt makes your pasta water boil faster? Nope.", "head": "Faster *boil*?", "sfx_at": [["boil", "tick"]]},
+    {"say": "Salt actually raises water's boiling point a little.", "head": "Boiling point *up*"},
+    {"say": "Salt makes it harder for water to escape as steam.", "head": "Harder to *escape*"},
+    {"say": "But how much? Barely anything.", "head": "How *much*?", "sfx_at": [["barely", "pop"]]},
+    {"say": "Make water nearly as salty as the sea,", "head": "Sea-salty *water*"},
+    {"say": "and it boils only about half a degree hotter.", "head": "Just *+0.5°C*", "sfx_at": [["half", "swell"]]},
+    {"say": "A pinch in your pasta pot? Even less.", "head": "A pinch: *even less*"},
+    {"say": "Salty water does heat up a bit faster,", "head": "Heats a bit *faster*"},
+    {"say": "but it also has to get hotter before it boils.", "head": "Higher *finish line*"},
+    {"say": "One chemist says any difference is mere seconds, if that.", "head": "Mere *seconds*"},
+    {"say": "And that whoosh of bubbles when salt hits hot water?", "head": "That *whoosh*?", "sfx_at": [["whoosh", "shimmer"]]},
+    {"say": "Salt grains just give bubbles new places to form.", "head": "Bubble *starters*"},
+    {"say": "A trick of the eye, not a faster boil.", "head": "Not *faster*"},
+    {"say": "So why salt pasta water at all? Flavour!", "head": "It's for *flavour*", "sfx_at": [["flavour", "ping"]]},
+    {"say": "Pasta soaks up salty water, so it's seasoned all through.", "head": "Seasoned *inside*"},
+    {"say": "Do you salt before the water boils, or after?", "head": "Before or *after*?"}
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "How Swiss cheese gets its holes",
+  "caption": "A pinch of salt doesn't make your pasta water boil faster; it's there for flavour. Do you salt before the water boils, or after?",
+  "hashtags": ["#TheFoodFiles", "#FoodScience", "#KitchenHacks", "#Pasta"],
+  "poster": "Warm kitchen counter: a big steel pasta pot steaming on a gas burner, a glass salt shaker tipped over it pouring a stream of white grains, a stopwatch beside it with a red 'MYTH!' stamp slanting across, headline 'Faster boil?'.",
+  "facts": [
+    {"claim": "Dissolved salt raises the boiling point of water (any solute that stays in the water does); salt makes it harder for water molecules to escape, giving salt water a higher boiling point", "source": "University of Illinois Physics, Ask the Van Q&A 'Salt and the Boiling Point of Water'; Live Science, 'Does salt make water boil faster?' (Lee Giddings, Middlebury College)"},
+    {"claim": "The rise is small: about 0.5 C for water with 29.2 grams of salt per kilogram of water (seawater is about 3.5 percent salt, so this is 'nearly as salty as the sea'); you'd need over 100 grams of salt per litre for a couple of degrees", "source": "University of Illinois Physics, Ask the Van 'Boiling and Freezing Points of Pure and Salty Water'; Live Science (seawater about 3.5 percent salt); LibreTexts Chemistry (CK-12) 16.14 'Boiling Point Elevation'"},
+    {"claim": "Typical pasta water is much less salty (America's Test Kitchen: 1 tablespoon of table salt per 4 quarts of water), so the effect is smaller still (script says 'even less', no number)", "source": "America's Test Kitchen, 'How salty should your pasta water be?'; proportional scaling per Ask the Van"},
+    {"claim": "Salt water has a lower heat capacity so it heats up a bit faster, but it also has to reach a higher temperature to boil; a chemist calls the difference 'mere seconds, if even that' and negligible", "source": "Live Science, 'Does salt make water boil faster?' (Lee Giddings, Middlebury College)"},
+    {"claim": "The burst of bubbles when salt is added to nearly boiling water comes from the salt giving steam bubbles places to form (nucleation), not from faster boiling", "source": "University of Illinois Physics, Ask the Van (Mike W., 2012); Tasting Table, 'The Optical Illusion Behind Salting Boiling Water' (citing J. Kenji Lopez-Alt, The Food Lab, 2015)"},
+    {"claim": "Cooks salt pasta water for flavour: the pasta absorbs the salty water as it swells, and salting the water is the best way to get evenly seasoned noodles", "source": "University of Illinois Extension, 'Should you salt the water to cook pasta?' (2014); America's Test Kitchen; LibreTexts Chemistry (salt added to pasta water for flavour)"}
+  ]
+}
