@@ -11,3 +11,5 @@ s+='\nconst SPEC='+json.dumps(spec)+';\n'+''.join('SHOTS.push(buildShot(SPEC.sho
 open('web/shots.js','w').write(s)
 open('audio.py','w').write("exec(compile(open('../series/audio_gen.py').read(),'audio_gen','exec'))\n")
 PY
+# check the spec before anything renders (text widths, word cues, shot lengths); stops the build on a broken cue
+python3 "$R/series/lint.py" "$D"

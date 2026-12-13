@@ -1,0 +1,97 @@
+{
+ "video": "/home/user/claude-animation-skills/reels/couture-43/couture-43.mp4",
+ "channel": "mma-in-30-seconds",
+ "format": "short",
+ "date": "2026-12-13",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 35.3,
+  "has_audio": true
+ },
+ "lufs": -14.4,
+ "true_peak": -0.7,
+ "cuts": 20,
+ "avg_shot": 1.68,
+ "longest_shot": 5.4,
+ "checks": [
+  {
+   "check": "frame size",
+   "ok": true,
+   "value": "1080x1920",
+   "want": "1080x1920",
+   "hard": true
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "value": 30.0,
+   "want": "30 or 60",
+   "hard": false
+  },
+  {
+   "check": "length for format",
+   "ok": true,
+   "value": 35.3,
+   "want": "20-45 s (short)",
+   "hard": false
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "value": -14.4,
+   "want": "-14 LUFS (+-1.5)",
+   "hard": true
+  },
+  {
+   "check": "true peak",
+   "ok": false,
+   "value": -0.7,
+   "want": "<= -1.0 dBTP",
+   "hard": false
+  },
+  {
+   "check": "opening not black",
+   "ok": true,
+   "value": [],
+   "want": "picture on frame 1",
+   "hard": true
+  },
+  {
+   "check": "opening moves",
+   "ok": true,
+   "value": [],
+   "want": "motion in the first second",
+   "hard": true
+  },
+  {
+   "check": "first visual change",
+   "ok": false,
+   "value": 3.1,
+   "want": "<= 3 s",
+   "hard": false
+  },
+  {
+   "check": "average shot length",
+   "ok": true,
+   "value": 1.68,
+   "want": "<= 2.5 s",
+   "hard": false
+  },
+  {
+   "check": "longest frozen stretch",
+   "ok": true,
+   "value": 0.0,
+   "want": "<= 3.0 s",
+   "hard": false
+  },
+  {
+   "check": "dead air mid-reel",
+   "ok": true,
+   "value": [],
+   "want": "no silence over 1 s before the end",
+   "hard": false
+  }
+ ]
+}
