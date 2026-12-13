@@ -1,0 +1,97 @@
+{
+ "video": "/home/user/claude-animation-skills/reels/ufc-wwe-tko/ufc-wwe-tko.mp4",
+ "channel": "mma-in-30-seconds",
+ "format": "short",
+ "date": "2026-12-13",
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 34.1,
+  "has_audio": true
+ },
+ "lufs": -14.1,
+ "true_peak": 1.3,
+ "cuts": 16,
+ "avg_shot": 2.01,
+ "longest_shot": 5.23,
+ "checks": [
+  {
+   "check": "frame size",
+   "ok": true,
+   "value": "1080x1920",
+   "want": "1080x1920",
+   "hard": true
+  },
+  {
+   "check": "frame rate",
+   "ok": true,
+   "value": 30.0,
+   "want": "30 or 60",
+   "hard": false
+  },
+  {
+   "check": "length for format",
+   "ok": true,
+   "value": 34.1,
+   "want": "20-45 s (short)",
+   "hard": false
+  },
+  {
+   "check": "loudness",
+   "ok": true,
+   "value": -14.1,
+   "want": "-14 LUFS (+-1.5)",
+   "hard": true
+  },
+  {
+   "check": "true peak",
+   "ok": false,
+   "value": 1.3,
+   "want": "<= -1.0 dBTP",
+   "hard": false
+  },
+  {
+   "check": "opening not black",
+   "ok": true,
+   "value": [],
+   "want": "picture on frame 1",
+   "hard": true
+  },
+  {
+   "check": "opening moves",
+   "ok": true,
+   "value": [],
+   "want": "motion in the first second",
+   "hard": true
+  },
+  {
+   "check": "first visual change",
+   "ok": true,
+   "value": 2.3,
+   "want": "<= 3 s",
+   "hard": false
+  },
+  {
+   "check": "average shot length",
+   "ok": true,
+   "value": 2.01,
+   "want": "<= 2.5 s",
+   "hard": false
+  },
+  {
+   "check": "longest frozen stretch",
+   "ok": true,
+   "value": 0.0,
+   "want": "<= 3.0 s",
+   "hard": false
+  },
+  {
+   "check": "dead air mid-reel",
+   "ok": true,
+   "value": [],
+   "want": "no silence over 1 s before the end",
+   "hard": false
+  }
+ ]
+}
