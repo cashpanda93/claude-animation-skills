@@ -178,3 +178,11 @@ Newest at the bottom. Format: playbook/README.md.
 - Still weak: figure silhouettes are minimal; many shots are map-only.
 - Change for the next reel (one, specific): topic 18 (QWERTY, stick-figure): show the typewriter jam problem with big keys and a before/after layout.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-13 18-qwerty (explainer, 74.76 s)
+- Measured: 10 cuts, average shot 6.8 s, longest 17.0 s, -14.1 LUFS, peak -1.7 dBTP. Flags: first visual change, average shot length.
+- Scorecard (1-5, see playbook/SCORECARD.md): hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35
+- Better than last time: one big key or typewriter per shot, and the contact-sheet pass caught several title/caption overlaps before the build.
+- Still weak: hammer-jam visual is basic; crowd shot is generic.
+- Change for the next reel (one, specific): topic 19 (Nobel, painterly): build around Nobel's obituary newspaper and the dynamite crate as focal objects.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
