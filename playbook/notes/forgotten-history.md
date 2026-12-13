@@ -121,3 +121,11 @@ Newest at the bottom. Format: playbook/README.md.
 - Change for the next reel (one, specific): topic 11 (painterly): Marie Tharp's ocean-floor map is the focal object: draw the sea floor in cross-section with a rift valley, not people.
 - Technical lesson: drawStick treats hat:false as the default bandana; pass hat:'none'.
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-13 11-tharp (long, 118.47 s)
+- Measured: 14 cuts, average shot 7.9 s, longest 34.73 s, -14.0 LUFS, peak -1.7 dBTP. Flags: first visual change, average shot length.
+- Scorecard (1-5, see playbook/SCORECARD.md): hook 4, pacing 4, visuals 4, captions 4, sound 4, story 5, ending 4 = 29/35
+- Better than last time: ocean cross-section and rift valley as the focal object carried the story; 28 distinct focal shots, no repeated frames.
+- Still weak: sea floor profile reads lumpy rather than mountainous; map sheet floats above the desk; scene detection flags slow camera moves.
+- Change for the next reel (one, specific): topic 12 (stick-figure): show the dwarf-wheat yield jump as a bar/field comparison, one big number per shot.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
