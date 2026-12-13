@@ -1,0 +1,37 @@
+{
+  "title": "The egg float test",
+  "number": 14,
+  "lines": [
+    {"say": "Drop an egg in water. If it floats, is it bad?", "head": "Floats = *bad*?", "sfx_at": [["floats", "tick"]]},
+    {"say": "Not exactly. A floating egg is just older.", "head": "Just *older*"},
+    {"say": "Every eggshell has thousands of tiny pores.", "head": "Thousands of *pores*", "sfx_at": [["pores", "shimmer"]]},
+    {"say": "A new egg cools and shrinks a little.", "head": "It *shrinks*"},
+    {"say": "That pulls in air, making a pocket at the wide end.", "head": "An *air pocket*", "sfx_at": [["pocket", "pop"]]},
+    {"say": "Day by day, water and gas escape through the pores.", "head": "Slowly *leaking*"},
+    {"say": "Air sneaks in to replace them, so the pocket grows.", "head": "The pocket *grows*"},
+    {"say": "Fresh eggs sink and lie flat.", "head": "Fresh: *flat*"},
+    {"say": "Older ones still sink, but stand up on one end.", "head": "Older: *stands up*"},
+    {"say": "Old enough, and that big air pocket floats it!", "head": "Old: it *floats*", "sfx_at": [["floats", "swell"]]},
+    {"say": "But floating doesn't mean spoiled.", "head": "Not *spoiled*"},
+    {"say": "Food safety experts say a floater may still be safe.", "head": "May be *safe*"},
+    {"say": "And the test can't spot germs like salmonella.", "head": "Can't spot *germs*"},
+    {"say": "So crack it into a bowl. Bad eggs smell awful.", "head": "Do the *sniff test*", "sfx_at": [["crack", "pop"]]},
+    {"say": "Bonus: older eggs often peel more easily.", "head": "Easier to *peel*", "sfx_at": [["bonus", "ping"]]},
+    {"say": "Have you ever tried the float test? What happened?", "head": "Sink or *float*?"}
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "The Caesar salad was invented in Mexico",
+  "caption": "A floating egg isn't automatically a bad egg: it's an older one with a bigger air pocket. Have you ever tried the float test?",
+  "hashtags": ["#TheFoodFiles", "#FoodScience", "#EggTest", "#KitchenHacks"],
+  "poster": "Warm kitchen counter: a tall glass of water with a white egg bobbing at the top and a tiny air bubble glowing inside its wide end, a sunken egg lying flat in a second glass, a red 'BAD EGG?' stamp slanting across, a big question mark, Chef Tomato surprised, headline 'Floats = bad?'.",
+  "facts": [
+    {"claim": "An egg that floats is older because its air cell has grown large enough to make it buoyant; it is lower in quality but may still be safe to use", "source": "USDA FSIS, 'Shell Eggs from Farm to Table'; University of Nebraska-Lincoln Extension, 'Is an egg that floats still fresh?'"},
+    {"claim": "An eggshell has thousands of tiny pores (Penn State Extension: about 7,000; Exploratorium: as many as 17,000; script says 'thousands')", "source": "Penn State Extension 4-H embryology, 'The Parts of the Egg'; Exploratorium, 'Science of Cooking: Egg Composition'"},
+    {"claim": "After an egg is laid, its contents cool and contract, drawing air in through pores at the large end to form the air cell", "source": "Penn State Extension, 'The Parts of the Egg'; Exploratorium; USDA FSIS"},
+    {"claim": "Over time moisture and carbon dioxide escape through the pores and air enters, so the air cell grows as the egg ages", "source": "USDA FSIS, 'Shell Eggs from Farm to Table'; UW-Madison Extension, 'No Bad Eggs: Internal Egg Quality'"},
+    {"claim": "Eggs that sink and lie flat are likely fresh; eggs that sink but stand upright are older but may still be safe; eggs that float are older, and floating alone does not prove spoilage", "source": "Utah State University Extension, 'How can I tell if eggs have gone bad?'"},
+    {"claim": "The float test estimates age but cannot tell whether an egg is safe or detect bacteria such as Salmonella", "source": "Utah State University Extension; UW-Madison Extension (float test 'mostly tests the age of the egg')"},
+    {"claim": "Crack the egg into a separate bowl and check for an off odor or unusual appearance; a spoiled egg has an unpleasant odor when broken open", "source": "USDA FSIS; University of Nebraska-Lincoln Extension"},
+    {"claim": "Older eggs tend to peel more easily after boiling as moisture loss enlarges the air cell and the white becomes more alkaline (script hedges: 'often')", "source": "University of Southern Queensland / The Conversation, food scientist on peeling boiled eggs (2025)"}
+  ]
+}

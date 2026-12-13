@@ -15,4 +15,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #11 sharks-older-than-trees: Sharks are older than trees (built)
 - #12 wombats-poop-cubes: Wombats poop cubes (built)
 - #13 more-trees-than-stars: More trees on Earth than stars in our galaxy (built)
-- #14 your-body-glows: Your body glows in the dark, just too faintly to see (planned)
+- #14 your-body-glows: Your body glows in the dark, just too faintly to see (built)
+- #15 bees-understand-zero: Bees understand zero (planned)

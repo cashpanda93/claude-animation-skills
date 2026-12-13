@@ -1,0 +1,35 @@
+{
+  "title": "Your body glows",
+  "number": 14,
+  "lines": [
+    {"say": "Your body is glowing right now, you just can't see it.", "head": "Your body *glows*"},
+    {"say": "In 2009, scientists filmed five men in total darkness.", "head": "Filmed in *darkness*"},
+    {"say": "Their camera could catch single particles of light.", "head": "Single *photons*", "sfx_at": [["particles", "ping"]]},
+    {"say": "And their skin was faintly glowing.", "head": "A faint *glow*"},
+    {"say": "That glow is about a thousand times too weak for our eyes.", "head": "1,000x too *faint*", "sfx_at": [["thousand", "pop"]]},
+    {"say": "It's not body heat; some of the warmest spots barely glowed.", "head": "Not body *heat*"},
+    {"say": "The likely source: turning food into energy makes free radicals.", "head": "Free *radicals*"},
+    {"say": "Their reactions release a tiny bit of energy as light.", "head": "Energy as *light*"},
+    {"say": "Faces glowed the most, especially the cheeks.", "head": "Brightest: *cheeks*", "sfx_at": [["cheeks", "shimmer"]]},
+    {"say": "The glow was dimmest in the morning,", "head": "Dim in the *morning*"},
+    {"say": "and brightest around four in the afternoon.", "head": "Peak: *4 PM*", "sfx_at": [["four", "tick"]]},
+    {"say": "Only five men were tested, so there's more to learn.", "head": "A *small* study"},
+    {"say": "In 2025, mice glowed too, then dimmed after death.", "head": "Mice glow *too*", "sfx_at": [["mice", "reveal"]]},
+    {"say": "If you could see your glow, where would you look first?", "head": "Where would *you* look?"}
+  ],
+  "next": "Bees understand zero",
+  "caption": "Your body gives off a real glow, about a thousand times too faint for your eyes to see. If you could see your glow, where would you look first?",
+  "hashtags": ["#MindblownMinute", "#DidYouKnow", "#HumanBody", "#ScienceFacts"],
+  "poster": "A dark room with a faceless silhouette giving off a soft gold-and-cyan glow that is brightest on the cheeks, a crossed-out eye icon with a TOO FAINT tag, a gold YOU GLOW! badge, Spark the lightbulb gasping, headline 'Your body glows'.",
+  "facts": [
+    {"claim": "In a 2009 study, five healthy male volunteers in their 20s were imaged in complete darkness every three hours from 10:00 to 22:00 over three days", "source": "Kobayashi, Kikuchi & Okamura, 'Imaging of ultraweak spontaneous photon emission from human body displaying diurnal rhythm', PLoS ONE 4(7): e6256 (2009), PMC2707605; National Geographic, 'Photographing the glow of the human body'"},
+    {"claim": "They used a cooled CCD camera (-120 C) in a light-tight room; National Geographic describes it as able to detect light at the level of single photons", "source": "Kobayashi et al., PLoS ONE (2009); National Geographic"},
+    {"claim": "The emission is about 1000 times lower than the sensitivity of the naked eye", "source": "Kobayashi et al., PLoS ONE (2009); National Geographic ('a thousand times less intense than the sensitivity of the human eye')"},
+    {"claim": "The glow is not simply body heat: infrared imaging showed some of the hottest areas emitted very few photons", "source": "National Geographic, 'Photographing the glow of the human body'"},
+    {"claim": "Proposed source (hedged as 'likely'): free radicals from energy metabolism produce excited molecules via lipid peroxidation and reactive oxygen species, and that energy is given off as light through fluorophores; the mechanism is proposed, not directly measured", "source": "Kobayashi et al., PLoS ONE (2009); National Geographic"},
+    {"claim": "The face glowed more than the body; the cheeks were brightest, then the upper neck and forehead", "source": "Kobayashi et al., PLoS ONE (2009)"},
+    {"claim": "Emission was weakest in the morning (10:00) and peaked around 16:00, with cheek emission at 16:00 about double the 10:00 value", "source": "Kobayashi et al., PLoS ONE (2009); National Geographic ('strongest in the late afternoon')"},
+    {"claim": "Only five male volunteers were imaged, so it is unclear whether the pattern holds for everyone", "source": "National Geographic, 'Photographing the glow of the human body'"},
+    {"claim": "A 2025 study imaged four mice for an hour alive and an hour after death, kept at body temperature; photon emission dropped significantly after death. Reactive oxygen species are a strong contender for the source", "source": "Salari et al., The Journal of Physical Chemistry Letters (2025), doi 10.1021/acs.jpclett.4c03546, via University of Calgary News (2025) and ScienceAlert"}
+  ]
+}

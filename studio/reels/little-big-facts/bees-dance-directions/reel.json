@@ -1,0 +1,32 @@
+{
+  "title": "Bees dance directions",
+  "number": 14,
+  "lines": [
+    {"say": "Honey bees dance to tell friends where flowers are!", "head": "Bees *dance*!"},
+    {"say": "Hi, I'm Pip! Let's peek inside a beehive.", "head": "Peek *inside*"},
+    {"say": "A bee finds yummy flowers, then flies home with the news.", "head": "Flowers *found*!"},
+    {"say": "The hive is dark, so friends follow close behind her.", "head": "Dancing in the *dark*"},
+    {"say": "She runs straight and wiggles her body. That's the waggle!", "head": "The *waggle*!", "sfx_at": [["waggle", "shimmer"]]},
+    {"say": "Then she loops around and waggles again, like a number eight.", "head": "A number *8*"},
+    {"say": "Waggling straight up means: fly toward the sun!", "head": "Up means *sun*!", "sfx_at": [["sun", "ping"]]},
+    {"say": "A longer waggle means the flowers are farther away.", "head": "Longer = *farther*"},
+    {"say": "She smells like the flowers, and shares a taste of nectar!", "head": "Sniff and *taste*", "sfx_at": [["taste", "pop"]]},
+    {"say": "Then her friends zoom off to find the flowers too!", "head": "Off they *go*!"},
+    {"say": "If you could dance a secret map, where would it lead?", "head": "Your *dance map*?"}
+  ],
+  "cta": "Like, follow, share this with a friend, and comment below. Come back tomorrow for another Little Big Fact!",
+  "next": "Why zebras have stripes",
+  "caption": "Honey bees dance a little map to show their friends the way to flowers! If you could dance a secret map, where would it lead?",
+  "hashtags": ["#LittleBigFacts", "#BeeFacts", "#KidsLearning", "#AnimalFacts"],
+  "poster": "Warm golden honeycomb: a big smiling honey bee mid-waggle on a dotted figure-8 path, a dashed arrow pointing straight up to a bright sun badge, two little bees watching, Pip the fox waving in the corner, headline 'Bees dance!'.",
+  "facts": [
+    {"claim": "The waggle dance tells watching bees two things about a flower patch: how far it is and which direction", "source": "Arizona State University, Ask A Biologist, 'Bee Dance Game' introduction"},
+    {"claim": "The dance is most often used when an experienced forager returns to her colony with a load of food", "source": "NC State Extension, 'Honey Bee Dance Language'"},
+    {"claim": "Bees dance on the vertical comb in their dark nests, using gravity to orient the dance; a few nearby dance followers detect it", "source": "Wikipedia, 'Waggle dance'; University of Sussex LASI, 'Dance language' pamphlet (2011)"},
+    {"claim": "The dance has a figure-of-8 shape: a waggle run, then a return loop on alternating sides", "source": "University of Sussex LASI, 'Dance language' pamphlet (2011)"},
+    {"claim": "The angle of the waggle run from straight up equals the angle of the flowers from the sun; a run straight up means fly toward the sun", "source": "NC State Extension; Wikipedia, 'Waggle dance'; Ask A Biologist"},
+    {"claim": "The length (duration) of the waggle run shows roughly how far away the flower patch is; longer means farther", "source": "Ask A Biologist; University of Sussex LASI; NC State Extension"},
+    {"claim": "The dancing bee smells like the flower patch and also gives the watching bees a taste of the nectar she gathered", "source": "Arizona State University, Ask A Biologist, 'Bee Dance Game' introduction"},
+    {"claim": "Recruits fly to the area the dance indicates, then use flower odour to find the patch (script: 'zoom off to find the flowers')", "source": "NC State Extension, 'Honey Bee Dance Language'"}
+  ]
+}

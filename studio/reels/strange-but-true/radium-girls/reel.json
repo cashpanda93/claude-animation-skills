@@ -1,0 +1,43 @@
+{
+  "title": "The Radium Girls",
+  "number": 14,
+  "lines": [
+    {"say": "These young women glowed in the dark.", "head": "The *Radium* Girls"},
+    {"say": "Around nineteen seventeen, they were hired to paint watch dials.", "head": "Painting *watch dials*"},
+    {"say": "The numbers glowed, because the paint held radium.", "head": "Glowing *radium* paint"},
+    {"say": "Radium was even sold as healthy, in toothpaste and water.", "head": "Sold as *healthy*"},
+    {"say": "To get a sharp tip, they were taught: lip, dip, paint.", "head": "*Lip, dip, paint*", "sfx_at": [["lip", "ping"]]},
+    {"say": "Lips to shape the brush, dip in radium, paint the number.", "head": "Again and *again*"},
+    {"say": "When workers asked if it was safe, the bosses said yes.", "head": "Told it was *safe*"},
+    {"say": "Radium dust made their hair and clothes glow.", "head": "The *ghost* girls", "sfx_at": [["glow", "shimmer"]]},
+    {"say": "Some even painted their nails and teeth, for fun.", "head": "Just for *fun*"},
+    {"say": "But radium settles in bones. Years later, many got very sick.", "head": "A hidden *danger*"},
+    {"say": "In New Jersey, five of them sued the company.", "head": "Five women *sued*"},
+    {"say": "The company stalled, but in nineteen twenty-eight, it paid them.", "head": "The company *paid*"},
+    {"say": "In Illinois, more workers won their case.", "head": "Illinois *wins*"},
+    {"say": "Their fight helped workers win the right to sue employers.", "head": "The right to *sue*", "sfx_at": [["sue", "pop"]]},
+    {"say": "Brush licking was banned, and protective gear came in.", "head": "Brush licking *banned*"},
+    {"say": "Atomic scientists later built safety rules on their cases.", "head": "*Atomic* safety rules"},
+    {"say": "Would you have trusted your boss about that glowing paint?", "head": "Would *you* trust it?"}
+  ],
+  "next": "The Island of the Dolls",
+  "caption": "In the 1920s, young women painted glowing watch dials and were taught to point their brushes with their lips. Would you have trusted your boss about that glowing paint?",
+  "hashtags": ["#StrangeButTrue", "#History", "#RadiumGirls", "#TrueStory"],
+  "poster": "A dark 1920s dial-painting studio at night: a row of faceless young women in bobbed silhouettes at a long workbench, their hair and dresses dusted with tiny green sparkles, a huge glowing green watch dial and a fine brush with a glowing tip in the foreground, a glass jar of glowing paint, Hoot the owl on a shelf, headline 'The Radium Girls'.",
+  "facts": [
+    {"claim": "From about 1917 (the US entry into World War One), young women in New Jersey, Illinois and Connecticut painted glow-in-the-dark numbers on watch and instrument dials", "source": "History.com, 'How the Radium Girls Fought for Workplace Safety'; NIST Taking Measure blog, 'New Jersey's Radium Girls and the NIST-trained scientist who came to their aid'"},
+    {"claim": "The luminous paint was radium mixed with zinc sulfide and glue; U.S. Radium sold it as 'Undark'", "source": "Atomic Heritage Foundation (nuclearmuseum.org), 'Radium Girls'; Science Museum Group blog, 'The Radium Girls'"},
+    {"claim": "Radium was marketed as healthy, in toothpaste, cosmetics and drinking water", "source": "Atomic Heritage Foundation, 'Radium Girls'; Science Museum Group blog"},
+    {"claim": "Workers were told to point their brushes with their lips (lip pointing), the 'lip, dip, paint' method, swallowing a little radium each time", "source": "Wikipedia, 'Radium Girls'; NIST Taking Measure blog; Science Museum Group blog; ORAU Health Physics Museum blog"},
+    {"claim": "When workers asked whether lip pointing was safe, supervisors assured them it was; the company called the work 'perfectly safe'", "source": "NIST Taking Measure blog; Atomic Heritage Foundation"},
+    {"claim": "Radium dust made the workers' hair, faces and clothes glow; they were called 'ghost girls' (Harvard's Cecil Drinker reported their hair, faces and hands were luminous)", "source": "History.com; Atomic Heritage Foundation"},
+    {"claim": "Some painted their nails and teeth with the paint for fun", "source": "Wikipedia, 'Radium Girls'; Science Museum Group blog (nails and teeth)"},
+    {"claim": "The body treats radium like calcium and stores it in bone; many dial painters later became seriously ill (illness named, never shown)", "source": "Atomic Heritage Foundation; ORAU Health Physics Museum blog"},
+    {"claim": "Five New Jersey workers led by Grace Fryer sued U.S. Radium Corporation (filed 1925 per NIST; 1927 per History.com and the Science Museum, so no year is voiced); the company used delay tactics", "source": "NIST Taking Measure blog; History.com; Science Museum Group blog"},
+    {"claim": "In June 1928 the case settled out of court: $10,000 each, a $600 yearly payment, and medical bills paid; the company did not admit liability", "source": "NIST Taking Measure blog; Science Museum Group blog; Atomic Heritage Foundation"},
+    {"claim": "In Illinois, workers led by Catherine Donohue won before the Illinois Industrial Commission in 1938; the US Supreme Court declined Radium Dial's appeal in 1939", "source": "Wikipedia, 'Radium Girls'; History.com"},
+    {"claim": "The case established the right of individual workers to sue employers for damages from labour abuse and was a factor in occupational disease labour law", "source": "Wikipedia, 'Radium Girls'; History.com"},
+    {"claim": "Lip pointing was banned and protective equipment was introduced", "source": "Science Museum Group blog, 'The Radium Girls'; History.com (lip pointing discontinued by the 1930s)"},
+    {"claim": "Manhattan Project doctors based their safety procedures on the dial painters' cases (Louis Hempelmann: 'our procedures were patterned after that'); Robley Evans' studies set a radium body-burden limit of 0.1 microcuries", "source": "Atomic Heritage Foundation; ORAU Health Physics Museum blog; History.com"}
+  ]
+}

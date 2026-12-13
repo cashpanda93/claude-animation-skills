@@ -15,4 +15,5 @@ One line per reel number: slug, title, status. Never repeat or closely overlap a
 - #11 popsicle-left-out-overnight: The Popsicle was a drink left out overnight (built)
 - #12 how-a-smoke-detector-smells-smoke: How a smoke detector smells smoke (built)
 - #13 super-soaker-heat-pump-experiment: The Super Soaker began as a heat pump experiment (built)
-- #14 play-doh-wallpaper-cleaner: Play-Doh started as a wallpaper cleaner (planned)
+- #14 play-doh-wallpaper-cleaner: Play-Doh started as a wallpaper cleaner (built)
+- #15 how-a-qr-code-works: How a QR code stores data (planned)

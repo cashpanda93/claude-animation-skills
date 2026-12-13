@@ -15,4 +15,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #11 the-bloop: The Bloop, the ocean's mystery sound (built)
 - #12 phineas-gage: Phineas Gage and the iron rod (built)
 - #13 great-emu-war: The Great Emu War, when Australia's army fought birds (built)
-- #14 radium-girls: The Radium Girls, the glowing paint and the fight for worker safety (planned)
+- #14 radium-girls: The Radium Girls, the glowing paint and the fight for worker safety (built)
+- #15 island-of-the-dolls: The Island of the Dolls, Xochimilco's island hung with old dolls (planned)
