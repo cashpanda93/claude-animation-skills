@@ -1,0 +1,70 @@
+{
+  "title": "The Huge Country With No Permanent Rivers",
+  "number": 41,
+  "lines": [
+    {
+      "say": "This massive country has not one single permanent river.",
+      "head": "*Zero* Permanent Rivers"
+    },
+    {
+      "say": "Saudi Arabia is the largest country on Earth with no river to the sea.",
+      "head": "*Saudi Arabia* Has None"
+    },
+    {
+      "say": "It only gets about two inches of rain each year, barely a puddle.",
+      "head": "Only *Two Inches* of Rain",
+      "sfx_at": [["puddle.", "ping"]]
+    },
+    {
+      "say": "Instead of rivers, the land has wadis, dry channels that fill after rain.",
+      "head": "*Wadis* Fill After Rain"
+    },
+    {
+      "say": "The longest, Wadi Ar-Rummah, runs about six hundred kilometers.",
+      "head": "*600 Kilometers* Long"
+    },
+    {
+      "say": "Most of the year it's just a dry streambed in the desert.",
+      "head": "Dry *Most* of the Year",
+      "sfx_at": [["desert.", "whoosh"]]
+    },
+    {
+      "say": "So where does a country of thirty million people get its water?",
+      "head": "Where's the *Water* Come From?"
+    },
+    {
+      "say": "Underground aquifers hold ancient water trapped beneath the sand.",
+      "head": "*Ancient Water* Underground"
+    },
+    {
+      "say": "And massive desalination plants turn seawater into drinking water nonstop.",
+      "head": "*Desalination* Turns the Tide",
+      "sfx_at": [["nonstop.", "whoosh"]]
+    },
+    {
+      "say": "Saudi Arabia makes about a fifth of the world's desalinated water.",
+      "head": "*One-Fifth* of World's Supply"
+    },
+    {
+      "say": "No rivers, no lakes, just desert, wells, and the open sea.",
+      "head": "No Rivers, No *Lakes*"
+    },
+    {
+      "say": "It's one of the driest inhabited places ever mapped.",
+      "head": "One of the *Driest* Places",
+      "sfx_at": [["mapped.", "shimmer"]]
+    },
+    {
+      "say": "Like, follow, share, and tell us how you'd survive without a river.",
+      "head": "Could *You* Live Here?"
+    }
+  ],
+  "next": "How much land Mars actually has compared to Earth",
+  "caption": "Saudi Arabia is the largest country on Earth with zero permanent rivers, just dry wadis that fill after rain. It survives on ancient aquifers and desalination instead. How would your city survive without a river?",
+  "hashtags": ["#MapMysteries", "#Geography", "#SaudiArabia", "#MapFacts"],
+  "poster": "A vast golden desert with a dry cracked wadi channel cutting across it and a distant desalination plant silhouette against the sea, bold title text stamped across the top like a map legend.",
+  "facts": [
+    {"claim": "Saudi Arabia has no permanent, naturally flowing rivers; it is widely described as the largest country in the world without a perennial river reaching the sea. Instead it has numerous wadis (seasonal dry riverbeds) that flow only after rain, including the longest, Wadi Ar-Rummah, whose main channel runs roughly 600 km.", "source": "Saudipedia, 'Are There Rivers in Saudi Arabia?'; Wikipedia, 'List of wadis of Saudi Arabia'"},
+    {"claim": "Annual rainfall in much of Saudi Arabia is very low (one estimate puts it around 65mm/year), too little to sustain flowing rivers; most water instead comes from underground aquifers and desalination. Saudi Arabia is the world's largest desalination producer, accounting for roughly a fifth of global desalinated water output.", "source": "World Bank climate data via Saudipedia; Arab News, 'Saudi Arabia produces 20% of global desalinated water, official says'"}
+  ]
+}

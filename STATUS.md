@@ -51,8 +51,11 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 37 | quiz-dead-sea-salt | Map Quiz: How Salty Is the Dead Sea? | built |
 | 38 | greenland-ice-thickness | Greenland's Ice Is Up to 3 Kilometers Thick | built |
 | 39 | gibraltar-14-km | Europe and Africa Are Just 14 Kilometers Apart | built |
+| 40 | why-every-map-is-wrong | Why Every Flat Map Is "Wrong" | built |
+| 41 | saudi-arabia-no-rivers | The Huge Country With No Permanent Rivers (Saudi Arabia) | built |
+| 42 | mars-land-vs-earth-land | Mars Has Almost as Much Land as Earth | built |
 
-**39 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
+**42 Map Mysteries reels are built.** The original 21-reel queue is complete and done; #22+ continues from the planner, in order, skipping duplicates, until usage runs low.
 
 ## 2. MMA in 30 Seconds, series 2 — paused by owner (page already has 20 reels)
 
