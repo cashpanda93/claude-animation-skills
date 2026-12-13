@@ -146,3 +146,11 @@ Newest at the bottom. Format: playbook/README.md.
 - Still weak: bunker figure is a small silhouette; several scenes are dark and similar.
 - Change for the next reel (one, specific): vary palette between consecutive shots (warm vs cold) to avoid sameness in dark scenes. (Series paused after #13 on request; resume ~Dec 20 at topic 14.)
 - Audience numbers (fill in after posting: 3 s hold, average watch, shares):
+
+## 2026-12-13 14-ada (explainer, 84.19 s)
+- Measured: 9 cuts, average shot 8.42 s, longest 21.37 s, -14.0 LUFS, peak -1.1 dBTP. Flags: first visual change, average shot length.
+- Scorecard (1-5, see playbook/SCORECARD.md): hook 4, pacing 4, visuals 4, captions 4, sound 4, story 4, ending 4 = 28/35
+- Better than last time: one focal prop per shot (engine, notes, tombstone); no label overlaps after the contact-sheet pass.
+- Still weak: flat colour rooms repeat; story is long for the short-reel target.
+- Change for the next reel (one, specific): topic 15: keep to 60-75 s (about 150 words) and vary room colours.
+- Audience numbers (fill in after posting: 3 s hold, average watch, shares):
