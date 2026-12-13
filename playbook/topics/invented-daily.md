@@ -20,4 +20,5 @@ One line per reel number: slug, title, status. Never repeat or closely overlap a
 - #16 how-a-lock-works: How a pin tumbler lock works (built)
 - #17 bubble-wrap-wallpaper: Bubble Wrap was meant to be wallpaper (built)
 - #18 how-elevators-stay-safe: Why elevators don't just fall (built)
-- #19 first-traffic-light: The first traffic light exploded (planned; London, 9 Dec 1868, gas leak explosion Jan 1869: the operating constable was badly burned per Smithsonian; some reports say killed, unverified, so do not say it)
+- #19 first-traffic-light: The first traffic light exploded (built)
+- #20 how-wifi-works: How Wi-Fi sends data through the air (planned)

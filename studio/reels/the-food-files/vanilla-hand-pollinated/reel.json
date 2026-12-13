@@ -1,0 +1,150 @@
+{
+  "title": "Vanilla is pollinated by hand",
+  "number": 19,
+  "lines": [
+    {
+      "say": "Almost all vanilla is pollinated by hand!",
+      "head": "Pollinated by *hand*"
+    },
+    {
+      "say": "Vanilla beans are the fruit of an orchid.",
+      "head": "An *orchid* fruit"
+    },
+    {
+      "say": "Each flower opens for only about a day.",
+      "head": "Open *about a day*",
+      "sfx_at": [
+        [
+          "about",
+          "tick"
+        ]
+      ]
+    },
+    {
+      "say": "And a tiny flap blocks its own pollen.",
+      "head": "A tiny *flap*"
+    },
+    {
+      "say": "Even in Mexico, its home, few flowers get pollinated naturally.",
+      "head": "Rare even in *Mexico*"
+    },
+    {
+      "say": "French colonists grew vanilla on Réunion island,",
+      "head": "Off to *Réunion*"
+    },
+    {
+      "say": "but the vines made no beans.",
+      "head": "No *beans*"
+    },
+    {
+      "say": "In eighteen forty one, an enslaved boy named Edmond,",
+      "head": "1841: *Edmond*",
+      "sfx_at": [
+        [
+          "edmond",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "just twelve years old, cracked the puzzle.",
+      "head": "Age *12*"
+    },
+    {
+      "say": "With a thin stick, he lifted the flap,",
+      "head": "Lift the *flap*"
+    },
+    {
+      "say": "and pressed the pollen on with his thumb.",
+      "head": "Press with a *thumb*"
+    },
+    {
+      "say": "Beans grew! His trick spread,",
+      "head": "Beans *grew*!",
+      "sfx_at": [
+        [
+          "beans",
+          "swell"
+        ]
+      ]
+    },
+    {
+      "say": "and Réunion became the world's top vanilla grower for a while.",
+      "head": "World's *top grower*"
+    },
+    {
+      "say": "Edmond was freed in eighteen forty eight, when France ended slavery,",
+      "head": "Free in *1848*"
+    },
+    {
+      "say": "but got no reward and died poor.",
+      "head": "No *reward*"
+    },
+    {
+      "say": "Workers still use his method today, flower by flower.",
+      "head": "Still *his method*",
+      "sfx_at": [
+        [
+          "today",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "Next time you taste vanilla, will you think of Edmond Albius?",
+      "head": "Think of *Edmond Albius*?"
+    }
+  ],
+  "cta": "Like, follow, share, and comment, and come back tomorrow for another Food File!",
+  "next": "Why you shouldn't rinse raw chicken",
+  "caption": "Almost every vanilla bean starts with a human hand, thanks to a trick a 12-year-old boy found in 1841. Will you think of Edmond Albius next time you taste vanilla?",
+  "hashtags": [
+    "#TheFoodFiles",
+    "#FoodHistory",
+    "#Vanilla",
+    "#FoodFacts"
+  ],
+  "poster": "Warm kitchen counter: a big pale yellow-green vanilla orchid flower on a leafy green vine with long green pods hanging below, a thin bamboo stick reaching in to lift the flower's centre, a bundle of dark cured vanilla beans on the counter, a red 'BY HAND!' stamp, headline 'Pollinated by hand'.",
+  "facts": [
+    {
+      "claim": "Almost all vanilla is produced by hand pollination; vanilla is one of the few crops whose yield depends entirely on it",
+      "source": "Gómez-Ramírez et al., 'Frequency and behavior of Melipona stingless bees and orchid bees ... in the Yucatán region of Mexico', 2024 (PMC11268612), abstract and introduction"
+    },
+    {
+      "claim": "Vanilla comes from orchids of the genus Vanilla, mainly V. planifolia; the vanilla bean is the seed pod (fruit), one fruit per flower",
+      "source": "Wikipedia, 'Vanilla'"
+    },
+    {
+      "claim": "V. planifolia flowers are short-lived: 'lasting less than a day' (PMC11268612) and 'last about one day, sometimes less' (Wikipedia); script says 'only about a day'",
+      "source": "Gómez-Ramírez et al. 2024 (PMC11268612), introduction; Wikipedia, 'Vanilla'; National Geographic (Krulwich, 2015)"
+    },
+    {
+      "claim": "A flap, the rostellum, separates the flower's pollen-bearing anther from its stigma, so it must be lifted for pollination",
+      "source": "Wikipedia, 'Vanilla'; Wikipedia, 'Edmond Albius'; National Geographic (Krulwich, 2015)"
+    },
+    {
+      "claim": "Natural pollination of V. planifolia in Mexico is low (about 5 percent fruit set in the Yucatán study); its natural pollinators remain unknown, and the Melipona-bee claim is doubted. Script says only 'few flowers get pollinated naturally'",
+      "source": "PMC11268612 (2024); Linnean Society, 'Edmond Albius: the boy who revolutionised the vanilla industry' (2019)"
+    },
+    {
+      "claim": "French colonists brought vanilla to Réunion (then Île Bourbon), but the plants bore no fruit outside the native range of their pollinator. Sources differ on when (Linnean Society: cuttings in the late 1810s; Wikipedia: the 1820s), so no date is spoken or shown",
+      "source": "Wikipedia, 'Edmond Albius'; Linnean Society (2019); National Geographic (Krulwich, 2015)"
+    },
+    {
+      "claim": "In 1841 Edmond, a 12-year-old enslaved boy on Ferréol Bellier-Beaumont's estate in Sainte-Suzanne, Réunion, found how to hand-pollinate vanilla: lift the rostellum with a thin stick or blade of grass and press the pollen onto the stigma with the thumb. Others (Jean Michel Claude Richard) later claimed the method; the Linnean Society cites Arditti et al. (2009) that Edmond very likely found it independently, so the script avoids 'first' and says 'cracked the puzzle'",
+      "source": "Wikipedia, 'Edmond Albius'; National Geographic (Krulwich, 2015); Europeana, 'Edmond Albius'; Linnean Society (2019)"
+    },
+    {
+      "claim": "After his method spread, Réunion became for a time the world's leading vanilla producer (export figures differ between sources, so none are spoken)",
+      "source": "Wikipedia, 'Edmond Albius'; Europeana, 'Edmond Albius'; National Geographic (Krulwich, 2015)"
+    },
+    {
+      "claim": "Edmond was freed in 1848 when France abolished slavery in its colonies and took the surname Albius (from Latin alba, white, for the flower); efforts to get him a reward or stipend failed, he was never compensated, and he died in poverty in Sainte-Suzanne in 1880",
+      "source": "Wikipedia, 'Edmond Albius'; Linnean Society (2019); Europeana, 'Edmond Albius'; National Geographic (Krulwich, 2015)"
+    },
+    {
+      "claim": "His hand-pollination technique is still used throughout the world today",
+      "source": "Europeana, 'Edmond Albius'; Wikipedia, 'Vanilla'"
+    }
+  ]
+}

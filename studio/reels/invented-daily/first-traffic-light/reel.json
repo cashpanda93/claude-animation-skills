@@ -1,0 +1,38 @@
+{
+  "title": "The first traffic light exploded",
+  "number": 19,
+  "lines": [
+    {"say": "The very first traffic light exploded.", "head": "Traffic light *exploded*?"},
+    {"say": "London, 1868. Streets jammed with horses and carriages.", "head": "London, *1868*"},
+    {"say": "Crossing outside Parliament was a real gamble.", "head": "A risky *crossing*"},
+    {"say": "So a railway manager named Knight borrowed an idea from trains.", "head": "Borrow from *trains*"},
+    {"say": "In December, a tall pillar went up with signal arms.", "head": "Up goes the *signal*", "sfx_at": [["pillar", "swell"]]},
+    {"say": "Arms straight out meant stop. Tilted down meant go carefully.", "head": "*Stop* or go"},
+    {"say": "At night, a gas lamp glowed red or green.", "head": "Red or *green*", "sfx_at": [["green", "shimmer"]]},
+    {"say": "A police officer stood below, working it by hand.", "head": "Worked by *hand*"},
+    {"say": "The Times newspaper called it handsome.", "head": "So *handsome*", "sfx_at": [["handsome", "ping"]]},
+    {"say": "But beneath the pavement, a gas pipe was leaking.", "head": "A hidden *leak*"},
+    {"say": "Gas slowly filled the hollow pillar.", "head": "Gas *builds up*"},
+    {"say": "In January 1869, the lamp exploded.", "head": "January *1869*", "sfx_at": [["exploded", "pop"]]},
+    {"say": "The officer working it was badly burned.", "head": "Badly *burned*"},
+    {"say": "London scrapped it and went back to hand signals.", "head": "*Scrapped*"},
+    {"say": "Traffic lights returned decades later, powered by electricity.", "head": "Back, *electric*", "sfx_at": [["electricity", "reveal"]]},
+    {"say": "Would you have trusted a gas-powered traffic light?", "head": "Would *you* trust it?"}
+  ],
+  "next": "How Wi-Fi sends data through the air",
+  "caption": "In 1868 London got a gas-lit signal with railway-style arms outside Parliament, and within weeks a gas leak made its lamp explode. Would you have trusted a gas-powered traffic light?",
+  "hashtags": ["#InventedDaily", "#Inventions", "#History", "#TrafficLights"],
+  "poster": "Dark circuit-board frame at night: a tall Victorian cast-iron signal pillar with two red-and-white semaphore arms stretched out, its lantern bursting in a soft orange flash with gold glass sparks and grey smoke puffs, red and green glows spilling from the glass, the Westminster clock tower silhouetted behind, a faceless helmeted police constable at the base looking up, an orange 1868 pill, a red BANG! pill and Gizmo the robot amazed, headline 'Traffic light exploded?'.",
+  "facts": [
+    {"claim": "The first traffic signal was installed in London on 9 December 1868, at the junction of Great George Street and Bridge Street outside the Houses of Parliament (History Hit gives 10 December, so the voice says only 'In December')", "source": "Smithsonian Magazine, When the Street Light First Came to London, Disaster Ensued; Wikipedia, J. P. Knight; Wikipedia, History of traffic lights; History Hit"},
+    {"claim": "Westminster's streets were teeming with pedestrians and horse-drawn traffic, and pedestrians, MPs among them, struggled to cross; the Times said a policeman's arm was often a very inadequate defence against accident", "source": "Smithsonian Magazine, Chaotic Traffic From Horse-Drawn Carriages Inspired the World's First Traffic Lights; Wikipedia, History of traffic lights"},
+    {"claim": "It was proposed by John Peake Knight, a railway manager (some sources say railway signalling engineer), and was modelled on railway semaphore signals", "source": "Smithsonian Magazine (railway manager); Wikipedia, J. P. Knight (railway manager and inventor); Wikipedia, History of traffic lights (railway engineer, adapting his railway signalling designs)"},
+    {"claim": "Semaphore arms on a tall pillar (about 20 to 22 feet, so no number is spoken) were used by day: arms horizontal meant stop, arms tilted down meant proceed with caution; at night red and green gas lamps were used", "source": "Smithsonian Magazine, Chaotic Traffic; Wikipedia, History of traffic lights; Wikipedia, J. P. Knight"},
+    {"claim": "A police constable operated it, turning a crank to move the arms and the lantern glass", "source": "Wikipedia, History of traffic lights; Smithsonian Magazine"},
+    {"claim": "The Times called the signal 'extremely simple' and 'handsome'", "source": "Smithsonian Magazine, Chaotic Traffic From Horse-Drawn Carriages Inspired the World's First Traffic Lights"},
+    {"claim": "In January 1869 (Wikipedia gives 2 January) a leaking gas pipe under the pavement let gas fill the hollow pillar and the lamp exploded", "source": "Smithsonian Magazine, When the Street Light First Came to London (leaky pipe under the pavement, hollow tower filled with gas); Wikipedia, History of traffic lights (2 January 1869, gas leak)"},
+    {"claim": "The officer operating it was badly burned; Smithsonian says the explosion severely burned the constable's face and notes that some reports claim he was killed. The reel says only 'badly burned' and never says he died", "source": "Smithsonian Magazine (both articles); Wikipedia, J. P. Knight (badly injuring the policeman)"},
+    {"claim": "The signal was removed and London went back to officers directing traffic by hand", "source": "Smithsonian Magazine, Chaotic Traffic (returned to the old system with a traffic warden directing by hand); Smithsonian, When the Street Light First Came to London (taken down and never replaced)"},
+    {"claim": "Traffic lights returned to London decades later as electric signals in the 1920s (police-operated signals by 1925 and an automatic light in 1926 per Smithsonian; 1929 per Wikipedia), after electric lights spread in US cities from 1912", "source": "Smithsonian Magazine (both articles); Wikipedia, J. P. Knight"}
+  ]
+}

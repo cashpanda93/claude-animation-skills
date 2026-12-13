@@ -20,4 +20,5 @@ One line per reel: number, slug, title, status. Longer backlog with sources: stu
 - #16 mpemba-effect: Can hot water freeze faster than cold? (built)
 - #17 body-bacteria-ratio: Are you mostly bacteria? (built)
 - #18 triple-point: Water can boil and freeze at the same time (built)
-- #19 cleopatra-closer-to-us: Cleopatra lived closer to the Moon landing than to the Great Pyramid (planned; Great Pyramid about 2560 BC, Cleopatra died 30 BC, Moon landing 1969; re-check the dates before building)
+- #19 cleopatra-closer-to-us: Cleopatra lived closer to the Moon landing than to the Great Pyramid (built)
+- #20 oxford-older-than-aztecs: Oxford is older than the Aztec Empire (planned; teaching at Oxford by 1096, Tenochtitlan founded about 1325, Triple Alliance 1428; say 'Aztec Empire', not 'Aztecs', since the Mexica people are older; re-check the dates before building)

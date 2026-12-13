@@ -1,0 +1,133 @@
+{
+  "title": "Cleopatra lived closer to the Moon landing than to the Great Pyramid",
+  "number": 19,
+  "lines": [
+    {
+      "say": "Cleopatra lived closer to the Moon landing,",
+      "head": "Closer to the *Moon*?"
+    },
+    {
+      "say": "than to the building of the Great Pyramid!",
+      "head": "Than the *pyramid*!",
+      "sfx_at": [
+        [
+          "Pyramid",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Sounds wrong, right? Let's do the math.",
+      "head": "Let's do the *math*"
+    },
+    {
+      "say": "The Great Pyramid was built around 2560 BC.",
+      "head": "Built *~2560 BC*"
+    },
+    {
+      "say": "A giant tomb for the pharaoh Khufu.",
+      "head": "Khufu's *tomb*",
+      "sfx_at": [
+        [
+          "Khufu",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "Cleopatra died in 30 BC.",
+      "head": "Her end: *30 BC*"
+    },
+    {
+      "say": "Subtract, and that's over two thousand five hundred years.",
+      "head": "*2,530* years"
+    },
+    {
+      "say": "Now from her to Apollo 11, in 1969.",
+      "head": "Moon landing: *1969*",
+      "sfx_at": [
+        [
+          "Apollo",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "There's no year zero, so that's just under two thousand years.",
+      "head": "*1,998* years"
+    },
+    {
+      "say": "So she lived over five hundred years closer to the Moon landing!",
+      "head": "*500+* years closer",
+      "sfx_at": [
+        [
+          "closer",
+          "reveal"
+        ]
+      ]
+    },
+    {
+      "say": "Even the latest pyramid dates keep it true.",
+      "head": "Still *true*"
+    },
+    {
+      "say": "To Cleopatra, the pyramid was already ancient.",
+      "head": "Already *ancient*",
+      "sfx_at": [
+        [
+          "ancient",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "Greek writers like Herodotus described it centuries before she was born.",
+      "head": "Old news to *Greeks*"
+    },
+    {
+      "say": "It was older to her than she is to us!",
+      "head": "Older to *her*",
+      "sfx_at": [
+        [
+          "older",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "What's the wildest timeline twist you know?",
+      "head": "Your *timeline* twist?"
+    }
+  ],
+  "next": "Oxford is older than the Aztec Empire",
+  "caption": "The Great Pyramid was already about 2,500 years old when Cleopatra died, and the Moon landing came less than 2,000 years after her. What's the wildest timeline twist you know?",
+  "hashtags": [
+    "#MindblownMinute",
+    "#DidYouKnow",
+    "#History",
+    "#Egypt"
+  ],
+  "poster": "A split sky: on the left a golden desert with the Great Pyramid under a hot sun, on the right a grey Moon surface with a lunar lander and a flag under a starry sky with Earth; between them a faceless gold silhouette of Cleopatra in profile with a royal headdress; along the bottom a timeline drawn to scale (PYRAMID ~2560 BC, CLEOPATRA 30 BC, MOON 1969) with the Cleopatra pin visibly nearer the Moon end; a gold CLOSER TO THE MOON! badge, Spark the lightbulb gasping, headline 'Closer to the Moon?'.",
+  "facts": [
+    {
+      "claim": "The Great Pyramid was built for the pharaoh Khufu during his reign, conventionally dated about 2589-2566 BC; it is usually dated 'c. 2560 BC' (National Geographic: construction began circa 2550 BC). Scholars' dates for Khufu's reign range from Shaw 2589-2566 BC and Beckerath 2579-2556 BC to Hornung 2509-2483 BC, and a 2010 radiocarbon study puts the start of his reign between 2629 and 2558 BC. The reel says 'around 2560 BC'",
+      "source": "World History Encyclopedia, 'Great Pyramid of Giza' (Khufu 2589-2566 BCE; c. 2560 BCE); National Geographic, 'How were the Pyramids of Giza built?'; Wikipedia, 'Khufu' (reign estimates of Shaw, Beckerath, Hornung; Ramsey et al. 2010)"
+    },
+    {
+      "claim": "Cleopatra VII was born in 69 BC and died in 30 BC (the exact day in August is disputed); she was the last ruler of Ptolemaic Egypt before it became a Roman province. On screen: 'QUEEN OF EGYPT'",
+      "source": "World History Encyclopedia, 'Cleopatra VII'; HISTORY.com, 'Cleopatra commits suicide' (This Day in History)"
+    },
+    {
+      "claim": "Apollo 11's lunar module Eagle landed on the Moon on July 20, 1969",
+      "source": "NASA, 'Apollo 11 Mission Overview'"
+    },
+    {
+      "claim": "Arithmetic: 2560 BC to 30 BC = 2,530 years ('over two thousand five hundred'). 30 BC to AD 1969 = 30 + 1969 - 1 = 1,998 years, because the calendar goes from 1 BC straight to AD 1 with no year zero ('just under two thousand'). Difference: 532 years ('over five hundred years closer'). Even with the latest scholarly date (Hornung's reign ending 2483 BC), pyramid to Cleopatra is about 2,453 years, still more than 1,998. Pyramid to Cleopatra (2,530) is also longer than Cleopatra to 2026 (30 + 2026 - 1 = 2,055), shown as ~2,055 on screen. 'Even the latest pyramid dates' means the youngest scholarly dates (Hornung)",
+      "source": "Calculation from the dates above"
+    },
+    {
+      "claim": "The Greek historian Herodotus (c. 484-c. 425 BC) wrote about Cheops (Khufu) and the building of the Great Pyramid in Book 2 of his Histories, written about 440-430 BC, centuries before Cleopatra was born (about 69 BC)",
+      "source": "Herodotus, Histories 2.124 (Cheops and the twenty years of pyramid building); World History Encyclopedia, 'Great Pyramid of Giza' (Herodotus wrote in the 5th century BCE); Wikipedia, 'Histories (Herodotus)'"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "title": "The Kentucky Meat Shower",
+  "number": 19,
+  "lines": [
+    {
+      "say": "One sunny morning, it rained meat.",
+      "head": "It rained *meat*"
+    },
+    {
+      "say": "March third, eighteen seventy-six, Bath County, Kentucky.",
+      "head": "*1876*, Kentucky"
+    },
+    {
+      "say": "A farmer's wife was outside, making soap.",
+      "head": "Making *soap*"
+    },
+    {
+      "say": "The sky was clear and sunny.",
+      "head": "Clear *skies*"
+    },
+    {
+      "say": "Then flakes drifted down, like snow.",
+      "head": "Falling *flakes*",
+      "sfx_at": [
+        [
+          "flakes",
+          "shimmer"
+        ]
+      ]
+    },
+    {
+      "say": "But it wasn't snow. It was meat.",
+      "head": "It was *meat*"
+    },
+    {
+      "say": "Pieces about two inches wide covered a patch a hundred yards long.",
+      "head": "*100* yards of it"
+    },
+    {
+      "say": "Two brave men tasted it, and guessed mutton or venison.",
+      "head": "They *tasted* it",
+      "sfx_at": [
+        [
+          "tasted",
+          "pop"
+        ]
+      ]
+    },
+    {
+      "say": "People had wild ideas: a sign? A hoax? Space meat?",
+      "head": "Wild *theories*"
+    },
+    {
+      "say": "Scientists studied samples. It really was animal tissue.",
+      "head": "Real *tissue*"
+    },
+    {
+      "say": "So what was it? The favorite answer is vultures.",
+      "head": "The *suspect*",
+      "sfx_at": [
+        [
+          "vultures",
+          "ping"
+        ]
+      ]
+    },
+    {
+      "say": "A startled vulture can throw up its last meal,",
+      "head": "Startled *vulture*"
+    },
+    {
+      "say": "to lighten its load and take off fast.",
+      "head": "*Lighter*, faster"
+    },
+    {
+      "say": "And when one does, the rest may follow.",
+      "head": "Chain *reaction*"
+    },
+    {
+      "say": "Not everyone agrees. Some think a whirlwind carried it in.",
+      "head": "Or a *whirlwind*?"
+    },
+    {
+      "say": "A jar thought to hold some still sits at a Kentucky university.",
+      "head": "The *jar*"
+    },
+    {
+      "say": "And for its hundred and fiftieth birthday this year,",
+      "head": "*150* years",
+      "sfx_at": [
+        [
+          "birthday",
+          "swell"
+        ]
+      ]
+    },
+    {
+      "say": "a plane dropped eighteen seventy-six pieces of beef jerky!",
+      "head": "*1,876* jerky"
+    },
+    {
+      "say": "So, vultures, wind, or something stranger?",
+      "head": "Your *guess*?"
+    }
+  ],
+  "next": "The Book No One Can Read",
+  "caption": "In 1876, flakes of meat fell from a clear sky onto a Kentucky farm, and the favorite explanation is a flock of startled vultures. What's your guess: vultures, a whirlwind, or something stranger?",
+  "hashtags": [
+    "#StrangeButTrue",
+    "#Kentucky",
+    "#History",
+    "#TrueStory"
+  ],
+  "poster": "A sunny 1876 Kentucky farmyard under a clear lilac-to-pink sky: a white farmhouse with a porch, a faceless farm-wife silhouette in a long skirt beside a black soap kettle, dozens of cartoon pink meat flakes drifting down like snow, three turkey vultures circling high overhead, a split-rail fence and Hoot the owl on a fence post staring up wide-eyed, headline 'It rained meat'.",
+  "facts": [
+    {
+      "claim": "On March 3, 1876, between about 11 a.m. and noon, pieces of meat fell on a farm near Olympia Springs in Bath County, Kentucky",
+      "source": "Wikipedia, 'Kentucky meat shower' (citing 1876 reports); Mental Floss, 'That Time It Rained Flesh in Kentucky'; Guinness World Records news (Oct 2026)"
+    },
+    {
+      "claim": "Mrs. Crouch, the farmer's wife, was outside making soap when it began (voiced as 'a farmer's wife'; no names voiced)",
+      "source": "Mental Floss; Wikipedia; Atlas Obscura, 'Kentucky meat shower'"
+    },
+    {
+      "claim": "The sky was clear and the sun was shining; she said it felt like large snowflakes, and witnesses compared it to snow",
+      "source": "Mental Floss ('the sky was clear and the sun was shining brightly'); Atlas Obscura ('The sky was perfectly clear'); BBC Science Focus ('clear skies'); WEKU (Mar 2026); WEKU (Mar 2026: 'under cloudless skies')"
+    },
+    {
+      "claim": "Most pieces were about 2 by 2 inches; a few were larger (reports differ: 3 inches square or 4 by 4 inches), so the voice says 'about two inches wide'",
+      "source": "Wikipedia; Mental Floss"
+    },
+    {
+      "claim": "The meat covered an area about 100 yards long and 50 yards wide",
+      "source": "Wikipedia; Mental Floss"
+    },
+    {
+      "claim": "Two men who tasted it guessed mutton or venison (hedged as 'guessed'; Guinness notes no one identified it for sure)",
+      "source": "Mental Floss; Wikipedia; BBC Science Focus; Guinness World Records news (Oct 2026)"
+    },
+    {
+      "claim": "1876 ideas included a sign from God (the Crouches' own belief), a hoax, Nostoc algae, and a joking New York Times 'meteoric' meat-belt idea by William Livingston Alden (voiced as 'space meat')",
+      "source": "Wikipedia, 'Kentucky meat shower'; Mental Floss; WEKU (Mar 6, 2026: theories ranged 'from it being a sign from God to a hoax')"
+    },
+    {
+      "claim": "Scientists who examined samples found animal tissue (muscle, connective tissue, lung and cartilage)",
+      "source": "Mental Floss (Kastenbine, Hamilton, Edwards); Wikipedia; Atlas Obscura"
+    },
+    {
+      "claim": "The most widely accepted explanation is vultures regurgitating; it dates to 1876 (Robert Peter, L. D. Kastenbine) and was called the most plausible by Scientific American (2014). Voiced as 'the favorite answer'",
+      "source": "Wikipedia; Mental Floss; Yahoo/Lexington Herald-Leader (2026); WEKU quoting Kurt Gohde ('most widely accepted theory')"
+    },
+    {
+      "claim": "Threatened or startled turkey vultures can vomit, which deters predators and lightens the load so they can take off",
+      "source": "Arizona-Sonora Desert Museum, 'Interesting Facts about Vultures'; BBC Science Focus; Atlas Obscura (vomit 'so they could fly when startled')"
+    },
+    {
+      "claim": "When one vulture in a flock disgorges, others may follow (J. Lawrence Smith, 1876: 'the others are excited to nausea'); voiced with 'may'",
+      "source": "Mental Floss; BBC Science Focus ('When one vulture vomits, others in the flock often follow')"
+    },
+    {
+      "claim": "Not everyone agrees: Dr Alex Bond of London's Natural History Museum called the bird idea 'quite far fetched', and a 2026 Guinness World Records article calls a small dust devil or tornado lifting the meat 'the most plausible explanation'. Voiced as 'some think a whirlwind carried it in'",
+      "source": "Guinness World Records news, 'The Kentucky Meat Shower and the surprising history of fleshy rain in America' (Oct 2026), quoting Dr Alex Bond"
+    },
+    {
+      "claim": "A preserved sample in a glass jar is kept at Transylvania University in Lexington, Kentucky (Moosnick Medical and Science Museum) and is believed to be the last surviving sample; genetic tests were inconclusive ('closest to a goat'). Guinness (Oct 2026) says none is known to survive, so the voice hedges: 'a jar thought to hold some'",
+      "source": "Wikipedia ('widely believed to be the last known surviving sample'); Mental Floss; WEKU (Mar 2026, quoting Kurt Gohde: 'We believe it's a sample'); Guinness World Records news (Oct 2026)"
+    },
+    {
+      "claim": "For the 150th anniversary in March 2026, Bath County held a meat-shower festival, and a Cessna airplane dropped 1,876 individually wrapped pieces of beef jerky",
+      "source": "WEKU / WKMS, 'Kentucky Meat Shower 150th anniversary draws hundreds to Bath County' (Mar 6, 2026)"
+    }
+  ]
+}
