@@ -1,4 +1,4 @@
-// run from a reel folder: node <engine>/tools/render.js stills 1.5,3.2 | segments 0,4,8 | video out.mp4
+// run from a reel folder: node <engine>/tools/render.js count | stills 1.5,3.2 | segments 0,4,8 | video out.mp4
 // (Playwright comes from kit/node_modules: make.sh sets NODE_PATH, or set it yourself)
 const { chromium } = require('playwright');
 const { spawn } = require('child_process');
@@ -12,7 +12,8 @@ const fs = require('fs');
   await page.goto('file://' + process.cwd() + '/web/index.html');
   await page.evaluate(async () => { await document.fonts.load('700 40px Poppins'); await document.fonts.load('700 40px Lora'); await document.fonts.load('600 40px Lora'); });
   const total = await page.evaluate(() => window.TOTAL_FRAMES);
-  if (mode === 'stills') {
+  if (mode === 'count') { console.log('SHOTS=' + await page.evaluate(() => SHOTS.length)); }
+  else if (mode === 'stills') {
     const times = process.argv[3].split(',').map(Number);
     fs.mkdirSync('stills', { recursive: true });
     for (const t of times) {
