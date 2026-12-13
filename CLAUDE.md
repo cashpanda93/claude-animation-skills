@@ -11,7 +11,7 @@ Follow `playbook/README.md` for every reel. In short:
 `playbook/STANDARDS.md` is the bar: hook on frame 1, a new visual every 1.5 to 4 s depending on format, safe-area captions with highlighted key words, -14 LUFS, a fact-checked script.
 
 ## Every reel ends with a call to action
-A spoken line asking viewers to like, comment, share and subscribe (or follow, if that is the channel's verb), with an end card whose four badges pop in on the spoken words, and a caption for that line. No exceptions unless the owner says otherwise for a specific reel.
+A spoken line asking viewers to like, follow, share and comment, and to come back tomorrow (never say "subscribe"), with an end card whose badges pop in on the spoken words, and a caption for that line. Vary the wording each reel. No exceptions unless the owner says otherwise for a specific reel.
 - stick-figure: automatic (`cta.json`, see `skills/stick-figure/SKILL.md`).
 - Other engines: build the same end card in the scene; keep it out of the bottom 20% and the right-side button column.
 - Keep "like if / share if" bait out of the post caption; the call to action lives in the video.
