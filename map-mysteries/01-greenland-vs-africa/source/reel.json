@@ -1,0 +1,32 @@
+{
+  "title": "Greenland vs Africa",
+  "lines": [
+    {"say": "This map has been lying to you your whole life.", "head": "This map is *lying*", "sfx_at": [["lying", "sub", 0.7]]},
+    {"say": "On most world maps, Greenland looks about the same size as Africa.", "head": "Same size *here*?"},
+    {"say": "But Africa is actually fourteen times bigger.", "head": "*14 times* bigger", "sfx_at": [["fourteen", "reveal"]]},
+    {"say": "Africa covers about thirty million square kilometers.", "head": "Africa: *30 million* km2"},
+    {"say": "Greenland covers only about two million.", "head": "Greenland: *2 million* km2"},
+    {"say": "So why do they look equal?", "head": "Why do they *match*?"},
+    {"say": "Blame a map made in fifteen sixty nine.", "head": "Blame *1569*", "sfx_at": [["fifteen", "ping"]]},
+    {"say": "Gerardus Mercator stretched land near the poles to keep compass lines straight for sailors.", "head": "*Stretched* at the poles"},
+    {"say": "It was perfect for sailing, but terrible for comparing countries.", "head": "Great for *sailing*"},
+    {"say": "Near the equator, the sizes are almost true.", "head": "True size at the *equator*"},
+    {"say": "Far from it, everything balloons.", "head": "Everything *balloons*", "sfx_at": [["balloons", "reveal"]]},
+    {"say": "That is also why Alaska looks huge and Russia looks endless.", "head": "*Alaska* and *Russia* too"},
+    {"say": "The real Africa could fit the United States, China, India, and Japan inside it.", "head": "Fits *4 countries* inside"},
+    {"say": "And still have room left over.", "head": "*Room* left over"},
+    {"say": "So which map have you been trusting your whole life?", "head": "Which map do *you* trust?"}
+  ],
+  "next": "The town split by a crooked border",
+  "caption": "This map has been lying to you: Africa is 14 times bigger than Greenland, not the same size. Which map have you been trusting?",
+  "hashtags": ["#MapMysteries", "#Geography", "#MapFacts", "#TrueSize"],
+  "poster": "A world map unrolled like parchment on ocean-blue water, Greenland and Africa drawn the same size side by side with a red 'LYING?' stamp, Atlas the globe looking shocked, headline 'This map is lying'.",
+  "facts": [
+    {"claim": "On a standard Mercator world map, Greenland and Africa appear roughly similar in size", "source": "NPR, 'How large is Greenland, really? Your map may be deceiving you' (2026); Mental Floss, 'The Actual Size of Greenland'"},
+    {"claim": "Greenland's true area is about 2.16 million sq km; Africa's is about 30.37 million sq km, roughly 14 times larger", "source": "NPR/OPB reporting on Mercator distortion; Mental Floss"},
+    {"claim": "The Mercator projection, made by Gerardus Mercator in 1569, preserves compass bearings for navigation but inflates area near the poles", "source": "NPR; Mental Floss, 'Things The Mercator Map Gets Wrong'"},
+    {"claim": "Area distortion is minimal near the equator and increases toward the poles, which is also why Alaska and Russia look oversized on Mercator maps", "source": "NPR; Mental Floss"},
+    {"claim": "Kai Krause's 2010 'True Size of Africa' graphic shows Africa's landmass is large enough to fit the United States, China, India, Japan, and much of Europe combined", "source": "Visual Capitalist, 'The True Size of Africa'; Council on Foreign Relations, 'Africa Is Bigger Than You Thought'"}
+  ],
+  "number": 1
+}

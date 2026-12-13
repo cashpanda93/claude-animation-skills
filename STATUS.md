@@ -1,0 +1,47 @@
+# Code buffer: build status
+
+Built by a Claude Code session using this session's weekly usage, working through the three queues the owner assigned. Nothing here is scheduled or posted; the owner approves every reel in Claude Duet, and Muse schedules. Engine, page configs and style notes come from `claude/reel-studio-engine`, `claude/dreamy-curie-t3pum8` (Deep Space Daily) and `claude/determined-franklin-bmr5he` (MMA in 30 Seconds). A separate Claude Duet thread builds the six newer studio pages (Upgrade Daily, Invented Daily, Little Big Facts, Mindblown Minute, The Food Files, Strange But True) and Forgotten History Daily stays paused until about Dec 20 — neither is touched here.
+
+Each page folder holds one subfolder per reel, numbered in posting order, each with the finished `.mp4` (re-encoded under 7 MB) and a `package.md` (title, length, caption with hook + question + hashtags, script with timings, facts and sources, automatic QA checks). `engine-changes/` holds the Reel Studio engine files this build added (new mascot, new background style, new page config) so they can be merged into `claude/reel-studio-engine`.
+
+## 1. Map Mysteries (new page, live after Dec 19, 4:00 PM ET slot)
+
+Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: Kokoro `bf_isabella`. Palette: ocean blue and parchment. Target: 21 reels, map comparisons / strange places and borders / map quizzes / Mars and other worlds.
+
+| # | Slug | Title | Status |
+|---|---|---|---|
+| 1 | greenland-vs-africa | Greenland vs Africa | built |
+| 2-21 | — | — | queued |
+
+## 2. MMA in 30 Seconds, series 2 (from Jan 1)
+
+Engine: moves from the series-1 stick-figure kit to `studio/make.py` for series 2 (no stick figures), per `studio/pages/mma-in-30-seconds.json`. Checked `claude/determined-franklin-bmr5he` first: `nunes-two-belts` and `why-octagon` are already built in series 1, so they are not in this queue.
+
+| # | Topic | Status |
+|---|---|---|
+| 1 | Silva front kick | queued |
+| 2 | Weidman-Silva | queued |
+| 3 | GSP-Bisping | queued |
+| 4 | Demetrious Johnson | queued |
+| 5 | Khabib-McGregor | queued |
+| 6 | Zhang-Jedrzejczyk | queued |
+| 7 | Adesanya-Pereira | queued |
+| 8 | Holloway at UFC 300 | queued |
+| 9 | Fedor | queued |
+| 10 | First two-division champion | queued |
+
+## 3. Deep Space Daily, series 2 (from Jan 2)
+
+Engine: `reels/dsd/make.py` (keeps its own cinematic style, `reels/dsd/shell.html` / `LEARNINGS.md`). Series 1 already runs 01-20. Order: Weird worlds, then Cosmic monsters, then Deep time.
+
+| # | Group | Topic | Status |
+|---|---|---|---|
+| — | — | — | queued |
+
+## Notes for whoever reviews this
+
+- Every reel: web fact-checked script, Kokoro TTS, Parakeet word alignment, code-drawn animation (no stick figures), a quiet consistent music bed (no loud whooshes), ffmpeg mastered to -14 LUFS, and a QA contact sheet confirming captions stay clear of the bottom 20% and the right-side button column.
+- First frame doubles as a movie-poster-style opening frame for every reel.
+- Call to action is always like / follow / share / comment / come back tomorrow — never "subscribe".
+- No personal names, emails, photos or locations anywhere (reels, files, captions, commits). Git author on this branch is a neutral bot identity, not the owner's.
+- Build continues in posting order, pushing every 3 reels so nothing is lost if usage runs low.
