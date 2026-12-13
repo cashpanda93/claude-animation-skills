@@ -1,0 +1,32 @@
+{
+  "title": "The Far Side of the Moon",
+  "lines": [
+    {"say": "Nobody on Earth had ever seen this side of the Moon.", "head": "Nobody had *ever* seen this"},
+    {"say": "Not once, in all of human history, until 1959.", "head": "Not once. Until *1959*", "sfx_at": [["1959", "ping"]]},
+    {"say": "Here's why. The Moon is tidally locked to Earth.", "head": "The Moon is *locked*"},
+    {"say": "It spins exactly once for every trip around us.", "head": "One spin per *orbit*"},
+    {"say": "So we only ever see one face.", "head": "We only see *one face*"},
+    {"say": "On October fourth, nineteen fifty nine, Soviet probe Luna 3 launched toward it.", "head": "*Luna 3* launches"},
+    {"say": "Three days later, it swung around the far side and started snapping photos.", "head": "Swings around, *snaps photos*"},
+    {"say": "It captured 29 grainy, noisy pictures.", "head": "*29* grainy photos"},
+    {"say": "But they covered about seventy percent of a hidden world.", "head": "*70 percent* revealed", "sfx_at": [["seventy", "reveal"]]},
+    {"say": "What they found stunned astronomers.", "head": "It *stunned* astronomers"},
+    {"say": "The near side is covered in dark, smooth seas of old lava.", "head": "Near side: dark *lava seas*"},
+    {"say": "The far side is almost nothing but craters and mountains.", "head": "Far side: *craters* and mountains"},
+    {"say": "Fewer than one in ten of those seas even exist there.", "head": "Fewer than *1 in 10*"},
+    {"say": "Why the two sides are so different is still a real mystery.", "head": "Still a real *mystery*"},
+    {"say": "So which side do you think looks stranger?", "head": "Which side is *stranger*?"}
+  ],
+  "next": "Africa is bigger than you think",
+  "caption": "No human saw the far side of the Moon until 1959. Near side: smooth lava seas. Far side: almost all craters. Which side looks stranger?",
+  "hashtags": ["#MapMysteries", "#Space", "#Moon", "#MapFacts"],
+  "poster": "The Moon half in familiar grey seas, half in a crater-pocked unknown hemisphere lit by a probe's camera flash, Atlas the globe floating beside it looking amazed, headline 'Nobody had ever seen this'.",
+  "facts": [
+    {"claim": "The Moon is tidally locked to Earth, rotating once per orbit, so the same hemisphere always faces Earth", "source": "NASA Science, Luna 3 resource pages; general lunar mechanics"},
+    {"claim": "The Soviet probe Luna 3 launched on 4 October 1959 and, on 7 October 1959, took the first photographs of the Moon's far side", "source": "Wikipedia, 'Luna 3'; NASA Science, 'First Close-Up of the Far Side of Moon'"},
+    {"claim": "Luna 3 captured 29 photographs covering about 70% of the far side", "source": "Wikipedia, 'Luna 3'"},
+    {"claim": "The far side is dominated by craters and mountains, with far fewer of the dark basaltic 'seas' (maria) than the near side; less than 10% of the far side is covered by maria", "source": "Linda Hall Library, 'Luna 3'; Wikipedia, 'Luna 3'"},
+    {"claim": "The strong near-side/far-side asymmetry in maria coverage remains an active topic of scientific research with no single settled explanation", "source": "Linda Hall Library, 'Luna 3'"}
+  ],
+  "number": 4
+}

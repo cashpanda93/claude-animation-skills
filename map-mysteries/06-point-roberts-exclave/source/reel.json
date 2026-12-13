@@ -1,0 +1,85 @@
+{
+  "title": "The US Town You Reach Through Canada",
+  "number": 6,
+  "lines": [
+    {
+      "say": "This American town has no American road leading to it.",
+      "head": "No *American road* in"
+    },
+    {
+      "say": "To drive here from the US, you must first cross into Canada.",
+      "head": "You must cross *Canada* first",
+      "sfx_at": [["cross", "whoosh"]]
+    },
+    {
+      "say": "Welcome to Point Roberts, Washington.",
+      "head": "*Point Roberts*, Washington"
+    },
+    {
+      "say": "In 1846, Britain and the US drew a border along the 49th parallel.",
+      "head": "A line at *49th parallel*",
+      "sfx_at": [["1846", "ping"]]
+    },
+    {
+      "say": "A straight line, drawn without checking the coast.",
+      "head": "Drawn without *checking* the coast"
+    },
+    {
+      "say": "It sliced the tip off a peninsula south of Canada.",
+      "head": "It *sliced* a peninsula",
+      "sfx_at": [["sliced", "pop"]]
+    },
+    {
+      "say": "That tip became American land, surrounded by Canadian soil.",
+      "head": "*American land*, Canadian soil"
+    },
+    {
+      "say": "Today about 1,300 people live on this five square mile point.",
+      "head": "*1,300 people* live here",
+      "sfx_at": [["1,300", "ping"]]
+    },
+    {
+      "say": "Kids cross an international border just to reach school.",
+      "head": "*Kids cross* the border",
+      "sfx_at": [["school", "pop"]]
+    },
+    {
+      "say": "Every grocery run means a passport check both ways.",
+      "head": "A *passport check* for groceries",
+      "sfx_at": [["passport", "whoosh"]]
+    },
+    {
+      "say": "The nearest connected American town sits twenty five miles away.",
+      "head": "Only *25 miles* away"
+    },
+    {
+      "say": "Reaching it means driving through another country.",
+      "head": "Through *another country*",
+      "sfx_at": [["country", "swell"]]
+    },
+    {
+      "say": "Geographers call a spot like this a pene-exclave.",
+      "head": "A *pene-exclave*",
+      "sfx_at": [["exclave", "pop"]]
+    },
+    {
+      "say": "One line on a map stranded an entire town.",
+      "head": "One line, one *stranded town*"
+    },
+    {
+      "say": "Like, follow, share, and comment if you would live on the border.",
+      "head": "Would *you* live here?"
+    }
+  ],
+  "next": "Which city sits farther north than you think",
+  "caption": "Point Roberts, Washington is American soil you can only reach by land through Canada, all because of one straight line drawn in 1846. Would you want to live there?",
+  "hashtags": ["#MapMysteries", "#Geography", "#USA", "#MapFacts"],
+  "poster": "A peninsula map split by a dotted border line, a small US flag on the tip surrounded by Canadian territory, Atlas the globe mascot pointing at it.",
+  "facts": [
+    {"claim": "The Oregon Treaty of June 15, 1846 fixed the US-Canada border at the 49th parallel, cutting off the tip of a peninsula and creating Point Roberts, Washington.", "source": "Wikipedia, 'Point Roberts, Washington'"},
+    {"claim": "Point Roberts is a pene-exclave: part of the United States but reachable by land only by passing through Canada.", "source": "Library of Congress, 'Bungled Borders in the Pacific Northwest'"},
+    {"claim": "Point Roberts has a year-round population of roughly 1,300 people on about five square miles of land.", "source": "HistoryLink, 'Point Roberts -- Thumbnail History'"},
+    {"claim": "Point Roberts students cross the international border daily to attend middle and high school in Blaine, Washington.", "source": "Atlas Obscura, 'Point Roberts'"},
+    {"claim": "The nearest directly connected American town, Blaine, Washington, is about 25 miles away by road through Canada.", "source": "CTV News, 'Over 175 years ago, this US town was left behind in Canada'"}
+  ]
+}

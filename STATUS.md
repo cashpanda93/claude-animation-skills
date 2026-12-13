@@ -13,7 +13,10 @@ Engine: `studio/make.py` (Reel Studio). Mascot: Atlas, a spinning globe. Voice: 
 | 1 | greenland-vs-africa | Greenland vs Africa | built |
 | 2 | baarle-crooked-border | The Town Split by a Crooked Border | built |
 | 3 | guess-the-country-1 | Guess the Country by Its Outline (1) | built |
-| 4-21 | — | — | queued |
+| 4 | moon-far-side | The Far Side of the Moon | built |
+| 5 | true-size-africa | Africa Swallows the Map | built |
+| 6 | point-roberts-exclave | The US Town You Reach Through Canada | built |
+| 7-21 | — | — | queued |
 
 ## 2. MMA in 30 Seconds, series 2 (from Jan 1)
 

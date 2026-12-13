@@ -1,0 +1,87 @@
+{
+  "title": "Africa Swallows the Map",
+  "number": 5,
+  "lines": [
+    {
+      "say": "This one shape hides a giant.",
+      "head": "This shape *hides* a giant"
+    },
+    {
+      "say": "On most world maps, Africa looks about the size of Greenland.",
+      "head": "Looks like *Greenland*",
+      "sfx_at": [["maps", "whoosh"]]
+    },
+    {
+      "say": "It is not. Africa is fourteen times bigger than Greenland.",
+      "head": "*14 times* bigger",
+      "sfx_at": [["fourteen", "ping"]]
+    },
+    {
+      "say": "That flat map is lying to you about size near the poles.",
+      "head": "The map is *lying*"
+    },
+    {
+      "say": "So mapmaker Kai Krause tried something simple.",
+      "head": "One simple *trick*"
+    },
+    {
+      "say": "He cut out real countries to their true scale.",
+      "head": "Cut to *true scale*",
+      "sfx_at": [["cut", "pop"]]
+    },
+    {
+      "say": "Then he dropped them onto the outline of Africa.",
+      "head": "Dropped onto *Africa*",
+      "sfx_at": [["dropped", "whoosh"]]
+    },
+    {
+      "say": "The United States slides in, with room to spare.",
+      "head": "The *United States* fits",
+      "sfx_at": [["slides", "pop"]]
+    },
+    {
+      "say": "China fits next to it.",
+      "head": "Then *China* fits",
+      "sfx_at": [["China", "pop"]]
+    },
+    {
+      "say": "India tucks into a corner.",
+      "head": "*India* tucks in",
+      "sfx_at": [["tucks", "pop"]]
+    },
+    {
+      "say": "Japan is barely a speck by comparison.",
+      "head": "*Japan* is a speck",
+      "sfx_at": [["speck", "pop"]]
+    },
+    {
+      "say": "Add most of Europe, and there is still space left over.",
+      "head": "Plus most of *Europe*",
+      "sfx_at": [["Europe", "swell"]]
+    },
+    {
+      "say": "One continent. Six countries. And it still was not full.",
+      "head": "*6 countries* fit inside",
+      "sfx_at": [["six", "ping"]]
+    },
+    {
+      "say": "So why does nearly every map get this backwards?",
+      "head": "Why get this *backwards*?"
+    },
+    {
+      "say": "Like, follow, share, and comment your favorite shrunk country.",
+      "head": "Your favorite *shrunk* country?"
+    }
+  ],
+  "next": "A town you can only reach through another country",
+  "caption": "Africa is so big that the US, China, India, Japan and most of Europe fit inside it with room left over. Which country surprised you most?",
+  "hashtags": ["#MapMysteries", "#Africa", "#Geography", "#MapFacts"],
+  "poster": "Africa's outline filled edge to edge with the silhouettes of the US, China, India, Japan and Europe tucked inside, Atlas the globe mascot amazed below.",
+  "facts": [
+    {"claim": "Africa's land area is about 30.3 million square kilometers, roughly 14 times the size of Greenland.", "source": "Visual Capitalist, 'The True Size of Africa'"},
+    {"claim": "Kai Krause's 2010 graphic 'The True Size of Africa' fits the US, China, India, Japan and most of Europe inside Africa's outline.", "source": "CFR, 'Africa Is Bigger Than You Think'"},
+    {"claim": "Africa is bigger than China, India, the contiguous United States and most of Europe combined.", "source": "Scientific American, 'Africa Is Way Bigger Than You Think'"},
+    {"claim": "The Mercator projection inflates land area near the poles, which is why high-latitude countries look larger than they are relative to equatorial Africa.", "source": "here.com, 'Squeezing countries onto 2D maps'"},
+    {"claim": "Africa straddles the equator and is one of the least distorted landmasses on a Mercator map; the distortion problem is with the other countries, not Africa itself.", "source": "here.com, 'Squeezing countries onto 2D maps'"}
+  ]
+}
