@@ -1,0 +1,4 @@
+done shot 3 46 frames
+done shot 7 53 frames
+done shot 11 43 frames
+done shot 15 33 frames

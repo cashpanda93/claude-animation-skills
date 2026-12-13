@@ -1,0 +1,578 @@
+{
+ "keys": {
+  "million": "y",
+  "homes": "y",
+  "rematch": "r",
+  "2006": "y",
+  "liddell": "y",
+  "ortiz": "y",
+  "rivals": "r",
+  "knocked": "r",
+  "winner": "y",
+  "cage": "y",
+  "flurry": "r",
+  "drops": "r",
+  "referee": "r",
+  "iceman": "y",
+  "belt": "y",
+  "ufc": "y",
+  "first": "y",
+  "business": "y",
+  "rivalry": "r",
+  "marketing": "y",
+  "like": "y",
+  "comment": "y",
+  "share": "y",
+  "follow": "r",
+  "tomorrow": "y",
+  "3": "r"
+ },
+ "pulse": [
+  "l",
+  4,
+  -0.1
+ ],
+ "resolve": [
+  "l",
+  7,
+  -0.1
+ ],
+ "root": 36,
+ "hush": [
+  [
+   "w",
+   "drops",
+   0,
+   0.0
+  ]
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "scene": "homes",
+   "value": 1050000,
+   "land": 0.0,
+   "size": 150,
+   "title": "PAY-PER-VIEW HOMES",
+   "after": "FOR ONE REMATCH",
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    1,
+    -0.1
+   ],
+   "scene": "versus",
+   "a": "#2f63c9",
+   "b": "#e0392f",
+   "labels": [
+    [
+     "UFC 66",
+     480,
+     300,
+     64,
+     "#fff",
+     "#221c22",
+     0.3
+    ],
+    [
+     "DEC 2006 \u00b7 LAS VEGAS",
+     480,
+     410,
+     48,
+     "#ffd23a",
+     "#221c22",
+     0.45
+    ]
+   ],
+   "orbit": 80,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    2,
+    -0.1
+   ],
+   "scene": "tape",
+   "a": "#2f63c9",
+   "b": "#e0392f",
+   "names": [
+    "LIDDELL",
+    "ORTIZ"
+   ],
+   "rows": [
+    [
+     "FIGHT 1 (2004)",
+     "KO WIN",
+     "KO LOSS"
+    ],
+    [
+     "NOW",
+     "CHAMPION",
+     "CHALLENGER"
+    ]
+   ],
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    3,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "purple",
+   "lines": [
+    [
+     "THE BIGGEST",
+     520,
+     120,
+     "#fff",
+     0.0
+    ],
+    [
+     "WINNER?",
+     680,
+     170,
+     "#ffd23a",
+     0.2
+    ],
+    [
+     "NOT IN THE CAGE",
+     830,
+     80,
+     "#fff",
+     0.5
+    ]
+   ],
+   "push": 0.15,
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    4,
+    -0.1
+   ],
+   "scene": "fight",
+   "kind": "punch",
+   "a": "#2f63c9",
+   "b": "#e0392f",
+   "hit": [
+    "w",
+    "drops",
+    0,
+    0.0
+   ],
+   "labels": [
+    [
+     "LIDDELL",
+     250,
+     300,
+     56,
+     "#ffd23a",
+     "#221c22",
+     0.1
+    ],
+    [
+     "ORTIZ",
+     800,
+     300,
+     56,
+     "#fff",
+     "#221c22",
+     0.2
+    ]
+   ],
+   "pop": "FLURRY",
+   "popSize": 140,
+   "popY": 560,
+   "orbit": 80,
+   "tr": "cut"
+  },
+  {
+   "at": [
+    "l",
+    5,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "red",
+   "lines": [
+    [
+     "TKO",
+     560,
+     300,
+     "#fff",
+     0.0
+    ],
+    [
+     "R3 \u00b7 3:59",
+     820,
+     100,
+     "#ffd23a",
+     0.25
+    ]
+   ],
+   "flash": 0.9,
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    6,
+    -0.1
+   ],
+   "scene": "crowd",
+   "col": "#2f63c9",
+   "labels": [
+    [
+     "STILL CHAMPION",
+     480,
+     360,
+     64,
+     "#ffd23a",
+     "#221c22",
+     0.15
+    ]
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    7,
+    -0.1
+   ],
+   "scene": "homes",
+   "value": 1050000,
+   "land": [
+    "w",
+    "buys",
+    0,
+    0.0
+   ],
+   "size": 150,
+   "title": "THE BIGGEST WINNER",
+   "after": "FIRST UFC SHOW OVER 1M",
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    8,
+    -0.1
+   ],
+   "scene": "counter",
+   "value": 1050000,
+   "land": [
+    "w",
+    "business",
+    0,
+    0.0
+   ],
+   "prefix": "",
+   "suffix": " BUYS",
+   "label": "MMA = BIG BUSINESS",
+   "theme": "gold",
+   "dark": "#221c22",
+   "size": 100,
+   "col": "#2f63c9",
+   "icon": "cash",
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    9,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "GREATEST RIVALRY",
+     560,
+     83,
+     "#fff",
+     0.0
+    ],
+    [
+     "OR GREAT",
+     720,
+     110,
+     "#ffd23a",
+     0.3
+    ],
+    [
+     "MARKETING?",
+     840,
+     110,
+     "#ffd23a",
+     0.4
+    ]
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    10,
+    -0.1
+   ],
+   "scene": "cta",
+   "q": [
+    "GREATEST RIVALRY",
+    "OR GREAT MARKETING?"
+   ],
+   "tr": "cut"
+  },
+  {
+   "at": [
+    "e",
+    -0.55
+   ],
+   "scene": "homes",
+   "value": 1050000,
+   "land": 0.0,
+   "size": 150,
+   "title": "PAY-PER-VIEW HOMES",
+   "tr": "cut"
+  }
+ ],
+ "sfx": [
+  [
+   "swell",
+   0.0,
+   0.6
+  ],
+  [
+   "ticks",
+   0.1,
+   0.5
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "rematch",
+    0,
+    0.0
+   ],
+   0.9
+  ],
+  [
+   "crash",
+   [
+    "w",
+    "rematch",
+    0,
+    0.0
+   ],
+   0.5
+  ],
+  [
+   "roar",
+   [
+    "w",
+    "rematch",
+    0,
+    0.05
+   ],
+   0.5
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    1,
+    -0.25
+   ],
+   0.5
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    2,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    3,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "swell",
+   [
+    "w",
+    "drops",
+    0,
+    -1.6
+   ],
+   0.5
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "drops",
+    0,
+    0.0
+   ],
+   1.0
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "punches",
+    0,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "off",
+    0,
+    0.0
+   ],
+   0.85
+  ],
+  [
+   "bell",
+   [
+    "w",
+    "off",
+    0,
+    0.05
+   ],
+   0.5
+  ],
+  [
+   "roar",
+   [
+    "l",
+    6,
+    -0.1
+   ],
+   0.7
+  ],
+  [
+   "ticks",
+   [
+    "l",
+    7,
+    0.0
+   ],
+   0.45
+  ],
+  [
+   "cash",
+   [
+    "w",
+    "buys",
+    0,
+    0.0
+   ],
+   0.8
+  ],
+  [
+   "coins",
+   [
+    "w",
+    "business",
+    0,
+    0.0
+   ],
+   0.6
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    9,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    10,
+    -0.2
+   ],
+   0.5
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "like",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "follow",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "share",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "comment",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "tomorrow",
+    -1,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "stamp",
+   [
+    "e",
+    -0.5
+   ],
+   0.6
+  ]
+ ]
+}

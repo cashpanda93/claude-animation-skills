@@ -1,0 +1,618 @@
+{
+ "keys": {
+  "4": "r",
+  "losing": "r",
+  "11": "y",
+  "silva": "y",
+  "sonnen": "y",
+  "legs": "y",
+  "triangle": "r",
+  "taps": "r",
+  "belt": "y",
+  "comebacks": "y",
+  "comeback": "y",
+  "like": "y",
+  "comment": "y",
+  "share": "y",
+  "follow": "r",
+  "tomorrow": "y",
+  "2010": "y",
+  "5": "r",
+  "2": "r"
+ },
+ "pulse": [
+  "l",
+  3,
+  -0.1
+ ],
+ "resolve": [
+  "l",
+  7,
+  -0.1
+ ],
+ "root": 38,
+ "hush": [
+  [
+   "w",
+   "triangle",
+   0,
+   0.1
+  ]
+ ],
+ "shots": [
+  {
+   "scene": "hook",
+   "lines": [
+    [
+     "DOWN 4-0",
+     "#ffd23a"
+    ],
+    [
+     "1:50 LEFT",
+     "#ff4d4d"
+    ]
+   ],
+   "sizes": [
+    170,
+    165
+   ],
+   "ys": [
+    380,
+    600
+   ],
+   "a": "#f2b52a",
+   "b": "#2f63c9",
+   "push": 0.12,
+   "at": 0,
+   "tr": "cut"
+  },
+  {
+   "at": [
+    "l",
+    1,
+    -0.1
+   ],
+   "scene": "streak",
+   "theme": "gold",
+   "value": 11,
+   "suffix": "-0",
+   "title": "UFC 117 \u00b7 AUG 2010",
+   "label": "SILVA'S UFC RECORD",
+   "land": [
+    "w",
+    "11",
+    0,
+    0.25
+   ],
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "w",
+    "defends",
+    0,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "CHAMPION",
+     470,
+     150,
+     "#fff",
+     0.0
+    ]
+   ],
+   "icon": "belt",
+   "iconAt": [
+    480,
+    820,
+    1
+   ],
+   "flash": 0.6,
+   "tr": "cut"
+  },
+  {
+   "at": [
+    "l",
+    2,
+    -0.1
+   ],
+   "scene": "tape",
+   "a": "#f2b52a",
+   "b": "#2f63c9",
+   "names": [
+    "SILVA",
+    "SONNEN"
+   ],
+   "rows": [
+    [
+     "STYLE",
+     "STRIKER",
+     "WRESTLER"
+    ],
+    [
+     "ROLE",
+     "CHAMP",
+     "CHALLENGER"
+    ],
+    [
+     "MOUTH",
+     "QUIET",
+     "NONSTOP"
+    ]
+   ],
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    3,
+    -0.1
+   ],
+   "scene": "fight",
+   "kind": "punch",
+   "a": "#2f63c9",
+   "b": "#f2b52a",
+   "hit": [
+    "w",
+    "takedown",
+    1,
+    0.0
+   ],
+   "labels": [
+    [
+     "SONNEN",
+     250,
+     300,
+     56,
+     "#fff",
+     "#221c22",
+     0.1
+    ]
+   ],
+   "pop": "4 ROUNDS",
+   "popSize": 150,
+   "popY": 560,
+   "orbit": 90,
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "l",
+    4,
+    -0.1
+   ],
+   "scene": "closeup",
+   "col": "#f2b52a",
+   "side": 1,
+   "labels": [
+    [
+     "WATCH THE LEGS",
+     480,
+     330,
+     64,
+     "#ffd23a",
+     "#221c22",
+     0.15
+    ]
+   ],
+   "push": 0.16
+  },
+  {
+   "at": [
+    "l",
+    5,
+    -0.1
+   ],
+   "scene": "clock",
+   "value": 110,
+   "stop": [
+    "w",
+    "minutes",
+    1,
+    0.0
+   ],
+   "unit": "",
+   "title": "ROUND 5",
+   "sub": "LEFT IN THE FIGHT",
+   "bg1": "#060304",
+   "bg2": "#3a0b10",
+   "col": "#ff4d4d",
+   "mmss": true
+  },
+  {
+   "at": [
+    "l",
+    6,
+    -0.1
+   ],
+   "scene": "fight",
+   "kind": "sub",
+   "a": "#f2b52a",
+   "b": "#2f63c9",
+   "hit": [
+    "w",
+    "triangle",
+    0,
+    0.1
+   ],
+   "labels": [
+    [
+     "SILVA",
+     250,
+     300,
+     56,
+     "#ffd23a",
+     "#221c22",
+     0.1
+    ],
+    [
+     "SONNEN",
+     800,
+     300,
+     56,
+     "#fff",
+     "#221c22",
+     0.2
+    ]
+   ],
+   "pop": "TRIANGLE",
+   "popSize": 130,
+   "popY": 560,
+   "orbit": 40,
+   "tr": "punch"
+  },
+  {
+   "at": [
+    "w",
+    "taps",
+    0,
+    0.05
+   ],
+   "scene": "stat",
+   "theme": "red",
+   "lines": [
+    [
+     "TAP!",
+     640,
+     300,
+     "#fff",
+     0.0
+    ],
+    [
+     "3:10 \u00b7 ROUND 5",
+     960,
+     92,
+     "#ffd23a",
+     0.25
+    ]
+   ],
+   "flash": 0.9,
+   "tr": "cut"
+  },
+  {
+   "at": [
+    "w",
+    "saved",
+    0,
+    -0.1
+   ],
+   "scene": "crowd",
+   "col": "#f2b52a",
+   "labels": [
+    [
+     "STILL CHAMPION",
+     480,
+     360,
+     64,
+     "#ffd23a",
+     "#221c22",
+     0.2
+    ]
+   ]
+  },
+  {
+   "at": [
+    "w",
+    "greatest",
+    0,
+    -0.1
+   ],
+   "scene": "stat",
+   "theme": "gold",
+   "lines": [
+    [
+     "GREATEST",
+     560,
+     150,
+     "#fff",
+     0.0
+    ],
+    [
+     "COMEBACK EVER?",
+     760,
+     110,
+     "#ffd23a",
+     0.25
+    ]
+   ],
+   "icon": "trophy",
+   "iconAt": [
+    480,
+    1250,
+    1
+   ]
+  },
+  {
+   "at": [
+    "l",
+    8,
+    -0.1
+   ],
+   "scene": "tape",
+   "a": "#f2b52a",
+   "b": "#2f63c9",
+   "names": [
+    "SILVA",
+    "SONNEN"
+   ],
+   "rows": [
+    [
+     "ROUNDS 1-4",
+     "LOST",
+     "WON"
+    ],
+    [
+     "ROUND 5",
+     "3:10",
+     "TAPPED"
+    ]
+   ],
+   "tr": "whip"
+  },
+  {
+   "at": [
+    "l",
+    9,
+    -0.1
+   ],
+   "scene": "cta",
+   "tr": "punch",
+   "q": [
+    "GREATEST COMEBACK",
+    "OR SONNEN'S CHOKE?"
+   ]
+  },
+  {
+   "scene": "hook",
+   "lines": [
+    [
+     "DOWN 4-0",
+     "#ffd23a"
+    ],
+    [
+     "1:50 LEFT",
+     "#ff4d4d"
+    ]
+   ],
+   "sizes": [
+    170,
+    165
+   ],
+   "ys": [
+    380,
+    600
+   ],
+   "a": "#f2b52a",
+   "b": "#2f63c9",
+   "push": 0.12,
+   "at": [
+    "e",
+    -0.55
+   ],
+   "tr": "cut",
+   "loopEnd": true
+  }
+ ],
+ "sfx": [
+  [
+   "door_slam",
+   0.18,
+   1.0
+  ],
+  [
+   "rattle",
+   0.12,
+   0.7
+  ],
+  [
+   "crash",
+   0.18,
+   0.5
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    1,
+    -0.25
+   ],
+   0.5
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "11",
+    0,
+    0.25
+   ],
+   0.8
+  ],
+  [
+   "whoosh2",
+   [
+    "l",
+    2,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "takedown",
+    0,
+    0.05
+   ],
+   0.55
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "takedown",
+    1,
+    0.0
+   ],
+   0.7
+  ],
+  [
+   "ticks",
+   [
+    "l",
+    5,
+    0.0
+   ],
+   0.45
+  ],
+  [
+   "swell",
+   [
+    "w",
+    "triangle",
+    0,
+    -1.9
+   ],
+   0.6
+  ],
+  [
+   "impact",
+   [
+    "w",
+    "triangle",
+    0,
+    0.1
+   ],
+   0.9
+  ],
+  [
+   "stamp",
+   [
+    "w",
+    "taps",
+    0,
+    0.05
+   ],
+   0.85
+  ],
+  [
+   "bell",
+   [
+    "w",
+    "taps",
+    0,
+    0.1
+   ],
+   0.55
+  ],
+  [
+   "roar",
+   [
+    "l",
+    7,
+    -0.1
+   ],
+   0.75
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    8,
+    -0.2
+   ],
+   0.45
+  ],
+  [
+   "whoosh",
+   [
+    "l",
+    9,
+    -0.2
+   ],
+   0.5
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "like",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "follow",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "share",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "comment",
+    -1,
+    0.0
+   ],
+   0.35
+  ],
+  [
+   "chime",
+   [
+    "w",
+    "tomorrow",
+    -1,
+    0.0
+   ],
+   0.4
+  ],
+  [
+   "door_slam",
+   [
+    "e",
+    -0.4
+   ],
+   0.6
+  ]
+ ]
+}

@@ -26,3 +26,15 @@ reels/dsd/*/audio/cache/
 reels/dsd/*/qa.jpg
 reels/dsd/*/spec.debug.json
 reels/dsd/*/audio/mix.wav
+reels/*/seg/
+reels/*/stills/
+reels/*/silent.mp4
+reels/*/audio/*.wav
+reels/*/audio/
+reels/*/web/words.js
+reels/*/web/warp.js
+reels/*/web/shots.js
+reels/*/audio.py
+reels/*/*.part.mp4
+!reels/ufc-history/web/shots.js
+!reels/ufc-history/audio.py
